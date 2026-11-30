@@ -7,6 +7,7 @@
 [![Star us on GitHub](https://img.shields.io/github/stars/subclip-app/community-video-editing-skills?style=for-the-badge&logo=github&label=Star%20us%20on%20GitHub&color=153592)](https://github.com/subclip-app/community-video-editing-skills)
 [![Browse on subclip.app](https://img.shields.io/badge/browse-subclip.app-153592?style=for-the-badge)](https://www.subclip.app/agent-skills/community)
 [![Submit a skill](https://img.shields.io/badge/submit-a%20skill-26c9d5?style=for-the-badge)](CONTRIBUTING.md)
+[![Discussions](https://img.shields.io/badge/join-discussions-153592?style=for-the-badge&logo=github)](https://github.com/subclip-app/community-video-editing-skills/discussions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3fa34d?style=for-the-badge)](LICENSE)
 
 <table>
@@ -22,6 +23,21 @@
 </div>
 
 Each skill teaches an AI agent one way of making video on an editable Subclip timeline: explainers, motion graphics, ads, slides, 3D, pixel art, captions, music and more. Every skill has a looping preview, real examples made with it, and its own folder you can read before you install. Skills adapted from other projects credit their original authors and keep their licenses.
+
+**Who it is for**
+
+- **Creators** who want an AI agent to make explainers, shorts, ads and motion graphics for them, and still edit the result.
+- **People using Claude Code, Codex or Cursor** who want proven video recipes instead of writing prompts from scratch.
+- **Skill authors** who want their video skill in front of more people, with credit.
+
+**Why use it**
+
+- **Free and open.** The repo is MIT, and every skill keeps and shows its own license.
+- **See it before you install it.** Each skill has a looping preview and real examples made with it.
+- **Safe to install.** Skills are plain text checked against their sha256, and nothing is executed. Your agent reviews the files first.
+- **Editable results.** The agent builds on a Subclip timeline, so every clip, caption and motion stays editable.
+
+New here? **[Getting started](GETTING_STARTED.md)** walks you from install to your first video in five minutes. Questions or ideas? Say hi in **[Discussions](https://github.com/subclip-app/community-video-editing-skills/discussions)**.
 
 ## Install
 
@@ -652,7 +668,7 @@ Some upstream licenses do not allow adapting a skill for commercial use. Those o
 
 ## Contribute
 
-Write a skill for Subclip or convert an existing one: see [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md). Run the checks with Node.js 22 (no install needed):
+Write a skill for Subclip or convert an existing one: start with [Getting started](GETTING_STARTED.md#6-contribute-a-skill), then see [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md). Not sure where to begin, or want feedback on an idea first? Post it in [Discussions](https://github.com/subclip-app/community-video-editing-skills/discussions). Run the checks with Node.js 22 (no install needed):
 
 ```sh
 npm run build && npm run check && npm run scan && npm test

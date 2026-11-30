@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question or share an idea
+    url: https://github.com/subclip-app/community-video-editing-skills/discussions
+    about: Questions, skill ideas and videos you made go in Discussions.
+  - name: Getting started
+    url: https://github.com/subclip-app/community-video-editing-skills/blob/main/GETTING_STARTED.md
+    about: Install your first skill and make your first video in five minutes.
