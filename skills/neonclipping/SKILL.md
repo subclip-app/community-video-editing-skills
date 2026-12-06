@@ -67,7 +67,7 @@ Show a table: number, title, source range (`H:MM:SS` to `H:MM:SS`), duration, sc
 
 ### 6. Find the facecam and game boxes
 
-Follow [references/layouts.md](references/layouts.md). Inspect six stills spread across the source, find the rectangle that stays in place and holds a face, and write the facecam box and a clean game box as fractions of the frame. Not sure means "no facecam": use Blurred fill and say so. Presets (top left, top right, bottom left, bottom right, bottom centre, none) are starting boxes when the creator names a corner.
+Follow [references/layouts.md](references/layouts.md). Find the boxes per clip, not once for the source: the facecam can sit in a different place in each clip and can move inside one clip (scene switches, a resized or dragged cam). For each clip, sample frames inside that clip's own range every 2 to 3 seconds (`detect_faces` with the clip's `from`, `to` and `everySeconds`, plus stills to see the overlay edges), find the rectangle that holds the face, and write the facecam box and a clean game box as fractions of the frame. Never reuse one box for the whole source. When the cam moves mid-clip, split the clip at that frame and give each part its own boxes. Not sure means "no facecam": use Blurred fill and say so. Presets (top left, top right, bottom left, bottom right, bottom centre, none) are starting boxes when the creator names a corner.
 
 ### 7. Cut each clip non-destructively
 

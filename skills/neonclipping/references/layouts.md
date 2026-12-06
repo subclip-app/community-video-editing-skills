@@ -23,8 +23,10 @@ NeonClipping looks at about 14 frames spread over the video, keeps edges that st
 
 In Subclip:
 
-1. `get_media_context` with `includeContactSheet: true` on the source, then `inspectAtSeconds` with six moments spread across it.
-2. Find the rectangle that is in the same place in every still and contains the face. Ignore the minimap, HUD, chat, alerts and subscriber goals.
+Do this per clip. The facecam can be in a different place in each clip and can move inside one clip (scene switches, a resized or dragged cam, a full-screen cam), so one box for the whole source is wrong.
+
+1. For each clip, sample frames inside that clip's own range every 2 to 3 seconds: `detect_faces` with the clip's `from`, `to` and `everySeconds`, and `get_media_context` with `inspectAtSeconds` (or `get_media_contact_sheet`) on the same range to see the overlay edges.
+2. Find the rectangle that holds the face and stays in place across those samples. If it moves partway, split the clip at that frame and find a box for each part. Ignore the minimap, HUD, chat, alerts and subscriber goals. Ignore the minimap, HUD, chat, alerts and subscriber goals.
 3. Write the box as fractions of the frame. If you are not sure, say so and use a layout without a facecam (blurred fill, fill screen or gameplay only), or ask the creator to pick a corner.
 4. Check the crop with `view_current_frame` and correct it until no overlay edge shows.
 

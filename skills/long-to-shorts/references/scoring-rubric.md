@@ -46,6 +46,17 @@ Platform hints: TikTok and Reels favor 20 to 60 seconds. YouTube Shorts allows u
 - 50 to 69: usable, one clear weakness. Include only to reach a requested count, and say what the weakness is.
 - Below 50: omit.
 
+## Gaming and live streams
+
+A stream transcript mixes the streamer, the game (NPCs, cutscenes, menus) and chat read aloud. The five parts still apply, but read them for stream moments:
+
+- Hook and emotion: streamer reactions (screaming, laughing fits, rage, shock), clutch plays and spectacular fails, funny chat or donation interactions, unexpected events (glitch, jump scare, an NPC doing something wild), quotable one-liners, energy spikes (short loud lines, repeated words, many exclamations in a row).
+- Self-contained story: start a few seconds before the spike so the setup shows, end right after the reaction lands. 20 to 60 seconds is the sweet spot.
+- Score low: long NPC or cutscene dialogue while the streamer is quiet, menu, loading, inventory and settings talk, low-energy explanation, waiting in queues. Scripted, formal lines are usually the game; loud, casual lines aimed at chat are the streamer. A clip that is mostly game dialogue stays under 50.
+- Reason and title name the actual moment like a fan's clip title ("Speed screams when the cops flip his car mid-chase"), never "an engaging moment".
+
+References for what works: IShowSpeed GTA 6 stream clips and Kai Cenat stream clips for streams; Alex Hormozi and MrBeast podcast clips for talking heads.
+
 ## Picking edges
 
 - Start on the first word of the strongest sentence, not on a filler ("so", "um", "right"). Cut a leading "and" or "but" only if it does not change meaning.

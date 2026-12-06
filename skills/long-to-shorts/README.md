@@ -20,6 +20,8 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 The agent shows you its picks and scores before it cuts anything, so you can drop or swap a clip first.
 
+Want clips without an agent? The free [Subclip AI clip generator](https://subclip.app/tools/ai-clipping) does the same in the browser: paste a YouTube link or upload, pick a template (podcast styles in 9:16 or 1:1, or a streaming face cam layout), get scored clips, edit captions, text and style per clip, and export with no watermark.
+
 ## What happens
 
 1. Read supplied timestamped captions or transcribe the video when needed.

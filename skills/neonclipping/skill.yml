@@ -10,6 +10,7 @@ adaptedBySubclip: true
 license: AGPL-3.0
 upstream: { repo: iamajmeena/neonclipping, author: Ajay K Meena, license: AGPL-3.0, commit: "6a3b9e758a1ddf25af47be45120888735cde29bd", syncedAt: "2026-11-27" }
 addedAt: 2026-11-27
+updatedAt: 2026-12-07
 examples:
   - file: examples/they-killed-me-face-gameplay.mp4
     caption: "1. They killed me: facecam above gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model."

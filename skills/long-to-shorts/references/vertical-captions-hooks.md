@@ -12,10 +12,13 @@ Look first. Use `get_media_context` with contact sheets, then `inspectAtSeconds`
 | Two speakers in one wide shot | `fill_faces_split` | Two stable panels, one crop per speaker, one copy muted. Switch only at a stable speaker change. |
 | Screen recording with presenter | `tutorial` | Screen on the upper 62 to 72 percent, presenter below, content copy audible. |
 | Slides, code, dashboards, landscape UI | `fit_canvas` | Contained foreground, blurred full-canvas copy behind it, muted. |
+| Gameplay or screen with a face cam overlay | `stream` (Face Top, Face Bottom, Face Bubble) | Two copies of the same range: gameplay (audible) and the face cam crop (muted). Face Top (cam on the top 40%) when the reaction is the hook, Face Bottom (gameplay on the top 60%) when the play is the hook, Face Bubble (round cam in an upper corner over full gameplay) when the action needs the whole frame. Captions on the seam. |
 
 Read `subclip-ai-clipping` for the exact geometry. Use `update_media_item` for container, fit and position. Keep a stable shot identical across adjacent pieces. Prefer hard cuts; do not use motion to hide a mismatch.
 
 Check the first frame, the last frame, each shot or sentence boundary, and a frame every 3 to 5 seconds on long clips.
+
+Stream face cams move. Streamers resize, move or hide the cam between scenes, so the cam can sit in a different place in each clip and can jump inside one clip. Detect the face region per clip from frames sampled inside that clip's own range, every 2 to 3 seconds, never from one frame of the whole source. When the cam moves mid-clip, split at that frame and give each part its own region; when it disappears (full-screen gameplay, a cutscene), use a single gameplay panel for that part. See `subclip-ai-clipping` (references/stream-styles.md) for geometry and tool calls.
 
 ## Captions
 

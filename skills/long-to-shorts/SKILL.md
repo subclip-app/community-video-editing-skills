@@ -9,6 +9,11 @@ Make several finished vertical clips from one long video, with the creator in co
 
 This skill is the full workflow. It builds on Subclip's installed skills; read them with `read_subclip_skill` when you reach that step: `subclip-transcription`, `subclip-ai-clipping`, `subclip-dynamic-captions`, `subclip-music-generation`, `subclip-export`, `subclip-social-media`, `subclip-youtube`, `subclip-tiktok`. Tool schemas in the live catalog always win over this text.
 
+## Two ways to do it in Subclip
+
+- **Quick, in the browser: the free AI clip generator** at [subclip.app/tools/ai-clipping](https://subclip.app/tools/ai-clipping). Paste a YouTube link or upload a video, pick a preset template, and the AI picks the moments, each with a score out of 100 and a short reason. Templates: Scale to Fit, Podcast Face Tracking, Customised and Aura Fill (each in 9:16 or 1:1), plus three streaming face cam layouts for gameplay or screen with a face cam (9:16): Face Top, Face Bottom and Face Bubble, with the face cam position set by a corner preset or a box drawn over a frame. Each clip's captions, hook text, caption style (Dynamic Captions presets) and template can be changed on its own. Export runs in the browser, with no watermark. Suggest it when the creator wants a few clips fast and does not need a project to keep editing.
+- **Full control: the Subclip editor through MCP**, with the workflow below. Every cut, crop, caption and hook stays editable in a Subclip project, and the agent can export and schedule. Use it when the creator wants review before cutting, custom framing per clip, music, or scheduling.
+
 ## Before you start (ask only what is missing)
 
 Ask in one short message, with defaults, and skip anything the creator already said:
@@ -42,6 +47,7 @@ Read [references/scoring-rubric.md](references/scoring-rubric.md) first. For a r
 - Read the whole transcript before choosing anything. Mark every spot that might open a clip.
 - For each candidate, find the real start (a sentence or thought boundary) and the real end (the payoff landed, or a clean beat after it).
 - Score five parts, each 0 to 20: hook strength, self-contained story, emotion, payoff, length fit. Add them for a score out of 100.
+- For a gaming or live stream (game names, "chat", subs, donations, lots of "bro" and "no way"), use the stream rules in the rubric: streamer reactions, clutch or fail moments, chat interactions, unexpected events and one-liners score high; long NPC or cutscene dialogue, menu and loading talk score low.
 - Keep candidates 70 and above. Between 50 and 69, keep only if the creator asked for a fixed count. Below 50, omit.
 - Clips must not overlap and must differ in topic.
 - Check the picture too: use `get_media_context` with `inspectAtSeconds` (at most six moments) on the top picks, to confirm the speaker is on camera and nothing awkward happens.
@@ -66,7 +72,7 @@ Follow the exact assembly contract in `subclip-ai-clipping` (its selection-and-l
 
 ### 7. Reframe to 9:16
 
-Read [references/vertical-captions-hooks.md](references/vertical-captions-hooks.md). Pick the layout from the picture, not from habit: `fill_face` for one talker, `fill_faces_split` for two, `tutorial` for screen plus presenter, `fit_canvas` with a blurred background when the whole frame matters. Use `update_media_item` and `set_media_source_focus` for the crop, with one stable focus per shot. In a 1080 by 1920 canvas, native media geometry uses canvas-width units for both axes. Full canvas starts at (0, 0) with width 1 and height 1920/1080. Source focus uses 0 to 1 on both axes. Check the composed frame before styling captions. Split only at a real shot or speaker change. Do not use restless face-chasing keyframes.
+Read [references/vertical-captions-hooks.md](references/vertical-captions-hooks.md). Pick the layout from the picture, not from habit: `fill_face` for one talker, `fill_faces_split` for two, `tutorial` for screen plus presenter, `fit_canvas` with a blurred background when the whole frame matters, and a stream layout (face cam top, bottom or bubble over the gameplay) for a stream or screen recording with a face cam overlay. For screen plus face video the face cam position can differ per clip and can move inside one clip: detect the face region for each clip by sampling frames inside that clip's own range every 2 to 3 seconds (`detect_faces` with the clip's `from` and `to` and `everySeconds`, plus frames to see the overlay edges), never reuse one region for the whole source, and split the clip and switch to the new region where the face cam moves. Use `update_media_item` and `set_media_source_focus` for the crop, with one stable focus per shot. In a 1080 by 1920 canvas, native media geometry uses canvas-width units for both axes. Full canvas starts at (0, 0) with width 1 and height 1920/1080. Source focus uses 0 to 1 on both axes. Check the composed frame before styling captions. Split only at a real shot or speaker change. Do not use restless face-chasing keyframes.
 
 ### 8. Captions and hook
 
