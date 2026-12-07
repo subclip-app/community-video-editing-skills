@@ -23,8 +23,8 @@ Edges: clip 1 starts 0.4 s before "This ain't my dad" and ends after "I don't un
 
 | Clip | Heading | Evidence quote |
 | --- | --- | --- |
-| 1 | She used the CROSS and still died?! | "I used the cross." |
-| 2 | One spirit box and he's RIGHT there?! | "You have the spirit box", "he's right there" |
+| 1 | She used the CROSS and still died | "I used the cross." |
+| 2 | One spirit box and he's RIGHT there | "You have the spirit box", "he's right there" |
 
 Box look: Montserrat 800, uppercase, white on a black rounded box at 88% opacity, 8 s from each clip start, just under the facecam.
 

@@ -21,7 +21,7 @@
 <rect x="1360" y="540" width="130" height="34" rx="10" fill="#ffffff" opacity="0.95"/>
 <text x="1375" y="564" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#153592">87/100</text>
 </g>
-<text x="60" y="130" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700" fill="#153592">Long video to shorts</text>
+<text x="60" y="130" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" fill="#153592">Subclip Long to Short Video</text>
 <text x="60" y="190" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#334155">Scored clips, 9:16, captions, hook, export</text>
 <text x="60" y="830" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#26a5b0">Original Subclip skill</text>
 </svg>

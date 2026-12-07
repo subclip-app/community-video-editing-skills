@@ -12,7 +12,7 @@ Look first. Use `get_media_context` with contact sheets, then `inspectAtSeconds`
 | Two speakers in one wide shot | `fill_faces_split` | Two stable panels, one crop per speaker, one copy muted. Switch only at a stable speaker change. |
 | Screen recording with presenter | `tutorial` | Screen on the upper 62 to 72 percent, presenter below, content copy audible. |
 | Slides, code, dashboards, landscape UI | `fit_canvas` | Contained foreground, blurred full-canvas copy behind it, muted. |
-| Gameplay or screen with a face cam overlay | `stream` (Face Top, Face Bottom, Face Bubble) | Two copies of the same range: gameplay (audible) and the face cam crop (muted). Face Top (cam on the top 40%) when the reaction is the hook, Face Bottom (gameplay on the top 60%) when the play is the hook, Face Bubble (round cam in an upper corner over full gameplay) when the action needs the whole frame. Captions on the seam. |
+| Gameplay or screen with a face cam overlay | `stream` (Face Top, Face Bottom, Face Bubble, Face Corner) | Two copies of the same range: gameplay (audible) and the face cam crop (muted). Face Top (cam on the top 40%) when the reaction is the hook, Face Bottom (gameplay on the top 60%) when the play is the hook, Face Bubble (round cam in an upper corner over full gameplay) or Face Corner (small square cam in a top corner) when the action needs the whole frame. Captions on the seam, or under the cam for Bubble and Corner, never over the cam. |
 
 Read `subclip-ai-clipping` for the exact geometry. Use `update_media_item` for container, fit and position. Keep a stable shot identical across adjacent pieces. Prefer hard cuts; do not use motion to hide a mismatch.
 
@@ -27,6 +27,8 @@ Stream face cams move. Streamers resize, move or hide the cam between scenes, so
 3. Read `subclip-dynamic-captions`. `list_dynamic_caption_presets`, pick the calmest preset that fits the voice, `apply_dynamic_caption_preset`, then `set_dynamic_caption_priorities` and `arrange_dynamic_caption_pages`.
 4. Only change style with `update_caption_style` when the creator asks or legibility needs it.
 5. Safe area for 9:16: keep captions out of the top 12 percent and bottom 20 percent, where app buttons and descriptions sit.
+6. Face no-caption zone: captions never cover a face. For a full-frame face (`fill_face`, a talking head), run `detect_faces` over the clip, take the 90th percentile of `faceCenterY + faceHeight / 2` (the lowest face edge), add 6 percent, clamp the result to 70 to 80 percent of the canvas height and put the top edge of the captions there (`verticalAnchor: "top"`). Or run `place_captions_off_faces` and confirm what it chose. For a face cam layout, keep captions off the cam box.
+7. Check the frames where the face is lowest or largest (head down, leaning in). The captions must sit fully below the chin. Captions on the mouth or chin are a verification failure: move them and check again.
 
 Fix transcription mistakes with `update_caption_words` before the final look. Never change what the speaker said.
 
@@ -51,6 +53,7 @@ The hook is a line that makes the viewer stay.
 ## Final look checklist
 
 - First spoken frame: face visible, hook visible, captions clear.
+- Lowest or largest face frame: captions fully below the chin.
 - Midpoint: layout stable, captions inside safe area.
 - Last frame: last word complete, nothing cut off, no blank tail.
 - Every layout change: no jump in framing.

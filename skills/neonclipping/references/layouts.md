@@ -26,9 +26,11 @@ In Subclip:
 Do this per clip. The facecam can be in a different place in each clip and can move inside one clip (scene switches, a resized or dragged cam, a full-screen cam), so one box for the whole source is wrong.
 
 1. For each clip, sample frames inside that clip's own range every 2 to 3 seconds: `detect_faces` with the clip's `from`, `to` and `everySeconds`, and `get_media_context` with `inspectAtSeconds` (or `get_media_contact_sheet`) on the same range to see the overlay edges.
-2. Find the rectangle that holds the face and stays in place across those samples. If it moves partway, split the clip at that frame and find a box for each part. Ignore the minimap, HUD, chat, alerts and subscriber goals. Ignore the minimap, HUD, chat, alerts and subscriber goals.
+2. Find the rectangle that holds the face and stays in place across those samples. If it moves partway, split the clip at that frame and find a box for each part. Ignore the minimap, HUD, chat, alerts and subscriber goals.
 3. Write the box as fractions of the frame. If you are not sure, say so and use a layout without a facecam (blurred fill, fill screen or gameplay only), or ask the creator to pick a corner.
 4. Check the crop with `view_current_frame` and correct it until no overlay edge shows.
+5. Face panel rule, for every layout with a face panel (camera band on top or bottom, circle, corner overlay): the face must be whole and roughly centred in the panel, and the panel shows only the cam. Never show stream overlays, subscriber goals, alerts, chat, channel links or gameplay in the face panel. Set the box tightly inside the cam's overlay borders, centred on the face. When the cam is small or the face sits at its edge, crop around the face rather than showing the frame around the cam.
+6. Verify the face panel on every exported clip: `detect_faces` on the panel area at 2 to 3 s steps must find the face inside the panel with its centre in the middle 70% of the panel width and height, plus stills every 2 to 3 s to see that no overlay, goal bar or gameplay shows in it. A clip that fails is not finished: fix the box and export again.
 
 ### Facecam position presets
 

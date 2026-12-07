@@ -45,6 +45,8 @@ In a stream there are long gaps between lines: screaming, game sound, silence. A
 - When the facecam sits low (camera below gameplay, bottom corner overlay), move captions to about 120 px (6%) above the facecam.
 - Keep captions inside the platform safe zone: clear of the bottom 15 to 20% (TikTok and Reels caption and buttons) and the right 12% (like and share buttons), and inside 90% of the width.
 - Never cover the facecam, the face or the opening heading.
+- Face no-caption zone. When a face fills the frame (Fill screen on a talking stream, a just-chatting cam, a full-screen cam scene), run `detect_faces` over the clip, take the 90th percentile of `faceCenterY + faceHeight / 2` (the lowest face edge), add 6%, clamp to 70 to 80% of the canvas height and put the top edge of the captions there (`verticalAnchor: "top"`), or run `place_captions_off_faces` and confirm what it chose. In facecam layouts the whole facecam box is the no-caption zone.
+- Check the frames where the face is lowest or largest. Captions must sit fully below the chin and fully outside the facecam box; anything else fails verification.
 
 ## Languages
 

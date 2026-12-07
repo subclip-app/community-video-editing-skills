@@ -3,7 +3,7 @@ name: long-to-shorts
 description: Turn a long video (podcast, interview, webinar, lecture, stream, talk, screen recording) into several vertical shorts. Uses existing captions or transcribes it, scores candidate moments with a rubric (hook, self-contained story, emotion, payoff, length), cuts and reframes to 9:16, adds dynamic captions and a hook, optional music, exports one file per clip and can schedule them. Use for "make shorts", "find the best clips", "repurpose this video", reels, TikToks, Shorts.
 ---
 
-# Long video to shorts
+# Subclip Long to Short Video agent skill
 
 Make several finished vertical clips from one long video, with the creator in control. The agent proposes, the creator approves, then the agent builds. Nothing is posted without an exact confirmation.
 
@@ -11,7 +11,7 @@ This skill is the full workflow. It builds on Subclip's installed skills; read t
 
 ## Two ways to do it in Subclip
 
-- **Quick, in the browser: the free AI clip generator** at [subclip.app/tools/ai-clipping](https://subclip.app/tools/ai-clipping). Paste a YouTube link or upload a video, pick a preset template, and the AI picks the moments, each with a score out of 100 and a short reason. Templates: Scale to Fit, Podcast Face Tracking, Customised and Aura Fill (each in 9:16 or 1:1), plus three streaming face cam layouts for gameplay or screen with a face cam (9:16): Face Top, Face Bottom and Face Bubble, with the face cam position set by a corner preset or a box drawn over a frame. Each clip's captions, hook text, caption style (Dynamic Captions presets) and template can be changed on its own. Export runs in the browser, with no watermark. Suggest it when the creator wants a few clips fast and does not need a project to keep editing.
+- **Quick, in the browser: the free AI clip generator** at [subclip.app/tools/ai-clipping](https://subclip.app/tools/ai-clipping). Paste a YouTube link or upload a video, pick a preset template, and the AI picks the moments, each with a score out of 100 and a short reason. Templates: Scale to Fit, Podcast Face Tracking (real speaker tracking, captions kept below the chin), Customised and Aura Fill (Customised and Aura Fill end on a call to action line; each template in 9:16 or 1:1), plus four streaming face cam layouts for gameplay or screen with a face cam (9:16): Screen + Face Top, Screen + Face Bottom, Screen + Face Bubble and Screen + Face Corner, with the face cam position set by a corner preset or a box drawn over a frame. Each clip's captions, hook text, caption style (Dynamic Captions presets) and template can be changed on its own. Export runs in the browser, with no watermark. Suggest it when the creator wants a few clips fast and does not need a project to keep editing.
 - **Full control: the Subclip editor through MCP**, with the workflow below. Every cut, crop, caption and hook stays editable in a Subclip project, and the agent can export and schedule. Use it when the creator wants review before cutting, custom framing per clip, music, or scheduling.
 
 ## Before you start (ask only what is missing)
@@ -72,13 +72,14 @@ Follow the exact assembly contract in `subclip-ai-clipping` (its selection-and-l
 
 ### 7. Reframe to 9:16
 
-Read [references/vertical-captions-hooks.md](references/vertical-captions-hooks.md). Pick the layout from the picture, not from habit: `fill_face` for one talker, `fill_faces_split` for two, `tutorial` for screen plus presenter, `fit_canvas` with a blurred background when the whole frame matters, and a stream layout (face cam top, bottom or bubble over the gameplay) for a stream or screen recording with a face cam overlay. For screen plus face video the face cam position can differ per clip and can move inside one clip: detect the face region for each clip by sampling frames inside that clip's own range every 2 to 3 seconds (`detect_faces` with the clip's `from` and `to` and `everySeconds`, plus frames to see the overlay edges), never reuse one region for the whole source, and split the clip and switch to the new region where the face cam moves. Use `update_media_item` and `set_media_source_focus` for the crop, with one stable focus per shot. In a 1080 by 1920 canvas, native media geometry uses canvas-width units for both axes. Full canvas starts at (0, 0) with width 1 and height 1920/1080. Source focus uses 0 to 1 on both axes. Check the composed frame before styling captions. Split only at a real shot or speaker change. Do not use restless face-chasing keyframes.
+Read [references/vertical-captions-hooks.md](references/vertical-captions-hooks.md). Pick the layout from the picture, not from habit: `fill_face` for one talker, `fill_faces_split` for two, `tutorial` for screen plus presenter, `fit_canvas` with a blurred background when the whole frame matters, and a stream layout (face cam top, bottom, bubble or corner over the gameplay) for a stream or screen recording with a face cam overlay. For screen plus face video the face cam position can differ per clip and can move inside one clip: detect the face region for each clip by sampling frames inside that clip's own range every 2 to 3 seconds (`detect_faces` with the clip's `from` and `to` and `everySeconds`, plus frames to see the overlay edges), never reuse one region for the whole source, and split the clip and switch to the new region where the face cam moves. Use `update_media_item` and `set_media_source_focus` for the crop, with one stable focus per shot. In a 1080 by 1920 canvas, native media geometry uses canvas-width units for both axes. Full canvas starts at (0, 0) with width 1 and height 1920/1080. Source focus uses 0 to 1 on both axes. Check the composed frame before styling captions. Split only at a real shot or speaker change. Do not use restless face-chasing keyframes.
 
 ### 8. Captions and hook
 
 - Reuse timing with `reuse_caption_timing_for_media_items` after all clip copies are trimmed. If timestamped host captions are available, attach them with `import_caption_cues_for_media_item` to the source before reuse or directly to the trimmed items. For each short, verify exact word ownership and compare caption edges to the source audio. Transcribe each clip item (`purpose: "captions"`) only when timing is unavailable and the creator allows transcription.
 - Read `subclip-dynamic-captions`, then `list_dynamic_caption_presets`, `apply_dynamic_caption_preset`, `set_dynamic_caption_priorities` and `arrange_dynamic_caption_pages`. Keep emphasis sparse.
 - The hook is the first line the viewer reads. Under 12 words, in the speaker's language and voice, true to the clip, no clickbait. For a single face, let the opening caption page carry the hook. Add a separate title only in clear empty space, with `add_text_overlay` and `update_text_item`.
+- Face no-caption zone: captions never cover a face. For a full-frame face, put the caption top edge at the lowest face edge (90th percentile of `faceCenterY + faceHeight / 2` from `detect_faces` over the clip) plus 6 percent, clamped to 70 to 80 percent of the canvas height, with `verticalAnchor: "top"`, or run `place_captions_off_faces` and confirm. Check the frames where the face is lowest or largest: captions must sit fully below the chin, or the clip fails verification.
 - Before placing text, `get_timeline_contact_sheet` across its time range. After placing, look again with `view_current_frame`. Text must never cover a face or collide with captions.
 
 ### 9. Optional music
@@ -87,7 +88,7 @@ Only if the creator wants it. Speech stays first. Use `search_public_audio` and 
 
 ### 10. Check before exporting
 
-For every clip, `view_current_frame` at its first spoken frame, midpoint and last frame, plus each layout change. Confirm no face is covered, captions are readable, the first word is not clipped, the last word is complete, and the hook is visible in the first two seconds. Re-list state to prove clip count, lead-in, gaps, trims, mute policy and duration. Fix, then look again. Save results with `update_project_director_brief` and `write_session_summary`.
+For every clip, `view_current_frame` at its first spoken frame, midpoint and last frame, plus each layout change. Confirm no face is covered (captions fully below the chin on the lowest face frame), captions are readable, the first word is not clipped, the last word is complete, and the hook is visible in the first two seconds. Re-list state to prove clip count, lead-in, gaps, trims, mute policy and duration. Fix, then look again. Save results with `update_project_director_brief` and `write_session_summary`.
 
 ### 11. Export one file per clip
 
@@ -103,7 +104,12 @@ For each clip: number, title, `M:SS` duration, score out of 100, one specific re
 
 ## Reference
 
-A finished run of this skill, cut from [If I could start over in business, I'd do this sooner](https://www.youtube.com/watch?v=H8QfAfCbOXs) by Alex Hormozi (clipping allowed by the creator): [Your worst person sets the bar](examples/worst-person-sets-the-bar.mp4), [Napoleon wanted lucky generals](examples/napoleon-lucky-generals.mp4), [Removing the 80 beats hiring a 140](examples/remove-the-80.mp4) and a [one-second contact sheet](examples/shorts-contact-sheet.jpg). Each short keeps the speaker's audio, has a hook bar, the default Dynamic Captions and a credit line. Scores and settings are in [references/worked-example.md](references/worked-example.md).
+Two finished sets from [If I could start over in business, I'd do this sooner](https://www.youtube.com/watch?v=H8QfAfCbOXs) by Alex Hormozi (clipping allowed by the creator), both keeping his audio:
+
+- The free AI clip generator templates, one clip each: [Podcast Face Tracking](examples/podcast-face-tracking-elimination.mp4) (captions below the chin), [Aura Fill](examples/aura-fill-tolerance-for-mediocrity.mp4), [Customised with a CTA](examples/customised-cta-high-quality-people.mp4), [Scale to Fit](examples/scale-to-fit-exceptional-salesperson.mp4), [Face Tracking in 1:1](examples/face-tracking-square-wealthy-lesson.mp4) and a [contact sheet](examples/clip-templates-contact-sheet.jpg).
+- Built in the editor with this workflow: [Your worst person sets the bar](examples/worst-person-sets-the-bar.mp4), [Napoleon wanted lucky generals](examples/napoleon-lucky-generals.mp4), [Removing the 80 beats hiring a 140](examples/remove-the-80.mp4) and a [one-second contact sheet](examples/shorts-contact-sheet.jpg), each with a hook bar, the default Dynamic Captions and a credit line.
+
+Scores, settings and frame checks are in [references/worked-example.md](references/worked-example.md).
 
 ## Rules
 

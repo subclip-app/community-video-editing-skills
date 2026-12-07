@@ -91,7 +91,7 @@ Follow [references/captions.md](references/captions.md):
 - Style: `apply_dynamic_caption_preset`, then `update_caption_style` with the chosen style's colours, outline, shadow, size and case.
 - Pages: `arrange_dynamic_caption_pages` with at most the chosen words per caption, breaking at punctuation and pauses.
 - Fix misheard words, names and caption loops with `update_caption_words`, keeping timings. For Hinglish, rewrite Hindi words in Roman letters.
-- Position: about 75% height, clear of the facecam, the heading and the platform safe zone.
+- Position: about 75% height, clear of the facecam, the heading and the platform safe zone. Face no-caption zone: captions never cover a face. When a face fills the frame, put the caption top edge at the lowest face edge (90th percentile of `faceCenterY + faceHeight / 2` from `detect_faces` over the clip) plus 6%, clamped to 70 to 80% of the height, with `verticalAnchor: "top"`, or run `place_captions_off_faces` and confirm. In facecam layouts the facecam box is the no-caption zone.
 
 ### 10. Opening heading
 
@@ -101,7 +101,7 @@ Follow [references/captions.md](references/captions.md):
 
 ### 11. Check
 
-For each clip: `get_timeline_contact_sheet` at 1 s steps across the clip, and `view_current_frame` at the first spoken word, every quiet gap and the last frame. Confirm: facecam crop clean, game crop shows the action, heading readable for its whole duration, captions never hang through quiet parts, nothing in the safe zones, last word complete. `get_audio_timeline_sheet` over each clip: speech present, no clipping, peaks under -1 dB. Fix, then look again.
+For each clip: `get_timeline_contact_sheet` at 1 s steps across the clip, and `view_current_frame` at the first spoken word, every quiet gap and the last frame. Confirm: facecam crop clean (face whole and roughly centred in the face panel, centre inside the middle 70% on `detect_faces` at 2 to 3 s steps, no overlay, sub goal, alert, chat or gameplay in the panel), game crop shows the action, captions fully outside the facecam box and below the chin on the frame where the face is lowest or largest (a failure otherwise), heading readable for its whole duration, captions never hang through quiet parts, nothing in the safe zones, last word complete. `get_audio_timeline_sheet` over each clip: speech present, no clipping, peaks under -1 dB. Fix, then look again.
 
 ### 12. Export one file per clip
 

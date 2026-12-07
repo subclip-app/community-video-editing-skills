@@ -48,7 +48,7 @@ The heading is the first thing a scrolling viewer reads, shown over the clip for
 
 Rules:
 
-- 4 to 9 words. One key word in capitals. End with `?!` when it fits.
+- 4 to 9 words. One key word in capitals. A plain ending: never `?!`, `!?`, `!!` or stacked punctuation; a single `?` only for a real question.
 - Use a concrete noun that is actually in the clip. Replace a vague "they", "this" or "it" with what it is.
 - Pick the shape that fits this moment: a curiosity gap, a bold framing of the speaker's real opinion, a mistake warning, a secret, a shocked reaction, a before and after, or a challenge question.
 - Never invent events, numbers, money, people or accusations. Every number in the heading must be in the transcript.
@@ -56,7 +56,7 @@ Rules:
 - Same language as the clip. A Hindi clip is written in Roman letters (Hinglish), with English words spelled in English.
 - Keep a short exact quote as evidence. If you cannot support a heading with a quote, fall back to the strongest real sentence from the clip (one with a turn such as "but", "instead", "finally", "the whole time"), cut to at most 9 words.
 
-Tone examples only, never transfer their facts: "The keys were in his pocket?!", "Wait, this jet has an ejection seat?!", "Why removing sound made this cut stronger".
+Tone examples only, never transfer their facts: "The keys were in his POCKET the whole time", "Wait, this jet has an EJECTION seat", "Why removing sound made this cut stronger".
 
 ## 5. Heading looks
 
