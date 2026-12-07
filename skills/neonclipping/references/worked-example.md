@@ -56,19 +56,25 @@ One ranged export per clip (1.0 to 66.8 and 68.8 to 113.0). Frames were checked 
 
 The same stream, a new part: 1:10:50 to 1:13:20 (150 s, downloaded as a section), with an SRT made from YouTube's word-timed captions (reaction tags and bleeped words left out). Clipped with the free [Subclip AI clip generator](https://subclip.app/tools/ai-clipping): Upload + Upload SRT, 6 clips, preferred duration 20 s, style note "Every clip 15 to 28 seconds. Start on the first word of a full sentence and end on a finished sentence."
 
-The tool found three moments; the layout was changed per clip in "Edit this clip".
+Each run found three moments; the layout was changed per clip in "Edit this clip".
 
 | Layout | Clip (hook) | Stream time | Length | Score |
 | --- | --- | --- | --- | --- |
 | Screen + Face Bubble | He's closing the door, and that's CREEPY | 1:12:50 to 1:13:06 | 16 s | 41 |
 | Screen + Face Corner | The front door keeps closing by ITSELF | 1:11:04 to 1:11:22 | 18 s | 62 |
+| Screen + Face Top | Okay, PEOPLE are talking on the spirit box | 1:11:59 to 1:12:19 | 20 s | 42 |
+| Screen + Face Bottom | The front DOOR closed by itself, dude | 1:11:04 to 1:11:22 | 18 s | 46 |
+
+Top and Bottom come from a second run of the same part with the same settings (the scores and hooks differ a little between runs). Bottom covers the same moment as Corner, so the two layouts can be compared side by side.
 
 Face cam: the tool's detection found her webcam per clip (a box of about x 0.85, y 0.21, 15% wide) and ignored the painted face on the poster next to her. The face panel shows only pixels inside the cam box, centred on her face.
 
 Checks on every export:
 
-- Face panel: macOS Vision face detection on the panel crop every 2.5 s. Bubble 6 of 6 and Corner 7 of 7 stills pass: the face is whole and its centre sits at 0.43 to 0.55 across and 0.40 to 0.49 down the panel, inside the middle 70%.
+- Face panel: macOS Vision face detection on the panel crop every 2.5 s. Bubble 6 of 6 and Corner 7 of 7 stills pass (Top and Bottom below): the face is whole and its centre sits at 0.43 to 0.55 across and 0.40 to 0.49 down the panel, inside the middle 70%.
 - Stills every 2.5 s: no sub goal bar, alert, chat or gameplay inside the face panel; captions and hook never touch the face cam. Her channel address is drawn on the webcam feed itself and shows small at the bottom of the panel.
 - Hooks end plainly, with no stacked punctuation.
 
-An earlier export of the face bands (Top and Bottom) failed this check: the face sat at the panel edge and the sub goal bar showed in the band. Those files were not published.
+Face bands (Top and Bottom): her webcam is small for a 1080 px wide band, so the tool scales it at most 2.5x, keeps the band at 614 px and fills the rest of the band with a blurred, darkened copy of the same cam. The sharp cam sits in the middle; the blur shows only at its sides. Panel checks on the band crop (1080 x 614 at the top, or at y 1306 for Bottom): Top 8 of 8 and Bottom 7 of 7 stills pass, face centre at 0.45 to 0.49 across and 0.41 to 0.48 down.
+
+Earlier exports of the face bands failed: first the face sat at the panel edge and the sub goal bar showed in the band, then the whole band came out blurred (the browser exporter drew the blurred copy on top of the sharp cam). Both are fixed in the tool; those files were not published.
