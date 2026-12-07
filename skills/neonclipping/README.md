@@ -52,13 +52,20 @@ Use long-to-shorts for a podcast; use this one for a stream.
 
 ## Example
 
-Two clips made by following this skill on [Inde Navarrette, Lets Play Phasmophobia (Part 01)](https://www.youtube.com/watch?v=voQeFH0DXYk), a Twitch-style stream that Inde Navarrette published under a Creative Commons Attribution licence (reuse allowed, shown on the video page). Credit goes to Inde Navarrette for the stream, her voice and her webcam.
+All examples come from [Inde Navarrette, Lets Play Phasmophobia (Part 01)](https://www.youtube.com/watch?v=voQeFH0DXYk), a Twitch-style stream that Inde Navarrette published under a Creative Commons Attribution licence (reuse allowed, shown on the video page). Credit goes to Inde Navarrette for the stream, her voice and her webcam.
+
+**Streaming layouts from the free Subclip AI clip generator.** Want stream clips without an agent? The free [Subclip AI clip generator](https://subclip.app/tools/ai-clipping) has four streaming face cam layouts (Screen + Face Top, Screen + Face Bottom, Screen + Face Bubble and Screen + Face Corner). It finds the face cam in each clip, shows only the cam in the face panel with her face centred, and exports 1080p with no watermark. Two clips made with it from a 2.5 minute part of the stream (1:10:50 to 1:13:20):
+
+- [Screen + Face Bubble](examples/stream-face-bubble-creepy-door.mp4), 16 s: "He's closing the door, and that's CREEPY".
+- [Screen + Face Corner](examples/stream-face-corner-front-door.mp4), 18 s: "The front door keeps closing by ITSELF".
+
+**Built in the Subclip editor with this skill.**
 
 - [They killed me](examples/they-killed-me-face-gameplay.mp4): Face + gameplay layout, GTA Neon captions, opening heading.
 - [Spirit box](examples/spirit-box-circle-cam.mp4): Circle camera layout over the gameplay.
 - [Contact sheet](examples/neonclipping-contact-sheet.jpg): one frame per second from the first 10 seconds of both clips.
 
-The [worked example](references/worked-example.md) has the moment scores, boxes and settings. No AI model, zero credits; captions from the free local speech model.
+The [worked example](references/worked-example.md) has the moment scores, boxes, settings and face panel checks. No image, video or audio model, zero credits.
 
 ## What is inside
 
@@ -81,12 +88,16 @@ This adaptation is shared under the AGPL-3.0, like the original. The NeonClippin
 
 <p align="center"><sub>Source video: <a href="https://www.youtube.com/watch?v=voQeFH0DXYk">Inde Navarrette | Lets Play Phasmophobia [Part 01]</a>, Inde Navarrette, CC BY</sub></p>
 
-<p align="center"><a href="examples/they-killed-me-face-gameplay.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/neonclipping/they-killed-me-face-gameplay.gif" alt="1. They killed me: facecam above gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model." width="480"></a><br><sub>1. They killed me: facecam above gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model. <a href="examples/they-killed-me-face-gameplay.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/stream-face-bubble-creepy-door.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/neonclipping/stream-face-bubble-creepy-door.gif" alt="1. Screen + Face Bubble, 16 s: round face cam centred on Inde Navarrette over the gameplay. Free Subclip AI clip generator." width="480"></a><br><sub>1. Screen + Face Bubble, 16 s: round face cam centred on Inde Navarrette over the gameplay. Free Subclip AI clip generator. <a href="examples/stream-face-bubble-creepy-door.mp4">Play with sound</a></sub></p>
 
-<p align="center"><a href="examples/spirit-box-circle-cam.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/neonclipping/spirit-box-circle-cam.gif" alt="2. Spirit box: circle facecam over gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model." width="480"></a><br><sub>2. Spirit box: circle facecam over gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model. <a href="examples/spirit-box-circle-cam.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/stream-face-corner-front-door.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/neonclipping/stream-face-corner-front-door.gif" alt="2. Screen + Face Corner, 18 s: small face cam in the top corner, only the cam shown. Free Subclip AI clip generator." width="480"></a><br><sub>2. Screen + Face Corner, 18 s: small face cam in the top corner, only the cam shown. Free Subclip AI clip generator. <a href="examples/stream-face-corner-front-door.mp4">Play with sound</a></sub></p>
 
-<p align="center"><img src="examples/neonclipping-contact-sheet.jpg" alt="3. Contact sheet at 1 s: the first 10 s of both clips with heading, captions and credit line. No AI model." width="720"><br><sub>3. Contact sheet at 1 s: the first 10 s of both clips with heading, captions and credit line. No AI model.</sub></p>
+<p align="center"><a href="examples/they-killed-me-face-gameplay.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/neonclipping/they-killed-me-face-gameplay.gif" alt="3. They killed me: facecam above gameplay, GTA Neon captions, 8 s heading. Built in the Subclip editor. No AI model." width="480"></a><br><sub>3. They killed me: facecam above gameplay, GTA Neon captions, 8 s heading. Built in the Subclip editor. No AI model. <a href="examples/they-killed-me-face-gameplay.mp4">Play with sound</a></sub></p>
 
-<p align="center"><sub>Clips cut with this skill in Subclip from Inde Navarrette, Lets Play Phasmophobia Part 01 (https://www.youtube.com/watch?v=voQeFH0DXYk), CC BY. Her own stream, voice and webcam; YouTube captions, no AI model, zero credits.</sub></p>
+<p align="center"><a href="examples/spirit-box-circle-cam.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/neonclipping/spirit-box-circle-cam.gif" alt="4. Spirit box: circle facecam over gameplay, GTA Neon captions, 8 s heading. Built in the Subclip editor. No AI model." width="480"></a><br><sub>4. Spirit box: circle facecam over gameplay, GTA Neon captions, 8 s heading. Built in the Subclip editor. No AI model. <a href="examples/spirit-box-circle-cam.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/neonclipping-contact-sheet.jpg" alt="5. Contact sheet at 1 s: the first 10 s of clips 3 and 4 with heading, captions and credit line. No AI model." width="720"><br><sub>5. Contact sheet at 1 s: the first 10 s of clips 3 and 4 with heading, captions and credit line. No AI model.</sub></p>
+
+<p align="center"><sub>From Inde Navarrette, Lets Play Phasmophobia Part 01 (youtube.com/watch?v=voQeFH0DXYk), CC BY. Clips 1 and 2: free Subclip AI clip generator. Clips 3 and 4: this skill in the Subclip editor. Her stream, voice and webcam; no image, video or audio model.</sub></p>
 
 <!-- examples:end -->

@@ -140,6 +140,11 @@ For each clip: number, title, `M:SS` duration, score, one concrete reason, layou
 
 ## Reference
 
-A finished run on [Inde Navarrette, Lets Play Phasmophobia (Part 01)](https://www.youtube.com/watch?v=voQeFH0DXYk), a Twitch-style stream published under a Creative Commons Attribution licence: [examples/they-killed-me-face-gameplay.mp4](examples/they-killed-me-face-gameplay.mp4) in the Face + gameplay layout with GTA Neon captions and an opening heading, [examples/spirit-box-circle-cam.mp4](examples/spirit-box-circle-cam.mp4) in the Circle camera layout, and a [one-second contact sheet](examples/neonclipping-contact-sheet.jpg) of their first 10 seconds. Details in [references/worked-example.md](references/worked-example.md).
+Finished runs on [Inde Navarrette, Lets Play Phasmophobia (Part 01)](https://www.youtube.com/watch?v=voQeFH0DXYk), a Twitch-style stream published under a Creative Commons Attribution licence:
+
+- Free Subclip AI clip generator streaming layouts: [Screen + Face Bubble](examples/stream-face-bubble-creepy-door.mp4) and [Screen + Face Corner](examples/stream-face-corner-front-door.mp4), face whole and centred in the face panel, nothing but the cam in it.
+- Built with this workflow in the editor: [examples/they-killed-me-face-gameplay.mp4](examples/they-killed-me-face-gameplay.mp4) in the Face + gameplay layout with GTA Neon captions and an opening heading, [examples/spirit-box-circle-cam.mp4](examples/spirit-box-circle-cam.mp4) in the Circle camera layout, and a [one-second contact sheet](examples/neonclipping-contact-sheet.jpg) of their first 10 seconds.
+
+Details in [references/worked-example.md](references/worked-example.md).
 
 Adapted for Subclip from [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) by Ajay K Meena, AGPL-3.0. Method described in our own words; no NeonClipping code is included. See LICENSE and NOTICE.
