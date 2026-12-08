@@ -1,0 +1,16 @@
+slug: riddle-studio
+name: Riddle Studio
+seoTitle: "Riddle Studio: Animated Logic Riddle Shorts With a Proof, a Countdown and a Step-by-Step Reveal"
+summary: A new logic riddle, proved to have one answer, animated as a 40 to 60 s painted Short with a public-domain cast, a countdown and a step-by-step reveal.
+category: animation
+tags: [riddle, logic-puzzle, shorts, canvas, storybook, countdown, faceless, captions]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/riddle-studio/", author: theoardley, license: MIT, note: "Riddle Studio (riddle-studio.zip) by Theo, @theoardley, MIT. Creator on X: https://x.com/theoardley (no post link known for this skill)." }
+addedAt: 2026-12-08
+examples:
+  - file: examples/creator-example.mp4
+    caption: "The stolen moon gem riddle, 40 s: the original skill's own test run, with a free local voice, rendered on the CPU."
+examplesCredit: "Example by Theo (@theoardley), from the Riddle Studio page, MIT."
