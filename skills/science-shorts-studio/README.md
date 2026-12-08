@@ -37,22 +37,28 @@ The original installs a Python venv, the Kokoro voice, faster-whisper and the ca
 - **X cut:** Subclip has no 7:8 canvas, so the 1008x1152 X cut is a creator-run option.
 - `_common.py` uses the shipped Nunito when there is no setup file (the change is marked). `setup.py`, `narrate.py`, `encode.py` and `check.py` are not included. The original SKILL.md is kept as references/original-skill.md so the folder has one SKILL.md.
 
-## Not test-rendered
+## Examples
 
-This adaptation was not test-rendered as a full video in Subclip. Only the creator's example is shown: "This Cloud Weighs 100 Elephants!", 56 s, made end to end by the original skill with the free voice. We ran the kit pieces it depends on (timing import, shot plan and two stills of the cloud example) to check the changed steps.
+- `examples/our-sunlight-reference.mp4`: our example, "The Sunlight On Your Face Is 8 Minutes Old!", a 16.5 s Short made with this Subclip version (details in the Reference section of [SKILL.md](SKILL.md)), with its [one-second contact sheet](examples/our-sunlight-contact-sheet.jpg).
+- `examples/creator-example.mp4`: the creator's own "This Cloud Weighs 100 Elephants!", 56 s, made end to end by the original skill with the free voice.
+- `preview.mp4` and `cover.jpg` are cut from our example, not from the creator's video.
 
 <!-- examples:start -->
 
 ## Examples
 
+<p align="center"><a href="examples/our-sunlight-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/science-shorts-studio/our-sunlight-reference.gif" alt="Our example: The Sunlight On Your Face Is 8 Minutes Old!, 16.5 s, sourced facts, drawn scenes, local voice and synth sound. No AI model." width="480"></a><br><sub>Our example: The Sunlight On Your Face Is 8 Minutes Old!, 16.5 s, sourced facts, drawn scenes, local voice and synth sound. No AI model. <a href="examples/our-sunlight-reference.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/our-sunlight-contact-sheet.jpg" alt="Our example as a contact sheet, one frame per second: title card, light speed, Sun to Earth, 8 min 20 s, the twist. No AI model." width="720"><br><sub>Our example as a contact sheet, one frame per second: title card, light speed, Sun to Earth, 8 min 20 s, the twist. No AI model.</sub></p>
+
 <p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/science-shorts-studio/creator-example.gif" alt="This Cloud Weighs 100 Elephants!, 56 s: made end to end by the original skill with the free local voice." width="480"></a><br><sub>This Cloud Weighs 100 Elephants!, 56 s: made end to end by the original skill with the free local voice. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
 
-<p align="center"><sub>Example by Theo (@theoardley), from the Science Shorts Studio page, MIT.</sub></p>
+<p align="center"><sub>Our examples were made with this adaptation in Subclip. The cloud example is by Theo (@theoardley), from the Science Shorts Studio page, MIT.</sub></p>
 
 <!-- examples:end -->
 
 ## Credits
 
-Science Shorts Studio by Theo, [@theoardley](https://x.com/theoardley): [creator page](https://theoardley.orderly-oak.workers.dev/r/science-shorts-studio/). No post link is known for this skill; see the creator on [X](https://x.com/theoardley). MIT licence, kept byte for byte in [LICENSE](LICENSE) ("Copyright (c) 2026 science-shorts-studio contributors"). Nunito in `references/kit/fonts/` is SIL OFL 1.1 (its licence file is next to it). The example video `examples/creator-example.mp4` is the creator's, from the same page.
+Science Shorts Studio by Theo, [@theoardley](https://x.com/theoardley): [creator page](https://theoardley.orderly-oak.workers.dev/r/science-shorts-studio/). No post link is known for this skill; see the creator on [X](https://x.com/theoardley). MIT licence, kept byte for byte in [LICENSE](LICENSE) ("Copyright (c) 2026 science-shorts-studio contributors"). Nunito in `references/kit/fonts/` is SIL OFL 1.1 (its licence file is next to it). The example video `examples/creator-example.mp4` is the creator's, from the same page. Our example, the hero and the cover were made by us with this adaptation.
 
 The original notes that the format follows the big animated science explainer channels, studied frame by frame, and that nothing of theirs is copied: every drawing, character, colour scheme, sound and line is new. Keep that rule.

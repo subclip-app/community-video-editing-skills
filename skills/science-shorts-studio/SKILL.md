@@ -63,9 +63,17 @@ Copy [references/kit/](references/kit/) into a working folder (`KIT` below). `PY
 - Captions are 2 to 4 words, clear of faces, numbers and feet; line 1 is not doubled under the title card.
 - Loudness checked with `normalize_audio_loudness`; tell the creator to listen once with sound on. Never claim a check you did not run.
 
-## Not test-rendered
+## Reference
 
-This adaptation was not test-rendered end to end in Subclip. We checked the kit pieces it relies on: `captions_to_words.py` and `import_voice.py` build `timing.json` from caption words for the cloud example, `plan.py` plans its 20 scenes, and `render.py` drew stills with the shipped Nunito. The example video is the creator's.
+Our example, made by following this skill in Subclip on 2026-12-08: [our-sunlight-reference.mp4](examples/our-sunlight-reference.mp4), "The Sunlight On Your Face Is 8 Minutes Old!", a short 16.5 s cut of the 45 to 80 s format (shipped at 720x1280). Light covers about 300,000 km every second, the Sun is about 150 million km away, so sunlight takes about 8 minutes 20 seconds to reach you, and if the Sun vanished you would not know for 8 minutes. The [contact sheet](examples/our-sunlight-contact-sheet.jpg) shows one frame per second.
+
+- Facts: NIST (speed of light), the Smithsonian and NASA (distance and travel time) and NRAO (the Sun vanishing), each opened on the day; the orbit's 490 to 507 s spread and the light's trip out of the Sun's core were left out.
+- Picture: five scenes drawn by the kit's `flat.js` and rendered with `render.py` (title card, light speed, Sun to Earth, the travel time, the twist).
+- Voice: 5 lines in Subclip local speech; word times from local transcription; captions in Nunito, small, white, 78% down, line 1 hidden under the title card.
+- Sound: `sound.py` bed and effects imported as music, ducked about 5 dB, rendered in the Subclip cloud.
+- No AI model.
+
+The creator's example in `examples/` was made end to end by the original skill.
 
 ## Credit
 

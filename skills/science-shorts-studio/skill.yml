@@ -11,6 +11,10 @@ license: MIT
 upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/science-shorts-studio/", author: theoardley, license: MIT, note: "Science Shorts Studio (science-shorts-studio.zip) by Theo, @theoardley, MIT. Creator on X: https://x.com/theoardley (no post link known for this skill)." }
 addedAt: 2026-12-08
 examples:
+  - file: examples/our-sunlight-reference.mp4
+    caption: "Our example: The Sunlight On Your Face Is 8 Minutes Old!, 16.5 s, sourced facts, drawn scenes, local voice and synth sound. No AI model."
+  - file: examples/our-sunlight-contact-sheet.jpg
+    caption: "Our example as a contact sheet, one frame per second: title card, light speed, Sun to Earth, 8 min 20 s, the twist. No AI model."
   - file: examples/creator-example.mp4
     caption: "This Cloud Weighs 100 Elephants!, 56 s: made end to end by the original skill with the free local voice."
-examplesCredit: "Example by Theo (@theoardley), from the Science Shorts Studio page, MIT."
+examplesCredit: "Our examples were made with this adaptation in Subclip. The cloud example is by Theo (@theoardley), from the Science Shorts Studio page, MIT."

@@ -5397,12 +5397,22 @@
       "updatedAt": "2026-12-08",
       "examples": [
         {
+          "path": "skills/science-shorts-studio/examples/our-sunlight-reference.mp4",
+          "kind": "video",
+          "caption": "Our example: The Sunlight On Your Face Is 8 Minutes Old!, 16.5 s, sourced facts, drawn scenes, local voice and synth sound. No AI model."
+        },
+        {
+          "path": "skills/science-shorts-studio/examples/our-sunlight-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example as a contact sheet, one frame per second: title card, light speed, Sun to Earth, 8 min 20 s, the twist. No AI model."
+        },
+        {
           "path": "skills/science-shorts-studio/examples/creator-example.mp4",
           "kind": "video",
           "caption": "This Cloud Weighs 100 Elephants!, 56 s: made end to end by the original skill with the free local voice."
         }
       ],
-      "examplesCredit": "Example by Theo (@theoardley), from the Science Shorts Studio page, MIT.",
+      "examplesCredit": "Our examples were made with this adaptation in Subclip. The cloud example is by Theo (@theoardley), from the Science Shorts Studio page, MIT.",
       "examplesKind": "original"
     },
     {
