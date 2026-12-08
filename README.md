@@ -66,7 +66,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>73 skills</b> in 13 categories</p>
+<p align="center"><b>75 skills</b> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -344,6 +344,15 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://github.com/OpenMontageInc/OpenMontage">OpenMontageInc/OpenMontage</a> &nbsp;|&nbsp; AGPL-3.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/character-animation-qa">View on subclip.app</a></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/odysseus-styles"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/odysseus-styles.gif" alt="Odysseus styles preview" width="100%"></a><br>
+<h4><a href="skills/odysseus-styles">Odysseus styles</a></h4>
+<sub>A library of 3,381 animation, motion and image styles with prompts, negative prompts, video recipes and story shapes, built as editable Subclip videos.</sub><br>
+<sub>Adapted from <a href="https://github.com/shihaanhussain/odysseus">shihaanhussain/odysseus</a> &nbsp;|&nbsp; CC-BY-4.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/odysseus-styles">View on subclip.app</a></sub>
+</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 ### Templates
@@ -465,6 +474,15 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Build and review a short Blender shot, then place the rendered clip or stills on an editable Subclip timeline.</sub><br>
 <sub>Adapted from <a href="https://github.com/ahujasid/mcp-for-blender">ahujasid/mcp-for-blender</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/blender-to-subclip">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/blender-scene-from-code"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-scene-from-code.gif" alt="Blender scene from code preview" width="100%"></a><br>
+<h4><a href="skills/blender-scene-from-code">Blender scene from code</a></h4>
+<sub>Build and animate a Blender scene from Python scripts, check it on stills, then render a clip or export a .glb for Subclip's 3D layer.</sub><br>
+<sub>Adapted from <a href="https://v2.video/riley/the-edge-claude-fable-5-2">v2.video/riley/the-edge-claude-fable-5-2</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/blender-scene-from-code">View on subclip.app</a></sub>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 
