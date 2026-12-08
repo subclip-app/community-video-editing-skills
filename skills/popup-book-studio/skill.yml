@@ -1,0 +1,16 @@
+slug: popup-book-studio
+name: Pop-up Book Studio
+seoTitle: "Pop-up Book Studio: Paper Pop-up Book Shorts With Cut-Paper Layers and Checked Facts"
+summary: A paper pop-up book Short on any subject: 5 to 8 places open out of the spine as cut-paper layers, each with one checked fact on a tag, drawn in code.
+category: animation
+tags: [pop-up-book, paper, cut-paper, threejs, shorts, fact-check, faceless, music-box]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/popup-book-studio/", author: theoardley, license: MIT, note: "Pop-up Book Studio (popup-book-studio.zip) by Theo, @theoardley, MIT. three.js 0.187.0 included under its own MIT licence. Creator post: https://x.com/theoardley/status/2120561850802929711" }
+addedAt: 2026-12-08
+examples:
+  - file: examples/creator-example.mp4
+    caption: "Extreme Earth, 31 s: the original skill's own test run, six places, every fact checked against two sources, rendered on the CPU."
+examplesCredit: "Example by Theo (@theoardley), from the Pop-up Book Studio page, MIT."
