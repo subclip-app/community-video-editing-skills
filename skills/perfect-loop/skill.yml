@@ -11,11 +11,15 @@ license: MIT
 upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/perfect-loop/", author: theoardley, license: MIT, note: "Perfect Loop (perfect-loop.zip) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2118348027593121817" }
 addedAt: 2026-12-08
 examples:
-  - file: examples/creator-example.mp4
-    caption: "1. The sneezing cactus, played 3 times: the creator's example from the Perfect Loop page."
+  - file: examples/our-frog-fly-loop.mp4
+    caption: "Our example: a frog snaps a fly, puffs up and hiccups it back out, a 7 s loop played 3 times with catalog sounds. No AI model."
+  - file: examples/our-frog-fly-loop-contact-sheet.jpg
+    caption: "Our example as a contact sheet, one frame per second: the loop repeats with no visible restart. No AI model."
   - file: examples/our-test-toaster-flip.mp4
-    caption: "2. Our test with this Subclip version: Toaster Flip, 7 s, one HyperFrames layer and catalog sounds. Seam check PASS."
-examplesCredit: "Example 1 by Theo (@theoardley), from the Perfect Loop page, MIT. Example 2 made with this adaptation in Subclip for 0 credits."
+    caption: "Our first test: Toaster Flip, 7 s, one HyperFrames layer and catalog sounds. Seam check PASS. No AI model."
+  - file: examples/creator-example.mp4
+    caption: "The sneezing cactus, played 3 times: the creator's example from the Perfect Loop page."
+examplesCredit: "Our examples were made with this adaptation in Subclip for 0 credits. The cactus example is by Theo (@theoardley), from the Perfect Loop page, MIT."
 allowlist:
   - code: html-injection
     file: references/subclip-loop-layer.md

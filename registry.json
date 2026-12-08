@@ -4507,17 +4507,27 @@
       "updatedAt": "2026-12-08",
       "examples": [
         {
-          "path": "skills/perfect-loop/examples/creator-example.mp4",
+          "path": "skills/perfect-loop/examples/our-frog-fly-loop.mp4",
           "kind": "video",
-          "caption": "1. The sneezing cactus, played 3 times: the creator's example from the Perfect Loop page."
+          "caption": "Our example: a frog snaps a fly, puffs up and hiccups it back out, a 7 s loop played 3 times with catalog sounds. No AI model."
+        },
+        {
+          "path": "skills/perfect-loop/examples/our-frog-fly-loop-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example as a contact sheet, one frame per second: the loop repeats with no visible restart. No AI model."
         },
         {
           "path": "skills/perfect-loop/examples/our-test-toaster-flip.mp4",
           "kind": "video",
-          "caption": "2. Our test with this Subclip version: Toaster Flip, 7 s, one HyperFrames layer and catalog sounds. Seam check PASS."
+          "caption": "Our first test: Toaster Flip, 7 s, one HyperFrames layer and catalog sounds. Seam check PASS. No AI model."
+        },
+        {
+          "path": "skills/perfect-loop/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "The sneezing cactus, played 3 times: the creator's example from the Perfect Loop page."
         }
       ],
-      "examplesCredit": "Example 1 by Theo (@theoardley), from the Perfect Loop page, MIT. Example 2 made with this adaptation in Subclip for 0 credits.",
+      "examplesCredit": "Our examples were made with this adaptation in Subclip for 0 credits. The cactus example is by Theo (@theoardley), from the Perfect Loop page, MIT.",
       "examplesKind": "original"
     },
     {

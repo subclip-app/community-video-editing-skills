@@ -38,18 +38,24 @@ The original installs a Python venv, Playwright and a browser, renders `loop.htm
 
 ## Examples
 
+- `examples/our-frog-fly-loop.mp4`: our example, a frog snaps a fly, puffs up and hiccups it back out, the 7 s loop played 3 times (details in the Reference section of [SKILL.md](SKILL.md)), with its [one-second contact sheet](examples/our-frog-fly-loop-contact-sheet.jpg).
+- `examples/our-test-toaster-flip.mp4`: our first test, Toaster Flip, made with this Subclip version.
 - `examples/creator-example.mp4`: the creator's sneezing cactus, played 3 times, from the Perfect Loop page.
-- `examples/our-test-toaster-flip.mp4`: our test, made with this Subclip version (details at the end of [SKILL.md](SKILL.md)).
+- `preview.mp4` and `cover.jpg` are cut from our two loops, not from the creator's video.
 
 <!-- examples:start -->
 
 ## Examples
 
-<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/perfect-loop/creator-example.gif" alt="1. The sneezing cactus, played 3 times: the creator's example from the Perfect Loop page." width="480"></a><br><sub>1. The sneezing cactus, played 3 times: the creator's example from the Perfect Loop page. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/our-frog-fly-loop.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/perfect-loop/our-frog-fly-loop.gif" alt="Our example: a frog snaps a fly, puffs up and hiccups it back out, a 7 s loop played 3 times with catalog sounds. No AI model." width="480"></a><br><sub>Our example: a frog snaps a fly, puffs up and hiccups it back out, a 7 s loop played 3 times with catalog sounds. No AI model. <a href="examples/our-frog-fly-loop.mp4">Play with sound</a></sub></p>
 
-<p align="center"><a href="examples/our-test-toaster-flip.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/perfect-loop/our-test-toaster-flip.gif" alt="2. Our test with this Subclip version: Toaster Flip, 7 s, one HyperFrames layer and catalog sounds. Seam check PASS." width="480"></a><br><sub>2. Our test with this Subclip version: Toaster Flip, 7 s, one HyperFrames layer and catalog sounds. Seam check PASS. <a href="examples/our-test-toaster-flip.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="examples/our-frog-fly-loop-contact-sheet.jpg" alt="Our example as a contact sheet, one frame per second: the loop repeats with no visible restart. No AI model." width="720"><br><sub>Our example as a contact sheet, one frame per second: the loop repeats with no visible restart. No AI model.</sub></p>
 
-<p align="center"><sub>Example 1 by Theo (@theoardley), from the Perfect Loop page, MIT. Example 2 made with this adaptation in Subclip for 0 credits.</sub></p>
+<p align="center"><a href="examples/our-test-toaster-flip.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/perfect-loop/our-test-toaster-flip.gif" alt="Our first test: Toaster Flip, 7 s, one HyperFrames layer and catalog sounds. Seam check PASS. No AI model." width="480"></a><br><sub>Our first test: Toaster Flip, 7 s, one HyperFrames layer and catalog sounds. Seam check PASS. No AI model. <a href="examples/our-test-toaster-flip.mp4">Play with sound</a></sub></p>
+
+<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/perfect-loop/creator-example.gif" alt="The sneezing cactus, played 3 times: the creator's example from the Perfect Loop page." width="480"></a><br><sub>The sneezing cactus, played 3 times: the creator's example from the Perfect Loop page. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
+
+<p align="center"><sub>Our examples were made with this adaptation in Subclip for 0 credits. The cactus example is by Theo (@theoardley), from the Perfect Loop page, MIT.</sub></p>
 
 <!-- examples:end -->
 

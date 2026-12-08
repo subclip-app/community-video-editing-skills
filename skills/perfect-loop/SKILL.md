@@ -66,6 +66,15 @@ Read first: [references/rules.md](references/rules.md) (story shape, look, loop-
 - No text or logos on screen, the character is big and its face is visible at the big moment.
 - Never claim a check you did not run.
 
+## Reference
+
+Our example, made by following this skill in Subclip on 2026-12-08: [our-frog-fly-loop.mp4](examples/our-frog-fly-loop.mp4). A frog on a lily pad watches a buzzing fly, snaps it with its tongue at 2.85 s, puffs up proud at 3.5 s (sparkle ring, happy eyes, blush), hiccups the fly back out at 4.8 s with a little hop, and the fly buzzes back round to where it started. The 7 s loop is placed three times (21 s, 1080x1920) so the join can be seen twice; the [contact sheet](examples/our-frog-fly-loop-contact-sheet.jpg) shows one frame per second.
+
+- Picture: one HyperFrames canvas layer with a pure draw(t), the same source placed at 0, 7 and 14 s. Scene zoomed 1.2x about the lily pad after the first contact sheet.
+- Sound: a click on the catch, a pop on the puff and a whoosh on the hiccup from Subclip's sound catalog, the click and pop moved earlier for the silence at the start of the files.
+- Seam check on one 7 s loop: 1.671 against a median step of 0.870 (steps beside it 0.863 and 1.433): PASS.
+- 0 credits, no AI model, no voice.
+
 ## Test run
 
 "Toaster Flip", made by following this skill in Subclip on 2026-12-08: a sleepy coral toaster heats up and shivers, pops its toast into a full flip at 3.5 s (sparkle ring, wide eyes), catches it back in the slot, blushes, and slides its lever down again. One HyperFrames layer (about 10 KB of canvas code), three catalog sound effects, 1080x1920, 7.0 s, 210 frames.
