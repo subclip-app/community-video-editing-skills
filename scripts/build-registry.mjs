@@ -27,6 +27,9 @@ export function validateMetadata(m, slug) {
   assert(typeof m.adaptedBySubclip === 'boolean', 'adaptedBySubclip must be boolean');
   assert(licenses.includes(m.license) || (external && m.license === notStated && m.upstream.license === notStated), 'License is not on the allowed list');
   const creditedExternal = external && m.upstream.license === withCredit;
+  // A non-GitHub source that ships its own permissive LICENSE file (for example a zip from the creator's page).
+  // The adaptation keeps that same license; build() checks that the skill folder's LICENSE holds the creator's notice.
+  const licensedExternal = external && licenses.includes(m.upstream.license);
   assert(typeof m.addedAt === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(m.addedAt) && new Date(`${m.addedAt}T00:00:00Z`).toISOString().slice(0,10) === m.addedAt, 'addedAt must be a real YYYY-MM-DD date');
   assert(m.updatedAt === undefined || (typeof m.updatedAt === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(m.updatedAt) && new Date(`${m.updatedAt}T00:00:00Z`).toISOString().slice(0,10) === m.updatedAt && m.updatedAt >= m.addedAt), 'updatedAt must be a real YYYY-MM-DD date, not before addedAt');
   if (m.upstream !== null) {
@@ -36,12 +39,13 @@ export function validateMetadata(m, slug) {
     text(m.upstream.author, 'upstream.author');
     if (m.upstream.note !== undefined) text(m.upstream.note, 'upstream.note', 400);
     if (external) {
-      // Non-GitHub source (for example a creator's guides). Credit only; the license is stated as "Not stated".
+      // Non-GitHub source (for example a creator's guides or a zip from their page): "Not stated", "Permission with credit" or an allowed license.
       assert(typeof m.upstream.url === 'string' && /^https:\/\/[^\s]+$/.test(m.upstream.url) && m.upstream.url.length <= 300, 'upstream.url must be an https link when upstream.repo is absent');
       if (creditedExternal) assert(licenses.includes(m.license), 'A credited non-GitHub source needs an allowed license for the adaptation');
+      else if (licensedExternal) assert(m.license === m.upstream.license, 'A non-GitHub source with a stated license keeps that license for the adaptation');
       else {
         assert(m.license === notStated, 'Skills without an upstream repo must have license "Not stated"');
-        assert(m.upstream.license === notStated, 'Upstream without a repo must have license "Not stated" or "Permission with credit"');
+        assert(m.upstream.license === notStated, 'Upstream without a repo must have license "Not stated", "Permission with credit" or an allowed license');
       }
       assert(m.upstream.commit === undefined && m.upstream.syncedAt === undefined, 'upstream without a repo cannot record commit or syncedAt');
     } else {
@@ -252,6 +256,8 @@ export async function build(root = process.cwd(), check = false, options = {}) {
     const files = await walk(folder);
     await localFile(folder, 'SKILL.md'); await localFile(folder, 'README.md');
     const license = await readFile(await localFile(folder, 'LICENSE'), 'utf8'); assert(license.trim(), 'LICENSE must not be empty');
+    // A non-GitHub source with a stated license must ship the creator's own license text (with its copyright line), not our notice.
+    if (m.upstream && m.upstream.repo === undefined && licenses.includes(m.upstream.license)) assert(/copyright/i.test(license), `LICENSE must be the source's own license text with its copyright notice: ${m.slug}`);
     const cover = await localFile(folder, m.cover); await checkCover(cover);
     if (m.preview !== undefined) await checkPreview(await localFile(folder, m.preview));
     const examples = [];

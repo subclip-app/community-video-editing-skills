@@ -153,6 +153,23 @@ test('scan reports all findings; only unallowlisted danger fails and exceptions 
   assert.equal(applyAllowlist([finding],[{code:'prompt-injection',file:'danger.md',reason:'Scoped.'}])[0].allowlisted,undefined);
 });
 
+test('a non-GitHub source with a stated license keeps it and ships the creator LICENSE text', async t => {
+  const good = await readMetadata(resolve(root,'skills/vox-explainer'));
+  const licensed = { ...good, license: 'MIT', upstream: { url: 'https://example.com/r/some-skill/', author: 'someone', license: 'MIT' } };
+  assert.equal(validateMetadata(licensed,good.slug).upstream.license,'MIT');
+  for (const patch of [
+    { license: 'Apache-2.0' }, { license: 'Not stated' }, { upstream: { ...licensed.upstream, license: 'CC-BY-NC-4.0' } },
+    { upstream: { ...licensed.upstream, url: 'http://example.com/x' } }, { upstream: { ...licensed.upstream, commit: 'a'.repeat(40) } },
+  ]) assert.throws(() => validateMetadata({ ...licensed, ...patch },good.slug));
+  const dir = await fixture(t);
+  const yml = resolve(dir,'skills/vox-explainer/skill.yml');
+  const meta = (await readFile(yml,'utf8')).replace(/^upstream:.*$/m, 'upstream: { url: "https://example.com/r/vox/", author: Kingsley, license: MIT }');
+  await writeFile(yml, meta);
+  await build(dir);
+  await writeFile(resolve(dir,'skills/vox-explainer/LICENSE'), 'The source states its license on its page.\n');
+  await assert.rejects(build(dir), /LICENSE must be the source's own license text/);
+});
+
 test('upstream without a GitHub repo needs an https url and license "Not stated"', async () => {
   const good = await readMetadata(resolve(root,'skills/vox-explainer'));
   const external = { ...good, license: 'Not stated', upstream: { url: 'https://www.instagram.com/someone', author: 'someone', license: 'Not stated', note: 'Guides without a license.' } };
