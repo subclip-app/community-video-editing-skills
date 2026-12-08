@@ -1,0 +1,22 @@
+slug: history-i-guess
+name: History, I Guess
+seoTitle: "History, I Guess: Fast Deadpan History-of-Anything Videos on a Spinning Globe"
+summary: A fast, deadpan "history of anything, i guess" video with a diving globe, big misprinted text, colour cards and sourced facts, built in Subclip.
+category: explainers
+tags: [history, globe, deadpan, shorts, fact-check, hyperframes, kinetic-text, comedy]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/history-i-guess/", author: theoardley, license: MIT, note: "History, I Guess by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2118107664874177009" }
+addedAt: 2026-12-08
+examples:
+  - file: examples/creator-example.mp4
+    caption: "1. History of the internet, i guess, 70 s: the creator's example made with the original skill (its voice is an outside service)."
+  - file: examples/creator-internet-cover.jpg
+    caption: "2. The creator's cover for the same internet video, from the original download."
+  - file: examples/creator-olympics-cover.jpg
+    caption: "3. History of the olympics, i guess: the creator's cover for the colour-card style example."
+  - file: examples/creator-coffee-cover-7x8.jpg
+    caption: "4. History of coffee, i guess: the creator's 7:8 cover from the original skill's test run."
+examplesCredit: "Examples by Theo (@theoardley), from the History, I Guess page and download, MIT. Globe imagery: NASA Earth Observatory, public domain."
