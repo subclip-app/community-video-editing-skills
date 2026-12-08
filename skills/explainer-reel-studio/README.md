@@ -36,17 +36,21 @@ The original is one `CLAUDE.md` that unpacks a kit, installs a Python venv and N
 - **Checks and export:** contact sheets, frames and the original's numeric rules checked by hand, then Subclip export, instead of `check.py` and `finish.py`.
 - The setup, asset download, voice, render, sound, finish and check scripts of the original are not included.
 
-## Not tested
+## Reference
 
-This adaptation was not test-rendered in Subclip. The example video in `examples/creator-example.mp4` is the creator's own, made with the original guide.
+**Reference:** [Keep a Mac awake for one hour](examples/caffeinate-reference.mp4) (21 s, with sound) is our own run of this skill, made in Subclip: six beats about the `caffeinate` command in three HyperFrames layers, a lip-synced teacher from the transcript word times, local TTS voice, no AI model. Music: "Fuzzy Lofi Synth Song" by Seth_Makes_Sounds on [Freesound](https://freesound.org/people/Seth_Makes_Sounds/sounds/680134/), CC0. The example video in `examples/creator-example.mp4` is the creator's own, made with the original guide.
 
 <!-- examples:start -->
 
 ## Examples
 
+<p align="center"><a href="examples/caffeinate-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/explainer-reel-studio/caffeinate-reference.gif" alt="Our example: keep a Mac awake for one hour with caffeinate, 21 s, lip-synced teacher, loop ending. No AI model, local voice." width="480"></a><br><sub>Our example: keep a Mac awake for one hour with caffeinate, 21 s, lip-synced teacher, loop ending. No AI model, local voice. <a href="examples/caffeinate-reference.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/caffeinate-reference-sheet.jpg" alt="Our example, one frame per second: hook stamp, terminal bar, step badges, 3,600 count-up, loop back to frame one. No AI model." width="720"><br><sub>Our example, one frame per second: hook stamp, terminal bar, step badges, 3,600 count-up, loop back to frame one. No AI model.</sub></p>
+
 <p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/explainer-reel-studio/creator-example.gif" alt="Claude skills, explained in 50 seconds: the creator's example, made with the original guide and rated GOOD 65/80." width="480"></a><br><sub>Claude skills, explained in 50 seconds: the creator's example, made with the original guide and rated GOOD 65/80. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
 
-<p align="center"><sub>Example by Theo (@theoardley), from the Explainer Reel Studio page, MIT.</sub></p>
+<p align="center"><sub>Our caffeinate reel was made in Subclip with a local voice; music: Fuzzy Lofi Synth Song by Seth_Makes_Sounds on Freesound (CC0). Creator example by Theo (@theoardley), from the Explainer Reel Studio page, MIT.</sub></p>
 
 <!-- examples:end -->
 

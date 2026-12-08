@@ -11,6 +11,10 @@ license: MIT
 upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/explainer-reel-studio/", author: theoardley, license: MIT, note: "Explainer Reel Studio by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2116684286837330374. Format based on @finnardley's public prompt: https://x.com/finnardley/status/2116010421740007894" }
 addedAt: 2026-12-08
 examples:
+  - file: examples/caffeinate-reference.mp4
+    caption: "Our example: keep a Mac awake for one hour with caffeinate, 21 s, lip-synced teacher, loop ending. No AI model, local voice."
+  - file: examples/caffeinate-reference-sheet.jpg
+    caption: "Our example, one frame per second: hook stamp, terminal bar, step badges, 3,600 count-up, loop back to frame one. No AI model."
   - file: examples/creator-example.mp4
     caption: "Claude skills, explained in 50 seconds: the creator's example, made with the original guide and rated GOOD 65/80."
-examplesCredit: "Example by Theo (@theoardley), from the Explainer Reel Studio page, MIT."
+examplesCredit: "Our caffeinate reel was made in Subclip with a local voice; music: Fuzzy Lofi Synth Song by Seth_Makes_Sounds on Freesound (CC0). Creator example by Theo (@theoardley), from the Explainer Reel Studio page, MIT."

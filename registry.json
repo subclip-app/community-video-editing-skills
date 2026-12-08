@@ -2619,12 +2619,22 @@
       "updatedAt": "2026-12-08",
       "examples": [
         {
+          "path": "skills/explainer-reel-studio/examples/caffeinate-reference.mp4",
+          "kind": "video",
+          "caption": "Our example: keep a Mac awake for one hour with caffeinate, 21 s, lip-synced teacher, loop ending. No AI model, local voice."
+        },
+        {
+          "path": "skills/explainer-reel-studio/examples/caffeinate-reference-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example, one frame per second: hook stamp, terminal bar, step badges, 3,600 count-up, loop back to frame one. No AI model."
+        },
+        {
           "path": "skills/explainer-reel-studio/examples/creator-example.mp4",
           "kind": "video",
           "caption": "Claude skills, explained in 50 seconds: the creator's example, made with the original guide and rated GOOD 65/80."
         }
       ],
-      "examplesCredit": "Example by Theo (@theoardley), from the Explainer Reel Studio page, MIT.",
+      "examplesCredit": "Our caffeinate reel was made in Subclip with a local voice; music: Fuzzy Lofi Synth Song by Seth_Makes_Sounds on Freesound (CC0). Creator example by Theo (@theoardley), from the Explainer Reel Studio page, MIT.",
       "examplesKind": "original"
     },
     {

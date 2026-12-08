@@ -65,6 +65,11 @@ Ask once if unknown: the topic (or "you pick"), the length (45 to 60 s), the voi
 - Voice from the start to the tail, no gap over 0.4 s, about -14.5 LUFS.
 - The rater's table and verdict are reported as they came. Never claim a check you did not run.
 
-This adaptation was not test-rendered in Subclip. The example in `examples/` is the creator's, made with the original guide.
+## Reference
+
+- [Keep a Mac awake for one hour](examples/caffeinate-reference.mp4) (21 s, 1080x1920, with sound) and its [one frame per second sheet](examples/caffeinate-reference-sheet.jpg): our own run of this skill in Subclip, on the `caffeinate` command (facts from its macOS manual page). Six beats in three HyperFrames layers ported from `reel.html`, captions drawn in the layers, mouth track built from the local transcript word times, voice by local TTS, CC0 music ("Fuzzy Lofi Synth Song" by Seth_Makes_Sounds on [Freesound](https://freesound.org/people/Seth_Makes_Sounds/sounds/680134/)) and Subclip library effects. No AI model, 0 credits.
+- Porting notes from that run: the layer validator refuses `innerHTML` assignments and any `.top` member, so build markup with `DOMParser` and set positions with `style.setProperty('top', ...)`. Register one paused GSAP timeline that calls the engine's `seek(t + offset)`, and reuse the same source in each segment with its own offset.
+
+The example `examples/creator-example.mp4` is the creator's, made with the original guide.
 
 Adapted for Subclip from https://theoardley.orderly-oak.workers.dev/r/explainer-reel-studio/ by theoardley, MIT
