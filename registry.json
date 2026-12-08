@@ -7635,6 +7635,102 @@
         "https://raw.githubusercontent.com/speridlabs/idol-sdk/52e558a77b8a4d5a59c68dcf1472a3b4f9ecd11a/assets/gallery/lamp.webp"
       ],
       "galleryCredit": "Input image and generated object turning, from the Idol README by Speridlabs, Apache-2.0."
+    },
+    {
+      "slug": "cookbook",
+      "name": "Naomi's Editing Cookbook",
+      "repo": "naomimetzger/cookbook",
+      "url": "https://github.com/naomimetzger/cookbook",
+      "category": "workflow",
+      "references": [
+        {
+          "group": "The 11 recipes",
+          "links": [
+            {
+              "label": "bigwords: huge words fill the frame, up to 3 at a time, as you say them",
+              "url": "https://github.com/naomimetzger/cookbook/tree/4cbd025f07769fa835163066afbefe75585ef58a/recipes/bigwords"
+            },
+            {
+              "label": "midcaptions: small bold captions at chest height, one or two words at a time",
+              "url": "https://github.com/naomimetzger/cookbook/tree/4cbd025f07769fa835163066afbefe75585ef58a/recipes/midcaptions"
+            },
+            {
+              "label": "slideup: you slide into the top half while your pictures slide in below",
+              "url": "https://github.com/naomimetzger/cookbook/tree/4cbd025f07769fa835163066afbefe75585ef58a/recipes/slideup"
+            },
+            {
+              "label": "titlestack: a three-word title stacked one word at a time over your clip",
+              "url": "https://github.com/naomimetzger/cookbook/tree/4cbd025f07769fa835163066afbefe75585ef58a/recipes/titlestack"
+            },
+            {
+              "label": "clipsonwhite: phone clips appear one at a time in an even row on cream",
+              "url": "https://github.com/naomimetzger/cookbook/tree/4cbd025f07769fa835163066afbefe75585ef58a/recipes/clipsonwhite"
+            },
+            {
+              "label": "textbehind: a big title tucked behind your head, for hooks and covers",
+              "url": "https://github.com/naomimetzger/cookbook/tree/4cbd025f07769fa835163066afbefe75585ef58a/recipes/textbehind"
+            },
+            {
+              "label": "topimages: up to three pictures across the top with you cut out in front",
+              "url": "https://github.com/naomimetzger/cookbook/tree/4cbd025f07769fa835163066afbefe75585ef58a/recipes/topimages"
+            },
+            {
+              "label": "printcutaway: you become a dot-print cut-out on grid paper with big words",
+              "url": "https://github.com/naomimetzger/cookbook/tree/4cbd025f07769fa835163066afbefe75585ef58a/recipes/printcutaway"
+            },
+            {
+              "label": "photobehind: proof photos pop in behind your head, one per beat",
+              "url": "https://github.com/naomimetzger/cookbook/tree/4cbd025f07769fa835163066afbefe75585ef58a/recipes/photobehind"
+            },
+            {
+              "label": "gridmat: your clip or photo as a card on a cutting-mat grid",
+              "url": "https://github.com/naomimetzger/cookbook/tree/4cbd025f07769fa835163066afbefe75585ef58a/recipes/gridmat"
+            },
+            {
+              "label": "imagepop: pictures of the things you name pop into a row, each on its word",
+              "url": "https://github.com/naomimetzger/cookbook/tree/4cbd025f07769fa835163066afbefe75585ef58a/recipes/imagepop"
+            }
+          ]
+        },
+        {
+          "group": "Naomi Metzger",
+          "links": [
+            {
+              "label": "Cookbook repo on GitHub",
+              "url": "https://github.com/naomimetzger/cookbook"
+            },
+            {
+              "label": "README: setup prompt, install and use",
+              "url": "https://github.com/naomimetzger/cookbook#readme"
+            },
+            {
+              "label": "Customise and copy prompts on naomimetzger.com",
+              "url": "https://naomimetzger.com/cookbook"
+            },
+            {
+              "label": "Her post on X: how I edit videos with Claude Code",
+              "url": "https://x.com/naometzger/status/2130265071389692001"
+            },
+            {
+              "label": "YouTube walkthrough",
+              "url": "https://www.youtube.com/watch?v=C1B2T_gu4Bo"
+            },
+            {
+              "label": "Licence: free for your own videos, not for resale",
+              "url": "https://github.com/naomimetzger/cookbook/blob/main/LICENSE"
+            }
+          ]
+        }
+      ],
+      "what": "11 free editing recipes by Naomi Metzger for Claude Code and Codex. Tasteful talking-head edits, one effect at a time: big words, middle captions, titles, photos behind your head, cut-outs and rows of pictures. Each recipe shows a still first and only renders on your yes.",
+      "why": "Its licence lets you use and change the recipes for your own videos, also paid ones, but not sell or redistribute them, so Subclip cannot copy or adapt it. Install it from Naomi's repo yourself, edit your clip with it, then import the result into Subclip. Preview: Naomi Metzger's demo of the cookbook (from her post on X).",
+      "preview": "https://opengraph.githubassets.com/1/naomimetzger/cookbook",
+      "video": "install-yourself/cookbook/preview.mp4",
+      "gallery": [
+        "https://raw.githubusercontent.com/naomimetzger/cookbook/4cbd025f07769fa835163066afbefe75585ef58a/assets/previews/bigwords.gif",
+        "https://raw.githubusercontent.com/naomimetzger/cookbook/4cbd025f07769fa835163066afbefe75585ef58a/assets/previews/clipsonwhite.gif"
+      ],
+      "galleryCredit": "Preview: Naomi Metzger's demo of the cookbook (from her post on X). Gallery: the bigwords and clipsonwhite preview GIFs from her repo README. All by Naomi Metzger."
     }
   ]
 }
