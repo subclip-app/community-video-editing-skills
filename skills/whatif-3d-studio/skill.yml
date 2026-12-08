@@ -1,0 +1,19 @@
+slug: whatif-3d-studio
+name: What-if 3D studio
+seoTitle: "What-if 3D Studio: How a Hole in Your Yard Becomes ___ Blender Explainer Shorts"
+summary: A 60 to 75 s Blender Short - a house and lawn over a cut-open soil block while a calm narrator builds an everyday thing, with one-word captions.
+category: 3d
+tags: [blender, 3d, explainer, how-it-works, cross-section, engineering, shorts, fact-check, captions]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/whatif-3d-studio/", author: theoardley, license: MIT, note: "What-if 3D Studio guide (whatif-3d-studio.zip) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2116684286837330374" }
+addedAt: 2026-12-08
+examples:
+  - file: examples/creator-example.mp4
+    caption: "How a Hole in Your Yard Becomes a Pond, 66 s: the creator's worked example, blind-rated 59/70, re-voiced by the creator with ElevenLabs."
+examplesCredit: "Example by Theo (@theoardley), from the What-if 3D Studio page, MIT."
+allowlist:
+  - code: external-provider
+    reason: ElevenLabs is named only to say the creator re-voiced their own example video with it; the workflow uses Subclip local speech and calls no outside service.
