@@ -1305,6 +1305,21 @@
           "caption": "Our example: a bike ride under a frozen wave, built from Python in Blender. Motion-check cut (every 4th frame), synth sound. No AI model."
         },
         {
+          "path": "skills/blender-procedural-shot/examples/bike-ride-glb-in-subclip.mp4",
+          "kind": "video",
+          "caption": "Our example: the same shot as a GLB rendered live in Subclip. 720 frames in minutes, not hours, but flat light. No AI model."
+        },
+        {
+          "path": "skills/blender-procedural-shot/examples/blender-vs-glb-side-by-side.mp4",
+          "kind": "video",
+          "caption": "Side by side: Blender Cycles left, the GLB in Subclip right. Same camera and motion; no glass, sky or bounce light."
+        },
+        {
+          "path": "skills/blender-procedural-shot/examples/cycles-vs-subclip-glb.webp",
+          "kind": "image",
+          "caption": "Frames 1, 345 and 717: Cycles left, Subclip GLB right. Shapes and framing match; light and materials do not."
+        },
+        {
           "path": "skills/blender-procedural-shot/examples/bike-ride-ice-wave-contact-sheet.jpg",
           "kind": "image",
           "caption": "The whole 30 second shot on one sheet: tunnel, arch opening, rear-wheel drop, wide causeway. Cycles, 960x540. No AI model."

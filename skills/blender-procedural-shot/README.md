@@ -37,6 +37,10 @@ What you will see, depending on the viewport shading:
 
 <p align="center"><img src="media/open-4-rendered-frame-237.webp" alt="Rendered view at frame 237 inside the ice tunnel: ribbed translucent ice overhead, basalt columns on the left, the opening to the sunset and a sea stack ahead, the camera frame outline and the timeline visible" width="720"><br><sub>Rendered at frame 237, under the arch, with overlays on. It sharpens over 30 to 60 seconds; the tunnel is the slowest part.</sub></p>
 
+## Blender render vs GLB in Subclip
+
+We exported the whole example scene as one 19.65 MB `.glb` (about 23 s: bake the rig, apply modifiers, decimate to 405k triangles, plain glTF colours) and played it live in a Subclip 3D layer. A frame takes 0.13 to 0.25 s instead of 10.36 s in Cycles, so 720 frames take about 2 to 3 minutes instead of about 2.1 hours on the same M2. The motion and framing match; the look does not: no bounce light, no glass ice, no sky, a static sea, flat colours. Use the GLB for previews, timing and editing; render in Blender for the final look. Details in [SKILL.md](SKILL.md#blender-render-vs-glb-in-subclip).
+
 ## Tested
 
 Blender 5.3.0 on macOS, Apple M2, headless, on 2026-12-09. The example scene rebuilt from the kit in 15 seconds. The check script passed on all 720 frames: rear wheel slip 0.016 mm per frame, IK gaps under 0.17 mm, foot drift on the pedals under 0.06 mm, the subject always in frame (worst margin 0.157), the camera never closer than 0.75 m to the rock. The chunked renderer picked the Metal GPU and resumed correctly. The sound mix rendered 20 seconds at -16.0 LUFS with peaks at -1.0 dBFS. The GLB export gave a 0.9 MB file with one 30 second clip, a skinned rider and the animated camera, which Subclip's `inspect_3d_glb` accepted; we did not import it into a project.
@@ -54,6 +58,12 @@ Related community skills: `blender-scene-from-code` (multi-shot sets from code, 
 ## Examples
 
 <p align="center"><a href="examples/bike-ride-ice-wave.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-procedural-shot/bike-ride-ice-wave.gif" alt="Our example: a bike ride under a frozen wave, built from Python in Blender. Motion-check cut (every 4th frame), synth sound. No AI model." width="480"></a><br><sub>Our example: a bike ride under a frozen wave, built from Python in Blender. Motion-check cut (every 4th frame), synth sound. No AI model. <a href="examples/bike-ride-ice-wave.mp4">Play with sound</a></sub></p>
+
+<p align="center"><a href="examples/bike-ride-glb-in-subclip.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-procedural-shot/bike-ride-glb-in-subclip.gif" alt="Our example: the same shot as a GLB rendered live in Subclip. 720 frames in minutes, not hours, but flat light. No AI model." width="480"></a><br><sub>Our example: the same shot as a GLB rendered live in Subclip. 720 frames in minutes, not hours, but flat light. No AI model. <a href="examples/bike-ride-glb-in-subclip.mp4">Play with sound</a></sub></p>
+
+<p align="center"><a href="examples/blender-vs-glb-side-by-side.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-procedural-shot/blender-vs-glb-side-by-side.gif" alt="Side by side: Blender Cycles left, the GLB in Subclip right. Same camera and motion; no glass, sky or bounce light." width="480"></a><br><sub>Side by side: Blender Cycles left, the GLB in Subclip right. Same camera and motion; no glass, sky or bounce light. <a href="examples/blender-vs-glb-side-by-side.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/cycles-vs-subclip-glb.webp" alt="Frames 1, 345 and 717: Cycles left, Subclip GLB right. Shapes and framing match; light and materials do not." width="720"><br><sub>Frames 1, 345 and 717: Cycles left, Subclip GLB right. Shapes and framing match; light and materials do not.</sub></p>
 
 <p align="center"><img src="examples/bike-ride-ice-wave-contact-sheet.jpg" alt="The whole 30 second shot on one sheet: tunnel, arch opening, rear-wheel drop, wide causeway. Cycles, 960x540. No AI model." width="720"><br><sub>The whole 30 second shot on one sheet: tunnel, arch opening, rear-wheel drop, wide causeway. Cycles, 960x540. No AI model.</sub></p>
 

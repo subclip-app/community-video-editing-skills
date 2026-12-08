@@ -13,6 +13,12 @@ addedAt: 2026-12-09
 examples:
   - file: examples/bike-ride-ice-wave.mp4
     caption: "Our example: a bike ride under a frozen wave, built from Python in Blender. Motion-check cut (every 4th frame), synth sound. No AI model."
+  - file: examples/bike-ride-glb-in-subclip.mp4
+    caption: "Our example: the same shot as a GLB rendered live in Subclip. 720 frames in minutes, not hours, but flat light. No AI model."
+  - file: examples/blender-vs-glb-side-by-side.mp4
+    caption: "Side by side: Blender Cycles left, the GLB in Subclip right. Same camera and motion; no glass, sky or bounce light."
+  - file: examples/cycles-vs-subclip-glb.webp
+    caption: "Frames 1, 345 and 717: Cycles left, Subclip GLB right. Shapes and framing match; light and materials do not."
   - file: examples/bike-ride-ice-wave-contact-sheet.jpg
     caption: "The whole 30 second shot on one sheet: tunnel, arch opening, rear-wheel drop, wide causeway. Cycles, 960x540. No AI model."
   - file: examples/rig-check-side-frame-400.jpg

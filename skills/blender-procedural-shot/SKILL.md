@@ -127,6 +127,23 @@ Then `inspect_3d_glb` with the absolute path (it lists the clip, the cameras and
 
 Add titles, captions or music on the Subclip timeline as usual, and export with `export_video` when the creator asks.
 
+## Blender render vs GLB in Subclip
+
+We also exported the whole example scene (ice, cliffs, sea, bike, rider, FPV camera, sun) as one `.glb` and played it in a Subclip 3D layer. Steps: bake constraints and IK to keys (12.9 s), apply modifiers and decimate 832k to 405k triangles (3.8 s), convert the 27 node materials to plain glTF PBR colours (under 0.1 s), export one embedded `.glb` with the camera (3.5 s, 19.65 MB). About 23 s in all.
+
+| | Blender Cycles (M2, 960x540, 20 samples) | Subclip GLB |
+| --- | --- | --- |
+| Prepare | nothing | about 23 s bake and export |
+| Import | none | about 2.7 s to the first frame |
+| One frame | 10.36 s on average (7.7 s open, 13.2 s under ice) | 0.13 to 0.25 s in the preview |
+| 720 frames | about 2.1 hours | about 2 to 3 minutes |
+
+What differs: direct sun only instead of bounce light and soft shadows; the ice is a flat pale shell with no refraction; one flat colour per material unless you bake textures; a flat canvas colour instead of the procedural sky; a static sea; decimated geometry; the chain does not run (its motion came from a modifier) while wheels and cranks still turn; one field of view; no motion blur or AgX grade. Sound is a separate file either way.
+
+To close the gap: bake Cycles light and procedural detail into textures for static scenery, render the sky to an equirectangular panorama for the background, decimate less near the camera, add tone mapping and glow. For a whole landscape, scale the model up in the layer (we used 6000 and keyed its position along the ride) so the file's camera does not clip nearby objects, and set the canvas background to match the light.
+
+Use the GLB for fast previews, layout, timing and editing with captions, and for simple product or stylized scenes. For glass, water, sky and photoreal light, render in Blender (route A).
+
 ## Use cases
 
 Each starter is one message to the agent. The last column says which stages change; everything else in the kit stays.
