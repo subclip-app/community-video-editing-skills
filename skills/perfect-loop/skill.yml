@@ -1,0 +1,22 @@
+slug: perfect-loop
+name: Perfect loop
+seoTitle: "Perfect Loop: 7-Second Seamless Looping Shorts Drawn in Code, Last Frame Into First"
+summary: A 7-second looping Short whose last frame flows into the first. One cute character, one action that undoes itself, drawn in code, with a seam check.
+category: animation
+tags: [loop, seamless-loop, shorts, canvas, hyperframes, cute-character, sound-effects, no-text]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/perfect-loop/", author: theoardley, license: MIT, note: "Perfect Loop (perfect-loop.zip) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2118348027593121817" }
+addedAt: 2026-12-08
+examples:
+  - file: examples/creator-example.mp4
+    caption: "1. The sneezing cactus, played 3 times: the creator's example from the Perfect Loop page."
+  - file: examples/our-test-toaster-flip.mp4
+    caption: "2. Our test with this Subclip version: Toaster Flip, 7 s, one HyperFrames layer and catalog sounds. Seam check PASS."
+examplesCredit: "Example 1 by Theo (@theoardley), from the Perfect Loop page, MIT. Example 2 made with this adaptation in Subclip for 0 credits."
+allowlist:
+  - code: html-injection
+    file: references/subclip-loop-layer.md
+    reason: The layer shell is example HyperFrames source (a pinned GSAP script tag, a canvas and a timeline that calls draw) that the agent checks with validate_runtime_layer_source and passes to add_runtime_layer; it is not an instruction to inject markup.

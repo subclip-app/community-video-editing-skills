@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+  #loop { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #c { display: block; width: 1080px; height: 1920px; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+</head>
+<body>
+<div id="loop" data-composition-id="loop" data-start="0" data-duration="7" data-width="1080" data-height="1920">
+  <canvas id="c" width="1080" height="1920"></canvas>
+</div>
+<script>
+// Perfect loop test: a sleepy toaster heats up, pops its toast into a flip at 3.5 s,
+// catches it back in the slot and slides its lever down again. draw(t) is pure, draw(0) == draw(7).
+const T = 7, TAU = Math.PI * 2, W = 1080, H = 1920;
+const ctx = document.getElementById('c').getContext('2d');
+const GROUND = 1330, CX = 540;
+const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, u) => a + (b - a) * u;
+const seg = (p, a, b) => clamp((p - a) / (b - a), 0, 1);
+const smooth = x => x * x * (3 - 2 * x);
+const eio = x => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+function hash(n) { const s = Math.sin(n * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); }
+function track(keys, p) {
+  if (p <= keys[0][0]) return keys[0][1];
+  for (let i = 0; i < keys.length - 1; i++) {
+    const [t0, v0] = keys[i], [t1, v1] = keys[i + 1];
+    if (p <= t1) return lerp(v0, v1, eio((p - t0) / (t1 - t0)));
+  }
+  return keys[keys.length - 1][1];
+}
+function wrapEv(p, t0, dur, f) {
+  let v = 0;
+  for (const s of [p, p + T]) { const u = (s - t0) / dur; if (u >= 0 && u <= 1) v += f(u, s - t0); }
+  return v;
+}
+const kick = (A, d, w) => (u, s) => A * Math.exp(-d * s) * Math.sin(w * s) * (1 - smooth(u));
+const win = (p, a, b, f) => p < a - f || p > b + f ? 0 : p < a ? smooth((p - (a - f)) / f) : p > b ? 1 - smooth((p - b) / f) : 1;
+
+function rr(x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
+
+const POP = 3.0, LAND = 4.3, FLIGHT = 470, ZOOM = 1.3, FLOOR_Y = 1450;
+function state(p) {
+  const s = {};
+  s.heat = track([[0, 0.3], [2.9, 1], [3.15, 0.35], [6.2, 0.15], [7, 0.3]], p);
+  // shiver grows with the heat, stops after the pop, comes back with the next cycle
+  const shiverAmp = 3 + 9 * seg(p, 0.0, 2.9) * (p < POP ? 1 : 0) + (p >= POP ? 3 * smooth(seg(p, 5.8, 7)) : 0);
+  s.shake = shiverAmp * Math.sin(TAU * 21 * p / T * 4);
+  // breathing: whole cycles in 7 s
+  s.breath = 0.018 * Math.sin(TAU * 3 * p / T);
+  // squash: anticipation before the pop, kick on the pop, kick on the landing
+  s.squash = wrapEv(p, POP - 0.25, 0.25, u => -0.07 * Math.sin(Math.PI * u))
+           + wrapEv(p, POP, 0.7, kick(0.12, 6, 22))
+           + wrapEv(p, LAND, 0.7, kick(-0.10, 6, 20));
+  s.lever = track([[0, 1], [2.95, 1], [3.02, 0], [5.6, 0], [6.6, 1], [7, 1]], p); // 1 = down
+  // toast flight: up from the slot, a full flip, apex at 3.5, back in at LAND
+  s.toastY = 0; s.toastRot = 0;
+  if (p >= POP && p < LAND) {
+    const u = (p - POP) / (LAND - POP);
+    const k = 1 - Math.pow(2 * u - 1, 2);
+    s.toastY = -FLIGHT * Math.pow(k, 0.85);
+    s.toastRot = TAU * eio(u);
+  }
+  s.toastPeek = track([[0, 85], [2.6, 70], [2.95, 60], [POP, 60], [LAND, 60], [LAND + 0.4, 125], [5.4, 95], [6.6, 85], [7, 85]], p);
+  s.eyes = p >= POP - 0.3 && p < POP + 0.05 ? 'squeeze' : (p >= 3.05 && p < LAND + 0.1 ? 'wide' : (p >= LAND + 0.1 && p < 5.9 ? 'happy' : 'sleepy'));
+  s.lid = track([[0, 0.55], [2.2, 0.35], [2.7, 0.35], [6.0, 0.35], [6.8, 0.55], [7, 0.55]], p);
+  s.lookUp = p >= 3.05 && p < LAND ? -16 * Math.sin(Math.PI * seg(p, 3.05, LAND)) : 0;
+  s.blush = win(p, 4.45, 5.6, 0.25);
+  s.flash = p >= POP && p < POP + 0.2 ? 1 - smooth(seg(p, POP, POP + 0.2)) : 0;
+  s.ring = p >= 3.45 && p < 4.05 ? seg(p, 3.45, 4.05) : -1;
+  return s;
+}
+
+function drawShadow(x, y, rx, ry, a) {
+  ctx.save(); ctx.fillStyle = `rgba(60,70,60,${a})`; ctx.beginPath(); ctx.ellipse(x, y, rx, ry, 0, 0, TAU); ctx.fill(); ctx.restore();
+}
+
+function drawToast(x, y, rot, alpha) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.globalAlpha = alpha;
+  const w = 250, h = 270;
+  ctx.fillStyle = '#B8743A'; rr(-w / 2, -h / 2, w, h, 70); ctx.fill();
+  ctx.fillStyle = '#EBB86A'; rr(-w / 2 + 22, -h / 2 + 22, w - 44, h - 44, 54); ctx.fill();
+  ctx.fillStyle = 'rgba(255,240,200,0.55)'; rr(-w / 2 + 40, -h / 2 + 36, 70, 26, 13); ctx.fill();
+  ctx.fillStyle = 'rgba(184,116,58,0.35)';
+  for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.arc(-60 + 120 * hash(i), -60 + 120 * hash(i + 9), 7, 0, TAU); ctx.fill(); }
+  ctx.restore();
+}
+
+function draw(t) {
+  const p = ((t % T) + T) % T;
+  const s = state(p);
+  // background and table
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = '#F6E7D3'; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = '#E8C9A4'; ctx.fillRect(0, 1290, W, H - 1290);
+  ctx.fillStyle = '#DDB98F'; ctx.fillRect(0, 1290, W, 14);
+  // soft polka dots on the wall (static)
+  ctx.fillStyle = 'rgba(232,176,140,0.22)';
+  for (let i = 0; i < 14; i++) { ctx.beginPath(); ctx.arc(80 + 920 * hash(i * 3 + 1), 140 + 950 * hash(i * 5 + 2), 18 + 22 * hash(i + 40), 0, TAU); ctx.fill(); }
+
+  // the character is BIG: scale the scene about the floor point
+  ctx.save(); ctx.translate(CX, FLOOR_Y); ctx.scale(ZOOM, ZOOM); ctx.translate(-CX, -GROUND);
+  // steam wisps on wrapped clocks (already rising in frame 1)
+  for (let i = 0; i < 4; i++) {
+    const per = T / 2, off = i * per / 4;
+    const u = (((p + off) % per) + per) % per / per;
+    const a = 0.32 * Math.sin(Math.PI * u) * (0.4 + 0.6 * s.heat);
+    const sx = CX - 90 + 60 * i + 18 * Math.sin(TAU * u * 2 + i);
+    const sy = 700 - 380 * u;
+    ctx.fillStyle = `rgba(255,255,255,${a})`;
+    ctx.beginPath(); ctx.arc(sx, sy, 26 + 30 * u, 0, TAU); ctx.fill();
+  }
+
+  const sy = 1 + s.breath + s.squash, sx = 1 / Math.sqrt(sy);
+  const bw = 560 * sx, bh = 470 * sy;
+  const bx = CX - bw / 2 + s.shake, by = GROUND - bh;
+  drawShadow(CX, GROUND + 6, 330 * sx, 44, 0.18);
+
+  // toast: behind the body; while flying it's drawn in front later
+  const flying = s.toastY < -120;
+  const slotX = CX + s.shake, slotY = by + 30;
+  if (!flying) {
+    ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, slotY + 10); ctx.clip();
+    drawToast(slotX, slotY + 135 - s.toastPeek + s.toastY, s.toastRot, 1);
+    ctx.restore();
+  }
+
+  // body
+  ctx.fillStyle = '#E86F62'; rr(bx, by, bw, bh, 120); ctx.fill();
+  ctx.fillStyle = '#F38B7D'; rr(bx + 18, by + 14, bw - 36, bh - 60, 104); ctx.fill();
+  ctx.fillStyle = 'rgba(255,255,255,0.45)'; rr(bx + 60, by + 46, 150, 34, 17); ctx.fill();
+  // slot with heat glow
+  const glow = s.heat;
+  const gcol = `rgb(${Math.round(lerp(90, 255, glow))},${Math.round(lerp(50, 140, glow))},${Math.round(lerp(50, 60, glow))})`;
+  ctx.fillStyle = '#7A3A34'; rr(slotX - 150, slotY - 6, 300, 36, 18); ctx.fill();
+  ctx.fillStyle = gcol; ctx.globalAlpha = 0.35 + 0.65 * glow; rr(slotX - 138, slotY + 2, 276, 20, 10); ctx.fill(); ctx.globalAlpha = 1;
+  // lever on the side
+  const lx = bx + bw - 6, ly = lerp(by + 120, by + 300, s.lever);
+  ctx.fillStyle = '#C85A50'; rr(lx - 6, by + 110, 22, 210, 11); ctx.fill();
+  ctx.fillStyle = '#4C4A5C'; rr(lx - 4, ly - 20, 76, 40, 20); ctx.fill();
+  // feet
+  ctx.fillStyle = '#B9534A'; rr(bx + 70, GROUND - 26, 90, 34, 17); ctx.fill(); rr(bx + bw - 160, GROUND - 26, 90, 34, 17); ctx.fill();
+
+  // face
+  const fx = CX + s.shake, fy = by + bh * 0.52;
+  const ex = 105, er = 46;
+  for (const d of [-1, 1]) {
+    const x = fx + d * ex, y = fy;
+    ctx.fillStyle = '#3A2B2E';
+    if (s.eyes === 'happy') {
+      ctx.lineWidth = 16; ctx.strokeStyle = '#3A2B2E'; ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.arc(x, y + 12, 30, Math.PI * 1.1, Math.PI * 1.9); ctx.stroke();
+    } else if (s.eyes === 'squeeze') {
+      ctx.lineWidth = 14; ctx.strokeStyle = '#3A2B2E'; ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.moveTo(x - 28 * d, y - 14); ctx.lineTo(x + 18 * d, y); ctx.lineTo(x - 28 * d, y + 14); ctx.stroke();
+    } else {
+      ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.ellipse(x, y, er, er * 1.08, 0, 0, TAU); ctx.fill();
+      ctx.fillStyle = '#3A2B2E'; ctx.beginPath(); ctx.arc(x, y + 6 + s.lookUp, 24, 0, TAU); ctx.fill();
+      ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.arc(x + 8, y - 4 + s.lookUp, 8, 0, TAU); ctx.fill();
+      if (s.eyes === 'sleepy') {
+        ctx.fillStyle = '#F38B7D'; ctx.fillRect(x - er - 4, y - er * 1.1 - 4, 2 * er + 8, (2 * er * 1.08) * s.lid + 4);
+        ctx.strokeStyle = '#3A2B2E'; ctx.lineWidth = 8; ctx.beginPath();
+        ctx.moveTo(x - er, y - er * 1.08 + 2 * er * 1.08 * s.lid); ctx.lineTo(x + er, y - er * 1.08 + 2 * er * 1.08 * s.lid); ctx.stroke();
+      }
+    }
+  }
+  // mouth
+  ctx.strokeStyle = '#3A2B2E'; ctx.lineWidth = 12; ctx.lineCap = 'round';
+  if (s.eyes === 'wide') { ctx.fillStyle = '#7A3A34'; ctx.beginPath(); ctx.ellipse(fx, fy + 92, 30, 36, 0, 0, TAU); ctx.fill(); }
+  else { ctx.beginPath(); ctx.arc(fx, fy + 62, s.eyes === 'happy' ? 46 : 26, Math.PI * 0.2, Math.PI * 0.8); ctx.stroke(); }
+  // blush
+  if (s.blush > 0) { ctx.fillStyle = `rgba(255,120,130,${0.55 * s.blush})`; for (const d of [-1, 1]) { ctx.beginPath(); ctx.ellipse(fx + d * 175, fy + 60, 40, 22, 0, 0, TAU); ctx.fill(); } }
+
+  // toast in flight, in front
+  if (flying) drawToast(slotX, slotY + 135 - s.toastPeek + s.toastY, s.toastRot, 1);
+
+  // sparkle ring at the apex
+  if (s.ring >= 0) {
+    const r = 120 + 260 * eio(s.ring), a = 1 - s.ring;
+    for (let i = 0; i < 12; i++) {
+      const ang = TAU * i / 12 + 0.3;
+      const x = slotX + Math.cos(ang) * r, y = slotY + 135 - 60 - FLIGHT + Math.sin(ang) * r;
+      ctx.fillStyle = `rgba(255,${190 + 40 * (i % 2)},90,${a})`;
+      ctx.beginPath(); ctx.arc(x, y, 14 * (1 - 0.5 * s.ring), 0, TAU); ctx.fill();
+    }
+  }
+  // pop flash at the slot
+  if (s.flash > 0) { ctx.fillStyle = `rgba(255,236,170,${0.8 * s.flash})`; ctx.beginPath(); ctx.ellipse(slotX, slotY, 260 * (1.4 - 0.4 * s.flash), 90, 0, 0, TAU); ctx.fill(); }
+  ctx.restore();
+}
+window.draw = draw;
+draw(0);
+const clock = { t: 0 };
+const timeline = gsap.timeline({ paused: true });
+timeline.to(clock, { t: T, duration: T, ease: 'none', onUpdate: () => draw(clock.t) });
+window.__timelines = window.__timelines || {};
+window.__timelines['loop'] = timeline;
+</script>
+</body>
+</html>

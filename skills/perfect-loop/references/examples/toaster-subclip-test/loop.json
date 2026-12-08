@@ -1,0 +1,19 @@
+{
+  "title": "Toaster Flip (our Subclip test)",
+  "seconds": 7.0,
+  "fps": 30,
+  "beats": [
+    "0.00-2.80 a sleepy toaster hums: lever down, the slot glows warmer, it shivers more and more, steam wisps already rising in frame 1",
+    "2.70-3.00 it squeezes its eyes shut and squashes down (anticipation)",
+    "3.00 the lever snaps up, a flash at the slot, the toast shoots out",
+    "3.50 BIG MOMENT: the toast at the top of its full flip, a ring of crumbs and sparkles, the toaster looks up with wide eyes and an open mouth",
+    "4.30 the toast drops back into the slot (squash), the toaster blushes and smiles with happy eyes",
+    "5.60-6.60 the reset: the lever slides back down, the glow and the shiver come back, the lids droop back to sleepy (eased, so 7.0 matches 0.0)"
+  ],
+  "sounds": [
+    {"kind": "pop", "at": 3.0, "subclip": "Pop.mp3 from search_public_audio, placed at 2.82 because the file starts with about 0.18 s of silence"},
+    {"kind": "tick", "at": 4.3, "subclip": "mouse-click.wav, placed at 4.18 for the same reason"},
+    {"kind": "whoosh", "from": 5.4, "to": 6.63, "subclip": "Short whoosh.mp3 at 70% volume, fade in 0.1 s, fade out 0.35 s"}
+  ],
+  "cover_at": 3.5
+}
