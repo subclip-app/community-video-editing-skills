@@ -11,8 +11,10 @@ license: MIT
 upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/", author: theoardley, license: MIT, note: "Stickman Story Studio guide (stickman-whatif-studio.zip) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2129264097585689054" }
 addedAt: 2026-12-08
 examples:
+  - file: examples/big-ben-reference.mp4
+    caption: "Our example: Big Ben Runs on Pennies, 17 s, Blender draft render, local voice and captions in Subclip. No AI model."
+  - file: examples/big-ben-reference-sheet.jpg
+    caption: "Our example, one frame per second: the clock room, the penny stack, the tourist, the clock face and the tower."
   - file: examples/creator-example.mp4
-    caption: "1. The Shoemaker Who Robbed a Town Hall, 62.7 s: the creator's example, made by a fresh Claude Code run of the original guide."
-  - file: examples/big-ben-test.mp4
-    caption: "2. Our test with this Subclip version: Big Ben Runs on Pennies, 17 s, Blender draft render, local voice and captions."
-examplesCredit: "Example 1 by Theo (@theoardley), from the Stickman Story Studio page, MIT. Example 2 made with this adaptation in Subclip for 0 credits."
+    caption: "The Shoemaker Who Robbed a Town Hall, 62.7 s: the creator's example, made by a fresh Claude Code run of the original guide."
+examplesCredit: "Our examples were made with this adaptation in Subclip for 0 credits. The last example is by Theo (@theoardley), from the Stickman Story Studio page, MIT."

@@ -37,17 +37,19 @@ The original is one `CLAUDE.md` that unpacks a kit, installs a Python venv, Blen
 
 ## Our test
 
-"Big Ben Runs on Pennies", 17.4 s, two sets (the clock room with the pendulum and its penny stack, a golden street under the tower), 11 shots, built and rendered by following this skill. Details, timings and the rater scores are at the end of [SKILL.md](SKILL.md).
+"Big Ben Runs on Pennies", 17.4 s, two sets (the clock room with the pendulum and its penny stack, a golden street under the tower), 11 shots, built and rendered by following this skill: [watch it with sound](examples/big-ben-reference.mp4) or see [one frame per second](examples/big-ben-reference-sheet.jpg). The [silent preview](preview.mp4) was edited in Subclip from it. Details, timings and the rater scores are at the end of [SKILL.md](SKILL.md).
 
 <!-- examples:start -->
 
 ## Examples
 
-<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/stickman-whatif-studio/creator-example.gif" alt="1. The Shoemaker Who Robbed a Town Hall, 62.7 s: the creator's example, made by a fresh Claude Code run of the original guide." width="480"></a><br><sub>1. The Shoemaker Who Robbed a Town Hall, 62.7 s: the creator's example, made by a fresh Claude Code run of the original guide. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/big-ben-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/stickman-whatif-studio/big-ben-reference.gif" alt="Our example: Big Ben Runs on Pennies, 17 s, Blender draft render, local voice and captions in Subclip. No AI model." width="480"></a><br><sub>Our example: Big Ben Runs on Pennies, 17 s, Blender draft render, local voice and captions in Subclip. No AI model. <a href="examples/big-ben-reference.mp4">Play with sound</a></sub></p>
 
-<p align="center"><a href="examples/big-ben-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/stickman-whatif-studio/big-ben-test.gif" alt="2. Our test with this Subclip version: Big Ben Runs on Pennies, 17 s, Blender draft render, local voice and captions." width="480"></a><br><sub>2. Our test with this Subclip version: Big Ben Runs on Pennies, 17 s, Blender draft render, local voice and captions. <a href="examples/big-ben-test.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="examples/big-ben-reference-sheet.jpg" alt="Our example, one frame per second: the clock room, the penny stack, the tourist, the clock face and the tower." width="720"><br><sub>Our example, one frame per second: the clock room, the penny stack, the tourist, the clock face and the tower.</sub></p>
 
-<p align="center"><sub>Example 1 by Theo (@theoardley), from the Stickman Story Studio page, MIT. Example 2 made with this adaptation in Subclip for 0 credits.</sub></p>
+<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/stickman-whatif-studio/creator-example.gif" alt="The Shoemaker Who Robbed a Town Hall, 62.7 s: the creator's example, made by a fresh Claude Code run of the original guide." width="480"></a><br><sub>The Shoemaker Who Robbed a Town Hall, 62.7 s: the creator's example, made by a fresh Claude Code run of the original guide. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
+
+<p align="center"><sub>Our examples were made with this adaptation in Subclip for 0 credits. The last example is by Theo (@theoardley), from the Stickman Story Studio page, MIT.</sub></p>
 
 <!-- examples:end -->
 
