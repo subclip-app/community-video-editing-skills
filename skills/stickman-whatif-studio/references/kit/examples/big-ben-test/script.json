@@ -1,0 +1,7 @@
+{"title": "Big Ben Runs on Pennies", "voice": "marius", "quoteVoice": "javert",
+ "lines": [{"text": "The most famous clock in London is fixed with old pennies."},
+           {"text": "You see, a small stack of coins sits on top of its giant pendulum."},
+           {"text": "You fix it with pennies?", "voice": "javert", "who": "tourist"},
+           {"text": "Yes. Each coin lifts the weight a tiny bit, so the pendulum swings faster."},
+           {"text": "One penny changes the clock by four tenths of a second a day."},
+           {"text": "So when Big Ben runs slow, someone just adds a penny."}]}

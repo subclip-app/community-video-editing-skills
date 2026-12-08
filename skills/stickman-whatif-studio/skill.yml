@@ -1,0 +1,18 @@
+slug: stickman-whatif-studio
+name: Stickman what-if studio
+seoTitle: "Stickman What-If Studio: True History Shorts With Flat Cartoon People in Blender 3D Sets"
+summary: A true history or what-if Short with flat cartoon people in saturated Blender 3D sets, a moving camera, local narration and 1 to 3 word captions.
+category: animation
+tags: [stickman, history, what-if, blender, shorts, faceless, fact-check, captions]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/", author: theoardley, license: MIT, note: "Stickman Story Studio guide (stickman-whatif-studio.zip) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2129264097585689054" }
+addedAt: 2026-12-08
+examples:
+  - file: examples/creator-example.mp4
+    caption: "1. The Shoemaker Who Robbed a Town Hall, 62.7 s: the creator's example, made by a fresh Claude Code run of the original guide."
+  - file: examples/big-ben-test.mp4
+    caption: "2. Our test with this Subclip version: Big Ben Runs on Pennies, 17 s, Blender draft render, local voice and captions."
+examplesCredit: "Example 1 by Theo (@theoardley), from the Stickman Story Studio page, MIT. Example 2 made with this adaptation in Subclip for 0 credits."

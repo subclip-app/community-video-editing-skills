@@ -1,0 +1,8 @@
+{"chars": {
+ "keeper":  {"outfit": "#c0392b", "trim": "#f2c14e", "hat": "flat_cap", "hat_color": "#3b3f4a", "hair": "short", "hair_color": "#5a3a22",
+             "extras": ["apron", "buttons"], "facial": "mustache", "glasses": true},
+ "tourist": {"outfit": "#2e86c1", "hat": "straw_hat", "hair": "curly", "hair_color": "#2b1d14", "extras": ["stripes", "collar"], "facial": "none"}
+},
+ "crowd": {"count": 6, "seed": 5, "hats": ["none", "beret", "bowler", "none"],
+           "outfits": ["#e67e22", "#16a085", "#8e44ad", "#f0ad4e", "#5cb85c", "#d9534f"]}
+}
