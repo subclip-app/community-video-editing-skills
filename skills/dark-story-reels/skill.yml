@@ -11,10 +11,14 @@ license: MIT
 upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/dark-story-reels/", author: theoardley, license: MIT, note: "Dark Story Reels by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2117697667451208143" }
 addedAt: 2026-12-08
 examples:
+  - file: examples/basement-stairs-reference.mp4
+    caption: "Our example: He Counted The Basement Stairs Every Night, 21.5 s, kit sketches, local voice and captions in Subclip. No AI model."
+  - file: examples/basement-stairs-reference-sheet.jpg
+    caption: "Our example, one frame per second: the counting, the stairwell, the flashlight, the red eyes and the door opening from inside."
   - file: examples/creator-example.mp4
-    caption: "1. He Practiced Smiling In The Mirror Every Morning, 63 s: the creator's example, drawn and built by the original skill."
+    caption: "He Practiced Smiling In The Mirror Every Morning, 63 s: the creator's example, drawn and built by the original skill."
   - file: examples/creator-contact-sheet.jpg
-    caption: "2. The creator's contact sheet of the same reel: the greyscale sketches, the red accent and the goo drips."
+    caption: "The creator's contact sheet of the same reel: the greyscale sketches, the red accent and the goo drips."
   - file: examples/creator-cover-7x8.jpg
-    caption: "3. The creator's 7:8 cover for the same reel, from the original download."
-examplesCredit: "Examples by Theo (@theoardley), from the Dark Story Reels page and download, MIT."
+    caption: "The creator's 7:8 cover for the same reel, from the original download."
+examplesCredit: "Our examples were made with this adaptation in Subclip with no AI model; sounds: CC0 drone by kkenny101 and CC0 door creak by kyles (Freesound). The other examples are by Theo (@theoardley), from the Dark Story Reels page and download, MIT."

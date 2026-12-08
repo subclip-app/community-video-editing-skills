@@ -70,6 +70,11 @@ Ask once if unknown: the story idea (or "you pick"), and the picture route: (a) 
 - Every tile of the contact sheet shows what its caption says, faces stay in frame, the accent appears only in its planned shots, no text inside the drawings, the characters look the same in every shot.
 - -14 LUFS and true peak under -1 dBTP after `normalize_audio_loudness`. Never claim a listen or a check that was not done.
 
+## Reference
+
+- [He Counted The Basement Stairs Every Night](examples/basement-stairs-reference.mp4) (21.5 s, 1080x1920, with sound) and its [one frame per second sheet](examples/basement-stairs-reference-sheet.jpg): our own short run of this skill in Subclip, route (a). 67 words in 8 lines, 16 drawings made with the kit, 30 cuts from `DS plan` in one HyperFrames layer, local voices for the narrator and the quote, local transcription for the word times, native captions, a CC0 drone ("Dark Atmospheric Drone" by kkenny101 on [Freesound](https://freesound.org/people/kkenny101/sounds/865550/)) and a CC0 door creak ("door wood creak open slow" by kyles on [Freesound](https://freesound.org/people/kyles/sounds/637484/)). No AI model. It is shorter than the 60 to 80 s format on purpose.
+- Notes from that run: the layer validator only loads GSAP, Lottie and HyperFrames from a CDN, so the kit stays inline (minify it if the layer source is too big to send). Local transcription can drop a one-word quote such as "Hello?"; give that word its time in `build/timing.json` before `DS plan`, and fix the caption word with `update_caption_words`. On extreme close-ups a caption at 58% lands on the mouth, so we moved it to 80% for this run. The Subclip cloud render timed out on this ink-filter layer, so this reference was exported on the computer.
+
 ## Credits
 
 Dark Story Reels (`dark-story-reels`) by Theo, @theoardley: creator page https://theoardley.orderly-oak.workers.dev/r/dark-story-reels/ and post https://x.com/theoardley/status/2117697667451208143. MIT, see [LICENSE](LICENSE). The drawing kit, the "smile" example and the pipeline code kept in `kit/dark_story_subclip.py` are the creator's, with the changes listed in [README.md](README.md).
