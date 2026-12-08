@@ -1,0 +1,19 @@
+slug: blender-scene-from-code
+name: Blender scene from code
+seoTitle: "Blender Scenes From Python Code for Video: Headless Build, Animate, Render, GLB"
+summary: Build and animate a Blender scene from Python scripts, check it on stills, then render a clip or export a .glb for Subclip's 3D layer.
+category: 3d
+tags: [blender, python, procedural, headless-rendering, glb, camera-moves]
+cover: cover.svg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://v2.video/riley/the-edge-claude-fable-5-2", author: Riley Brown, license: Permission with credit, note: "Inspired by and adapted from Riley Brown's public Blender films, written for the Subclip AI editor. The method is his: everything is code, one clock, the screen as a function of time, a key on every frame, stills before rendering. The code, text and media here are our own." }
+addedAt: 2026-11-28
+examples:
+  - file: examples/desk-scene-preview.mp4
+    caption: "1. The example scene: three shots, six seconds, built and animated by the scripts in this skill. EEVEE, no AI model."
+  - file: examples/desk-scene-contact-sheet.jpg
+    caption: "2. The stills check: six film moments on one sheet, the review the agent runs before any long render."
+examplesCredit: "Test outputs made with this skill's own example scripts in Blender 5.3 (EEVEE, headless). Original scene, no outside assets, no sound, no image or video model."
+examplesKind: test
