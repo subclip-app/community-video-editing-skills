@@ -221,9 +221,18 @@
   name: Kubai Icons
   repo: kubai087/kubai-icons
   mirror: subclip-app/kubai-icons
+  video: install-yourself/kubai-icons/preview.mp4
   category: motion
   what: An agent skill that draws icons in one consistent style, with hover motion. Three looks (layered, two-tone solid and line), 4,800+ ready icons for React, Vue and plain SVG, and a website to browse them.
-  why: Its source-available license lets you install and use it, also for paid work, and the icons you draw are yours. It does not allow sharing a changed version, so Subclip cannot adapt it. Install the original yourself, export your icons as SVG files or record their hover motion on its gallery page, then import them into Subclip.
+  why: Its source-available license lets you install and use it, also for paid work, and the icons you draw are yours. It does not allow sharing a changed version, so Subclip cannot adapt it. Install the original yourself, export your icons as SVG files or record their hover motion on its gallery page, then import them into Subclip. The preview shows icons we drew with it.
+  examples:
+    - file: install-yourself/kubai-icons/examples/layered-icons.webp
+      caption: "Our own example: six video editor icons we drew with the skill in its default layered look, at rest."
+    - file: install-yourself/kubai-icons/examples/layered-palettes.webp
+      caption: "Our own example: the same icons exported as static SVG by the skill, at rest, at hover end and in two palettes."
+    - file: install-yourself/kubai-icons/examples/duotone-and-line.webp
+      caption: "Our own example: three more icons we drew in its two-tone solid and line looks, with the four line variants."
+  galleryCredit: "Icons drawn by Subclip with the Kubai Icons skill by kubai087 (Kubai Icons License); not from the Kubai site."
   references:
     - group: "Site and docs"
       links:
