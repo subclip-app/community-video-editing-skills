@@ -2982,6 +2982,16 @@
       "updatedAt": "2026-12-08",
       "examples": [
         {
+          "path": "skills/history-i-guess/examples/our-paper-reference.mp4",
+          "kind": "video",
+          "caption": "Our example: history of paper, i guess, 24 s, from China to Mainz on a flat map, local voice, sourced facts. No AI model."
+        },
+        {
+          "path": "skills/history-i-guess/examples/our-paper-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example as a contact sheet, one frame per second: map dives, colour cards, held words and the end card. No AI model."
+        },
+        {
           "path": "skills/history-i-guess/examples/creator-example.mp4",
           "kind": "video",
           "caption": "1. History of the internet, i guess, 70 s: the creator's example made with the original skill (its voice is an outside service)."
@@ -3002,7 +3012,7 @@
           "caption": "4. History of coffee, i guess: the creator's 7:8 cover from the original skill's test run."
         }
       ],
-      "examplesCredit": "Examples by Theo (@theoardley), from the History, I Guess page and download, MIT. Globe imagery: NASA Earth Observatory, public domain.",
+      "examplesCredit": "Our examples were made with this adaptation in Subclip; map land from Natural Earth, public domain. The other examples are by Theo (@theoardley), from the History, I Guess page and download, MIT. Globe imagery: NASA Earth Observatory, public domain.",
       "examplesKind": "original"
     },
     {

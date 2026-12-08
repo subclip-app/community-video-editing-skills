@@ -27,7 +27,7 @@ Ask once, in one message, what the history is of and anything they want in it. O
 
 1. **Facts first.** Every fact, date, place and number in the voice or the picture comes from a source opened today, listed in `sources.md` with the read date. Where sources disagree, the line hedges ("apparently", "kind of", "legend says") or the fact stays out under "Left out".
 2. **Your own jokes.** Write every line yourself with the devices in [references/style.md](references/style.md). Never use another creator's lines, lyrics, melodies or voice.
-3. **Drawn, not found.** No footage, photos, stock art or AI images or video. The globe is Subclip's; everything else is drawn in code.
+3. **Drawn, not found.** No footage, photos, stock art or AI images or video. The globe is Subclip's (or the kit's flat map, drawn in code on Natural Earth land, public domain); everything else is drawn in code.
 4. **No brands or logos** on anything drawn, and no real person's likeness. Generic labels ("a physics lab", "the big video site", "a guy").
 5. **English. No swearing, no gore.**
 
@@ -47,7 +47,7 @@ Ask once, in one message, what the history is of and anything they want in it. O
 4. **The script (checkpoint 1).** Lowercase, short, fast, one picture per sentence, years said as words, a running joke, the last line lands on "i guess."; 1 to 3 jingles, held words, `title_at` for a cold open inside 5 to 8 s. `python kit/check_script.py PROJECT`, fix every FAIL. Show the lines and key sources.
 5. **Voice.** `create_project` (vertical), `get_voice_samples` and `set_approved_voice` unless chosen, `generate_local_speech` per line, `import_generated_audio_to_timeline` with tight gaps and the title card gap, then `PROJECT/clips.json` from the audio lane, `set_project_duration`.
 6. **Word times.** `transcribe_project` (local), `get_transcription_status`, `read_project_section` (captions) saved as `PROJECT/captions.json`, `python kit/timeline_from_captions.py PROJECT`, `python kit/check_cues.py PROJECT`. Hide the caption track: this format's words are in the picture.
-7. **Globe beats.** For each dive or route: `plan_globe_route` with verified coordinates, then `add_runtime_layer` with the `map-explainer` template and the returned props, full frame, at the beat's time.
+7. **Globe beats.** For each dive or route: `plan_globe_route` with verified coordinates, then `add_runtime_layer` with the `map-explainer` template and the returned props, full frame, at the beat's time. Export one short segment around a beat to prove the globe renders; if it does not (our 2026-12-08 run: "Cesium map tiles did not settle" locally, a failed cloud render), use the flat map instead: `PROJECT/map.json`, `python kit/flat_map.py PROJECT`, one HyperFrames layer under the text (see [references/subclip-assembly.md](references/subclip-assembly.md)).
 8. **Style board (checkpoint 2).** The cold open and two other scenes in `scenes.js`, `python kit/build_layer.py PROJECT --from <s> --to <s> --name style-board`, `validate_runtime_layer_source`, `add_runtime_layer` full frame above the globe, `view_current_frame` on each. Show the creator.
 9. **Every scene.** Write the rest, build the video as 2 or 3 layers split at scene starts, validate and add one at a time, delete the style board. A 3D object: `list_3d_models` and `add_3d_layer` if one fits, else draw it in 2D.
 10. **Sound.** Effects at the `sounds.json` cues with `search_public_audio` and `import_public_asset_to_timeline`; jingle stings from the library or `generate_music` with a quote; `normalize_audio_loudness` to -14 LUFS.
@@ -81,5 +81,17 @@ Ask once, in one message, what the history is of and anything they want in it. O
 ## Credits
 
 History, I Guess (`history-i-guess`) by Theo, @theoardley: creator page https://theoardley.orderly-oak.workers.dev/r/history-i-guess/ and post https://x.com/theoardley/status/2118107664874177009. MIT, see [LICENSE](LICENSE). The 2D library `guess.js`, the four examples, the style and library references and the small scripts are the creator's, with the changes listed in [README.md](README.md). The original describes its format as a genre of internet history video and rebuilds it from scratch; every line, drawing, melody and sound in it is new. Its globe used NASA Earth Observatory maps (public domain); this adaptation uses Subclip's globe instead.
+
+## Reference
+
+Our example, made by following this skill in Subclip on 2026-12-08: [our-paper-reference.mp4](examples/our-paper-reference.mp4), "history of paper, i guess", 24 s at 1080x1920. Around 105 a court official in China makes sheets from bark, rags and fishing nets and shows the emperor; in 751 legend says war prisoners bring the recipe to Samarkand ("historians: probably nooot"); Baghdad builds a paper mill around 794; the jingle shouts "paaaper!"; around 1450 a guy in Mainz prints with metal letters; and this video uses zero paper, i guess. The [contact sheet](examples/our-paper-contact-sheet.jpg) shows one frame per second.
+
+- Facts: Britannica and Wikipedia pages on Cai Lun, the history of paper, Samarkand paper and Gutenberg, read that day; the Talas prisoner story is hedged as a legend, the Baghdad date as "or so".
+- Picture: the kit's `guess.js` and our `scenes.js` in one HyperFrames layer (colour cards, words building as they are said, a held "nooot", stick figures, the year box), over the flat map layer from `kit/flat_map.py` (a dive to Luoyang, then arcs to Samarkand, Baghdad and Mainz). The Cesium globe was tried first and did not render, see step 7.
+- Voice: 8 lines in Subclip local speech, word times from local transcription, captions hidden.
+- Sound: whoosh, pop and ding effects from Subclip's sound library at the cues.
+- No AI model. Rendered with Subclip cloud export.
+
+The creator's examples in `examples/` were made with the original skill.
 
 Adapted for Subclip from https://theoardley.orderly-oak.workers.dev/r/history-i-guess/ by theoardley, MIT
