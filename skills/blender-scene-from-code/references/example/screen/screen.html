@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- The laptop screen as a pure function of film time. Original example code, MIT licence.
+     Open screen.html?t=3.2 to see second 3.2. No timers, no CSS animation, no randomness:
+     the same t always draws the same picture, so frames can be captured in any order. -->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 1280px; height: 800px; overflow: hidden; background: #0E1116; }
+  #screen { position: relative; width: 1280px; height: 800px; color: #E8ECF2;
+            font-family: Helvetica, Arial, sans-serif; }
+  #title { position: absolute; left: 80px; top: 70px; font-size: 54px; font-weight: 700; }
+  #line  { position: absolute; left: 80px; top: 170px; font-size: 34px; color: #9FB3C8; white-space: pre; }
+  #bars  { position: absolute; left: 80px; top: 300px; width: 1120px; height: 330px;
+           display: flex; align-items: flex-end; gap: 28px; }
+  #bars div { flex: 1; background: #3DDC97; border-radius: 10px 10px 0 0; }
+  #track { position: absolute; left: 80px; top: 690px; width: 1120px; height: 26px;
+           background: #1E2630; border-radius: 13px; overflow: hidden; }
+  #fill  { height: 100%; background: #F2B134; }
+  #clock { position: absolute; right: 80px; top: 84px; font-size: 30px; color: #6C7C8E; }
+</style>
+</head>
+<body>
+<div id="screen">
+  <div id="title">Render queue</div>
+  <div id="clock"></div>
+  <div id="line"></div>
+  <div id="bars"></div>
+  <div id="track"><div id="fill"></div></div>
+</div>
+<script>
+  var TEXT = "Building scene from code ...";
+  var HEIGHTS = [0.35, 0.6, 0.45, 0.8, 0.55, 0.95, 0.7, 0.5];
+  var bars = document.getElementById("bars");
+  HEIGHTS.forEach(function () { bars.appendChild(document.createElement("div")); });
+
+  function clamp01(u) { return Math.max(0, Math.min(1, u)); }
+  function smooth(u) { u = clamp01(u); return u * u * (3 - 2 * u); }
+
+  // start = the film second when the screen wakes (the lid has opened). Everything follows from t.
+  function render(t, start) {
+    var local = Math.max(0, t - start);
+    document.getElementById("screen").style.opacity = clamp01((t - (start - 0.5)) / 0.4);
+    document.getElementById("clock").textContent = "t = " + t.toFixed(2) + " s";
+    var typed = Math.floor(local * 14);                        // 14 characters a second
+    document.getElementById("line").textContent = TEXT.slice(0, typed) + (typed < TEXT.length ? "_" : "");
+    Array.prototype.forEach.call(bars.children, function (bar, index) {
+      bar.style.height = (smooth((local - 0.6 - index * 0.18) / 0.7) * HEIGHTS[index] * 100) + "%";
+    });
+    document.getElementById("fill").style.width = (clamp01(local / 3.6) * 100) + "%";
+  }
+
+  var query = new URLSearchParams(location.search);
+  render(parseFloat(query.get("t") || "0"), parseFloat(query.get("start") || "1.9"));
+</script>
+</body>
+</html>
