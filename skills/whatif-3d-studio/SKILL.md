@@ -63,6 +63,13 @@ Folder layout: `kit/` holds the files from [references/kit](references/kit/) (co
 - Voice from 0 s to within 3 s of the end, no gap over 0.8 s, about -14 LUFS.
 - The rater's table and verdict are reported as they came, with the fixes done or still open. Never claim a check you did not run.
 
-This adaptation was not test-rendered in Subclip. The example in `examples/` is the creator's, made with the original guide.
+## Reference
+
+- [examples/cistern-reference.mp4](examples/cistern-reference.mp4): our own output of this skill, "How a Hole in Your Yard Becomes a Rainwater Cistern", 18.6 s, a short test with the kit, a 540x960 draft render (8 samples) scaled up in Subclip, local voice `marius`, one-word captions, CC0 effects and a CC BY music bed. No AI model, 0 credits.
+- [examples/cistern-reference-sheet.jpg](examples/cistern-reference-sheet.jpg): the same video, one frame per second.
+- [preview.mp4](preview.mp4): the silent 16:9 preview, edited in Subclip from that output.
+- [examples/creator-example.mp4](examples/creator-example.mp4): the creator's own pond example, made with the original guide.
+
+Music in our reference: "gentleguitarwithpad" by luckylittleraven (Freesound, CC BY 3.0). Effects: "shoveling-dirt" by JeffPearson, "pouring_water_5" by vibe_crc and "Low Thud" by Qvantor (Freesound, CC0).
 
 Adapted for Subclip from https://theoardley.orderly-oak.workers.dev/r/whatif-3d-studio/ by theoardley, MIT

@@ -11,9 +11,13 @@ license: MIT
 upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/whatif-3d-studio/", author: theoardley, license: MIT, note: "What-if 3D Studio guide (whatif-3d-studio.zip) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2116684286837330374" }
 addedAt: 2026-12-08
 examples:
+  - file: examples/cistern-reference.mp4
+    caption: "Our example: How a Hole Becomes a Rainwater Cistern, 18.6 s, Blender draft render, local voice and captions in Subclip. No AI model."
+  - file: examples/cistern-reference-sheet.jpg
+    caption: "Our example, one frame per second: the dig, the leak, the concrete tank, the dirty first rain and the first flush diverter."
   - file: examples/creator-example.mp4
     caption: "How a Hole in Your Yard Becomes a Pond, 66 s: the creator's worked example, blind-rated 59/70, re-voiced by the creator with ElevenLabs."
-examplesCredit: "Example by Theo (@theoardley), from the What-if 3D Studio page, MIT."
+examplesCredit: "Our examples were made with this adaptation in Subclip for 0 credits. The last example is by Theo (@theoardley), from the What-if 3D Studio page, MIT."
 allowlist:
   - code: external-provider
     reason: ElevenLabs is named only to say the creator re-voiced their own example video with it; the workflow uses Subclip local speech and calls no outside service.

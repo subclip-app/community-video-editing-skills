@@ -6726,12 +6726,22 @@
       "updatedAt": "2026-12-08",
       "examples": [
         {
+          "path": "skills/whatif-3d-studio/examples/cistern-reference.mp4",
+          "kind": "video",
+          "caption": "Our example: How a Hole Becomes a Rainwater Cistern, 18.6 s, Blender draft render, local voice and captions in Subclip. No AI model."
+        },
+        {
+          "path": "skills/whatif-3d-studio/examples/cistern-reference-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example, one frame per second: the dig, the leak, the concrete tank, the dirty first rain and the first flush diverter."
+        },
+        {
           "path": "skills/whatif-3d-studio/examples/creator-example.mp4",
           "kind": "video",
           "caption": "How a Hole in Your Yard Becomes a Pond, 66 s: the creator's worked example, blind-rated 59/70, re-voiced by the creator with ElevenLabs."
         }
       ],
-      "examplesCredit": "Example by Theo (@theoardley), from the What-if 3D Studio page, MIT.",
+      "examplesCredit": "Our examples were made with this adaptation in Subclip for 0 credits. The last example is by Theo (@theoardley), from the What-if 3D Studio page, MIT.",
       "examplesKind": "original"
     }
   ],
