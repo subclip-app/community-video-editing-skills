@@ -11,9 +11,13 @@ license: MIT
 upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/old-problem-short/", author: theoardley, license: MIT, note: "Old Problem Shorts prompt by Theo, @theoardley. The page states: Free to use. MIT licence. (no LICENSE file shipped). Creator post: https://x.com/theoardley/status/2123417425588994423" }
 addedAt: 2026-12-08
 examples:
+  - file: examples/toaster-reference.mp4
+    caption: "Our example: Why Toasters Used to Burn, 20.4 s, a three.js desk model, local voice and captions in Subclip. No AI model."
+  - file: examples/toaster-reference-sheet.jpg
+    caption: "Our example, one frame per second: burnt toast, the flip by hand, the 1921 spring pop-up, the Toastmaster and the toaster today."
   - file: examples/creator-example.mp4
     caption: "Why Elevators Used to Need a Driver, 50 s: made by the creator's exact prompt with the free voice."
-examplesCredit: "Example by Theo (@theoardley), from the Old Problem Shorts page, MIT."
+examplesCredit: "Our examples were made with this adaptation in Subclip. The last example is by Theo (@theoardley), from the Old Problem Shorts page, MIT."
 allowlist:
   - code: external-provider
     reason: "The creator's prompt in references/creator-prompt.md is kept word for word as source text and names its optional paid cloud voice. The Subclip workflow replaces it with generate_speech after a quote and never calls that provider."

@@ -31,9 +31,9 @@ The original is a prompt for Claude Code that installs a Python venv, Playwright
 - **The model:** a deterministic three.js HyperFrames layer inside Subclip instead of a three.js page rendered by Playwright. Where Subclip's layer contract refuses something the prompt asks for (post-processing depth of field may be one), the skill says how to get close and tells the creator.
 - **Captions, sound, loudness and export:** native Subclip captions, library or synthesized sound, `normalize_audio_loudness` and `export_video`. The 7:8 X cut is an optional ffmpeg crop of the export, because Subclip has no 7:8 canvas.
 
-## Not test-rendered
+## Our test
 
-This adaptation was not test-rendered in Subclip. Only the creator's example is shown: "Why Elevators Used to Need a Driver", 50 s, made by the original prompt (the creator typed the title, "default voice", a name for the plaque and "go").
+"Why Toasters Used to Burn", 20.4 s, a short test of the format: the toast burns on frame 1, the slice is flipped by hand, the 1921 spring pops it up and the same spring still throws toast today. One three.js layer, a local voice, captions and CC0 sound, all made in Subclip: [watch it with sound](examples/toaster-reference.mp4) or see [one frame per second](examples/toaster-reference-sheet.jpg). The [silent preview](preview.mp4) was edited in Subclip from it. The creator's example, "Why Elevators Used to Need a Driver", 50 s, was made by the original prompt (the creator typed the title, "default voice", a name for the plaque and "go").
 
 ## Licence
 
@@ -43,12 +43,16 @@ The creator page says "Free to use. MIT licence." No LICENSE file came with the 
 
 ## Examples
 
+<p align="center"><a href="examples/toaster-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/old-problem-short/toaster-reference.gif" alt="Our example: Why Toasters Used to Burn, 20.4 s, a three.js desk model, local voice and captions in Subclip. No AI model." width="480"></a><br><sub>Our example: Why Toasters Used to Burn, 20.4 s, a three.js desk model, local voice and captions in Subclip. No AI model. <a href="examples/toaster-reference.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/toaster-reference-sheet.jpg" alt="Our example, one frame per second: burnt toast, the flip by hand, the 1921 spring pop-up, the Toastmaster and the toaster today." width="720"><br><sub>Our example, one frame per second: burnt toast, the flip by hand, the 1921 spring pop-up, the Toastmaster and the toaster today.</sub></p>
+
 <p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/old-problem-short/creator-example.gif" alt="Why Elevators Used to Need a Driver, 50 s: made by the creator's exact prompt with the free voice." width="480"></a><br><sub>Why Elevators Used to Need a Driver, 50 s: made by the creator's exact prompt with the free voice. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
 
-<p align="center"><sub>Example by Theo (@theoardley), from the Old Problem Shorts page, MIT.</sub></p>
+<p align="center"><sub>Our examples were made with this adaptation in Subclip. The last example is by Theo (@theoardley), from the Old Problem Shorts page, MIT.</sub></p>
 
 <!-- examples:end -->
 
 ## Credits
 
-Old Problem Shorts by Theo, [@theoardley](https://x.com/theoardley): [creator page](https://theoardley.orderly-oak.workers.dev/r/old-problem-short/) and [post on X](https://x.com/theoardley/status/2123417425588994423). The prompt in `references/creator-prompt.md` and the example video `examples/creator-example.mp4` are the creator's, from that page.
+Old Problem Shorts by Theo, [@theoardley](https://x.com/theoardley): [creator page](https://theoardley.orderly-oak.workers.dev/r/old-problem-short/) and [post on X](https://x.com/theoardley/status/2123417425588994423). The prompt in `references/creator-prompt.md` and the example video `examples/creator-example.mp4` are the creator's, from that page. Our toaster reference uses "Slow Bass Percussion Loop 04" by kkenny101 and "Toaster pop" 2 and 4 (Freesound, CC0).

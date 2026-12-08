@@ -4328,12 +4328,22 @@
       "updatedAt": "2026-12-08",
       "examples": [
         {
+          "path": "skills/old-problem-short/examples/toaster-reference.mp4",
+          "kind": "video",
+          "caption": "Our example: Why Toasters Used to Burn, 20.4 s, a three.js desk model, local voice and captions in Subclip. No AI model."
+        },
+        {
+          "path": "skills/old-problem-short/examples/toaster-reference-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example, one frame per second: burnt toast, the flip by hand, the 1921 spring pop-up, the Toastmaster and the toaster today."
+        },
+        {
           "path": "skills/old-problem-short/examples/creator-example.mp4",
           "kind": "video",
           "caption": "Why Elevators Used to Need a Driver, 50 s: made by the creator's exact prompt with the free voice."
         }
       ],
-      "examplesCredit": "Example by Theo (@theoardley), from the Old Problem Shorts page, MIT.",
+      "examplesCredit": "Our examples were made with this adaptation in Subclip. The last example is by Theo (@theoardley), from the Old Problem Shorts page, MIT.",
       "examplesKind": "original"
     },
     {

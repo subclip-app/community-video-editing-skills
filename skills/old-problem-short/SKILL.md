@@ -71,9 +71,14 @@ Then say everything else is free: Subclip's local voice and local transcription,
 - The object reads as the real thing at a glance; close-ups show what they are close-ups of; no black under the stage; no people, logos or photos.
 - Captions match the script, at most 4 words, clear of the named part, at 68% down. Loudness -14 LUFS. Never claim a check you did not run.
 
-## Not test-rendered
+## Reference
 
-This adaptation was not test-rendered in Subclip. The example video is the creator's, made by the original prompt.
+- [examples/toaster-reference.mp4](examples/toaster-reference.mp4): our own output of this skill, "Why Toasters Used to Burn", 20.4 s, a short test of the format: the toast burning on frame 1, the slice flipped by hand, the 1921 spring that pops it up, the pop-up Toastmaster and the same spring still throwing toast today. One three.js HyperFrames layer, local voice `jean`, local transcription, the 4-word captions, CC0 sound, exported from Subclip. No AI model.
+- [examples/toaster-reference-sheet.jpg](examples/toaster-reference-sheet.jpg): the same video, one frame per second.
+- [preview.mp4](preview.mp4): the silent 16:9 preview, edited in Subclip from that output.
+- [examples/creator-example.mp4](examples/creator-example.mp4): the creator's own elevator Short, made by the original prompt.
+
+Facts in our reference come from Wikipedia (Charles Strite, Toaster) and MNopedia (Toastmaster). Sound: "Slow Bass Percussion Loop 04" by kkenny101 and "Toaster pop" 2 and 4 (Freesound, CC0), a whoosh from the Subclip effects library.
 
 ## Credit
 
