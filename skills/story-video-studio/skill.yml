@@ -1,0 +1,19 @@
+slug: story-video-studio
+name: Story video studio
+seoTitle: "Story Video Studio: Stickman Survival Thrillers in 3D Sets With Rules and a Two-Choice Ending"
+summary: A 60 to 90 s second-person survival thriller - flat stickmen in real 3D low-poly sets, rule stickers, a twist and a two-choice ending to vote on.
+category: animation
+tags: [stickman, survival, thriller, story, threejs, hyperframes, 3d, shorts, series, captions]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/story-video-studio/", author: theoardley, license: MIT, note: "Story Video Studio (v7) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2116136448038511028" }
+addedAt: 2026-12-08
+examples:
+  - file: examples/creator-example.mp4
+    caption: "UNDER THE RIVER, Day 1, 70 s: the creator's example, made with you pick at every gate, voiced by the creator with ElevenLabs."
+examplesCredit: "Example by Theo (@theoardley), from the Story Video Studio page, MIT."
+allowlist:
+  - code: external-provider
+    reason: ElevenLabs is named only to say the creator voiced their own example video with it; the workflow uses Subclip local speech and calls no outside service.
