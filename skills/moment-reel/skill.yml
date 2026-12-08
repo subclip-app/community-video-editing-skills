@@ -11,8 +11,12 @@ license: MIT
 upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/moment-reel/", author: theoardley, license: MIT, note: "Moment Reel by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2117521287153160216" }
 addedAt: 2026-12-08
 examples:
+  - file: examples/panenka-reference.mp4
+    caption: "Our example: Panenka's chipped penalty, Euro 1976 final, 33 s, facts checked first. No AI model, local voice, CC0 sounds."
+  - file: examples/panenka-reference-sheet.jpg
+    caption: "Our example, one frame per second: the chip freeze, the keeper's dive, 2-2, the miss over the bar, beer and chocolate, PANENKA."
   - file: examples/creator-example.mp4
-    caption: "1. The Hand of God, 1986, 48 s: the creator's example made with the original skill (its voice is an outside service)."
+    caption: "The Hand of God, 1986, 48 s: the creator's example made with the original skill (its voice is an outside service)."
   - file: examples/creator-cover-7x8.jpg
-    caption: "2. The creator's 7:8 cover for the same reel, from the original download."
-examplesCredit: "Example by Theo (@theoardley), from the Moment Reel page, MIT."
+    caption: "The creator's 7:8 cover for the same reel, from the original download."
+examplesCredit: "Our Panenka reel was made in Subclip with a local voice and the kit's cartoon library in a HyperFrames layer; sounds are CC0 from Freesound (Vogyik, bittermelonheart, Krizin, bigcat_smauls) and the Subclip SFX library. Creator example by Theo (@theoardley), from the Moment Reel page, MIT."

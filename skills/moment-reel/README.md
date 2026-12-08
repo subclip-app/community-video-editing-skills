@@ -16,7 +16,7 @@ make a moment reel of the Hand of God
 
 Or name any famous moment, or say "you pick".
 
-This adaptation was not test-rendered in Subclip. The example video below is the creator's own, made with the original skill (its voice is an outside service; this version uses Subclip's local voice). The layer builder was only checked against Subclip's layer validator and drawn once in a browser.
+Our own run of this adaptation is the first example below: Panenka's chipped penalty in the Euro 1976 final, 33 s, made in Subclip with a local voice, the kit's cartoon library in a HyperFrames layer and CC0 sounds (0 credits, no AI model). The creator's Hand of God reel follows it; it was made with the original skill (its voice is an outside service).
 
 ## What you get
 
@@ -44,11 +44,15 @@ The original installs a Python environment, the Kokoro voice, faster-whisper and
 
 ## Examples
 
-<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/moment-reel/creator-example.gif" alt="1. The Hand of God, 1986, 48 s: the creator's example made with the original skill (its voice is an outside service)." width="480"></a><br><sub>1. The Hand of God, 1986, 48 s: the creator's example made with the original skill (its voice is an outside service). <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/panenka-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/moment-reel/panenka-reference.gif" alt="Our example: Panenka's chipped penalty, Euro 1976 final, 33 s, facts checked first. No AI model, local voice, CC0 sounds." width="480"></a><br><sub>Our example: Panenka's chipped penalty, Euro 1976 final, 33 s, facts checked first. No AI model, local voice, CC0 sounds. <a href="examples/panenka-reference.mp4">Play with sound</a></sub></p>
 
-<p align="center"><img src="examples/creator-cover-7x8.jpg" alt="2. The creator's 7:8 cover for the same reel, from the original download." width="720"><br><sub>2. The creator's 7:8 cover for the same reel, from the original download.</sub></p>
+<p align="center"><img src="examples/panenka-reference-sheet.jpg" alt="Our example, one frame per second: the chip freeze, the keeper's dive, 2-2, the miss over the bar, beer and chocolate, PANENKA." width="720"><br><sub>Our example, one frame per second: the chip freeze, the keeper's dive, 2-2, the miss over the bar, beer and chocolate, PANENKA.</sub></p>
 
-<p align="center"><sub>Example by Theo (@theoardley), from the Moment Reel page, MIT.</sub></p>
+<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/moment-reel/creator-example.gif" alt="The Hand of God, 1986, 48 s: the creator's example made with the original skill (its voice is an outside service)." width="480"></a><br><sub>The Hand of God, 1986, 48 s: the creator's example made with the original skill (its voice is an outside service). <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/creator-cover-7x8.jpg" alt="The creator's 7:8 cover for the same reel, from the original download." width="720"><br><sub>The creator's 7:8 cover for the same reel, from the original download.</sub></p>
+
+<p align="center"><sub>Our Panenka reel was made in Subclip with a local voice and the kit's cartoon library in a HyperFrames layer; sounds are CC0 from Freesound (Vogyik, bittermelonheart, Krizin, bigcat_smauls) and the Subclip SFX library. Creator example by Theo (@theoardley), from the Moment Reel page, MIT.</sub></p>
 
 <!-- examples:end -->
 

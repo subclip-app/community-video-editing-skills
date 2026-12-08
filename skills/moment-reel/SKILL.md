@@ -78,6 +78,10 @@ The kit's own messages still name the original's `narrate.py`; in Subclip that s
 - Every tile of the 0.5 s contact sheet was looked at and judged in `qa/tiles.md`: no frozen stretch over 1 s, no logo, no realistic face, nothing against the sources.
 - Never claim a check that was not run, and say what still needs a listen.
 
+## Reference
+
+A finished example made with this adaptation: [panenka-reference.mp4](examples/panenka-reference.mp4), 33 s. Panenka's chipped penalty that won the Euro 1976 final for Czechoslovakia: facts read first (Wikipedia, UEFA and Panenka's own interviews), a 102-word script in the story formula, Subclip's local voice, the kit's cartoon library and a new `moment.js` of 36 shots drawn in one HyperFrames layer, 2 to 4 word captions in the original style, and a CC0 crowd, kick, whoosh and guitar mix. 0 credits, no AI model. The [contact sheet](examples/panenka-reference-sheet.jpg) shows one frame per second.
+
 ## Credits
 
 Moment Reel (`moment-reel`) by Theo, @theoardley: creator page https://theoardley.orderly-oak.workers.dev/r/moment-reel/ and post https://x.com/theoardley/status/2117521287153160216. MIT, see [LICENSE](LICENSE). The cartoon library, the example reel and the kit scripts are the creator's, with the small changes listed in [README.md](README.md). The original credits the flat cartoon look to the history-as-a-cartoon channels (OverSimplified and others) and the story formula and caption style to Zack D. Films, studied frame by frame; nothing of theirs is copied.
