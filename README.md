@@ -66,7 +66,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>75 skills</b> in 13 categories</p>
+<p align="center"><b>87 skills</b> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -117,10 +117,24 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="skills/explainer-reel-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/explainer-reel-studio.gif" alt="Explainer reel studio preview" width="100%"></a><br>
+<h4><a href="skills/explainer-reel-studio">Explainer reel studio</a></h4>
+<sub>A 45 to 60 s lecture-style explainer reel - a lip-synced cartoon teacher, slides that land on the spoken word, captions that build, a loop ending.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/explainer-reel-studio/">theoardley.orderly-oak.workers.dev/r/explainer-reel-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/explainer-reel-studio">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="skills/faceless-channel-video"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/faceless-channel-video.gif" alt="Faceless channel video preview" width="100%"></a><br>
 <h4><a href="skills/faceless-channel-video">Faceless channel video</a></h4>
 <sub>Faceless channel episodes planned as hook, build, turn and payoff, five sized shots per 10 s block, a 20 to 23 word pacing gate and one locked look.</sub><br>
 <sub>Adapted from <a href="https://github.com/higgsfield-ai/skills">higgsfield-ai/skills</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/faceless-channel-video">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/history-i-guess"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/history-i-guess.gif" alt="History, I Guess preview" width="100%"></a><br>
+<h4><a href="skills/history-i-guess">History, I Guess</a></h4>
+<sub>A fast, deadpan &quot;history of anything, i guess&quot; video with a diving globe, big misprinted text, colour cards and sourced facts, built in Subclip.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/history-i-guess/">theoardley.orderly-oak.workers.dev/r/history-i-guess/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/history-i-guess">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="skills/rough-sketch"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/rough-sketch.gif" alt="Rough sketch preview" width="100%"></a><br>
@@ -131,12 +145,17 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="skills/science-shorts-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/science-shorts-studio.gif" alt="Science Shorts Studio preview" width="100%"></a><br>
+<h4><a href="skills/science-shorts-studio">Science Shorts Studio</a></h4>
+<sub>One sourced science fact as a 45 to 80 s flat-vector explainer Short, with pop-on labels, big numbers as everyday things and a new scene every 2 to 3 s.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/science-shorts-studio/">theoardley.orderly-oak.workers.dev/r/science-shorts-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/science-shorts-studio">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="skills/video-explainer"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/video-explainer.gif" alt="Video explainer preview" width="100%"></a><br>
 <h4><a href="skills/video-explainer">Video explainer</a></h4>
 <sub>Any topic, doc or URL to a tight 60 to 75 second explainer in Motion, Illustrated or 3D, with narration, word-timed animation and captions.</sub><br>
 <sub>Adapted from <a href="https://github.com/petergyang/video-explainer">petergyang/video-explainer</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/video-explainer">View on subclip.app</a></sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -346,12 +365,59 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="skills/dark-story-reels"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/dark-story-reels.gif" alt="Dark Story Reels preview" width="100%"></a><br>
+<h4><a href="skills/dark-story-reels">Dark Story Reels</a></h4>
+<sub>A 60 to 80 s creepy &quot;He did X&quot; story reel with fast greyscale sketches drawn in code, a local narrator, 1 to 3 word captions and a dark sound bed.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/dark-story-reels/">theoardley.orderly-oak.workers.dev/r/dark-story-reels/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/dark-story-reels">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="skills/moment-reel"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/moment-reel.gif" alt="Moment Reel preview" width="100%"></a><br>
+<h4><a href="skills/moment-reel">Moment Reel</a></h4>
+<sub>One famous sports moment as a 30 to 50 s fact-checked cartoon story reel, with comic freezes, a local voice and short captions, drawn as Subclip layers.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/moment-reel/">theoardley.orderly-oak.workers.dev/r/moment-reel/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/moment-reel">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="skills/odysseus-styles"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/odysseus-styles.gif" alt="Odysseus styles preview" width="100%"></a><br>
 <h4><a href="skills/odysseus-styles">Odysseus styles</a></h4>
 <sub>A library of 3,381 animation, motion and image styles with prompts, negative prompts, video recipes and story shapes, built as editable Subclip videos.</sub><br>
 <sub>Adapted from <a href="https://github.com/shihaanhussain/odysseus">shihaanhussain/odysseus</a> &nbsp;|&nbsp; CC-BY-4.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/odysseus-styles">View on subclip.app</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="skills/perfect-loop"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/perfect-loop.gif" alt="Perfect loop preview" width="100%"></a><br>
+<h4><a href="skills/perfect-loop">Perfect loop</a></h4>
+<sub>A 7-second looping Short whose last frame flows into the first. One cute character, one action that undoes itself, drawn in code, with a seam check.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/perfect-loop/">theoardley.orderly-oak.workers.dev/r/perfect-loop/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/perfect-loop">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/popup-book-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/popup-book-studio.gif" alt="Pop-up Book Studio preview" width="100%"></a><br>
+<h4><a href="skills/popup-book-studio">Pop-up Book Studio</a></h4>
+<sub>A paper pop-up book Short on any subject: 5 to 8 places open out of the spine as cut-paper layers, each with one checked fact on a tag, drawn in code.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/popup-book-studio/">theoardley.orderly-oak.workers.dev/r/popup-book-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/popup-book-studio">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="skills/riddle-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/riddle-studio.gif" alt="Riddle Studio preview" width="100%"></a><br>
+<h4><a href="skills/riddle-studio">Riddle Studio</a></h4>
+<sub>A new logic riddle, proved to have one answer, animated as a 40 to 60 s painted Short with a public-domain cast, a countdown and a step-by-step reveal.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/riddle-studio/">theoardley.orderly-oak.workers.dev/r/riddle-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/riddle-studio">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/stickman-whatif-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/stickman-whatif-studio.gif" alt="Stickman what-if studio preview" width="100%"></a><br>
+<h4><a href="skills/stickman-whatif-studio">Stickman what-if studio</a></h4>
+<sub>A true history or what-if Short with flat cartoon people in saturated Blender 3D sets, a moving camera, local narration and 1 to 3 word captions.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/">theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/stickman-whatif-studio">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="skills/story-video-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/story-video-studio.gif" alt="Story video studio preview" width="100%"></a><br>
+<h4><a href="skills/story-video-studio">Story video studio</a></h4>
+<sub>A 60 to 90 s second-person survival thriller - flat stickmen in real 3D low-poly sets, rule stickers, a twist and a two-choice ending to vote on.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/story-video-studio/">theoardley.orderly-oak.workers.dev/r/story-video-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/story-video-studio">View on subclip.app</a></sub>
+</td>
 </tr>
 </table>
 
@@ -481,6 +547,20 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <h4><a href="skills/blender-scene-from-code">Blender scene from code</a></h4>
 <sub>Build and animate a Blender scene from Python scripts, check it on stills, then render a clip or export a .glb for Subclip's 3D layer.</sub><br>
 <sub>Adapted from <a href="https://v2.video/riley/the-edge-claude-fable-5-2">v2.video/riley/the-edge-claude-fable-5-2</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/blender-scene-from-code">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="skills/old-problem-short"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/old-problem-short.gif" alt="Old Problem Shorts preview" width="100%"></a><br>
+<h4><a href="skills/old-problem-short">Old Problem Shorts</a></h4>
+<sub>A 50 s Short on why an everyday thing used to fail: a glossy 3D desk model rebuilt one real fix at a time, every fact on two sources, looping back to frame 1.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/old-problem-short/">theoardley.orderly-oak.workers.dev/r/old-problem-short/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/old-problem-short">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/whatif-3d-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/whatif-3d-studio.gif" alt="What-if 3D studio preview" width="100%"></a><br>
+<h4><a href="skills/whatif-3d-studio">What-if 3D studio</a></h4>
+<sub>A 60 to 75 s Blender Short - a house and lawn over a cut-open soil block while a calm narrator builds an everyday thing, with one-word captions.</sub><br>
+<sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/whatif-3d-studio/">theoardley.orderly-oak.workers.dev/r/whatif-3d-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/whatif-3d-studio">View on subclip.app</a></sub>
 </td>
 <td width="50%"></td>
 </tr>

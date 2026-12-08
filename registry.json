@@ -2423,6 +2423,58 @@
       "examplesKind": "test"
     },
     {
+      "slug": "dark-story-reels",
+      "name": "Dark Story Reels",
+      "seoTitle": "Dark Story Reels: Creepy He Did X Story Shorts in Greyscale Sketches",
+      "summary": "A 60 to 80 s creepy \"He did X\" story reel with fast greyscale sketches drawn in code, a local narrator, 1 to 3 word captions and a dark sound bed.",
+      "category": "animation",
+      "tags": [
+        "horror",
+        "story-reel",
+        "sketch",
+        "greyscale",
+        "shorts",
+        "faceless",
+        "hyperframes",
+        "captions"
+      ],
+      "path": "skills/dark-story-reels",
+      "skills": [
+        "dark-story-reels"
+      ],
+      "cover": "skills/dark-story-reels/cover.jpg",
+      "preview": "skills/dark-story-reels/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/dark-story-reels/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "Dark Story Reels by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2117697667451208143"
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/dark-story-reels/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "1. He Practiced Smiling In The Mirror Every Morning, 63 s: the creator's example, drawn and built by the original skill."
+        },
+        {
+          "path": "skills/dark-story-reels/examples/creator-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "2. The creator's contact sheet of the same reel: the greyscale sketches, the red accent and the goo drips."
+        },
+        {
+          "path": "skills/dark-story-reels/examples/creator-cover-7x8.jpg",
+          "kind": "image",
+          "caption": "3. The creator's 7:8 cover for the same reel, from the original download."
+        }
+      ],
+      "examplesCredit": "Examples by Theo (@theoardley), from the Dark Story Reels page and download, MIT.",
+      "examplesKind": "original"
+    },
+    {
       "slug": "documentary-case-file",
       "name": "Documentary case file",
       "seoTitle": "Documentary Case File: AI Documentary Video Workflow",
@@ -2529,6 +2581,50 @@
         }
       ],
       "examplesCredit": "Made for Subclip in the AI Editor from code scenes, no AI model. Sounds: Subclip SFX library, Remotion mouse-click, Freesound CC0 by aikighost (ElectronicPerk3, ElectronicPerk4) and Qvantor (Success chime). Launch sheet and frames from the earshot README by Leon Lin (MIT).",
+      "examplesKind": "original"
+    },
+    {
+      "slug": "explainer-reel-studio",
+      "name": "Explainer reel studio",
+      "seoTitle": "Explainer Reel Studio: Lecture-Style Explainer Reels With a Lip-Synced Cartoon Teacher",
+      "summary": "A 45 to 60 s lecture-style explainer reel - a lip-synced cartoon teacher, slides that land on the spoken word, captions that build, a loop ending.",
+      "category": "explainers",
+      "tags": [
+        "explainer",
+        "reel",
+        "shorts",
+        "lecture",
+        "presenter",
+        "lip-sync",
+        "hyperframes",
+        "captions",
+        "fact-check",
+        "loop"
+      ],
+      "path": "skills/explainer-reel-studio",
+      "skills": [
+        "explainer-reel-studio"
+      ],
+      "cover": "skills/explainer-reel-studio/cover.jpg",
+      "preview": "skills/explainer-reel-studio/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/explainer-reel-studio/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "Explainer Reel Studio by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2116684286837330374. Format based on @finnardley's public prompt: https://x.com/finnardley/status/2116010421740007894"
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/explainer-reel-studio/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "Claude skills, explained in 50 seconds: the creator's example, made with the original guide and rated GOOD 65/80."
+        }
+      ],
+      "examplesCredit": "Example by Theo (@theoardley), from the Explainer Reel Studio page, MIT.",
       "examplesKind": "original"
     },
     {
@@ -2831,6 +2927,63 @@
       ],
       "examplesCredit": "Original synthetic studio demo. Native Subclip effects relight the spoken take. Seedance 2 animates the pottery insert. Ambient sound by kkenny101 (CC0).",
       "examplesKind": "test"
+    },
+    {
+      "slug": "history-i-guess",
+      "name": "History, I Guess",
+      "seoTitle": "History, I Guess: Fast Deadpan History-of-Anything Videos on a Spinning Globe",
+      "summary": "A fast, deadpan \"history of anything, i guess\" video with a diving globe, big misprinted text, colour cards and sourced facts, built in Subclip.",
+      "category": "explainers",
+      "tags": [
+        "history",
+        "globe",
+        "deadpan",
+        "shorts",
+        "fact-check",
+        "hyperframes",
+        "kinetic-text",
+        "comedy"
+      ],
+      "path": "skills/history-i-guess",
+      "skills": [
+        "history-i-guess"
+      ],
+      "cover": "skills/history-i-guess/cover.jpg",
+      "preview": "skills/history-i-guess/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/history-i-guess/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "History, I Guess by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2118107664874177009"
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/history-i-guess/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "1. History of the internet, i guess, 70 s: the creator's example made with the original skill (its voice is an outside service)."
+        },
+        {
+          "path": "skills/history-i-guess/examples/creator-internet-cover.jpg",
+          "kind": "image",
+          "caption": "2. The creator's cover for the same internet video, from the original download."
+        },
+        {
+          "path": "skills/history-i-guess/examples/creator-olympics-cover.jpg",
+          "kind": "image",
+          "caption": "3. History of the olympics, i guess: the creator's cover for the colour-card style example."
+        },
+        {
+          "path": "skills/history-i-guess/examples/creator-coffee-cover-7x8.jpg",
+          "kind": "image",
+          "caption": "4. History of coffee, i guess: the creator's 7:8 cover from the original skill's test run."
+        }
+      ],
+      "examplesCredit": "Examples by Theo (@theoardley), from the History, I Guess page and download, MIT. Globe imagery: NASA Earth Observatory, public domain.",
+      "examplesKind": "original"
     },
     {
       "slug": "huashu-art-motion",
@@ -3322,6 +3475,53 @@
       ],
       "examplesCredit": "Test outputs made with this skill in Subclip. Scenes rendered in code (HyperFrames Canvas2D), no image, video or audio model. Music: Happy Trance Plucked Arpeggiator by elaineaeris, Cyberpunk snippet by cabled_mess, 120 bpm ravish loop by waveplaySFX (all CC0, Freesound).",
       "examplesKind": "test"
+    },
+    {
+      "slug": "moment-reel",
+      "name": "Moment Reel",
+      "seoTitle": "Moment Reel: Famous Sports Moments as Fact-Checked Cartoon Story Reels",
+      "summary": "One famous sports moment as a 30 to 50 s fact-checked cartoon story reel, with comic freezes, a local voice and short captions, drawn as Subclip layers.",
+      "category": "animation",
+      "tags": [
+        "sports",
+        "cartoon",
+        "story-reel",
+        "shorts",
+        "fact-check",
+        "hyperframes",
+        "caricature",
+        "captions"
+      ],
+      "path": "skills/moment-reel",
+      "skills": [
+        "moment-reel"
+      ],
+      "cover": "skills/moment-reel/cover.jpg",
+      "preview": "skills/moment-reel/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/moment-reel/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "Moment Reel by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2117521287153160216"
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/moment-reel/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "1. The Hand of God, 1986, 48 s: the creator's example made with the original skill (its voice is an outside service)."
+        },
+        {
+          "path": "skills/moment-reel/examples/creator-cover-7x8.jpg",
+          "kind": "image",
+          "caption": "2. The creator's 7:8 cover for the same reel, from the original download."
+        }
+      ],
+      "examplesCredit": "Example by Theo (@theoardley), from the Moment Reel page, MIT.",
+      "examplesKind": "original"
     },
     {
       "slug": "motion-design-principles",
@@ -4045,6 +4245,48 @@
       "examplesKind": "original"
     },
     {
+      "slug": "old-problem-short",
+      "name": "Old Problem Shorts",
+      "seoTitle": "Old Problem Shorts: Why Everyday Things Used to Fail, Told With a Glossy 3D Desk Model",
+      "summary": "A 50 s Short on why an everyday thing used to fail: a glossy 3D desk model rebuilt one real fix at a time, every fact on two sources, looping back to frame 1.",
+      "category": "3d",
+      "tags": [
+        "history",
+        "invention",
+        "threejs",
+        "product-shot",
+        "shorts",
+        "fact-check",
+        "hyperframes",
+        "loop"
+      ],
+      "path": "skills/old-problem-short",
+      "skills": [
+        "old-problem-short"
+      ],
+      "cover": "skills/old-problem-short/cover.jpg",
+      "preview": "skills/old-problem-short/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/old-problem-short/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "Old Problem Shorts prompt by Theo, @theoardley. The page states: Free to use. MIT licence. (no LICENSE file shipped). Creator post: https://x.com/theoardley/status/2123417425588994423"
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/old-problem-short/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "Why Elevators Used to Need a Driver, 50 s: made by the creator's exact prompt with the free voice."
+        }
+      ],
+      "examplesCredit": "Example by Theo (@theoardley), from the Old Problem Shorts page, MIT.",
+      "examplesKind": "original"
+    },
+    {
       "slug": "open-design-motion",
       "name": "Open Design Motion",
       "seoTitle": "Open Design Motion: Motion Design Skill for Video (nexu-io/open-design)",
@@ -4212,6 +4454,53 @@
       "examplesKind": "test"
     },
     {
+      "slug": "perfect-loop",
+      "name": "Perfect loop",
+      "seoTitle": "Perfect Loop: 7-Second Seamless Looping Shorts Drawn in Code, Last Frame Into First",
+      "summary": "A 7-second looping Short whose last frame flows into the first. One cute character, one action that undoes itself, drawn in code, with a seam check.",
+      "category": "animation",
+      "tags": [
+        "loop",
+        "seamless-loop",
+        "shorts",
+        "canvas",
+        "hyperframes",
+        "cute-character",
+        "sound-effects",
+        "no-text"
+      ],
+      "path": "skills/perfect-loop",
+      "skills": [
+        "perfect-loop"
+      ],
+      "cover": "skills/perfect-loop/cover.jpg",
+      "preview": "skills/perfect-loop/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/perfect-loop/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "Perfect Loop (perfect-loop.zip) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2118348027593121817"
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/perfect-loop/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "1. The sneezing cactus, played 3 times: the creator's example from the Perfect Loop page."
+        },
+        {
+          "path": "skills/perfect-loop/examples/our-test-toaster-flip.mp4",
+          "kind": "video",
+          "caption": "2. Our test with this Subclip version: Toaster Flip, 7 s, one HyperFrames layer and catalog sounds. Seam check PASS."
+        }
+      ],
+      "examplesCredit": "Example 1 by Theo (@theoardley), from the Perfect Loop page, MIT. Example 2 made with this adaptation in Subclip for 0 credits.",
+      "examplesKind": "original"
+    },
+    {
       "slug": "pixelfx",
       "name": "Pixelfx",
       "seoTitle": "Pixelfx: Pixel Art Video Effects and Animation (patch-gg/pixelfx)",
@@ -4271,6 +4560,48 @@
         }
       ],
       "examplesCredit": "Items 1 and 2 made for Subclip with this skill (code-rendered, no image or video model; fire loop CC0 by soundofsong, boom CC BY 4.0 by zimbot, sparkle CC0 by Qvantor, whoosh from the Subclip catalog). Other examples by patch-gg, MIT, from github.com/patch-gg/pixelfx",
+      "examplesKind": "original"
+    },
+    {
+      "slug": "popup-book-studio",
+      "name": "Pop-up Book Studio",
+      "seoTitle": "Pop-up Book Studio: Paper Pop-up Book Shorts With Cut-Paper Layers and Checked Facts",
+      "summary": "A paper pop-up book Short on any subject: 5 to 8 places open out of the spine as cut-paper layers, each with one checked fact on a tag, drawn in code.",
+      "category": "animation",
+      "tags": [
+        "pop-up-book",
+        "paper",
+        "cut-paper",
+        "threejs",
+        "shorts",
+        "fact-check",
+        "faceless",
+        "music-box"
+      ],
+      "path": "skills/popup-book-studio",
+      "skills": [
+        "popup-book-studio"
+      ],
+      "cover": "skills/popup-book-studio/cover.jpg",
+      "preview": "skills/popup-book-studio/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/popup-book-studio/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "Pop-up Book Studio (popup-book-studio.zip) by Theo, @theoardley, MIT. three.js 0.187.0 included under its own MIT licence. Creator post: https://x.com/theoardley/status/2120561850802929711"
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/popup-book-studio/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "Extreme Earth, 31 s: the original skill's own test run, six places, every fact checked against two sources, rendered on the CPU."
+        }
+      ],
+      "examplesCredit": "Example by Theo (@theoardley), from the Pop-up Book Studio page, MIT.",
       "examplesKind": "original"
     },
     {
@@ -4894,6 +5225,48 @@
       "examplesKind": "original"
     },
     {
+      "slug": "riddle-studio",
+      "name": "Riddle Studio",
+      "seoTitle": "Riddle Studio: Animated Logic Riddle Shorts With a Proof, a Countdown and a Step-by-Step Reveal",
+      "summary": "A new logic riddle, proved to have one answer, animated as a 40 to 60 s painted Short with a public-domain cast, a countdown and a step-by-step reveal.",
+      "category": "animation",
+      "tags": [
+        "riddle",
+        "logic-puzzle",
+        "shorts",
+        "canvas",
+        "storybook",
+        "countdown",
+        "faceless",
+        "captions"
+      ],
+      "path": "skills/riddle-studio",
+      "skills": [
+        "riddle-studio"
+      ],
+      "cover": "skills/riddle-studio/cover.jpg",
+      "preview": "skills/riddle-studio/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/riddle-studio/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "Riddle Studio (riddle-studio.zip) by Theo, @theoardley, MIT. Creator on X: https://x.com/theoardley (no post link known for this skill)."
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/riddle-studio/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "The stolen moon gem riddle, 40 s: the original skill's own test run, with a free local voice, rendered on the CPU."
+        }
+      ],
+      "examplesCredit": "Example by Theo (@theoardley), from the Riddle Studio page, MIT.",
+      "examplesKind": "original"
+    },
+    {
       "slug": "rough-sketch",
       "name": "Rough sketch",
       "seoTitle": "Rough Sketch: Hand-Drawn Whiteboard Explainer Videos with Rough.js",
@@ -4939,6 +5312,48 @@
       ],
       "examplesCredit": "Test outputs made with this skill in Subclip. Drawn in code with Rough.js in HyperFrames layers: no image or video model. Voice: Subclip local speech. Music: Zimbalom by BuytheField on Freesound (CC0).",
       "examplesKind": "test"
+    },
+    {
+      "slug": "science-shorts-studio",
+      "name": "Science Shorts Studio",
+      "seoTitle": "Science Shorts Studio: Flat-Vector Animated Science Explainer Shorts With Checked Facts",
+      "summary": "One sourced science fact as a 45 to 80 s flat-vector explainer Short, with pop-on labels, big numbers as everyday things and a new scene every 2 to 3 s.",
+      "category": "explainers",
+      "tags": [
+        "science",
+        "explainer",
+        "flat-vector",
+        "shorts",
+        "fact-check",
+        "canvas",
+        "faceless",
+        "captions"
+      ],
+      "path": "skills/science-shorts-studio",
+      "skills": [
+        "science-shorts-studio"
+      ],
+      "cover": "skills/science-shorts-studio/cover.jpg",
+      "preview": "skills/science-shorts-studio/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/science-shorts-studio/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "Science Shorts Studio (science-shorts-studio.zip) by Theo, @theoardley, MIT. Creator on X: https://x.com/theoardley (no post link known for this skill)."
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/science-shorts-studio/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "This Cloud Weighs 100 Elephants!, 56 s: made end to end by the original skill with the free local voice."
+        }
+      ],
+      "examplesCredit": "Example by Theo (@theoardley), from the Science Shorts Studio page, MIT.",
+      "examplesKind": "original"
     },
     {
       "slug": "screen-recording-polish",
@@ -5117,6 +5532,97 @@
         }
       ],
       "examplesCredit": "Clips 01 to 17 are the original author's samples from github.com/kaomei/stickman-video-director (MIT), trimmed to about 10 s, sound removed. The montage and the proposal table were made for this skill in code. No Subclip credits were spent.",
+      "examplesKind": "original"
+    },
+    {
+      "slug": "stickman-whatif-studio",
+      "name": "Stickman what-if studio",
+      "seoTitle": "Stickman What-If Studio: True History Shorts With Flat Cartoon People in Blender 3D Sets",
+      "summary": "A true history or what-if Short with flat cartoon people in saturated Blender 3D sets, a moving camera, local narration and 1 to 3 word captions.",
+      "category": "animation",
+      "tags": [
+        "stickman",
+        "history",
+        "what-if",
+        "blender",
+        "shorts",
+        "faceless",
+        "fact-check",
+        "captions"
+      ],
+      "path": "skills/stickman-whatif-studio",
+      "skills": [
+        "stickman-whatif-studio"
+      ],
+      "cover": "skills/stickman-whatif-studio/cover.jpg",
+      "preview": "skills/stickman-whatif-studio/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "Stickman Story Studio guide (stickman-whatif-studio.zip) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2129264097585689054"
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/stickman-whatif-studio/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "1. The Shoemaker Who Robbed a Town Hall, 62.7 s: the creator's example, made by a fresh Claude Code run of the original guide."
+        },
+        {
+          "path": "skills/stickman-whatif-studio/examples/big-ben-test.mp4",
+          "kind": "video",
+          "caption": "2. Our test with this Subclip version: Big Ben Runs on Pennies, 17 s, Blender draft render, local voice and captions."
+        }
+      ],
+      "examplesCredit": "Example 1 by Theo (@theoardley), from the Stickman Story Studio page, MIT. Example 2 made with this adaptation in Subclip for 0 credits.",
+      "examplesKind": "original"
+    },
+    {
+      "slug": "story-video-studio",
+      "name": "Story video studio",
+      "seoTitle": "Story Video Studio: Stickman Survival Thrillers in 3D Sets With Rules and a Two-Choice Ending",
+      "summary": "A 60 to 90 s second-person survival thriller - flat stickmen in real 3D low-poly sets, rule stickers, a twist and a two-choice ending to vote on.",
+      "category": "animation",
+      "tags": [
+        "stickman",
+        "survival",
+        "thriller",
+        "story",
+        "threejs",
+        "hyperframes",
+        "3d",
+        "shorts",
+        "series",
+        "captions"
+      ],
+      "path": "skills/story-video-studio",
+      "skills": [
+        "story-video-studio"
+      ],
+      "cover": "skills/story-video-studio/cover.jpg",
+      "preview": "skills/story-video-studio/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/story-video-studio/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "Story Video Studio (v7) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2116136448038511028"
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/story-video-studio/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "UNDER THE RIVER, Day 1, 70 s: the creator's example, made with you pick at every gate, voiced by the creator with ElevenLabs."
+        }
+      ],
+      "examplesCredit": "Example by Theo (@theoardley), from the Story Video Studio page, MIT.",
       "examplesKind": "original"
     },
     {
@@ -6139,6 +6645,49 @@
       ],
       "examplesCredit": "Test outputs made with this skill in Subclip. Rendered in code (HyperFrames layers): no image, video or audio model. Site tour music: Angel-techno pop music loop by frankum, CC BY 4.0.",
       "examplesKind": "test"
+    },
+    {
+      "slug": "whatif-3d-studio",
+      "name": "What-if 3D studio",
+      "seoTitle": "What-if 3D Studio: How a Hole in Your Yard Becomes ___ Blender Explainer Shorts",
+      "summary": "A 60 to 75 s Blender Short - a house and lawn over a cut-open soil block while a calm narrator builds an everyday thing, with one-word captions.",
+      "category": "3d",
+      "tags": [
+        "blender",
+        "3d",
+        "explainer",
+        "how-it-works",
+        "cross-section",
+        "engineering",
+        "shorts",
+        "fact-check",
+        "captions"
+      ],
+      "path": "skills/whatif-3d-studio",
+      "skills": [
+        "whatif-3d-studio"
+      ],
+      "cover": "skills/whatif-3d-studio/cover.jpg",
+      "preview": "skills/whatif-3d-studio/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://theoardley.orderly-oak.workers.dev/r/whatif-3d-studio/",
+        "author": "theoardley",
+        "license": "MIT",
+        "note": "What-if 3D Studio guide (whatif-3d-studio.zip) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2116684286837330374"
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/whatif-3d-studio/examples/creator-example.mp4",
+          "kind": "video",
+          "caption": "How a Hole in Your Yard Becomes a Pond, 66 s: the creator's worked example, blind-rated 59/70, re-voiced by the creator with ElevenLabs."
+        }
+      ],
+      "examplesCredit": "Example by Theo (@theoardley), from the What-if 3D Studio page, MIT.",
+      "examplesKind": "original"
     }
   ],
   "installYourself": [
@@ -6820,6 +7369,23 @@
       "url": "https://github.com/kubai087/kubai-icons",
       "category": "motion",
       "mirror": "subclip-app/kubai-icons",
+      "examples": [
+        {
+          "path": "install-yourself/kubai-icons/examples/layered-icons.webp",
+          "kind": "image",
+          "caption": "Our own example: six video editor icons we drew with the skill in its default layered look, at rest."
+        },
+        {
+          "path": "install-yourself/kubai-icons/examples/layered-palettes.webp",
+          "kind": "image",
+          "caption": "Our own example: the same icons exported as static SVG by the skill, at rest, at hover end and in two palettes."
+        },
+        {
+          "path": "install-yourself/kubai-icons/examples/duotone-and-line.webp",
+          "kind": "image",
+          "caption": "Our own example: three more icons we drew in its two-tone solid and line looks, with the four line variants."
+        }
+      ],
       "references": [
         {
           "group": "Site and docs",
@@ -6869,9 +7435,11 @@
         }
       ],
       "what": "An agent skill that draws icons in one consistent style, with hover motion. Three looks (layered, two-tone solid and line), 4,800+ ready icons for React, Vue and plain SVG, and a website to browse them.",
-      "why": "Its source-available license lets you install and use it, also for paid work, and the icons you draw are yours. It does not allow sharing a changed version, so Subclip cannot adapt it. Install the original yourself, export your icons as SVG files or record their hover motion on its gallery page, then import them into Subclip.",
+      "why": "Its source-available license lets you install and use it, also for paid work, and the icons you draw are yours. It does not allow sharing a changed version, so Subclip cannot adapt it. Install the original yourself, export your icons as SVG files or record their hover motion on its gallery page, then import them into Subclip. The preview shows icons we drew with it.",
       "preview": "https://opengraph.githubassets.com/1/kubai087/kubai-icons",
-      "gallery": []
+      "video": "install-yourself/kubai-icons/preview.mp4",
+      "gallery": [],
+      "galleryCredit": "Icons drawn by Subclip with the Kubai Icons skill by kubai087 (Kubai Icons License); not from the Kubai site."
     },
     {
       "slug": "idol",
