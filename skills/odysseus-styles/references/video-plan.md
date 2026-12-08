@@ -69,7 +69,7 @@ Pace check before export: the triple hook lands in time, there is a rehook at le
 
 ## 5. Motion prompt for a video model
 
-Only for the `model` way, one approved still per clip, one action per clip, at the shortest length the model allows that fits the action (about 4 to 6 seconds). Read the model's `duration` in `list_ai_models` first: some take any length in a range, others only fixed lengths (Seedance 2 in Subclip takes only 5, 10 or 15 seconds). Trim the clip on the timeline if the shot is shorter.
+Only for the `model` way, one approved still per clip, one action per clip, at the shortest length the model allows that fits the action (about 4 to 6 seconds). Read the model's `duration` in `list_ai_models` first: some take any length in a range, others only fixed lengths (Seedance 2 in Subclip takes only 5, 10 or 15 seconds). Trim the clip on the timeline if the shot is shorter. Crop the still to the video's ratio (16:9) before you send it as the start frame: a 3:2 still comes back padded or with invented edges.
 
 ```text
 Animate this exact picture and keep its drawing, faces, objects and materials unchanged. Style in motion: <style name>. The move this style is known for: <Signature move>. Movement: <recipe Moves>. Camera: <recipe Camera>. Timing: each drawing or pose is held for <hold> frames at <fps> frames per second. One action from start to finish, then hold. Do not show: <recipe Keep out>, <first five items of the recipe Image negative>, new objects, changing faces, cuts inside the clip, text, watermark.
@@ -89,13 +89,13 @@ When the recipe holds drawings for 1 frame, say "<fps> frames per second, natura
 
 1. `get_project_outline`, then `read_project_section` for the lanes you need, and `list_editor_assets` for real ids. Use the same project id on every call. Read `get_media_context` before using any of the creator's media.
 2. Set the frame with `set_canvas_properties` (16:9 unless the creator or the main video says otherwise).
-3. Voice first when there is one: `get_voice_samples` and `set_approved_voice`, then `generate_speech` and `import_speech_to_timeline`. For tests and free runs: `generate_local_speech` and `import_generated_audio_to_timeline`. Use the voice timings as the clock for every shot.
-4. Build shots in story order, one edit call at a time: HyperFrames layers with `add_runtime_layer` (check them with `validate_runtime_layer_source`), imported stills and clips as media items, titles with `add_text_overlay` only when the style needs plain type. Revise a layer in place with `read_layer_source` and `edit_layer_source`.
+3. Voice first when there is one: `get_voice_samples` and `set_approved_voice`, then `generate_speech` and `import_speech_to_timeline`. For tests and free runs: `generate_local_speech` and `import_generated_audio_to_timeline`. Use the voice timings as the clock for every shot (transcribe the voice item first to get word times). The first local speech call can time out while the voice engine loads; call it once more.
+4. Build shots in story order, one edit call at a time: HyperFrames layers with `add_runtime_layer` (check them with `validate_runtime_layer_source`), imported stills and clips as media items (a still that is not 16:9 comes in with side bars: set `fitMode` cover and stretch the item to the whole canvas with `update_media_item`; place each still in its shot's slot first, then swap in its clip with `import_ai_operation_to_timeline` and `replaceItemId`, and trim it back to the slot with `trim_media_item`, since the swap takes the clip's full length), titles with `add_text_overlay` only when the style needs plain type. Revise a layer in place with `read_layer_source` and `edit_layer_source`.
 5. Music: the creator's track first. Otherwise `search_public_audio` or `generate_music` (quote first). Keep voice and music as separate audio items and balance them with `update_audio_item`.
-6. Captions when wanted: `transcribe_project` on the voice item, then `update_caption_style` in the style's own type.
+6. Captions when wanted: `transcribe_project` on the voice item, then `update_caption_style` in the style's own type. On light or busy pictures use dark text with a light outline, keep the words off faces and the key subject, and page them by phrase with `arrange_dynamic_caption_pages` so no page runs across two sentences.
 7. `set_project_duration` to the last shot so there is no blank tail.
 8. Check: `get_timeline_contact_sheet` across the film, then `view_current_frame` at the first, middle and last frame of each peak shot. Saved state is not visual proof.
-9. Export only when the creator asks: `get_export_configuration`, `list_render_queue`, then `export_video`.
+9. Export only when the creator asks: `get_export_configuration`, `list_render_queue`, then `export_video`. Then look at the exported file at one frame a second: captions can wrap onto two lines in the export when the preview showed one (widen `maxWidthPercent` with `update_caption_style` and export again).
 10. Record decisions and failed checks with `update_project_director_brief` and finish with `write_session_summary`.
 
 ## 8. Accept it only if
