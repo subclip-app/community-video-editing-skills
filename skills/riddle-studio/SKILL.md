@@ -65,9 +65,17 @@ Copy [references/kit/](references/kit/) into a working folder (`KIT` below). `PY
 - Captions are 2 to 4 words, clear of faces, clues and the clock; line 1 is not doubled under the title card.
 - Loudness checked with `normalize_audio_loudness`; tell the creator to listen once with sound on. Never claim a check you did not run.
 
-## Not test-rendered
+## Reference
 
-This adaptation was not test-rendered end to end in Subclip. We checked the kit pieces it relies on: `prove.py` passes the Wonderland example, `captions_to_words.py` and `import_voice.py` build `timing.json` from caption words, `plan.py` plans the 18 shots, and `render.py` drew stills with the shipped fonts. The example video is the creator's.
+Our example, made by following this skill in Subclip on 2026-12-08: [our-queens-door-reference.mp4](examples/our-queens-door-reference.mp4), "the Queen's door riddle", a short 20 s cut of the 40 to 60 s format (1080x1920). Three doors, one leads to the garden. The Hatter says "not my door", the Queen says "it's the Cat's door", and exactly one of them is lying. Pause, ANSWER IN 3-2-1, then the reveal: if the Hatter lied, the way out would be his door and the Queen would be lying too, two liars, so the Queen is the liar and the way out is her own door. The trap is the Cat's door. The [contact sheet](examples/our-queens-door-contact-sheet.jpg) shows one frame per second.
+
+- Riddle: written as `riddle/model.py`, `prove.py` PASS with exactly one answer among 12 worlds. `check_script.py` passes everything but the word count, because this cut is 54 words, not 100 to 170.
+- Picture: the creator's canvas renderer in headless mode, 9 shots on the Wonderland world (hall of doors, the Hatter and the Queen close up, the rule, the board with the countdown, two reasoning steps, the Queen's door opening onto the garden), 589 frames on the CPU.
+- Voice: 8 lines in Subclip local speech (one voice), joined with the format's gaps and a 3 s pause beat; word times from local transcription, captions Nunito 800 white at 78%.
+- Sound: the kit's synthesized bed and effects (`sound.py`), ducked under the voice.
+- 0 credits, no AI model.
+
+The creator's example in `examples/` is the original skill's own test run.
 
 ## Credit
 

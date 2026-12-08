@@ -5308,12 +5308,22 @@
       "updatedAt": "2026-12-08",
       "examples": [
         {
+          "path": "skills/riddle-studio/examples/our-queens-door-reference.mp4",
+          "kind": "video",
+          "caption": "Our example: the Queen's door riddle, 20 s, a new riddle proved first, the creator's canvas renderer, a local voice. No AI model."
+        },
+        {
+          "path": "skills/riddle-studio/examples/our-queens-door-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example as a contact sheet, one frame per second: the doors, both clues, the board, the countdown and the reveal. No AI model."
+        },
+        {
           "path": "skills/riddle-studio/examples/creator-example.mp4",
           "kind": "video",
           "caption": "The stolen moon gem riddle, 40 s: the original skill's own test run, with a free local voice, rendered on the CPU."
         }
       ],
-      "examplesCredit": "Example by Theo (@theoardley), from the Riddle Studio page, MIT.",
+      "examplesCredit": "Our examples were made with this adaptation in Subclip for 0 credits. The moon gem example is by Theo (@theoardley), from the Riddle Studio page, MIT.",
       "examplesKind": "original"
     },
     {
