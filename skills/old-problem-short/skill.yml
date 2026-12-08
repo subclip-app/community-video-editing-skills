@@ -1,0 +1,21 @@
+slug: old-problem-short
+name: Old Problem Shorts
+seoTitle: "Old Problem Shorts: Why Everyday Things Used to Fail, Told With a Glossy 3D Desk Model"
+summary: A 50 s Short on why an everyday thing used to fail: a glossy 3D desk model rebuilt one real fix at a time, every fact on two sources, looping back to frame 1.
+category: 3d
+tags: [history, invention, threejs, product-shot, shorts, fact-check, hyperframes, loop]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/old-problem-short/", author: theoardley, license: MIT, note: "Old Problem Shorts prompt by Theo, @theoardley. The page states: Free to use. MIT licence. (no LICENSE file shipped). Creator post: https://x.com/theoardley/status/2123417425588994423" }
+addedAt: 2026-12-08
+examples:
+  - file: examples/creator-example.mp4
+    caption: "Why Elevators Used to Need a Driver, 50 s: made by the creator's exact prompt with the free voice."
+examplesCredit: "Example by Theo (@theoardley), from the Old Problem Shorts page, MIT."
+allowlist:
+  - code: external-provider
+    reason: "The creator's prompt in references/creator-prompt.md is kept word for word as source text and names its optional paid cloud voice. The Subclip workflow replaces it with generate_speech after a quote and never calls that provider."
+  - code: api-key
+    reason: "Only the word-for-word creator prompt (references/creator-prompt.md) mentions a provider key, for its optional cloud voice; this allowlist entry itself also names the code. SKILL.md tells the agent never to ask for a provider key."
