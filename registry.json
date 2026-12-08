@@ -4646,12 +4646,22 @@
       "updatedAt": "2026-12-08",
       "examples": [
         {
+          "path": "skills/popup-book-studio/examples/our-lighthouses-reference.mp4",
+          "kind": "video",
+          "caption": "Our example: 4 Lighthouses, 21.6 s, four spreads fold out of the spine, each with a fact checked against two sources. No AI model."
+        },
+        {
+          "path": "skills/popup-book-studio/examples/our-lighthouses-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example as a contact sheet, one frame per second: the cover, four lighthouse spreads with their tags and the closing book. No AI model."
+        },
+        {
           "path": "skills/popup-book-studio/examples/creator-example.mp4",
           "kind": "video",
           "caption": "Extreme Earth, 31 s: the original skill's own test run, six places, every fact checked against two sources, rendered on the CPU."
         }
       ],
-      "examplesCredit": "Example by Theo (@theoardley), from the Pop-up Book Studio page, MIT.",
+      "examplesCredit": "Our examples were made with this adaptation, with no AI model. The Extreme Earth example is by Theo (@theoardley), from the Pop-up Book Studio page, MIT.",
       "examplesKind": "original"
     },
     {

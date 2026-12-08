@@ -62,9 +62,14 @@ Copy [references/kit/](references/kit/) somewhere on the computer (`KIT` below).
 - Every landmark reads at thumbnail size, every tag is readable, no card pokes through a turning page, the book closes on the back cover.
 - In Subclip, the contact sheet matches the engine's sheets and the mix sits at -14 LUFS. Never claim a check you did not run.
 
-## Not test-rendered
+## Reference
 
-This adaptation was not test-rendered in Subclip, and the engine's own doctor check did not finish on our loaded test machine (see README.md). Run `make.py doctor` first. The example video is the creator's.
+Our example, made by following this skill on 2026-12-08: [our-lighthouses-reference.mp4](examples/our-lighthouses-reference.mp4), "4 Lighthouses", 21.6 s at 1080x1920. The cover opens and four spreads fold out of the spine: the Tower of Hercules (55 m, a Roman lighthouse still in use), Bell Rock (first lit in 1811, the oldest working sea-washed lighthouse), Cape Hatteras (moved 2,900 ft in 1999) and Ile Vierge (82.5 m, the tallest traditional lighthouse), then the book closes. The [contact sheet](examples/our-lighthouses-contact-sheet.jpg) shows one frame per second.
+
+- Facts: each tag number checked against two or more sources (UNESCO, the A Coruna city council, the Northern Lighthouse Board, the US National Park Service, Guinness World Records) and written into `sources.md` first.
+- Picture: the creator's engine, unchanged in what it draws, rendered on the CPU of our Mac as a draft (render scale 0.667, supersampling 1.25, only the 9:16 cut), 648 frames in about 10 minutes. On a busy computer the engine's 240 s wait for the first page ran out; a longer wait in `render.py` fixed it. `check/report.md`: every 9:16 frame check passed (no black, blank, frozen or flicker frames).
+- Sound: the engine's synthesized music box, page swishes and pops at -14 LUFS, imported as its own track, the picture muted; exported from Subclip.
+- 4 spreads is under the tested 5 to 8 to keep the example short. Nobody listened to the sound; it was measured.
 
 ## Credit
 

@@ -36,19 +36,21 @@ Any subject with 5 to 8 places or things, or "you pick".
 
 **Install note:** `kit/engine/vendor/three.core.js` is about 1.5 MB. Subclip's in-app skill install leaves out files over 1 MB, so take the kit from this folder on GitHub (or the npx installer) when you want to render.
 
-## Not test-rendered
+## Our example
 
-This adaptation was not test-rendered as a full film in Subclip. Only the creator's example is shown: "Extreme Earth", 31 s, the original skill's own test run with six places, every fact checked against two sources.
-
-We tried the engine's own `make.py doctor` check with the changed browser lookup: it found and started the installed Chrome, but on our heavily loaded test Mac the first page did not finish building within the engine's 240 s limit, so this check is not done. Run `make.py doctor` once before a first book.
+[our-lighthouses-reference.mp4](examples/our-lighthouses-reference.mp4) ("4 Lighthouses", 21.6 s) was made by following this skill on 2026-12-08: four checked facts with two or more sources each, the art drawn with the toolkit, the creator's engine rendering a draft 9:16 cut on our Mac's CPU (about 10 minutes for 648 frames), its synthesized sound kept as a separate track in Subclip, and a Subclip export. The [contact sheet](examples/our-lighthouses-contact-sheet.jpg) shows one frame per second. On a heavily loaded computer the engine's 240 s wait for the first page can run out (our first `make.py doctor` try did): wait until the computer is quieter, or raise that wait in `render.py`.
 
 <!-- examples:start -->
 
 ## Examples
 
+<p align="center"><a href="examples/our-lighthouses-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/popup-book-studio/our-lighthouses-reference.gif" alt="Our example: 4 Lighthouses, 21.6 s, four spreads fold out of the spine, each with a fact checked against two sources. No AI model." width="480"></a><br><sub>Our example: 4 Lighthouses, 21.6 s, four spreads fold out of the spine, each with a fact checked against two sources. No AI model. <a href="examples/our-lighthouses-reference.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/our-lighthouses-contact-sheet.jpg" alt="Our example as a contact sheet, one frame per second: the cover, four lighthouse spreads with their tags and the closing book. No AI model." width="720"><br><sub>Our example as a contact sheet, one frame per second: the cover, four lighthouse spreads with their tags and the closing book. No AI model.</sub></p>
+
 <p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/popup-book-studio/creator-example.gif" alt="Extreme Earth, 31 s: the original skill's own test run, six places, every fact checked against two sources, rendered on the CPU." width="480"></a><br><sub>Extreme Earth, 31 s: the original skill's own test run, six places, every fact checked against two sources, rendered on the CPU. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
 
-<p align="center"><sub>Example by Theo (@theoardley), from the Pop-up Book Studio page, MIT.</sub></p>
+<p align="center"><sub>Our examples were made with this adaptation, with no AI model. The Extreme Earth example is by Theo (@theoardley), from the Pop-up Book Studio page, MIT.</sub></p>
 
 <!-- examples:end -->
 

@@ -11,6 +11,10 @@ license: MIT
 upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/popup-book-studio/", author: theoardley, license: MIT, note: "Pop-up Book Studio (popup-book-studio.zip) by Theo, @theoardley, MIT. three.js 0.187.0 included under its own MIT licence. Creator post: https://x.com/theoardley/status/2120561850802929711" }
 addedAt: 2026-12-08
 examples:
+  - file: examples/our-lighthouses-reference.mp4
+    caption: "Our example: 4 Lighthouses, 21.6 s, four spreads fold out of the spine, each with a fact checked against two sources. No AI model."
+  - file: examples/our-lighthouses-contact-sheet.jpg
+    caption: "Our example as a contact sheet, one frame per second: the cover, four lighthouse spreads with their tags and the closing book. No AI model."
   - file: examples/creator-example.mp4
     caption: "Extreme Earth, 31 s: the original skill's own test run, six places, every fact checked against two sources, rendered on the CPU."
-examplesCredit: "Example by Theo (@theoardley), from the Pop-up Book Studio page, MIT."
+examplesCredit: "Our examples were made with this adaptation, with no AI model. The Extreme Earth example is by Theo (@theoardley), from the Pop-up Book Studio page, MIT."
