@@ -4091,32 +4091,42 @@
       "updatedAt": "2026-12-07",
       "examples": [
         {
+          "path": "skills/neonclipping/examples/stream-face-top-spirit-box.mp4",
+          "kind": "video",
+          "caption": "1. Screen + Face Top, 20 s: face cam band above the gameplay, a blurred copy of the cam around it. Free Subclip AI clip generator."
+        },
+        {
+          "path": "skills/neonclipping/examples/stream-face-bottom-front-door.mp4",
+          "kind": "video",
+          "caption": "2. Screen + Face Bottom, 18 s: gameplay on top, face cam band below, captions above it. Free Subclip AI clip generator."
+        },
+        {
           "path": "skills/neonclipping/examples/stream-face-bubble-creepy-door.mp4",
           "kind": "video",
-          "caption": "1. Screen + Face Bubble, 16 s: round face cam centred on Inde Navarrette over the gameplay. Free Subclip AI clip generator."
+          "caption": "3. Screen + Face Bubble, 16 s: round face cam centred on Inde Navarrette over the gameplay. Free Subclip AI clip generator."
         },
         {
           "path": "skills/neonclipping/examples/stream-face-corner-front-door.mp4",
           "kind": "video",
-          "caption": "2. Screen + Face Corner, 18 s: small face cam in the top corner, only the cam shown. Free Subclip AI clip generator."
+          "caption": "4. Screen + Face Corner, 18 s: small face cam in the top corner, only the cam shown. Free Subclip AI clip generator."
         },
         {
           "path": "skills/neonclipping/examples/they-killed-me-face-gameplay.mp4",
           "kind": "video",
-          "caption": "3. They killed me: facecam above gameplay, GTA Neon captions, 8 s heading. Built in the Subclip editor. No AI model."
+          "caption": "5. They killed me: facecam above gameplay, GTA Neon captions, 8 s heading. Built in the Subclip editor. No AI model."
         },
         {
           "path": "skills/neonclipping/examples/spirit-box-circle-cam.mp4",
           "kind": "video",
-          "caption": "4. Spirit box: circle facecam over gameplay, GTA Neon captions, 8 s heading. Built in the Subclip editor. No AI model."
+          "caption": "6. Spirit box: circle facecam over gameplay, GTA Neon captions, 8 s heading. Built in the Subclip editor. No AI model."
         },
         {
           "path": "skills/neonclipping/examples/neonclipping-contact-sheet.jpg",
           "kind": "image",
-          "caption": "5. Contact sheet at 1 s: the first 10 s of clips 3 and 4 with heading, captions and credit line. No AI model."
+          "caption": "7. Contact sheet at 1 s: the first 10 s of clips 5 and 6 with heading, captions and credit line. No AI model."
         }
       ],
-      "examplesCredit": "From Inde Navarrette, Lets Play Phasmophobia Part 01 (youtube.com/watch?v=voQeFH0DXYk), CC BY. Clips 1 and 2: free Subclip AI clip generator. Clips 3 and 4: this skill in the Subclip editor. Her stream, voice and webcam; no image, video or audio model.",
+      "examplesCredit": "From Inde Navarrette, Lets Play Phasmophobia Part 01 (youtube.com/watch?v=voQeFH0DXYk), CC BY. Clips 1 to 4: free Subclip AI clip generator. Clips 5 and 6: this skill in the Subclip editor. Her stream, voice and webcam; no image, video or audio model.",
       "examplesKind": "test",
       "sourceVideo": {
         "youtube": "voQeFH0DXYk",
