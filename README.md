@@ -9,6 +9,7 @@
 [![Submit a skill](https://img.shields.io/badge/submit-a%20skill-26c9d5?style=for-the-badge)](CONTRIBUTING.md)
 [![Discussions](https://img.shields.io/badge/join-discussions-153592?style=for-the-badge&logo=github)](https://github.com/subclip-app/community-video-editing-skills/discussions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3fa34d?style=for-the-badge)](LICENSE)
+![Page views](https://visitor-badge.laobi.icu/badge?page_id=subclip-app.community-video-editing-skills&left_text=Page%20views&left_color=%23153592&right_color=%2326c9d5)
 
 <table>
 <tr>
