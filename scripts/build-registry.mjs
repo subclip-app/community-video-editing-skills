@@ -8,6 +8,8 @@ import { checkCover, checkPreview } from './media.mjs';
 import { readSkillFrontmatter, scanSkillFiles } from './desktop-scan.mjs';
 export const licenses = ['MIT','Apache-2.0','BSD-2-Clause','BSD-3-Clause','ISC','AGPL-3.0','GPL-3.0','MPL-2.0','CC-BY-4.0','CC0-1.0','Unlicense','Transitions.dev License'];
 export const notStated = 'Not stated';
+// A non-GitHub source whose creator allows inspiration and reuse when credited: our adaptation carries its own license.
+export const withCredit = 'Permission with credit';
 export const categories = ['explainers','slides','motion','3d','pixel-art','animation','captions','audio','promos','templates','workflow','broll','clipping','ui-saas'];
 export const flagCodes = ['prompt-injection','exfiltration','remote-code','api-key','html-injection','hidden-text','missing-frontmatter','scripts','external-provider','files-skipped'];
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -24,6 +26,7 @@ export function validateMetadata(m, slug) {
   assert(Array.isArray(m.tags) && m.tags.every(t => typeof t === 'string' && slugPattern.test(t)) && new Set(m.tags).size === m.tags.length, 'tags must be unique kebab-case strings');
   assert(typeof m.adaptedBySubclip === 'boolean', 'adaptedBySubclip must be boolean');
   assert(licenses.includes(m.license) || (external && m.license === notStated && m.upstream.license === notStated), 'License is not on the allowed list');
+  const creditedExternal = external && m.upstream.license === withCredit;
   assert(typeof m.addedAt === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(m.addedAt) && new Date(`${m.addedAt}T00:00:00Z`).toISOString().slice(0,10) === m.addedAt, 'addedAt must be a real YYYY-MM-DD date');
   assert(m.updatedAt === undefined || (typeof m.updatedAt === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(m.updatedAt) && new Date(`${m.updatedAt}T00:00:00Z`).toISOString().slice(0,10) === m.updatedAt && m.updatedAt >= m.addedAt), 'updatedAt must be a real YYYY-MM-DD date, not before addedAt');
   if (m.upstream !== null) {
@@ -35,8 +38,11 @@ export function validateMetadata(m, slug) {
     if (external) {
       // Non-GitHub source (for example a creator's guides). Credit only; the license is stated as "Not stated".
       assert(typeof m.upstream.url === 'string' && /^https:\/\/[^\s]+$/.test(m.upstream.url) && m.upstream.url.length <= 300, 'upstream.url must be an https link when upstream.repo is absent');
-      assert(m.license === notStated, 'Skills without an upstream repo must have license "Not stated"');
-      assert(m.upstream.license === notStated, 'Upstream without a repo must have license "Not stated"');
+      if (creditedExternal) assert(licenses.includes(m.license), 'A credited non-GitHub source needs an allowed license for the adaptation');
+      else {
+        assert(m.license === notStated, 'Skills without an upstream repo must have license "Not stated"');
+        assert(m.upstream.license === notStated, 'Upstream without a repo must have license "Not stated" or "Permission with credit"');
+      }
       assert(m.upstream.commit === undefined && m.upstream.syncedAt === undefined, 'upstream without a repo cannot record commit or syncedAt');
     } else {
       assert(/^[\w.-]+\/[\w.-]+$/.test(m.upstream.repo), 'upstream.repo must be owner/repo');
