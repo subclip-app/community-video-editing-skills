@@ -123,26 +123,37 @@ Read `subclip-video-editor` with `read_subclip_skill` and start with `get_projec
 blender -b work/scene.blend -P kit/export_glb.py -- --out work/shot.glb --collections <Subject>,<Character> --camera <ShotCam>
 ```
 
-Then `inspect_3d_glb` with the absolute path (it lists the clip, the cameras and the size), `add_glb_3d_layer` to import it with `durationSeconds` set to the clip length (the default is 6 seconds; for a faster delivery pass `animation: { mode: "all", playbackRate: 1.5 }` and the shorter length), `cameraSource` set to the exported camera for the planned move (or `"subclip"` to orbit by hand), and `verify_3d_layer_setup` plus `view_frame` at the first frame and at each beat. Export only the subject and the character: Subclip scales the longest side of the file to 2 units, so a whole landscape would leave the subject tiny. Our example exported to a 0.9 MB `.glb` with one 30 second clip, a skinned rider and the animated FPV camera, and `inspect_3d_glb` accepted it. Lights, Cycles materials, the ocean, depth of field and motion blur do not travel in glTF; light the layer with a Subclip lighting preset.
+Then `inspect_3d_glb` with the absolute path (it lists the clip, the cameras and the size), `add_glb_3d_layer` to import it with `durationSeconds` set to the clip length (the default is 6 seconds; for a faster delivery pass `animation: { mode: "all", playbackRate: 1.5 }` and the shorter length), `cameraSource` set to the exported camera for the planned move (or `"subclip"` to orbit by hand), and `verify_3d_layer_setup` plus `view_frame` at the first frame and at each beat. Export only the subject and the character: Subclip scales the longest side of the file to 2 units, so a whole landscape would leave the subject tiny. Our example exported to a 0.9 MB `.glb` with one 30 second clip, a skinned rider and the animated FPV camera, and `inspect_3d_glb` accepted it. Lights, Cycles materials, the ocean, depth of field and motion blur do not travel in glTF; light the layer with a Subclip lighting preset, or bake the light into textures (see the next section).
 
 Add titles, captions or music on the Subclip timeline as usual, and export with `export_video` when the creator asks.
 
 ## Blender render vs GLB in Subclip
 
-We also exported the whole example scene (ice, cliffs, sea, bike, rider, FPV camera, sun) as one `.glb` and played it in a Subclip 3D layer. Steps: bake constraints and IK to keys (12.9 s), apply modifiers and decimate 832k to 405k triangles (3.8 s), convert the 27 node materials to plain glTF PBR colours (under 0.1 s), export one embedded `.glb` with the camera (3.5 s, 19.65 MB). About 23 s in all.
+We exported the whole example scene (ice, cliffs, sea, bike, rider, FPV camera) as a `.glb` and played it in a Subclip 3D layer, twice.
 
-| | Blender Cycles (M2, 960x540, 20 samples) | Subclip GLB |
+**First, a plain export.** Bake constraints and IK to keys (12.9 s), apply modifiers and decimate 832k to 405k triangles (3.8 s), turn the 27 node materials into plain glTF PBR colours (under 0.1 s), export one embedded `.glb` with the camera (3.5 s, 19.65 MB). The motion and framing matched Cycles, but the look did not: direct sun only, hard dark shadows, the ice a flat pale shell, a flat sky colour, one colour per material.
+
+**Then a baked export.** Baking means Cycles renders the light that falls on each static surface (bounce light, soft shadows, the procedural detail, reflections and refraction) into image textures once, and the `.glb` carries those images. Subclip then only has to draw textured triangles, so it looks lit without doing any path tracing. Scripts: [references/example-ice-wave-ride/glb-bake](references/example-ice-wave-ride/glb-bake/).
+
+1. **Prepare** (`prep.py`, 11 s). Sample the camera on every frame, apply the ocean (frozen at frame 360) and the ice subdivision, decimate the ice, cut the static scenery into 25 m chunks along the path, give every chunk its own UV map and an empty bake image (2048 px for rock, ice and sea, 1024x2048 for the path), and add a sky dome and a far-sea disc.
+2. **Bake in Cycles** (`bake.py`, 33 min on the M2 GPU, 128 samples). Combined bake of each chunk from the FPV camera about 10 m before the chunk starts, so view-dependent reflections and refraction are taken from where the viewer will be: rock 12.2 min, ice 14.3 min, path 5.3 min, ocean, sea disc and dome 1.3 min. The bike and rider are hidden: they stay live.
+3. **Sky panorama** (`sky_pano.py`, 18 s). Render the procedural sky alone as a 4096x2048 equirectangular image.
+4. **Convert the textures** (`post.py`, 6.5 min; `dome_tex.py`, 49 s for the sky). Subclip draws custom GLBs with Neutral tone mapping, so each display-referred bake is inverted through that curve and shipped as an emissive texture at strength 2: what reaches the screen matches the Cycles AgX pixel.
+5. **Export** (`export.py`, 9 s). Bake the rig to keys, put the textures on the chunks, key the dome and the sea disc to follow the camera, export with Draco and JPEG textures. Then `patch_glb.py` makes the baked materials emissive only (black base, no specular, double sided, the ice slightly see-through).
+
+The result: one 12.5 MB `.glb`, about 938k triangles, 26 baked JPEG textures and a 4K sky dome inside the file. About 41 minutes from the `.blend` to the `.glb`, nearly all of it the Cycles bake. Subclip rendered the 30 second shot to a 720p MP4 in 23.5 s on the same Mac.
+
+| | Blender Cycles (M2, 960x540, 20 samples) | Baked GLB in Subclip |
 | --- | --- | --- |
-| Prepare | nothing | about 23 s bake and export |
-| Import | none | about 2.7 s to the first frame |
-| One frame | 10.36 s on average (7.7 s open, 13.2 s under ice) | 0.13 to 0.25 s in the preview |
-| 720 frames | about 2.1 hours | about 2 to 3 minutes |
+| Prepare | nothing | about 41 min, once (33 min of it the Cycles bake) |
+| One frame | 10.36 s on average (7.7 s open, 13.2 s under ice) | well under a second |
+| 30 s shot | about 2.1 hours for 720 frames | 23.5 s for a 720p MP4 |
 
-What differs: direct sun only instead of bounce light and soft shadows; the ice is a flat pale shell with no refraction; one flat colour per material unless you bake textures; a flat canvas colour instead of the procedural sky; a static sea; decimated geometry; the chain does not run (its motion came from a modifier) while wheels and cranks still turn; one field of view; no motion blur or AgX grade. Sound is a separate file either way.
+What baking fixed: the light and soft shadows, the glassy look of the ice, the wet path, the sky. What it cannot fix, because a bake is frozen: view-dependent effects (the reflections on the wet path do not shift as the camera moves, and the ice refraction is frozen per chunk), the ocean does not move, there is no motion blur, the rider casts no shadow (the bike and rider are live and unlit by the bake), and the lens stays at 16 mm instead of the animated zoom. Re-bake when the scenery changes; the bike, the rider and the camera can change freely.
 
-To close the gap: bake Cycles light and procedural detail into textures for static scenery, render the sky to an equirectangular panorama for the background, decimate less near the camera, add tone mapping and glow. For a whole landscape, scale the model up in the layer (we used 6000 and keyed its position along the ride) so the file's camera does not clip nearby objects, and set the canvas background to match the light.
+**Why the GLB has no sound.** glTF and GLB carry geometry, materials, animation and cameras, but no audio: there is only an unratified draft audio extension, and Blender's glTF exporter does not export sound. Keep the sound as a separate WAV made from the motion data (`sound_mix.py`) and place it on the Subclip timeline under the 3D layer. It lines up because both follow the same 24 fps timeline; for a faster delivery, render the WAV with the same `--speed` as the layer's `playbackRate`.
 
-Use the GLB for fast previews, layout, timing and editing with captions, and for simple product or stylized scenes. For glass, water, sky and photoreal light, render in Blender (route A).
+Use the plain GLB for fast previews, layout and timing; bake it when the GLB itself is the deliverable; render in Blender (route A) when you need moving water, motion blur or reflections that follow the camera.
 
 ## Use cases
 

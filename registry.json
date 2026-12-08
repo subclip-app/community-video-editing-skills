@@ -1305,19 +1305,19 @@
           "caption": "Our example: a bike ride under a frozen wave, built from Python in Blender. Motion-check cut (every 4th frame), synth sound. No AI model."
         },
         {
-          "path": "skills/blender-procedural-shot/examples/bike-ride-glb-in-subclip.mp4",
+          "path": "skills/blender-procedural-shot/examples/bike-ride-baked-glb.mp4",
           "kind": "video",
-          "caption": "Our example: the same shot as a GLB rendered live in Subclip. 720 frames in minutes, not hours, but flat light. No AI model."
+          "caption": "Our example: the same ride as a baked GLB in Subclip, Cycles light in 26 textures. 30 s at 720p rendered in 23.5 s, with sound."
         },
         {
-          "path": "skills/blender-procedural-shot/examples/blender-vs-glb-side-by-side.mp4",
+          "path": "skills/blender-procedural-shot/examples/cycles-vs-baked-glb-side-by-side.mp4",
           "kind": "video",
-          "caption": "Side by side: Blender Cycles left, the GLB in Subclip right. Same camera and motion; no glass, sky or bounce light."
+          "caption": "Our example: Blender Cycles left, the baked GLB in Subclip right, at 1.5x pace, with sound made from the scene's motion data."
         },
         {
-          "path": "skills/blender-procedural-shot/examples/cycles-vs-subclip-glb.webp",
+          "path": "skills/blender-procedural-shot/examples/cycles-unbaked-baked-glb.webp",
           "kind": "image",
-          "caption": "Frames 1, 345 and 717: Cycles left, Subclip GLB right. Shapes and framing match; light and materials do not."
+          "caption": "Frames 1, 345 and 717: Cycles, the first unbaked GLB and the baked GLB. Baking brings back the light, ice, wet path and sky."
         },
         {
           "path": "skills/blender-procedural-shot/examples/bike-ride-ice-wave-contact-sheet.jpg",

@@ -33,6 +33,22 @@ python3 example-ice-wave-ride/sound_mix.py --motion work/motion.json --speed 1.5
 
 For the final look, build with `RES_PCT=100 SAMPLES=48` in the environment, then render without `--step`.
 
+## Baked GLB for Subclip
+
+The [glb-bake](glb-bake/) folder turns the finished scene into one lit `.glb`: static scenery in 25 m chunks with Cycles light baked into textures, the sky as a 4K dome, the bike, rider and FPV camera as live animation. Run from this folder on a saved `work.blend` of the scene (each script writes next to itself):
+
+```text
+blender -b work.blend -P glb-bake/prep.py                 # 11 s: chunks, UVs, bake images, dome, sea disc
+blender -b glb-bake/prepped.blend -P glb-bake/bake.py     # 33 min on an M2 GPU, 128 samples, resumable
+blender -b work.blend -P glb-bake/sky_pano.py             # 18 s: 4096x2048 sky panorama
+blender -b --factory-startup -P glb-bake/post.py          # 6.5 min: bakes to emissive textures
+blender -b --factory-startup -P glb-bake/dome_tex.py      # 49 s: sky dome texture
+blender -b glb-bake/prepped.blend -P glb-bake/export.py   # 9 s: rig to keys, Draco export
+python3 glb-bake/patch_glb.py glb-bake/bike_scene_baked_raw.glb work/bike_scene_baked.glb
+```
+
+Our result: 12.5 MB, about 938k triangles, 26 baked JPEG textures; Subclip rendered the 30 s shot at 720p in 23.5 s. The `.glb` has no sound: place the WAV from `sound_mix.py` under the 3D layer on the Subclip timeline.
+
 ## Our numbers
 
 | | |
