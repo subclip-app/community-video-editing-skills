@@ -1272,6 +1272,58 @@
       "examplesKind": "original"
     },
     {
+      "slug": "blender-procedural-shot",
+      "name": "Procedural Blender shots from code",
+      "seoTitle": "Procedural Blender Shots From Python: Staged Build, IK Rigs, Chunked Render, Sound From Motion",
+      "summary": "Build any one-shot 3D sequence in Blender from Python in stages, check contacts with numbers, render a motion-check cut, then sound from motion data.",
+      "category": "3d",
+      "tags": [
+        "blender",
+        "python",
+        "procedural",
+        "cycles",
+        "ik-rig",
+        "camera-moves",
+        "sound-design",
+        "glb"
+      ],
+      "path": "skills/blender-procedural-shot",
+      "skills": [
+        "blender-procedural-shot"
+      ],
+      "cover": "skills/blender-procedural-shot/cover.jpg",
+      "preview": "skills/blender-procedural-shot/preview.mp4",
+      "adaptedBySubclip": false,
+      "license": "MIT",
+      "upstream": null,
+      "addedAt": "2026-12-09",
+      "updatedAt": "2026-12-09",
+      "examples": [
+        {
+          "path": "skills/blender-procedural-shot/examples/bike-ride-ice-wave.mp4",
+          "kind": "video",
+          "caption": "Our example: a bike ride under a frozen wave, built from Python in Blender. Motion-check cut (every 4th frame), synth sound. No AI model."
+        },
+        {
+          "path": "skills/blender-procedural-shot/examples/bike-ride-ice-wave-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "The whole 30 second shot on one sheet: tunnel, arch opening, rear-wheel drop, wide causeway. Cycles, 960x540. No AI model."
+        },
+        {
+          "path": "skills/blender-procedural-shot/examples/rig-check-side-frame-400.jpg",
+          "kind": "image",
+          "caption": "Rig check close-up at frame 400: hands locked to the grips, feet to the pedals, rendered by the check script."
+        },
+        {
+          "path": "skills/blender-procedural-shot/examples/drivetrain-closeup.jpg",
+          "kind": "image",
+          "caption": "Drivetrain from code: 32 tooth chainring, 12 speed cassette, jockey wheels and a 102 link chain that moves with the cranks."
+        }
+      ],
+      "examplesCredit": "Our own test of the skill: built by Claude from Python only in Blender 5.3, Cycles on an Apple M2. Prompt idea by m0h (@exploraX_ on X). Scene download: subclipweb.subclip.app/downloads/blender",
+      "examplesKind": "test"
+    },
+    {
       "slug": "blender-scene-from-code",
       "name": "Blender scene from code",
       "seoTitle": "Blender Scenes From Python Code for Video: Headless Build, Animate, Render, GLB",

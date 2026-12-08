@@ -1,0 +1,22 @@
+{
+  "frames": [1, 720],
+  "framing": {"camera": "FPV", "objects": ["RiderBody", "Helmet", "BikeFrame", "RearWheel", "FrontWheel", "FrontEnd", "Backpack"], "min_margin": 0.0},
+  "rolling": [{"wheel": "RearSpin", "axis": 1, "radius": 0.368, "carrier": "BikeRoot", "max_mm": 2.0}],
+  "ik_locks": [
+    {"armature": "RiderRig", "chain": "shinL", "lock": "FootLockL", "max_mm": 5.0},
+    {"armature": "RiderRig", "chain": "shinR", "lock": "FootLockR", "max_mm": 5.0},
+    {"armature": "RiderRig", "chain": "forearmL", "lock": "HandLockL", "max_mm": 5.0},
+    {"armature": "RiderRig", "chain": "forearmR", "lock": "HandLockR", "max_mm": 5.0}
+  ],
+  "attached": [
+    {"armature": "RiderRig", "bone": "footL", "holder": "PedalL", "max_mm": 2.0},
+    {"armature": "RiderRig", "bone": "footR", "holder": "PedalR", "max_mm": 2.0}
+  ],
+  "clearance": {"camera": "FPV", "objects": ["BasaltColumns", "Rubble"], "min_m": 0.25},
+  "closeups": [
+    {"frame": 400, "relative_to": "BikeRoot", "offset": [0.6, -3.6, 1.0], "target": [0.6, 0, 0.85], "lens": 35},
+    {"frame": 403, "relative_to": "BikeRoot", "offset": [0.6, -3.6, 1.0], "target": [0.6, 0, 0.85], "lens": 35},
+    {"frame": 406, "relative_to": "BikeRoot", "offset": [0.6, 3.6, 1.0], "target": [0.6, 0, 0.85], "lens": 35},
+    {"frame": 400, "relative_to": "BikeRoot", "offset": [2.9, -1.6, 1.5], "target": [0.6, 0, 0.9], "lens": 35}
+  ]
+}
