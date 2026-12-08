@@ -1,0 +1,16 @@
+slug: science-shorts-studio
+name: Science Shorts Studio
+seoTitle: "Science Shorts Studio: Flat-Vector Animated Science Explainer Shorts With Checked Facts"
+summary: One sourced science fact as a 45 to 80 s flat-vector explainer Short, with pop-on labels, big numbers as everyday things and a new scene every 2 to 3 s.
+category: explainers
+tags: [science, explainer, flat-vector, shorts, fact-check, canvas, faceless, captions]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/science-shorts-studio/", author: theoardley, license: MIT, note: "Science Shorts Studio (science-shorts-studio.zip) by Theo, @theoardley, MIT. Creator on X: https://x.com/theoardley (no post link known for this skill)." }
+addedAt: 2026-12-08
+examples:
+  - file: examples/creator-example.mp4
+    caption: "This Cloud Weighs 100 Elephants!, 56 s: made end to end by the original skill with the free local voice."
+examplesCredit: "Example by Theo (@theoardley), from the Science Shorts Studio page, MIT."
