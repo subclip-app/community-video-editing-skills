@@ -1,0 +1,36 @@
+This skill is inspired by and adapted from the film project "The Edge: Claude Fable 5.2" by Riley Brown
+(https://v2.video/riley/the-edge-claude-fable-5-2), with the making-of page "The Fable of Clawd"
+(https://claude.ai/artifact/BkA6dzdGMx796WymCFpRyZ) and "The Fable of the Flower"
+(https://v2.video/riley/the-fable-of-the-flower). It was written for the Subclip AI editor.
+
+Riley Brown shares these projects so that others can take inspiration and build on the method, with credit.
+This skill uses the method those projects describe in public. Nothing from them is copied: no code,
+no text apart from short quotes marked as quotes, no textures, sounds, characters, interface designs or
+branding. Every script, document, image and clip in this folder was written or rendered for this skill.
+Contact the maintainers to request changes or removal at any time.
+
+The original code and text in this folder (everything under references/, SKILL.md and README.md) are by the
+Subclip community skills authors, who offer their own work under the MIT terms below. This grant covers
+only that original work and gives no rights in the films named above.
+
+MIT License
+
+Copyright (c) 2026 Subclip community skills authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
