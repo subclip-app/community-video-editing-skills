@@ -1272,6 +1272,51 @@
       "examplesKind": "original"
     },
     {
+      "slug": "blender-scene-from-code",
+      "name": "Blender scene from code",
+      "seoTitle": "Blender Scenes From Python Code for Video: Headless Build, Animate, Render, GLB",
+      "summary": "Build and animate a Blender scene from Python scripts, check it on stills, then render a clip or export a .glb for Subclip's 3D layer.",
+      "category": "3d",
+      "tags": [
+        "blender",
+        "python",
+        "procedural",
+        "headless-rendering",
+        "glb",
+        "camera-moves"
+      ],
+      "path": "skills/blender-scene-from-code",
+      "skills": [
+        "blender-scene-from-code"
+      ],
+      "cover": "skills/blender-scene-from-code/cover.svg",
+      "preview": "skills/blender-scene-from-code/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://v2.video/riley/the-edge-claude-fable-5-2",
+        "author": "Riley Brown",
+        "license": "Permission with credit",
+        "note": "Inspired by and adapted from Riley Brown's public Blender films, written for the Subclip AI editor. The method is his: everything is code, one clock, the screen as a function of time, a key on every frame, stills before rendering. The code, text and media here are our own."
+      },
+      "addedAt": "2026-11-28",
+      "updatedAt": "2026-11-28",
+      "examples": [
+        {
+          "path": "skills/blender-scene-from-code/examples/desk-scene-preview.mp4",
+          "kind": "video",
+          "caption": "1. The example scene: three shots, six seconds, built and animated by the scripts in this skill. EEVEE, no AI model."
+        },
+        {
+          "path": "skills/blender-scene-from-code/examples/desk-scene-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "2. The stills check: six film moments on one sheet, the review the agent runs before any long render."
+        }
+      ],
+      "examplesCredit": "Test outputs made with this skill's own example scripts in Blender 5.3 (EEVEE, headless). Original scene, no outside assets, no sound, no image or video model.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "blender-to-subclip",
       "name": "Blender to Subclip",
       "seoTitle": "Blender to Subclip: Render 3D Shots Into the Video Timeline (mcp-for-blender)",
@@ -3879,6 +3924,125 @@
         "channel": "Inde Navarrette",
         "license": "CC BY"
       }
+    },
+    {
+      "slug": "odysseus-styles",
+      "name": "Odysseus styles",
+      "seoTitle": "Odysseus Styles: 3,381 Animation and Image Styles with Prompts and Video Recipes",
+      "summary": "A library of 3,381 animation, motion and image styles with prompts, negative prompts, video recipes and story shapes, built as editable Subclip videos.",
+      "category": "animation",
+      "tags": [
+        "styles",
+        "catalog",
+        "art-direction",
+        "image-prompts",
+        "negative-prompts",
+        "animation",
+        "explainer"
+      ],
+      "path": "skills/odysseus-styles",
+      "skills": [
+        "odysseus-styles"
+      ],
+      "cover": "skills/odysseus-styles/cover.webp",
+      "preview": "skills/odysseus-styles/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "CC-BY-4.0",
+      "upstream": {
+        "repo": "shihaanhussain/odysseus",
+        "url": "https://github.com/shihaanhussain/odysseus",
+        "author": "Shihaan Hussain Irshad",
+        "license": "CC-BY-4.0",
+        "commit": "9a31d8e04151ce1b48bda14359c5f44d78d570dd",
+        "syncedAt": "2026-12-08",
+        "note": "Dual licence: MIT for code, CC BY 4.0 for text, prompts, data and pictures. The style data is CC BY; the prompt and video plan recipes are rewritten as text from the MIT plan.js. Both licence files are kept."
+      },
+      "addedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "examples": [
+        {
+          "path": "skills/odysseus-styles/examples/01-warli.jpg",
+          "kind": "image",
+          "caption": "Warli (History and world art)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/02-azulejo.jpg",
+          "kind": "image",
+          "caption": "Azulejo (Traditional crafts)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/03-papel-picado.jpg",
+          "kind": "image",
+          "caption": "Papel picado (Traditional crafts)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/04-stained-glass.jpg",
+          "kind": "image",
+          "caption": "Stained Glass (Print and graphic design)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/05-cyanotype.jpg",
+          "kind": "image",
+          "caption": "Cyanotype (Explainer looks)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/06-madhubani.jpg",
+          "kind": "image",
+          "caption": "Madhubani (History and world art)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/07-mola.jpg",
+          "kind": "image",
+          "caption": "Mola (Traditional crafts)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/08-paper-cut.jpg",
+          "kind": "image",
+          "caption": "Paper-cut (History and world art)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/09-sashiko.jpg",
+          "kind": "image",
+          "caption": "Sashiko (Traditional crafts)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/10-felting.jpg",
+          "kind": "image",
+          "caption": "Felting (Traditional crafts)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/11-kintsugi.jpg",
+          "kind": "image",
+          "caption": "Kintsugi (History and world art)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/12-ukiyo-e-woodblock.jpg",
+          "kind": "image",
+          "caption": "Ukiyo-e Woodblock (Painting and illustration)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/13-cross-stitch.jpg",
+          "kind": "image",
+          "caption": "Cross-stitch (Explainer looks)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/14-botanical-illustration.jpg",
+          "kind": "image",
+          "caption": "Botanical illustration (History and world art)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/15-claymorphism.jpg",
+          "kind": "image",
+          "caption": "Claymorphism (3D and miniature)"
+        },
+        {
+          "path": "skills/odysseus-styles/examples/16-isometric-illustration.jpg",
+          "kind": "image",
+          "caption": "Isometric Illustration (3D and miniature)"
+        }
+      ],
+      "examplesCredit": "Style pictures from Odysseus (github.com/shihaanhussain/odysseus) by Shihaan Hussain Irshad, CC BY 4.0. AI-generated by the Odysseus project. Unchanged.",
+      "examplesKind": "original"
     },
     {
       "slug": "open-design-motion",
