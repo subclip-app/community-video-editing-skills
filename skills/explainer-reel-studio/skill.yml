@@ -1,0 +1,16 @@
+slug: explainer-reel-studio
+name: Explainer reel studio
+seoTitle: "Explainer Reel Studio: Lecture-Style Explainer Reels With a Lip-Synced Cartoon Teacher"
+summary: A 45 to 60 s lecture-style explainer reel - a lip-synced cartoon teacher, slides that land on the spoken word, captions that build, a loop ending.
+category: explainers
+tags: [explainer, reel, shorts, lecture, presenter, lip-sync, hyperframes, captions, fact-check, loop]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/explainer-reel-studio/", author: theoardley, license: MIT, note: "Explainer Reel Studio by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2116684286837330374. Format based on @finnardley's public prompt: https://x.com/finnardley/status/2116010421740007894" }
+addedAt: 2026-12-08
+examples:
+  - file: examples/creator-example.mp4
+    caption: "Claude skills, explained in 50 seconds: the creator's example, made with the original guide and rated GOOD 65/80."
+examplesCredit: "Example by Theo (@theoardley), from the Explainer Reel Studio page, MIT."
