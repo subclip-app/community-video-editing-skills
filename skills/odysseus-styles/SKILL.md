@@ -59,6 +59,10 @@ Read `references/video-plan.md` and `references/no-slop.md` first.
 7. **Verify.** `get_timeline_contact_sheet`, then `view_current_frame` at the peaks. Run the pace check and the acceptance list in `references/video-plan.md`. Tell the creator what still needs a listen.
 8. **Export** only when asked. Record decisions with `update_project_director_brief` and finish with `write_session_summary`.
 
+## Reference
+
+- [How bees make honey, Felting style](examples/felting-bees-honey-reference.mp4) (19 s, 16:9, with sound) and its [one frame per second sheet](examples/felting-bees-honey-reference-sheet.jpg): our own test of this skill. Stills by GPT Image 2.6 Sunburst through an image generation MCP server, motion by Seedance 2 and Wan 3, voice by local TTS. Music: "destiny pizzis 100bpm" by jim68000 on [Freesound](https://freesound.org/people/jim68000/sounds/25773/), CC BY 4.0.
+
 ## Rules that always apply
 
 - **Invented people only.** Use invented people and characters in every picture and video, even when a style is close to a known look. No real person's likeness, no copied characters, logos or scenes.
