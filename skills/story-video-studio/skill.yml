@@ -11,9 +11,13 @@ license: MIT
 upstream: { url: "https://theoardley.orderly-oak.workers.dev/r/story-video-studio/", author: theoardley, license: MIT, note: "Story Video Studio (v7) by Theo, @theoardley, MIT. Creator post: https://x.com/theoardley/status/2116136448038511028" }
 addedAt: 2026-12-08
 examples:
+  - file: examples/our-room-9-reference.mp4
+    caption: "Our example: Room 9, Day 1, a motel rules thriller with a faceless night manager and a two-choice ending, local voices. No AI model."
+  - file: examples/our-room-9-contact-sheet.jpg
+    caption: "Our example as a contact sheet, one frame per second: room 9, the rule stickers, the peephole and the end card. No AI model."
   - file: examples/creator-example.mp4
     caption: "UNDER THE RIVER, Day 1, 70 s: the creator's example, made with you pick at every gate, voiced by the creator with ElevenLabs."
-examplesCredit: "Example by Theo (@theoardley), from the Story Video Studio page, MIT."
+examplesCredit: "Our examples were made with this adaptation in Subclip for 0 credits. The UNDER THE RIVER example is by Theo (@theoardley), from the Story Video Studio page, MIT."
 allowlist:
   - code: external-provider
     reason: ElevenLabs is named only to say the creator voiced their own example video with it; the workflow uses Subclip local speech and calls no outside service.

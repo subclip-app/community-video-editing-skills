@@ -34,17 +34,23 @@ The original is one prompt that installs Python packages, Playwright and Chrome,
 - **Checks and export:** frames, contact sheets and pacing analysis, then Subclip export, instead of `encode.py` and `render.py`'s checks.
 - The setup, vendor download, voice, render, sound and encode scripts of the original are not included.
 
-## Not tested
+## Examples
 
-This adaptation was not test-rendered in Subclip. The example video in `examples/creator-example.mp4` is the creator's own, made with the original prompt ("you pick" at every gate; the creator notes its voices are ElevenLabs, while the default narrator is a free local voice).
+- `examples/our-room-9-reference.mp4`: our example, "Room 9, Day 1", a 27 s motel survival thriller made with this Subclip version (details in the Reference section of [SKILL.md](SKILL.md)), with its [one-second contact sheet](examples/our-room-9-contact-sheet.jpg).
+- `examples/creator-example.mp4`: the creator's own UNDER THE RIVER episode, made with the original prompt ("you pick" at every gate; the creator notes its voices are ElevenLabs, while the default narrator here is a free local voice).
+- `preview.mp4` and `cover.jpg` are cut from our example, not from the creator's video.
 
 <!-- examples:start -->
 
 ## Examples
 
+<p align="center"><a href="examples/our-room-9-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/story-video-studio/our-room-9-reference.gif" alt="Our example: Room 9, Day 1, a motel rules thriller with a faceless night manager and a two-choice ending, local voices. No AI model." width="480"></a><br><sub>Our example: Room 9, Day 1, a motel rules thriller with a faceless night manager and a two-choice ending, local voices. No AI model. <a href="examples/our-room-9-reference.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/our-room-9-contact-sheet.jpg" alt="Our example as a contact sheet, one frame per second: room 9, the rule stickers, the peephole and the end card. No AI model." width="720"><br><sub>Our example as a contact sheet, one frame per second: room 9, the rule stickers, the peephole and the end card. No AI model.</sub></p>
+
 <p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/story-video-studio/creator-example.gif" alt="UNDER THE RIVER, Day 1, 70 s: the creator's example, made with you pick at every gate, voiced by the creator with ElevenLabs." width="480"></a><br><sub>UNDER THE RIVER, Day 1, 70 s: the creator's example, made with you pick at every gate, voiced by the creator with ElevenLabs. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
 
-<p align="center"><sub>Example by Theo (@theoardley), from the Story Video Studio page, MIT.</sub></p>
+<p align="center"><sub>Our examples were made with this adaptation in Subclip for 0 credits. The UNDER THE RIVER example is by Theo (@theoardley), from the Story Video Studio page, MIT.</sub></p>
 
 <!-- examples:end -->
 
