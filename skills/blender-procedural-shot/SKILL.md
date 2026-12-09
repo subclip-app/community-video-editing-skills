@@ -151,6 +151,18 @@ The result: one 12.5 MB `.glb`, about 938k triangles, 26 baked JPEG textures and
 
 What baking fixed: the light and soft shadows, the glassy look of the ice, the wet path, the sky. What it cannot fix, because a bake is frozen: view-dependent effects (the reflections on the wet path do not shift as the camera moves, and the ice refraction is frozen per chunk), the ocean does not move, there is no motion blur, the rider casts no shadow (the bike and rider are live and unlit by the bake), and the lens stays at 16 mm instead of the animated zoom. Re-bake when the scenery changes; the bike, the rider and the camera can change freely.
 
+### Before you export as GLB
+
+- **Sound.** A GLB carries no audio. Keep the sound as a separate WAV (or render it from Blender's sequencer or speakers as its own file), place it on the Subclip timeline under the 3D layer, and check that it lines up at the start and the end.
+- **Frame rate.** Export the GLB animation and the WAV at the same frame rate as the Subclip project (24 fps here), or the timing drifts.
+- **Rig.** Bake constraints, IK and drivers to keyframes before you export, or the rig does not move.
+- **Modifiers.** Apply Ocean, Subdivision and Geometry Nodes modifiers. Animated modifiers become static.
+- **Materials.** Procedural node materials do not carry over. Bake them, and the lighting, to textures, or everything turns into flat colours.
+- **Sky.** The procedural sky does not export. Render it as a panorama and use it on a sky dome or as the background.
+- **Camera.** Include the camera in the export. Lens (focal length) animation is not kept, only one field of view.
+- **Size.** Keep the GLB small: Draco compression, decimate detail the camera never sees, sensible texture sizes. Very large scenes are slow in the cloud renderer and can exceed the cloud credit estimate (the render then stops and charges nothing).
+- **Motion blur.** There is none in real time, so avoid very fast pans if that matters.
+
 **Why the GLB has no sound.** glTF and GLB carry geometry, materials, animation and cameras, but no audio: there is only an unratified draft audio extension, and Blender's glTF exporter does not export sound. Keep the sound as a separate WAV made from the motion data (`sound_mix.py`) and place it on the Subclip timeline under the 3D layer. It lines up because both follow the same 24 fps timeline; for a faster delivery, render the WAV with the same `--speed` as the layer's `playbackRate`.
 
 Use the plain GLB for fast previews, layout and timing; bake it when the GLB itself is the deliverable; render in Blender (route A) when you need moving water, motion blur or reflections that follow the camera.

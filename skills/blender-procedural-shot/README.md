@@ -41,6 +41,18 @@ What you will see, depending on the viewport shading:
 
 Our first `.glb` of the whole scene (19.65 MB, about 23 s to export, plain glTF colours) matched the motion and framing of the Cycles render, but looked flat: no bounce light, no glass ice, no sky. So we baked it: Cycles rendered the light, shadows, reflections and procedural detail of every static surface into textures (33 min on the M2 GPU), the sky went into a 4K dome inside the file, and the result is one 12.5 MB `.glb` with about 938k triangles and 26 baked textures, about 41 minutes from the `.blend` in all. Subclip rendered the 30 second shot from it at 720p in 23.5 s. Baking fixed the lighting, shadows, ice, wet path and sky; it cannot give reflections that follow the camera, a moving ocean, motion blur, a rider shadow or the animated zoom. The GLB carries no sound (glTF has no ratified audio, and Blender's exporter does not write any), so the WAV made from the motion data goes on the Subclip timeline under the 3D layer. Steps, timings and scripts in [SKILL.md](SKILL.md#blender-render-vs-glb-in-subclip).
 
+### Before you export as GLB
+
+- **Sound.** A GLB carries no audio. Keep the sound as a separate WAV (or render it from Blender's sequencer or speakers as its own file), place it on the Subclip timeline under the 3D layer, and check that it lines up at the start and the end.
+- **Frame rate.** Export the GLB animation and the WAV at the same frame rate as the Subclip project (24 fps here), or the timing drifts.
+- **Rig.** Bake constraints, IK and drivers to keyframes before you export, or the rig does not move.
+- **Modifiers.** Apply Ocean, Subdivision and Geometry Nodes modifiers. Animated modifiers become static.
+- **Materials.** Procedural node materials do not carry over. Bake them, and the lighting, to textures, or everything turns into flat colours.
+- **Sky.** The procedural sky does not export. Render it as a panorama and use it on a sky dome or as the background.
+- **Camera.** Include the camera in the export. Lens (focal length) animation is not kept, only one field of view.
+- **Size.** Keep the GLB small: Draco compression, decimate detail the camera never sees, sensible texture sizes. Very large scenes are slow in the cloud renderer and can exceed the cloud credit estimate (the render then stops and charges nothing).
+- **Motion blur.** There is none in real time, so avoid very fast pans if that matters.
+
 ## Tested
 
 Blender 5.3.0 on macOS, Apple M2, headless, on 2026-12-09. The example scene rebuilt from the kit in 15 seconds. The check script passed on all 720 frames: rear wheel slip 0.016 mm per frame, IK gaps under 0.17 mm, foot drift on the pedals under 0.06 mm, the subject always in frame (worst margin 0.157), the camera never closer than 0.75 m to the rock. The chunked renderer picked the Metal GPU and resumed correctly. The sound mix rendered 20 seconds at -16.0 LUFS with peaks at -1.0 dBFS. The GLB export gave a 0.9 MB file with one 30 second clip, a skinned rider and the animated camera, which Subclip's `inspect_3d_glb` accepted. The baked `.glb` of the whole scene played in a Subclip 3D layer and rendered the 30 second shot at 720p in 23.5 s on the same Mac.
