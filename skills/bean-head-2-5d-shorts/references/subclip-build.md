@@ -41,7 +41,7 @@ The template has four blocks:
 - `actors`: cards for this frame, each `{ look, opts, x, y, z, s, yaw, roll, flip, ground }`. Units are metres; a standing card is 2.25 m tall with the face near 1.6 to 1.9 m.
 - `blur`: depth of field strength in pixels (0 to 8, 5 is a good default). `flash`: 0 to 1 for a literal light flash.
 
-Character `look` (outfit object): `outfit` (`suit`, `trench`, `lab`, `toga`, `hoodie`, `vest`, `school`, `tee`, `overalls`, `dress`), `top`, `pants`, `shoes`, `tie`, `shirt`, `trim`, `hat` (`cap`, `fedora`, `hardhat`, `straw`, `pilot`, `beanie`, `tophat`), `hatCol`, `hairStyle` (`hair`, `bald`, `bun`, `long`, `pigtails`, `curly`, `spiky`), `hair`, `glasses` (`round`, `aviator`, `goggles`), `beard`, `moustache`, `goatee`, `kid`.
+Character `look` (outfit object): `outfit` (`suit`, `trench`, `lab`, `toga`, `hoodie`, `vest`, `school`, `tee`, `overalls`, `dress`), `coat` (the main clothing colour; the kit calls it `top`, renamed because Subclip's layer validator blocks any `.top` property access), `pants`, `shoes`, `tie`, `shirt`, `trim`, `hat` (`cap`, `fedora`, `hardhat`, `straw`, `pilot`, `beanie`, `tophat`), `hatCol`, `hairStyle` (`hair`, `bald`, `bun`, `long`, `pigtails`, `curly`, `spiky`), `hair`, `glasses` (`round`, `aviator`, `goggles`), `beard`, `moustache`, `goatee`, `kid`.
 
 Character `opts`: `expr` (`neutral`, `grin`, `beam`, `smile`, `smugsmile`, `smirk`, `sly`, `bored`, `sleepy`, `stern`, `angry`, `shock`, `nervous`, `think`, `laugh`, `wink`), arm poses `L` and `R` (`hang`, `hip`, `wave`, `up`, `point`, `hold`, `holdUp`, `staff`, `chin`, `mouth`, `cross`, `thumb`, or a blend `{ a, b, t }`), `propL` and `propR` (`clipboard`, `flask`, `pitchfork`, `wrench`, `briefcase`, `scroll`, `phone`, `book`, `magnifier`, `coffee`, `coin`, `pipe`), `look` (-1 to 1), `headTilt`, `blink`, `talk` (0 to 1 mouth flap on quoted lines), `walk` (0 to 1 leg phase), `squash`, `pose` (`stand` or `sit`). Check that hats never hide the brows; the `beanie` does on a front face, so prefer another hat for a main character.
 
@@ -49,12 +49,14 @@ Steps for each layer:
 
 1. Copy the template source. Rewrite the STORY block for the set and the beats it shows. Keep sets dense and alive (see style-and-motion.md).
 2. Set `data-duration` on `#world` to the layer length in seconds.
-3. `validate_runtime_layer_source` with the full source and variables `{ "duration": <seconds>, "beats": "<name:seconds,...>", "dof": true }`. Fix every error.
+3. `validate_runtime_layer_source` with the full source and variables `{ "duration": <seconds>, "beats": "<name:seconds,...>", "dof": true, "lite": false }`. Fix every error.
 4. `add_runtime_layer` with `kind: "hyperframes"`, the source, the variables, `startTime`, `endTime`, and full-frame geometry `x: 50, y: 50, width: 100, height: 100` (allowed here: the 3D world is the whole picture).
 5. One layer per set or per 8 to 15 s. Each layer's clock starts at 0 at its own start. When one camera flight crosses two layers, end the first and start the second on the same camera key so the move reads as one.
 6. Revise with `read_layer_source` and `edit_layer_source` (pass the source hash), or `update_runtime_layer` with the full source and ALL variables (it replaces them).
 
-Export time grows with the ink and blur passes, the number of cards that change pose every frame, and the shadow map. For a draft, pass `dof: false`.
+If `add_runtime_layer` or `validate_runtime_layer_source` answers "HyperFrames scripts cannot access the Subclip host or Node runtime", the source uses a name the layer sandbox blocks. That was our first failed attempt in the test: the kit's renderer used the outfit field `top` as an object (`o.top...`), and the check matches any `top`, `parent` or `opener` followed by `.` or `[`, plus the words `process`, `require` and `electron` anywhere in the script, in any case, even inside a comment or a string. Rename or wrap those uses and validate again. Layer validator rules met in the test (Subclip 2026-12-10): no `top`, `parent` or `opener` directly followed by `.` or `[` (use `Object.assign(camera, { top: ... })` for a shadow camera, and `obj.removeFromParent()` style calls instead of `obj.parent.remove`), no `process`, `require` or `electron` anywhere, no `navigator`, `location` or `history` identifiers, no dynamic imports, and only `three@0.181.2` from jsDelivr as a module import. The template already follows them. The full source (about 70 KB) is sent in the `source` field of `add_runtime_layer`: copy it whole and check that the returned `sourceBytes` matches.
+
+Export time grows with the ink and blur passes, the number of cards that change pose every frame, and the shadow map. Renderers without a GPU (Subclip's cloud export, Linux without a GPU) draw this layer at about 6 s per frame at full quality (measured in a software WebGL browser). In the test, a full-quality cloud export of the 19.3 s layer stopped at frame 268 of 579 twice ("no new frame for 300 s") and failed; failed cloud renders are not charged. Pass `lite: true` for every cloud export: it renders at half resolution with a smaller shadow map and no blur or multisampling, about 0.4 s per frame in the same software browser, and the cloud export then finished (about 25 minutes on the saver tier, 4 credits). The picture is a little softer; at 720p it is hard to see. `dof: false` alone turns off the blur only. On a Mac with a GPU a full-quality frame takes about 0.1 s, so keep `lite: false` while you build and check frames, and switch it on with `update_runtime_layer` (all variables) just before a cloud export.
 
 ## 4. Look before you go on
 
@@ -66,13 +68,15 @@ Saved source is not proof. For every composition: `seek_timeline` to its middle 
 - faces pure white in every light;
 - signs readable and inside their boards.
 
+`check_text_layout` treats the full-frame world layer as a text graphic, so it reports a text collision with every caption page, and it does not detect cartoon faces. Check caption placement against the faces by eye on the contact sheet instead (in the test, captions at `positionY` 80 stayed clear of every face).
+
 ## 5. Captions
 
 The original: 1 to 2 words, Lilita One, white with a black outline, centred at about 65% of the height, a small pop.
 
 1. `list_dynamic_caption_presets`, then `apply_dynamic_caption_preset` with a bold clean preset.
-2. `update_caption_style`: a heavy rounded display font from `list_fonts` (Lilita One if present), white text, a thick dark outline, no background, `positionY` about 65.
-3. `arrange_dynamic_caption_pages` with at most 2 words per page.
+2. `update_caption_style`: a heavy display font from `list_fonts` (Lilita One is not in Subclip's list; Archivo Black at about 78 px reads well), `fontStyle: "normal"` (the default preset sets italic on some words), white text, a thick dark outline, no background, `letterSpacing` 1 (with the preset's "pop" animation the word gaps of a heavy font look closed; another batch test found that the "fade" animation keeps normal gaps), `positionY` about 65 (move it lower, about 80, when the faces sit in the middle of the frame).
+3. `arrange_dynamic_caption_pages` with `byPhrase: { maxWords: 2 }`. It never ends a page on a leaning word such as "a" or "the", so a few pages keep 3 short words; that is fine.
 4. `check_text_layout` until clean: no caption over a face or the key prop.
 
 ## 6. Sound

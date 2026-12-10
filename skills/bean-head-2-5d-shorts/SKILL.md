@@ -42,7 +42,7 @@ Ask once if unknown: the story (or "you pick"), the length (full 40 to 65 s, or 
 5. **Cast (checkpoint 2).** Design a new cast with the outfit and face options in the layer's renderer. Show a lineup still to the creator before building the whole film.
 6. **The world layer.** Start from [assets/bean-world-layer.html](assets/bean-world-layer.html). Keep the ENGINE and CHARACTER RENDERER blocks. Rewrite the STORY block: the set, the cast, the beats, the actions on each word and the camera keys. Set `data-duration` and the `duration` variable to the layer length and pass the word times in the `beats` variable. One layer per set or per 8 to 15 s of film, full frame (the world is the background), butting against its neighbours. `validate_runtime_layer_source`, then `add_runtime_layer` with `kind: "hyperframes"`.
 7. **Stills (checkpoint 3).** `seek_timeline` and `view_current_frame` in the middle of every composition, then `get_timeline_contact_sheet` across the film. No empty set, no hat-only or cropped face, no camera inside a wall, every shot has a face or a named story object doing something. Fix with `read_layer_source` and `edit_layer_source`, and look again.
-8. **Captions.** `apply_dynamic_caption_preset`, `update_caption_style` (1 to 2 words, bold, white with a thick black outline, centred at about 65% of the height), `arrange_dynamic_caption_pages`, `check_text_layout`.
+8. **Captions.** `apply_dynamic_caption_preset`, `update_caption_style` (1 to 2 words, bold, `fontStyle: "normal"`, white with a thick black outline, centred at about 65% of the height), `arrange_dynamic_caption_pages`, then check faces by eye on a contact sheet (`check_text_layout` cannot see cartoon faces).
 9. **Sound.** Real effects on actions and camera moves, about 8 per 10 s, about 12 dB under the voice, from `search_public_audio` and `import_public_asset_to_timeline` (keep the attribution). A light playful music bed about 20 dB under the voice, new for every video. `duck_audio_under_speech`, `normalize_audio_loudness` to -14 LUFS.
 10. **Export** only when asked: `get_export_configuration`, `list_render_queue`, one `export_video`, `get_export_status`.
 11. **Record** the story, sources, cast, beats and checks with `update_project_director_brief` and `write_session_summary`.
@@ -54,7 +54,7 @@ Keep one explicit `projectId` on every project call and make one edit call at a 
 - Default: local voice, local transcription, HyperFrames three.js layers, licensed or owned sounds. 0 Subclip credits.
 - Optional paid steps: a cloud voice (`generate_speech`) or `generate_music`. Quote with `estimate_ai_generation`, say the total, wait for a yes. Never generate images or video: every frame is drawn in code.
 - The original used a paid cloud voice (one take, cost stated first). Subclip local speech replaces it by default.
-- Export time grows with the ink and depth of field passes. Set the `dof` variable to `false` for a faster draft.
+- Export time grows with the ink and depth of field passes. Renderers without a GPU, including Subclip's cloud export, take about 6 s per frame at full quality, and a full-quality cloud export stalled in the test. Before a cloud export set `lite: true` (half resolution, no blur, about 15 times faster) with `update_runtime_layer`; keep it off while you build on a Mac with a GPU.
 
 ## Verification
 
@@ -67,6 +67,14 @@ Keep one explicit `projectId` on every project call and make one edit call at a 
 
 ## Reference
 
-The worked example inside [assets/bean-world-layer.html](assets/bean-world-layer.html) is "The Dancing Plague": Strasbourg, July 1518, a woman starts dancing in the street and does not stop, dozens join her, and the city council hires a band and builds a stage to cure it. One cobbled street with half-timbered houses, a well, a racing town clock, bunting, pigeons, chimney smoke, a stage that rises on "build a stage", a 3D "!" over the councilman, and one camera flight from her face to a high wide of the square. The [stills sheet](examples/our-layer-stills-sheet.jpg) shows it at 1 s steps, rendered from the layer code in a local browser check. The run in Subclip with a local voice and captions is still to be done.
+Our test in Subclip on 2026-12-10, made by following this skill: [dancing-plague-reference.mp4](examples/dancing-plague-reference.mp4), "The Dancing Plague", 19.3 s at 1080x1920. Strasbourg, July 1518: a woman starts dancing in the street and does not stop, dozens join her, and the city council hires a band and builds a stage to cure it.
+
+- Picture: one HyperFrames layer from [assets/bean-world-layer.html](assets/bean-world-layer.html), word times passed in the `beats` variable. One cobbled street with half-timbered houses, a well, a racing town clock, bunting, pigeons, chimney smoke, a stage that rises on "build a stage", a 3D "!" over the councilman, and one camera flight from her face to a high wide of the square.
+- Voice: Subclip local speech (voice Jean), word times from local transcription, three misheard words fixed with `update_caption_words`.
+- Captions: the default preset changed to Archivo Black 78 px, normal style (the preset had italic words), white text, a dark outline, letter spacing 1, pages of 2 words (a few keep 3 short words), lowered to 80% of the height so no page sits on a face.
+- Export: Subclip cloud, saver tier, 720p, with `lite: true` on the layer, 4 credits. The first full-quality cloud export stalled at frame 268 of 579 and failed (not charged).
+- Found after the export: during the fast move on "council" (about 12.4 s) the camera passed through the well's roof for about 0.2 s. The straight line between two camera keys crossed the well. The keys in the asset were moved after the test, so the example still shows it. Check every fast move at 0.1 s steps and keep each straight key-to-key path clear of roofs, walls and the well.
+- No music or sound effects in this short test. No AI model.
+- The [stills sheet](examples/our-layer-stills-sheet.jpg) shows the layer at 1 s steps.
 
 Adapted for Subclip from [Ricks Clips Style Kit](https://stickstyle.pages.dev/) by caesar ([@caesarscales](https://x.com/caesarscales)), MIT

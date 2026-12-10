@@ -1293,6 +1293,7 @@
         "bean-head-2-5d-shorts"
       ],
       "cover": "skills/bean-head-2-5d-shorts/cover.jpg",
+      "preview": "skills/bean-head-2-5d-shorts/preview.mp4",
       "adaptedBySubclip": true,
       "license": "MIT",
       "upstream": {
@@ -1304,6 +1305,11 @@
       "addedAt": "2026-12-10",
       "updatedAt": "2026-12-10",
       "examples": [
+        {
+          "path": "skills/bean-head-2-5d-shorts/examples/dancing-plague-reference.mp4",
+          "kind": "video",
+          "caption": "Our test made with this skill in Subclip: The Dancing Plague 1518, 19.3 s, local voice, one three.js world layer and captions. No AI model."
+        },
         {
           "path": "skills/bean-head-2-5d-shorts/examples/our-layer-stills-sheet.jpg",
           "kind": "image",
@@ -1320,7 +1326,7 @@
           "caption": "The creator's bean-head roster, drawn in code with the same character renderer."
         }
       ],
-      "examplesCredit": "The first example was made for this adaptation from the layer in assets/, no AI model. The other two are by caesar (@caesarscales), from the Ricks Clips Style Kit, MIT.",
+      "examplesCredit": "The first two examples were made for this adaptation in Subclip from the layer in assets/, no AI model. The other two are by caesar (@caesarscales), from the Ricks Clips Style Kit, MIT.",
       "examplesKind": "original"
     },
     {

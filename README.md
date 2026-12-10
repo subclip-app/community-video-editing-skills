@@ -367,7 +367,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/bean-head-2-5d-shorts"><img src="skills/bean-head-2-5d-shorts/cover.jpg" alt="Bean-head 2.5D story shorts preview" width="100%"></a><br>
+<a href="skills/bean-head-2-5d-shorts"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bean-head-2-5d-shorts.gif" alt="Bean-head 2.5D story shorts preview" width="100%"></a><br>
 <h4><a href="skills/bean-head-2-5d-shorts">Bean-head 2.5D story shorts</a></h4>
 <sub>2.5D animation story shorts: bean-head cards in an inked three.js world, one continuous camera flight, local voice and 1 to 2 word captions.</sub><br>
 <sub>Adapted from <a href="https://stickstyle.pages.dev/">stickstyle.pages.dev/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/bean-head-2-5d-shorts">View on subclip.app</a></sub>

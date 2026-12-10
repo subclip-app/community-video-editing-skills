@@ -28,7 +28,8 @@ Close skills: [stickman-whatif-studio](../stickman-whatif-studio/README.md) (the
 
 ## Examples
 
-- [our-layer-stills-sheet.jpg](examples/our-layer-stills-sheet.jpg): our worked example layer, one frame per second, rendered from the layer code in a local browser check. No AI model.
+- [dancing-plague-reference.mp4](examples/dancing-plague-reference.mp4): our 19.3 s test made with this skill in Subclip, local voice and captions. No AI model.
+- [our-layer-stills-sheet.jpg](examples/our-layer-stills-sheet.jpg): the same layer, one frame per second. No AI model.
 - [creator-soldier-stills.jpg](examples/creator-soldier-stills.jpg): stills from the creator's three.js example "The Soldier Who Never Left", from the kit.
 - [creator-cast-roster.jpg](examples/creator-cast-roster.jpg): the creator's character roster sheet, drawn with the same renderer, from the kit.
 
@@ -41,7 +42,7 @@ The original is a folder for Claude Code with a rulebook, a 19-video style study
 - **Voice:** Subclip local speech by default; a paid cloud voice only after a quote and a yes. No account or key is needed.
 - **Word timing, captions, glow and mix:** Subclip transcription, dynamic captions, the layer's own grade, and native audio items with ducking and loudness. The command-line finishing steps are gone.
 - **Motion QA:** the creator's measuring script is not included; the same targets are checked with Subclip contact sheets.
-- **The character renderer** (`characters/rick.js` and the dress outfit from `rick_ext.js`) is included inside the layer, unchanged apart from removing module exports.
+- **The character renderer** (`characters/rick.js` and the dress outfit from `rick_ext.js`) is included inside the layer. Changes: module exports removed, and the outfit colour field `top` renamed to `coat` because Subclip's layer validator blocks any `.top` property access.
 
 Not included, on purpose: the study frame sheets, transcripts, scripts and stats of the studied channel's videos and the set-quality reference frames from another channel (`reference/`): those frames and words belong to their creators. Also not included: the Lilita One font file, the kit's Python tools and the vendored `toon.ts` from claude-animated-shorts (the layer does not use it). The two videos the creator posted alongside the article are the studied channel's own videos, so they are not used as examples here.
 
@@ -49,11 +50,13 @@ The kit is not affiliated with or endorsed by the channel it studies, and neithe
 
 ## Test status
 
-The layer was checked by rendering its frames in a local browser (no errors, all beats draw). The full test in Subclip (local voice, layer, captions, export) and our hero preview are still to be done.
+Tested in Subclip on 2026-12-10 with local speech, local transcription, captions and one world layer, exported in the Subclip cloud (saver tier, `lite: true`, 4 credits). One camera move in that test passed through a roof for about 0.2 s; the template's camera keys were fixed afterwards. See the Reference section of SKILL.md. Not yet tested: music and sound effects, and a full 40 to 65 s film with several layers.
 
 <!-- examples:start -->
 
 ## Examples
+
+<p align="center"><a href="examples/dancing-plague-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bean-head-2-5d-shorts/dancing-plague-reference.gif" alt="Our test made with this skill in Subclip: The Dancing Plague 1518, 19.3 s, local voice, one three.js world layer and captions. No AI model." width="480"></a><br><sub>Our test made with this skill in Subclip: The Dancing Plague 1518, 19.3 s, local voice, one three.js world layer and captions. No AI model. <a href="examples/dancing-plague-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/our-layer-stills-sheet.jpg" alt="Our example layer, The Dancing Plague 1518: one frame per second, drawn in code with three.js. No AI model." width="720"><br><sub>Our example layer, The Dancing Plague 1518: one frame per second, drawn in code with three.js. No AI model.</sub></p>
 
@@ -61,7 +64,7 @@ The layer was checked by rendering its frames in a local browser (no errors, all
 
 <p align="center"><img src="examples/creator-cast-roster.jpg" alt="The creator's bean-head roster, drawn in code with the same character renderer." width="720"><br><sub>The creator's bean-head roster, drawn in code with the same character renderer.</sub></p>
 
-<p align="center"><sub>The first example was made for this adaptation from the layer in assets/, no AI model. The other two are by caesar (@caesarscales), from the Ricks Clips Style Kit, MIT.</sub></p>
+<p align="center"><sub>The first two examples were made for this adaptation in Subclip from the layer in assets/, no AI model. The other two are by caesar (@caesarscales), from the Ricks Clips Style Kit, MIT.</sub></p>
 
 <!-- examples:end -->
 
