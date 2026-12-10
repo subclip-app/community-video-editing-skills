@@ -1,0 +1,24 @@
+Source and license notice
+
+This skill is adapted for Subclip from the free Blender kit "fuckscales-blender"
+by F*ck Scales (@fuckscales on X, https://x.com/fuckscales/status/2130618579037110441),
+shared through https://www.fuckscales.com/.
+
+The kit's skill file and its two PDF shot books state no license. The method
+was rewritten in our own words for Subclip and the Blender MCP. No text, frame
+prompts, code, images or layouts from the kit are copied here: the recipe notes,
+the code and the battery x-ray example in this folder are our own. The credit
+to the creator is part of this skill and must stay with it.
+
+The kit also contains the creator's own Blender MCP server and add-on, which
+are marked MIT in their own files. They are not included, installed or used by
+this skill; it works with the Blender MCP the creator already has connected.
+
+Because no license is stated for the kit's skill and shot books, the rights to
+adapt and redistribute the creator's method have not been granted in writing.
+Before relying on this skill, confirm permission with the creator. If the
+creator asks for changes or removal, this skill will be changed or removed.
+
+The original wording in this folder is offered under the MIT License of the
+community-video-editing-skills repository (see the LICENSE file at the
+repository root). This notice is not a license grant from the creator.

@@ -1272,6 +1272,58 @@
       "examplesKind": "original"
     },
     {
+      "slug": "blender-explainer-shots",
+      "name": "Blender explainer shots",
+      "seoTitle": "Blender Animation Shots for 3D Explainer Videos: X-Rays, Labels, Maps and Charts via Blender MCP, Recorded Into Subclip",
+      "summary": "Blender animation shots for 3D explainer videos (x-rays, labels, maps, charts, UI widgets) built via the Blender MCP, recorded from the viewport into Subclip.",
+      "category": "3d",
+      "tags": [
+        "blender",
+        "blender-animation",
+        "blender-mcp",
+        "3d-explainer",
+        "x-ray-animation",
+        "motion-graphics",
+        "viewport-recording",
+        "recipes"
+      ],
+      "path": "skills/blender-explainer-shots",
+      "skills": [
+        "blender-explainer-shots"
+      ],
+      "cover": "skills/blender-explainer-shots/cover.jpg",
+      "preview": "skills/blender-explainer-shots/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://www.fuckscales.com/",
+        "author": "F*ck Scales (@fuckscales)",
+        "license": "Not stated",
+        "note": "Free Blender kit (skill file, two PDF shot books and the creator's own Blender MCP) shared on X (https://x.com/fuckscales/status/2130618579037110441). No license stated for the skill and shot books. Rewritten in our own words with our own example; the kit's MCP is not used. Permission must be confirmed with the creator."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/blender-explainer-shots/examples/battery-xray-test.mp4",
+          "kind": "video",
+          "caption": "Our example: a lithium cell x-ray built in Blender via MCP, viewport recorded, voice, captions and music in Subclip. No AI model."
+        },
+        {
+          "path": "skills/blender-explainer-shots/examples/blender-viewport-take.mp4",
+          "kind": "video",
+          "caption": "Our example: the raw Subclip recorder take of the Blender 5.3 viewport playing the shot, sped up to time. No AI model."
+        },
+        {
+          "path": "skills/blender-explainer-shots/examples/battery-xray-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example: one frame per second of the finished test, from the opaque cell to all three labels. No AI model."
+        }
+      ],
+      "examplesCredit": "Our own test of this skill: Blender 5.3 driven through the Blender MCP, recorded with the Subclip recorder, finished in Subclip with a local voice and local captions, edited by Claude Opus 5.5 over MCP. Music: Mysterious Background Music by Antenalosmusic (CC0, Freesound). 1 cloud render credit.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "blender-procedural-shot",
       "name": "Procedural Blender shots from code",
       "seoTitle": "Procedural Blender Shots From Python: Staged Build, IK Rigs, Chunked Render, Sound From Motion",
