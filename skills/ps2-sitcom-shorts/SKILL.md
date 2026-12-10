@@ -18,7 +18,7 @@ The general mechanics of a recurring AI cast (show bible, turnaround sheets, one
 - **A fixed three-role sitcom**: the calm enabler with a one-word opener on every line (the creator's own cast opens with a flat hum), the hype friend, and the voice of reason who loses every argument.
 - **The PS2 aesthetic in the prompts**: low-poly sheets and empty sets that read as an early 2000s console cutscene.
 - **Seedance prompts for talking clips**: six fixed blocks, references tagged in order, 9:16 at 720p.
-- **The finish**: tail trim, 1.5x speed with the voice pitch kept, bold yellow subtitles at the bottom.
+- **The finish**: tail trim, 1.5x speed with the voice pitch put back, bold yellow subtitles at the bottom.
 
 ## Before you start
 
@@ -67,11 +67,12 @@ Wait on `get_ai_operation` (do not resubmit a slow job). If `generate_ai_media` 
 
 The original kit finished with shell scripts. Here every step is native and stays editable. Use the episode cut from `cartoon-episodes` (`references/subclip-assembly.md` in that skill: import order, trims, levels, duration, frame review), with these format-specific changes. Full notes in `references/subclip-finish.md`.
 
-1. **Trim the tail.** Seedance often ends on a fade to black. Find the last good frame with `view_current_frame` and cut it with `trim_media_item` (or `sourceEndTime` in `update_media_item`). Butt clip 2 against clip 1.
-2. **Speed 1.5x.** `update_media_item` with `playbackRate: 1.5` and `endTime` = start + source length / 1.5 (it ignores `duration`). The export mixes audio with a tempo filter, so voices keep their pitch. Listen once in the preview.
-3. **Yellow subtitles.** `transcribe_project` with the exact `mediaItemId`, `mode: "local"`, `language: "en"`, after the speed change so timings match. Fix words with `update_caption_words` (keep the opener as its own word). Then `update_caption_style`: bold sans (Arial or Inter), weight 800, `textColor: "#FFE600"`, black stroke about 3, no shadow, no box, `fontStyle: "normal"` (the default preset leaves every word italic), `positionY` about 78 to 80 with `verticalAnchor: "bottom"`, one short line per spoken line. This yellow look is part of the format, so it replaces the default caption preset.
-4. **The PS2 look.** Most of the crunch must come from the prompt (low-poly, blurry low-res textures, flat baked light). Subclip has no nearest-neighbour downscale effect, so the hard pixel blocks of the original finish are not reproducible natively. Optional and subtle: `add_media_effect` with `contrast` and `saturation` for the slightly washed console grade, and a very light `noise`. Call `list_element_catalog` for the live effect list and parameters first. Say plainly in the brief that the pixel step is approximate.
-5. Set the length with `set_project_duration` (no blank tail). Check the cut with `get_timeline_contact_sheet` and `view_current_frame` at each line, each cut and the last frame.
+1. **Trim the tail.** Seedance often ends on a fade to black or a beat of silence after the last word. Find the last good frame with `view_current_frame` and the end of the last word in the audio, then cut just after it. Butt clip 2 against clip 1.
+2. **Speed 1.5x.** `trim_media_item` with `sourceStartTime`, `sourceEndTime` and `playbackRate: 1.5` sets the trim and the speed in one call and works out the new `endTime` itself (`update_media_item` ignores `duration`; there you must set `endTime` = start + source length / 1.5).
+3. **Yellow subtitles.** `transcribe_project` with the exact `mediaItemId`, `mode: "local"`, `language: "en"`, after the speed change so timings match. New captions arrive with per-word styling from the default preset (a serif, white, many words italic), so call `update_caption_style` after transcription, never only before it: bold sans (Arial or Inter), weight 800, `textColor: "#FFE600"`, black stroke about 3, `shadowBlur: 0` and `shadowColorOpacity: 0`, `letterSpacing: 0`, no box, `fontStyle: "normal"`, `positionY` about 78 to 80 with `verticalAnchor: "bottom"`. Then fix words and punctuation with `update_caption_words` (keep the opener as its own word; make sure no caption word ends after the clip). One short line per spoken line. This yellow look is part of the format, so it replaces the default caption preset.
+4. **Keep the voice pitch.** A sped-up video item is exported with its sound resampled, so the voices come out about 1.5x higher, like a chipmunk (measured in our test: 208 Hz became 276 Hz). Fix it after the captions (the order we tested): `extract_timeline_audio` with `scope: "item"`, the clip's `itemIds`, `mode: "mixdown"` and `addToTimeline: true` renders the sped-up sound with a tempo filter that keeps the pitch and places it at the clip's start; then mute the video item with `update_media_item` `muted: true`. Redo this step (delete the old audio item first) whenever you change the trim or the speed. Listen to one line of the export.
+5. **The PS2 look.** Most of the crunch must come from the prompt (low-poly, blurry low-res textures, flat baked light). Subclip has no nearest-neighbour downscale effect, so the hard pixel blocks of the original finish are not reproducible natively. Optional and subtle: `add_media_effect` with `contrast` and `saturation` for the slightly washed console grade, and a very light `noise`. Call `list_element_catalog` for the live effect list and parameters first. Say plainly in the brief that the pixel step is approximate.
+6. Set the length with `set_project_duration` (no blank tail). Check the cut with `get_timeline_contact_sheet` and `view_current_frame` at each line, each cut and the last frame.
 
 Export only when asked: `get_export_configuration`, then `export_video`. Record decisions and failed checks with `update_project_director_brief` and `write_session_summary`.
 
@@ -84,7 +85,7 @@ Caption the post with the punchline or the first line plus a question. Post the 
 - [ ] Every face and outfit matches its sheet in every shot.
 - [ ] First line at 0 s, lines under 8 words, at most two speakers per clip.
 - [ ] Sets empty, no letters on screens or signs, no baked subtitles.
-- [ ] Tail fade trimmed, 1.5x speed, voices at normal pitch.
+- [ ] Tail trimmed, 1.5x speed, voices at normal pitch (extracted audio on the timeline, video muted).
 - [ ] Yellow captions at the bottom, readable, clear of mouths.
 - [ ] 9:16, about 10 to 20 s, credits quoted and approved before every clip.
 

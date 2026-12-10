@@ -4,19 +4,21 @@ The original kit finished each episode with two shell scripts: one trimmed the f
 
 | Original step | Subclip tool | Status |
 | --- | --- | --- |
-| Cut the fade to black at the end of each clip | `view_current_frame` to find the last good frame, then `trim_media_item` or `update_media_item` with `sourceEndTime` | Native |
+| Cut the fade to black (or the silent beat) at the end of each clip | `view_current_frame` to find the last good frame, then `trim_media_item` with `sourceEndTime` | Native |
 | Join the clips | Import both with `import_ai_operation_to_timeline`, place clip 2 at clip 1's `endTime` with `update_media_item` | Native |
-| Speed 1.5x, voice pitch kept | `update_media_item` with `playbackRate: 1.5` and a new `endTime` (source seconds / 1.5) | Native. The export mixes speed-changed audio with a tempo filter, so pitch stays natural. Listen to one line in the preview |
+| Speed 1.5x | `trim_media_item` with `playbackRate: 1.5` (it recalculates `endTime`) | Native |
+| Voice pitch kept at 1.5x | `extract_timeline_audio` (scope item, mixdown, `addToTimeline: true`), then `update_media_item` `muted: true` on the video | Native, one extra step. Without it the export plays the voices about 1.5x higher |
 | Yellow subtitles at the bottom | `transcribe_project` (local, `en`, exact `mediaItemId`), `update_caption_words`, `update_caption_style` | Native |
 | Low-resolution crunch (scale down to 480x854 with hard pixel edges, then back up) | No equivalent | Missing. See below |
 | Slight grade (a touch less contrast, a little brighter, a little more colour) | `add_media_effect` with `contrast` and `saturation`, tuned with `update_media_effect` | Native, approximate |
 
-## Speed and timing
+## Speed, pitch and timing
 
 - Do the speed change before captions so word timings follow the faster clip.
-- `update_media_item` ignores `duration`; set `endTime`. Example: a 10.0 s clip starting at 0 becomes `playbackRate: 1.5`, `endTime: 6.667`.
+- `trim_media_item` with `sourceStartTime`, `sourceEndTime` and `playbackRate: 1.5` sets trim and speed together and works out `endTime`. `update_media_item` ignores `duration`; if you use it, set `endTime` yourself. Example: a 10.0 s clip starting at 0 becomes `playbackRate: 1.5`, `endTime: 6.667`.
+- Pitch: tested on 2026-12-10 with a cloud export, a video item at `playbackRate: 1.5` keeps its sound but resamples it, so the voices rise by about the same factor (median voice 208 Hz in the source, 276 Hz in the export). `extract_timeline_audio` renders the same item's sound with a tempo filter instead (216 Hz, pitch kept). So after the captions: extract the clip's sound as a mixdown with `addToTimeline: true`, mute the video item, and export. One audio item per clip; if you change a trim or the speed later, delete that audio item and extract again.
 - Check the boundary with `view_current_frame` a few frames before and after the cut.
-- Finish with `set_project_duration` at the last clip's end so there is no blank tail.
+- Finish with `set_project_duration` at the last clip's end so there is no blank tail. It refuses while a caption word runs past the end; shorten that word's `endMs` first.
 
 ## Caption style
 
@@ -26,12 +28,12 @@ Starting point, then judge it on real frames:
 update_caption_style {
   projectId, font: "Arial", fontWeight: 800, fontSize: <about 6 to 7 percent of the frame height>,
   textColor: "#FFE600", strokeColor: "#000000", strokeWidth: 3,
-  shadowColorOpacity: 0, backgroundColorOpacity: 0,
+  fontStyle: "normal", shadowColorOpacity: 0, shadowBlur: 0, letterSpacing: 0, backgroundColorOpacity: 0,
   positionX: 50, positionY: 80, verticalAnchor: "bottom", textTransform: "none"
 }
 ```
 
-- The default caption preset sets italic on every word. Pass `fontStyle: "normal"` in `update_caption_style` too, or the yellow lines stay slanted.
+- Transcription gives every new word its own style override from the default preset (a serif font, white, italic on many words, a soft shadow). `update_caption_style` clears the fields it changes from those overrides, so run it after `transcribe_project`, and include `font`, `textColor`, `fontStyle: "normal"`, `shadowBlur: 0` and `letterSpacing: 0`. A style set only before transcription does not reach the new words.
 - One caption page per spoken line. Split longer pages with `update_caption_words` if a page holds two speakers.
 - Keep the enabler's opener as its own word so it shows every time.
 - Captions sit below the mouths. If a close-up puts a chin near the bottom, raise `positionY` a little rather than covering the mouth.

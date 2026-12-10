@@ -4,7 +4,8 @@ seoTitle: "PS2 Graphics AI Sitcom Shorts: Early 2000s Aesthetic With Seedance (m
 summary: AI sitcom shorts in PS2 graphics, the early 2000s aesthetic: recurring cast sheets, Seedance prompts with reference images, 1.5x speed, yellow captions.
 category: animation
 tags: [ps2-aesthetic, ai-sitcom, retro-game, seedance, nano-banana, vertical-video, comedy]
-cover: cover.svg
+cover: cover.jpg
+preview: preview.mp4
 adaptedBySubclip: true
 license: Not stated
 upstream: { url: "https://sauce.maubaron.com/r/ps2", author: "Mau Baron (@maubaron)", license: Not stated, note: "Free PS2 sitcom kit shared on X (https://x.com/maubaron/status/2130682170108977659). No license stated. Rewritten in our own words with our own cast; permission must be confirmed with the creator." }
@@ -12,3 +13,8 @@ addedAt: 2026-12-10
 allowlist:
   - code: external-provider
     reason: "Model names (Seedance, Nano Banana, Codex) describe Subclip's live list_ai_models catalog and the creator CLI option, not direct provider API calls."
+examples:
+  - file: examples/ps2-sitcom-test-hot-tub.mp4
+    caption: "Our test: a hot tub on floor four. Nano Banana cast and set, a 4 s Seedance 2.5 clip, 1.5x with pitch kept, yellow captions."
+examplesCredit: "Made with this adaptation in Subclip: two Nano Banana 2.1 stills (5.72 credits), one 4 s Seedance 2.5 clip at 480p (34.96 credits) and cloud renders, edited by Claude Opus 5.5 over MCP. Our own cast, not the creator's. The creator's own episodes are on x.com/maubaron."
+examplesKind: test
