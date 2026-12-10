@@ -46,13 +46,13 @@ Same reference file. 230 to 290 words for a full short (about 95 s at 160 words 
 
 Read `references/sound-and-captions.md`. The narrator is a calm, warm, low male storyteller voice; each speaking character gets a different voice that fits age, size and mood.
 
-- Free and for tests: `list_local_voices`, `generate_local_speech` (one call per line), `import_generated_audio_to_timeline`.
+- Free and for tests: `list_local_voices`, `generate_local_speech` (one call per line or per two short lines; a whole script in one call can time out), `import_generated_audio_to_timeline`. Pick a low male voice such as `javert` for the narrator. The local voice leaves 1 to 2 s pauses between sentences, so plan to tighten them.
 - Cloud, as in the kit: the kit used ElevenLabs. Offer `get_voice_samples`, let the creator pick, `set_approved_voice`, then `generate_speech` with an ElevenLabs model from `list_ai_models` (for example `elevenlabs-v3`) and `import_speech_to_timeline`. One take per line; do not re-roll a take for taste.
-- Place the lines back to back on the timeline. First word at 0.00 s. Gaps longer than about 0.35 s get closed up, except a pause of about 0.8 s before a marked punchline. Move the audio items with `update_audio_item`; trim long silences off a line with its start and end trims. The voice is the clock for everything after this.
+- Place the lines back to back on the timeline. First word at 0.00 s. Gaps longer than about 0.35 s get closed up, except a pause of about 0.8 s before a marked punchline. To tighten, find the speech and pause ranges in each line (the waveform, or a reference transcription), import the same file once per sentence and set each copy's `sourceStartTime`, `sourceEndTime`, `startTime` and `endTime` with `update_audio_item` (pass `extendProject: true` once you pass the project end). In our test this took 32 s of local speech down to a 23 s cut. The voice is the clock for everything after this.
 
 ## Step 4: Word timing
 
-`transcribe_project` in `mode: "local"` with the narration `audioItemId` (one item per call, wait for `get_transcription_status`). Correct names and numbers to the script with `update_caption_words`. Check the pace: about 2.7 words a second. Keep this word list; the shot list and captions are timed to it.
+`transcribe_project` in `mode: "local"` with the narration `audioItemId` (one item per call, wait for `get_transcription_status`). When the voice is many short trimmed pieces, `allTimelineClips: true` transcribes them in one job and worked in our test. Local Whisper drops punctuation and misspells names (it wrote "Jessup" for "Jessop"): put back every comma and full stop and fix names and numbers to the script with `update_caption_words`. Check the pace: about 2.7 words a second. Keep this word list; the shot list and captions are timed to it.
 
 ## Step 5: Shot list
 
@@ -72,12 +72,12 @@ With Nano Banana pass earlier images as `sourceAssets` with `role: "reference"` 
 
 Read `references/camera-and-clips.md`. Choose a route per clip and say which in the quote:
 
-- Start frame route (default, cheapest): a 9:16 start frame per clip made from the sheets and the location (Nano Banana or Codex), then `generate_ai_media` kind video with `wan-3` (the kit's HappyWan is not in Subclip; Wan 3 is the closest) and the frame as `role: "start_frame"` or the model's image input. The start frame keeps the cast on model.
+- Start frame route (default, cheapest): a 9:16 start frame per clip made from the sheets and the location (Nano Banana or Codex), then `generate_ai_media` kind video with `wan-3` (the kit's HappyWan is not in Subclip; Wan 3 is the closest) and the frame in `sourceAssets` with `role: "start_frame"` (tested: Wan 3 takes one image and uses it as the first frame). The start frame keeps the cast on model. One good start frame can feed two clips with different actions and camera moves; in our test Wan 3 even added its own whip cut inside a 4 s clip when the prompt asked for two shots.
 - Reference route: `seedance-2.5` with the style key, location and sheets as `role: "reference"` images and no start frame (on Subclip's Seedance 2.5 a start frame cannot be combined with references). Use it when a clip needs a character from an angle no start frame shows.
 
 Write each clip prompt as timed shots with whips between them (`SHOT 1 (0.0 to 1.4 s): [shot], WHIP RIGHT TO SHOT 2 (1.4 to 2.8 s): [shot]`). Camera never stops; foreground passes beside the lens, never through objects; keeps moving until the last frame. Ask for no music and no text. Pass `generateAudio: false` unless you want the model's sound effects. Draft at 480p, check the first clip against the sheets before generating the rest, re-roll a miss once with the problem named, then make keepers at 720p if the budget allows. Keep every operation ID, poll `get_ai_operation`, import with `import_ai_operation_to_timeline`, and set each shot's window with `update_media_item` and `trim_media_item`. A clip can feed several shots: import it again and trim each copy.
 
-Shots you do not animate get a native push-in or lateral drift with `add_media_keyframe` (scale 1.0 to 1.08, or x moving 3 to 5 percent), never a still frame.
+Shots you do not animate get a native push-in or lateral drift with `add_media_keyframe` (`sourceZoom` from about 1.3 to 1.5, or `focusX` / `focusY` moving across the picture), never a still frame. Crops of a 9:16 start frame read well. Crops of a white-background character sheet break the painted look and are hard to frame on a 9:16 canvas; when the budget allows, make one more start frame instead, or reuse a moment of a generated clip.
 
 ## Step 8: Captions
 
@@ -104,6 +104,7 @@ Quote with `estimate_ai_generation` for the exact inputs. Examples from the cata
 - `references/sound-and-captions.md`: voice casting, caption spec, effects on cuts, music and stop-downs, levels.
 - `references/subclip-workflow.md`: tool map from the kit to Subclip, budget formula, operations.
 - `references/overlap.md`: neighbouring community skills.
+- `examples/violet-jessop-test.mp4`: 7.8 s of our own 23.6 s test short (Violet Jessop, three sinking ships), made with this skill in Subclip for 24.15 generation credits. `references/subclip-workflow.md` lists what the test changed.
 
 ## Credit
 

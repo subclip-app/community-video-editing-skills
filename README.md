@@ -373,7 +373,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/dark-story-reels/">theoardley.orderly-oak.workers.dev/r/dark-story-reels/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/dark-story-reels">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="skills/ink-true-story-shorts"><img src="skills/ink-true-story-shorts/cover.svg" alt="Ink true story shorts preview" width="100%"></a><br>
+<a href="skills/ink-true-story-shorts"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ink-true-story-shorts.gif" alt="Ink true story shorts preview" width="100%"></a><br>
 <h4><a href="skills/ink-true-story-shorts">Ink true story shorts</a></h4>
 <sub>Animated true story shorts for a faceless YouTube channel in 2D ink, built in Subclip with a moving camera, a calm narrator and yellow captions.</sub><br>
 <sub>Adapted from <a href="https://zelvastyle.pages.dev/">zelvastyle.pages.dev/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ink-true-story-shorts">View on subclip.app</a></sub>

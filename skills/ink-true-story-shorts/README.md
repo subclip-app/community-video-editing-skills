@@ -29,9 +29,23 @@ Local voice, local captions, public sound effects and Codex images cost no Subcl
 
 The kit drives Higgsfield for images and clips and runs local scripts for voice, silence trimming, word timing, captions, sound and the final render. Here every step is a Subclip tool: HappyWan became Wan 3 (the closest model in Subclip), Seedance 2.5 stays as the reference route, Nano Banana 3 became the newest Nano Banana in the catalog, and assembly happens on the editable timeline. The kit fed frames and clips from the studied channel to the models as style and camera references; this version does not. You describe the look in words, build your own style key, and use only your own footage as a camera reference. The kit's frame sheets, cast sheets and transcripts are not included.
 
+## Our test
+
+We ran the skill in Subclip on the story of Violet Jessop, the nurse who served on the Olympic, the Titanic and the Britannic. One Nano Banana 2.1 character sheet, one start frame and two 4 s Wan 3 clips at 480p made a 23.6 s short with a local voice, yellow captions and public sound effects for 24.15 generation credits. `examples/violet-jessop-test.mp4` is its first 7.8 s, and the preview on the skill page is cut from the same test. Lessons from the run are in `references/subclip-workflow.md`.
+
 ## Neighbouring skills
 
 `faceless-channel-video`, `dark-story-reels`, `cartoon-episodes`, `wan-animation-styles`, `history-i-guess`, `stickman-video-director`. See `references/overlap.md`.
+
+<!-- examples:start -->
+
+## Examples
+
+<p align="center"><a href="examples/violet-jessop-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ink-true-story-shorts/violet-jessop-test.gif" alt="Our example: the Violet Jessop hook, 7.8 s of our 23.6 s test. Nano Banana 2.1 sheet and start frame, two Wan 3 clips, local voice." width="480"></a><br><sub>Our example: the Violet Jessop hook, 7.8 s of our 23.6 s test. Nano Banana 2.1 sheet and start frame, two Wan 3 clips, local voice. <a href="examples/violet-jessop-test.mp4">Play with sound</a></sub></p>
+
+<p align="center"><sub>Made by us with this adaptation in Subclip: one Nano Banana 2.1 character sheet and start frame, two Wan 3 clips at 480p, local voice and captions, 24.15 credits for generation. Trimmed, sound removed. No media from the original kit.</sub></p>
+
+<!-- examples:end -->
 
 ## Credit
 

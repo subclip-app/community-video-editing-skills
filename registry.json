@@ -3415,7 +3415,8 @@
       "skills": [
         "ink-true-story-shorts"
       ],
-      "cover": "skills/ink-true-story-shorts/cover.svg",
+      "cover": "skills/ink-true-story-shorts/cover.jpg",
+      "preview": "skills/ink-true-story-shorts/preview.mp4",
       "adaptedBySubclip": true,
       "license": "Not stated",
       "upstream": {
@@ -3425,7 +3426,16 @@
         "note": "Zelva Style Kit by caesarscales (x.com/caesarscales), shared in x.com/caesarscales/status/2130447106364276810. No license file. Rewritten in our own words; permission to adapt must be confirmed with the creator."
       },
       "addedAt": "2026-12-10",
-      "updatedAt": "2026-12-10"
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/ink-true-story-shorts/examples/violet-jessop-test.mp4",
+          "kind": "video",
+          "caption": "Our example: the Violet Jessop hook, 7.8 s of our 23.6 s test. Nano Banana 2.1 sheet and start frame, two Wan 3 clips, local voice."
+        }
+      ],
+      "examplesCredit": "Made by us with this adaptation in Subclip: one Nano Banana 2.1 character sheet and start frame, two Wan 3 clips at 480p, local voice and captions, 24.15 credits for generation. Trimmed, sound removed. No media from the original kit.",
+      "examplesKind": "test"
     },
     {
       "slug": "long-to-shorts",

@@ -13,7 +13,7 @@ The original kit ran its images and clips through the Higgsfield MCP and its voi
 | Whisper word timing | `transcribe_project` in local mode, `get_transcription_status`, `update_caption_words` |
 | Shot list file | a shot table in chat and in `update_project_director_brief` |
 | Nano Banana 3 style key, sheets, sets, start frames | Codex CLI images first (`import_external_media`), else `generate_ai_media` kind image with the newest Nano Banana in `list_ai_models` (for example `nano-banana-2.1`), earlier images as `sourceAssets` references |
-| HappyWan clips | `generate_ai_media` kind video with `wan-3` from a start frame (closest model) |
+| HappyWan clips | `generate_ai_media` kind video with `wan-3` (closest model), the start frame in `sourceAssets` with `role: "start_frame"` |
 | Seedance 2.5 fallback | `generate_ai_media` kind video with `seedance-2.5`, reference images only |
 | Strip music from clip audio | generate without audio, or mute clips with `update_media_item` |
 | Caption file and burn-in | native dynamic captions: `update_caption_style`, `arrange_dynamic_caption_pages` |
@@ -63,3 +63,16 @@ Add about 15 percent for re-rolls to the quote. A larger bill needs a new approv
 - Images must be in the project (library or timeline) before they can be used as `sourceAssets`.
 - Do not store temporary signed URLs in notes.
 - Video items that replace a still: `import_ai_operation_to_timeline` with `replaceItemId`.
+- A Wan 3 job shows a reserve (about 10.6 credits for a 4 s 480p clip) while it runs; the charge on completion was the estimate (8.5).
+- A cloud render can finish and still fail on download. Do not pay twice: call `export_video` again with the same settings; when it offers the finished render, the creator's answer `whenFinished: "use"` fetches that file without a new render.
+- `generate_local_speech` and `import_public_asset_to_timeline` can time out under load. Check the project (or the output folder) before you retry, so you do not import twice.
+
+## Test run (December 2026)
+
+A 23.6 s cut of the Violet Jessop story (Olympic 1911, Titanic 1912, Britannic 1916) in project `Test-1210-ink-true-story-shorts`:
+
+- One Nano Banana 2.1 character sheet (1K, 16:9, 2.86 credits) and one hook start frame (2K, 9:16, the sheet as a reference, 4.29 credits).
+- Two Wan 3 clips of 4 s at 480p from that start frame (8.5 credits each): a fast push-in to her shocked face, and the jump with a whip up to the propellers.
+- Local voice `javert`, one call per line, tightened on the timeline; local Whisper captions in the yellow spec; a CC0 pizzicato bed with one stop-down before the name reveal; whooshes, a whip and an impact on the cuts.
+- Generation total 24.15 credits, plus the saver cloud render.
+- What we changed after the test: tighten local speech by importing one copy per sentence, put punctuation back into captions, and prefer start frame crops or clip moments over sheet crops for the extra shots.

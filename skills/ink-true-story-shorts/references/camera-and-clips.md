@@ -18,11 +18,11 @@ The kit used HappyWan and Seedance through Higgsfield. In Subclip, check `list_a
 
 | route | model | inputs | use when | price (Dec 2026, check live) |
 | --- | --- | --- | --- | --- |
-| Start frame | `wan-3` (closest to the kit's HappyWan, same Wan family) | one 9:16 start frame made from the sheets and the location | default; the frame keeps the cast on model and the clip follows the action | about 2.1 credits/s at 480p, 4.3 at 720p |
+| Start frame | `wan-3` (closest to the kit's HappyWan, same Wan family) | one 9:16 start frame made from the sheets and the location, passed in `sourceAssets` with `role: "start_frame"` | default; the frame keeps the cast on model and the clip follows the action | about 2.1 credits/s at 480p, 4.3 at 720p |
 | References | `seedance-2.5` | style key, location and sheets as reference images, no start frame | a character must appear from angles no start frame shows | about 8.7 credits/s at 480p, 19.7 at 720p |
 | References plus camera video | `seedance-2.5` with one reference video | as above plus a 2 to 4 s camera-move clip the creator owns | only when words do not move the camera; about four times the price | about 36.6 credits/s at 480p |
 
-On Subclip's Seedance 2.5 a start frame and reference images cannot be combined in one generation. The kit's tests found the same limit in HappyWan: without a sheet, start-frame-only clips redraw a recurring character from scratch, so make the start frame with the sheets as references first.
+On Subclip's Seedance 2.5 a start frame (`role: "start_frame"`) and reference images (`role: "reference"`) cannot be combined in one generation. The kit's tests found the same limit in HappyWan: without a sheet, start-frame-only clips redraw a recurring character from scratch, so make the start frame with the sheets as references first.
 
 A camera reference video must be the creator's own footage or properly licensed, and look nothing like the shot (its people and objects get pasted in). Never use clips from another channel. Say in the prompt that the video is only for camera motion and list what not to take from it.
 
@@ -58,7 +58,7 @@ Negative prompt (Wan 3 takes one): photorealistic, 3D render, anime, glossy shad
 - Beats come back a little early or late. Trim each shot to its words with `trim_media_item` and `update_media_item` (start and end on the timeline). Import the same clip again for a second shot and trim that copy.
 - Speed a stretch up or down with the media item's playback rate when the schema offers it; 0.6x to 2x looks natural.
 - Shots between clips meet on a hard cut at a sentence start. Whips inside a clip come from the model. When a needed whip is missing, cover the cut with a whoosh and a short `add_media_keyframe` slide (x moves 8 to 12 percent in 0.15 s) on the outgoing shot.
-- Shots you do not animate get a native move with `add_media_keyframe`: push in (scale 1.0 to 1.08) or a lateral drift (x 3 to 5 percent), linear or ease-out, never a still frame.
+- Shots you do not animate get a native move with `add_media_keyframe`: push in (`sourceZoom` from about 1.3 to 1.5) or a drift (`focusX` or `focusY` moving across the picture), linear or ease-out, never a still frame. Crop from a painted 9:16 start frame or a clip moment, not from a white-background sheet.
 
 ## What failed in the kit's tests (do not repeat)
 
