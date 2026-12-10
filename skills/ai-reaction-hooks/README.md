@@ -53,6 +53,16 @@ The agent makes a character portrait and sheet (your Codex CLI first, then Subcl
 
 [UGC ad engine](../ugc-ad-engine/), [UGC ad director](../ugc-ad-director/), [Relight and background swap](../higgsfield-to-subclip/), [Screen recording polish](../screen-recording-polish/).
 
+<!-- examples:start -->
+
+## Examples
+
+<p align="center"><a href="examples/maubaron-reaction-hooks.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-reaction-hooks/maubaron-reaction-hooks.gif" alt="Original author's example by @maubaron: reaction hooks with an AI character (his kit uses gpt-image and Wan). First 10 s, silent." width="480"></a><br><sub>Original author's example by @maubaron: reaction hooks with an AI character (his kit uses gpt-image and Wan). First 10 s, silent. <a href="examples/maubaron-reaction-hooks.mp4">Play with sound</a></sub></p>
+
+<p align="center"><sub>Example video by Mau Baron (@maubaron), from his post https://x.com/maubaron/status/2130764492246327362. Trimmed to 10 s, sound removed. No license stated; shown with credit only.</sub></p>
+
+<!-- examples:end -->
+
 ## Credit and license
 
 Adapted for Subclip from the AI reactions kit by Mau Baron (@maubaron on X, https://sauce.maubaron.com/r/reactions, post https://x.com/maubaron/status/2130764492246327362). Rewritten in our own words. The kit states no license, so please confirm permission with the creator before relying on this skill.

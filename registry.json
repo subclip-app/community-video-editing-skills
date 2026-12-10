@@ -540,7 +540,16 @@
         "note": "AI reactions kit with no stated license, announced at https://x.com/maubaron/status/2130764492246327362. Rewritten in our own words; no prompts, captions, scripts or character images copied. Permission to adapt must be confirmed with the creator."
       },
       "addedAt": "2026-12-10",
-      "updatedAt": "2026-12-10"
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/ai-reaction-hooks/examples/maubaron-reaction-hooks.mp4",
+          "kind": "video",
+          "caption": "Original author's example by @maubaron: reaction hooks with an AI character (his kit uses gpt-image and Wan). First 10 s, silent."
+        }
+      ],
+      "examplesCredit": "Example video by Mau Baron (@maubaron), from his post https://x.com/maubaron/status/2130764492246327362. Trimmed to 10 s, sound removed. No license stated; shown with credit only.",
+      "examplesKind": "original"
     },
     {
       "slug": "ai-style-atlas",

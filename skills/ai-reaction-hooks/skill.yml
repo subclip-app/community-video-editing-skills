@@ -12,3 +12,8 @@ addedAt: 2026-12-10
 allowlist:
   - code: external-provider
     reason: "Model names (Wan, Seedance, P-Video, gpt-image, Codex) describe Subclip's live list_ai_models catalog and the kit's origin, and higgsfield-to-subclip is a related skill folder; the workflow uses Subclip tools only, no outside provider calls."
+examples:
+  - file: examples/maubaron-reaction-hooks.mp4
+    caption: "Original author's example by @maubaron: reaction hooks with an AI character (his kit uses gpt-image and Wan). First 10 s, silent."
+examplesCredit: "Example video by Mau Baron (@maubaron), from his post https://x.com/maubaron/status/2130764492246327362. Trimmed to 10 s, sound removed. No license stated; shown with credit only."
+examplesKind: original

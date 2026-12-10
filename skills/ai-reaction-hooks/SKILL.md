@@ -17,6 +17,10 @@ CHARACTER -> REACTION CLIP -> FACE SWAP -> FINISH -> REVIEW -> EXPORT
                                             demo)
 ```
 
+## Reference
+
+[The original author's example](examples/maubaron-reaction-hooks.mp4) (first 10 s of his post, silent) shows the target look: front-camera framing, mid-reaction from frame 0, ordinary rooms, several short hooks in a row. It is a style reference only; never use it, or any other found footage, as a reaction clip to swap.
+
 ## Consent and labelling rules (read first, never skip)
 
 These come before any prompt. Stop and ask the creator if one of them is not met.
