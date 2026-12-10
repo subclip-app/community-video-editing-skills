@@ -1,0 +1,22 @@
+slug: bean-head-2-5d-shorts
+name: Bean-head 2.5D story shorts
+seoTitle: "2.5D Animation Story Shorts: Bean-Head Cartoon Cards in an Inked Three.js World"
+summary: "2.5D animation story shorts: bean-head cards in an inked three.js world, one continuous camera flight, local voice and 1 to 2 word captions."
+category: animation
+tags: [2-5d-animation, bean-head, threejs, hyperframes, history-shorts, story-shorts, camera-flight, captions, faceless]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { url: "https://stickstyle.pages.dev/", author: caesarscales, license: MIT, note: "Ricks Clips Style Kit (ricksclips-style-kit.zip) by caesar, @caesarscales, MIT. Creator post: https://x.com/caesarscales/status/2125199782557991411" }
+addedAt: 2026-12-10
+examples:
+  - file: examples/dancing-plague-reference.mp4
+    caption: "Our test made with this skill in Subclip: The Dancing Plague 1518, 19.3 s, local voice, one three.js world layer and captions. No AI model."
+  - file: examples/our-layer-stills-sheet.jpg
+    caption: "Our example layer, The Dancing Plague 1518: one frame per second, drawn in code with three.js. No AI model."
+  - file: examples/creator-soldier-stills.jpg
+    caption: "The Soldier Who Never Left: stills from the creator's three.js example in the original kit."
+  - file: examples/creator-cast-roster.jpg
+    caption: "The creator's bean-head roster, drawn in code with the same character renderer."
+examplesCredit: "The first two examples were made for this adaptation in Subclip from the layer in assets/, no AI model. The other two are by caesar (@caesarscales), from the Ricks Clips Style Kit, MIT."

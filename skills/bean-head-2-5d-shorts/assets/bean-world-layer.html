@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Bean-head 2.5D world layer</title>
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+  #world { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #c { display: block; width: 1080px; height: 1920px; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+</head>
+<body>
+<div id="world" data-composition-id="world" data-start="0" data-duration="19.3" data-width="1080" data-height="1920">
+  <canvas id="c" width="1080" height="1920"></canvas>
+</div>
+<script>
+  // HyperFrames clock: one paused timeline as long as the layer. The 3D frame itself is drawn from the hf-seek time.
+  window.__timelines = window.__timelines || {};
+  const worldTimeline = gsap.timeline({ paused: true });
+  worldTimeline.set({}, {}, Number(document.getElementById('world').dataset.duration));
+  window.__timelines['world'] = worldTimeline;
+</script>
+<script type="module">
+// Bean-head 2.5D world: a Subclip HyperFrames port of the three.js engine in the Ricks Clips Style Kit
+// by @caesarscales (MIT, https://stickstyle.pages.dev/). three.js is MIT, loaded at Subclip's pinned version.
+import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.181.2/+esm";
+
+// ===================== CHARACTER RENDERER (keep): locked bean-head look, drawn with canvas paths =====================
+// From characters/rick.js and rick_ext.js of the kit (MIT). Head radius = 100, origin between the feet, up is negative y.
+// look (outfit object): { kid, top, pants, shoes, outfit, tie, shirt, trim, hat, hatCol, band, hair, hairStyle, glasses, beard, moustache, goatee, backpack, sash, print, patch, laurel }
+// opts: { pose: "stand"|"sit", expr, look, L, R, propL, propR, headTilt, blink, talk, walk, squash, weight }
+const BEAN = (() => {
+
+const LINE = "#2e211d", HEAD = "#f8f6f2", HEAD_SH = "#d8d1c8", LW = 6;
+const D2R = Math.PI / 180;
+const mulc = (hex, k) => { const n = parseInt(hex.slice(1), 16), c = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v, i) => Math.max(0, Math.min(255, Math.round(v * (Array.isArray(k) ? k[i] : k))))); return "#" + c.map((v) => v.toString(16).padStart(2, "0")).join(""); };
+
+// path helpers
+const P = (g, pts, close = true) => { g.beginPath(); pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); if (close) g.closePath(); };
+const fillLine = (g, fill, lw = LW, col = LINE) => { if (fill) { g.fillStyle = fill; g.fill(); } if (lw) { g.lineWidth = lw; g.strokeStyle = col; g.lineJoin = "round"; g.lineCap = "round"; g.stroke(); } };
+const ell = (g, x, y, rx, ry, fill, lw = LW, rot = 0) => { g.beginPath(); g.ellipse(x, y, Math.abs(rx), Math.abs(ry), rot, 0, Math.PI * 2); fillLine(g, fill, lw); };
+const line = (g, pts, lw = LW, col = LINE) => { P(g, pts, false); g.lineWidth = lw; g.strokeStyle = col; g.lineCap = "round"; g.lineJoin = "round"; g.stroke(); };
+const qc = (a, c, b, n = 14) => { const o = []; for (let i = 0; i <= n; i++) { const t = i / n, s = 1 - t; o.push([s * s * a[0] + 2 * s * t * c[0] + t * t * b[0], s * s * a[1] + 2 * s * t * c[1] + t * t * b[1]]); } return o; };
+const sup = (cx, cy, rx, ry, nT = 2.6, nB = 2.6, n = 64) => { const o = []; for (let i = 0; i < n; i++) { const t = i / n * Math.PI * 2, c = Math.cos(t), s = Math.sin(t), e = 2 / (s < 0 ? nT : nB); o.push([cx + rx * Math.sign(c) * Math.abs(c) ** e, cy + ry * Math.sign(s) * Math.abs(s) ** e]); } return o; };
+const clip = (g, pts, fn) => { g.save(); P(g, pts); g.clip(); fn(); g.restore(); };
+const softShade = (g, pts, cx, cy, r, base, sh) => { const gr = g.createRadialGradient(cx - 0.35 * r, cy - 0.4 * r, 0.1 * r, cx, cy, 1.25 * r); gr.addColorStop(0, base); gr.addColorStop(0.62, base); gr.addColorStop(1, sh); P(g, pts); g.fillStyle = gr; g.fill(); };
+
+
+const inkRing = (g, pts, w0 = 7, k = 0.6, ang = Math.PI * 0.32, col = LINE) => {
+  const n = pts.length; let cx = 0, cy = 0; for (const [x, y] of pts) { cx += x / n; cy += y / n; }
+  const out = [], inn = [];
+  pts.forEach((q, i) => { const a = pts[(i + n - 1) % n], b = pts[(i + 1) % n]; let nx = b[1] - a[1], ny = a[0] - b[0]; const l = Math.hypot(nx, ny) || 1; nx /= l; ny /= l;
+    const h = 0.5 * w0 * (1 + k * Math.cos(Math.atan2(q[1] - cy, q[0] - cx) - ang)) * (1 + 0.08 * Math.sin(i * 1.7));
+    out.push([q[0] + nx * h, q[1] + ny * h]); inn.push([q[0] - nx * h, q[1] - ny * h]); });
+  g.beginPath(); out.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.closePath(); inn.reverse().forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.closePath();
+  g.fillStyle = col; g.fill("evenodd");
+};
+// tapered brush stroke for limbs
+const limbStroke = (g, pts, w0, w1, col = LINE) => { const n = pts.length; for (let i = 0; i < n - 1; i++) { const t = i / (n - 1); line(g, [pts[i], pts[i + 1]], w0 + (w1 - w0) * t, col); } };
+
+// ---------- faces (measured from his close-ups; units: head radius 100) ----------
+const FC = "#2b1f1c";
+const EYES = {
+  dot: (g, x, y) => ell(g, x, y, 8, 12.5, FC, 0),
+  dash: (g, x, y) => line(g, [[x - 15, y], [x + 15, y]], 8, FC),
+  ring: (g, x, y) => { ell(g, x, y, 18, 18, "#fff", 6); ell(g, x, y, 5, 5, FC, 0); },
+  half: (g, x, y, s) => { g.save(); g.beginPath(); g.rect(x - 20, y - 2, 40, 30); g.clip(); ell(g, x, y - 1, 10, 11, FC, 0); g.restore(); line(g, [[x - 13, y - 2], [x + 13, y - 2]], 6, FC); },
+  smug: (g, x, y, s) => { g.save(); g.beginPath(); g.rect(x - 20, y, 40, 30); g.clip(); ell(g, x + 2, y + 1, 10, 9, FC, 0); g.restore(); line(g, qc([x - 14, y + 2], [x, y - 3], [x + 14, y + 1]), 6, FC); },
+  happy: (g, x, y) => line(g, qc([x - 15, y + 5], [x, y - 11], [x + 15, y + 5]), 7.5, FC),
+  wink: (g, x, y) => line(g, qc([x - 14, y - 2], [x, y + 8], [x + 14, y - 2]), 7.5, FC),
+  chev: (g, x, y, s) => line(g, [[x + 13 * s, y - 10], [x - 11 * s, y], [x + 13 * s, y + 10]], 7.5, FC),
+};
+// brow: [innerDy, outerDy, arch] ; arched thick strokes well above the eyes
+const FACES = {
+  neutral:   { eyes: ["dot", "dot"],   brows: [[0, 0, 6], [0, 0, 6]],       mouth: "small" },
+  grin:      { eyes: ["dot", "dot"],   brows: [[-4, -2, 9], [-4, -2, 9]],   mouth: "grin" },
+  beam:      { eyes: ["dash", "dash"], brows: [[-6, -4, 9], [-6, -4, 9]],   mouth: "grin" },
+  smile:     { eyes: ["dot", "dot"],   brows: [[-3, -1, 7], [-3, -1, 7]],   mouth: "smile" },
+  smugsmile: { eyes: ["happy", "happy"], brows: [[-4, -2, 7], [-4, -2, 7]], mouth: "smile" },
+  smirk:     { eyes: ["smug", "smug"], brows: [[3, -1, 4], [-6, -10, 8]],   mouth: "smirk" },
+  sly:       { eyes: ["smug", "dot"],  brows: [[6, 0, 3], [-8, -12, 9]],    mouth: "smirk" },
+  bored:     { eyes: ["dash", "dash"], brows: [[-2, 0, 7], [-2, 0, 7]],     mouth: "flat" },
+  sleepy:    { eyes: ["dash", "dash"], brows: [[2, 4, 3], [2, 4, 3]],       mouth: "tiny" },
+  stern:     { eyes: ["half", "half"], brows: [[8, -3, 2], [8, -3, 2]],     mouth: "frown" },
+  angry:     { eyes: ["half", "half"], brows: [[12, -6, 0], [12, -6, 0]],   mouth: "tinyfrown" },
+  shock:     { eyes: ["ring", "ring"], brows: [[-10, -8, 8], [-10, -8, 8]], mouth: "o" },
+  nervous:   { eyes: ["ring", "ring"], brows: [[-12, 2, 4], [-12, 2, 4]],   mouth: "squiggle", sweat: true },
+  think:     { eyes: ["dot", "dot"],   brows: [[-8, 0, 6], [4, -6, 6]],     mouth: "tinyfrown" },
+  laugh:     { eyes: ["chev", "chev"], brows: [[-6, -4, 8], [-6, -4, 8]],   mouth: "open" },
+  wink:      { eyes: ["wink", "dot"],  brows: [[0, -2, 7], [-6, -8, 9]],    mouth: "grin" },
+};
+const RMOUTH = {
+  small: (g, x, y) => line(g, [[x - 9, y + 2], [x + 9, y + 2]], 6.5, FC),
+  tiny: (g, x, y) => line(g, [[x - 5, y + 4], [x + 6, y + 2]], 6, FC),
+  flat: (g, x, y) => line(g, [[x - 14, y + 4], [x + 14, y + 3]], 6.5, FC),
+  smile: (g, x, y) => line(g, qc([x - 30, y - 6], [x, y + 18], [x + 30, y - 6]), 7, FC),
+  smirk: (g, x, y) => line(g, qc([x - 22, y + 6], [x + 4, y + 12], [x + 26, y - 6]), 7, FC),
+  frown: (g, x, y) => line(g, qc([x - 30, y + 18], [x, y - 12], [x + 30, y + 18]), 7.5, FC),
+  tinyfrown: (g, x, y) => { P(g, [...qc([x - 12, y + 8], [x, y - 2], [x + 12, y + 8]), ...qc([x + 12, y + 8], [x, y + 4], [x - 12, y + 8])]); fillLine(g, FC, 5, FC); },
+  o: (g, x, y) => ell(g, x, y + 8, 11, 13, FC, 0),
+  squiggle: (g, x, y) => { const p = []; for (let i = 0; i <= 10; i++) p.push([x - 10 + i * 2, y + 6 + 2.6 * Math.sin(i * 1.6)]); line(g, p, 4.5, FC); },
+  grin: (g, x, y) => { const top = qc([x - 50, y - 8], [x, y + 4], [x + 50, y - 8], 18), bot = qc([x + 50, y - 8], [x, y + 60], [x - 50, y - 8], 18);
+    P(g, [...top, ...bot]); fillLine(g, FC, 0);
+    g.save(); P(g, [...top, ...bot]); g.clip(); g.fillStyle = "#ffffff"; for (let i = -3; i <= 3; i++) { const tx = x + i * 13; g.fillRect(tx - 5, y - 10, 10, 14); } g.restore();
+    P(g, [...top, ...bot]); fillLine(g, null, 6, FC); },
+  open: (g, x, y) => { const top = qc([x - 42, y - 6], [x, y + 2], [x + 42, y - 6], 18), bot = qc([x + 42, y - 6], [x, y + 80], [x - 42, y - 6], 18);
+    P(g, [...top, ...bot]); fillLine(g, FC, 0); g.save(); P(g, [...top, ...bot]); g.clip(); g.fillStyle = "#fff"; for (let i = -2; i <= 2; i++) g.fillRect(x + i * 12 - 5, y - 10, 10, 13); ell(g, x + 4, y + 34, 18, 10, "#d8566a", 0); g.restore(); P(g, [...top, ...bot]); fillLine(g, null, 6, FC); },
+};
+const face = (g, cx, cy, expr, look = 0, o = {}) => {
+  const F = FACES[expr] ?? FACES.neutral, ey = cy - 10, ex = 27, lx = look * 8;
+  [-1, 1].forEach((s, i) => {
+    const ek = o.blink && !['dash', 'happy', 'chev', 'wink'].includes(F.eyes[i]) ? 'dash' : F.eyes[i];
+    EYES[ek](g, cx + s * ex + lx, ey, s);
+    if (!o.noBrows) { const [di, dout, arch] = F.brows[i], by = ey - 38, a = [cx + s * 12 + lx, by + di], b = [cx + s * 46 + lx, by + dout];
+      line(g, qc(a, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - arch], b), 7.5, o.browCol ?? FC); }
+  });
+  if (F.sweat) { P(g, [[cx + 62, cy - 52], [cx + 54, cy - 36], [cx + 62, cy - 28], [cx + 70, cy - 36]]); fillLine(g, "#8fd0f5", 3.5, FC); }
+  const mx = cx + lx * 0.6, my = cy + 28;
+  if (o.moustache) { for (const s of [-1, 1]) { P(g, [...qc([mx + s * 2, my - 12], [mx + s * 22, my - 18], [mx + s * 34, my - 2]), ...qc([mx + s * 34, my - 2], [mx + s * 38, my - 14], [mx + s * 30, my - 16]), [mx + s * 36, my - 12], ...qc([mx + s * 30, my - 6], [mx + s * 16, my - 4], [mx + s * 2, my - 4])]); fillLine(g, o.moustache, 3, FC); } }
+  RMOUTH[o.talk ? (o.talk > 0.5 ? 'o' : 'small') : F.mouth](g, mx, my + (o.moustache ? 4 : 0));
+  if (o.goatee) { P(g, [[mx - 9, my + 18], [mx + 9, my + 18], [mx + 5, my + 38], [mx, my + 44], [mx - 5, my + 38]]); fillLine(g, o.goatee, 3, FC); }
+};
+
+// ---------- hats & hair ----------
+const HATS = {
+  cap: (g, cx, cy, o) => { const c = o.hatCol ?? "#d9433a"; g.save(); g.translate(cx, cy); g.rotate(-7 * D2R);
+    const dome = [[-80, -60], ...qc([-80, -60], [-88, -132], [0, -132]), ...qc([0, -132], [88, -132], [80, -60]), ...qc([80, -60], [0, -78], [-80, -60])];
+    softShade(g, dome, 0, -100, 90, c, mulc(c, 0.7)); clip(g, dome, () => { for (const dx of [-38, 0, 38]) { g.setLineDash([6, 5]); line(g, qc([dx * 0.15, -128], [dx * 1.05, -112], [dx * 1.5, -66]), 2.6, mulc(c, 1.35)); g.setLineDash([]); line(g, qc([dx * 0.15, -128], [dx * 1.05, -112], [dx * 1.5, -66]), 2, mulc(c, 0.62)); } });
+    inkRing(g, dome, 9, 0.3, Math.PI * 0.5, FC); ell(g, 0, -131, 9, 6, mulc(c, 0.85), 4);
+    const vis = [...qc([-70, -70], [0, -82], [78, -70]), ...qc([78, -70], [10, -40], [-70, -70])];
+    softShade(g, vis, 0, -64, 70, mulc(c, 0.9), mulc(c, 0.65)); g.setLineDash([6, 5]); line(g, qc([-56, -66], [8, -52], [64, -66]), 2.4, mulc(c, 1.35)); g.setLineDash([]); inkRing(g, vis, 8, 0.3, Math.PI * 0.5, FC); g.restore(); },
+  hair: (g, cx, cy, o) => { const c = o.hair ?? "#3a2a22"; const pts = [...qc([cx - 99, cy - 10], [cx - 112, cy - 120], [cx - 10, cy - 116]), ...qc([cx - 10, cy - 116], [cx + 108, cy - 118], [cx + 99, cy - 20]), ...qc([cx + 99, cy - 20], [cx + 70, cy - 64], [cx + 20, cy - 66]), ...qc([cx + 20, cy - 66], [cx - 40, cy - 48], [cx - 58, cy - 74]), ...qc([cx - 58, cy - 74], [cx - 80, cy - 40], [cx - 99, cy - 10])]; softShade(g, pts, cx, cy - 70, 100, c, mulc(c, 0.7)); P(g, pts); fillLine(g, null); line(g, qc([cx - 30, cy - 100], [cx + 20, cy - 108], [cx + 60, cy - 90]), 4, mulc(c, 1.5)); },
+  fedora: (g, cx, cy, o) => { const c = o.hatCol ?? "#3e3943", b = o.band ?? "#7c2630"; g.save(); g.translate(cx, cy - 18); g.rotate(-6 * D2R); const cr = [[-92, -48], ...qc([-92, -48], [-96, -150], [-60, -150]), ...qc([-60, -150], [0, -134], [60, -150]), ...qc([60, -150], [96, -150], [92, -48])]; softShade(g, cr, 0, -100, 100, c, mulc(c, 0.7)); clip(g, cr, () => { g.fillStyle = b; g.fillRect(-120, -82, 240, 30); line(g, [[-120, -82], [120, -82]], 2.5); }); P(g, cr); fillLine(g, null); line(g, qc([-40, -136], [0, -124], [40, -136]), 3, mulc(c, 0.6)); const br = [...qc([-150, -44], [0, -70], [150, -50]), ...qc([150, -50], [0, -14], [-150, -44])]; softShade(g, br, 0, -40, 150, mulc(c, 1.05), mulc(c, 0.72)); P(g, br); fillLine(g, null); g.restore(); },
+  hardhat: (g, cx, cy, o) => { const c = o.hatCol ?? "#f5c02e"; const d = [[cx - 102, cy - 30], ...qc([cx - 102, cy - 30], [cx - 104, cy - 140], [cx, cy - 138]), ...qc([cx, cy - 138], [cx + 104, cy - 140], [cx + 102, cy - 30])]; softShade(g, d, cx, cy - 90, 100, c, mulc(c, [0.8, 0.7, 0.55])); clip(g, d, () => { g.fillStyle = mulc(c, [1.04, 1.02, 0.86]); g.fillRect(cx - 14, cy - 150, 28, 130); }); P(g, d); fillLine(g, null); P(g, [[cx - 122, cy - 32], [cx + 122, cy - 32], [cx + 116, cy - 16], [cx - 116, cy - 16]]); fillLine(g, mulc(c, 0.9)); },
+  straw: (g, cx, cy, o) => { const c = "#e9c86f"; const br = sup(cx, cy - 40, 172, 30, 2, 2); softShade(g, br, cx, cy - 40, 170, c, mulc(c, [0.8, 0.72, 0.6])); clip(g, br, () => { for (let i = -10; i <= 10; i++) line(g, [[cx + i * 18, cy - 70], [cx + i * 22, cy - 10]], 1.6, "#c99b42"); }); P(g, br); fillLine(g, null); const cr = [[cx - 82, cy - 46], ...qc([cx - 82, cy - 46], [cx - 84, cy - 132], [cx, cy - 130]), ...qc([cx, cy - 130], [cx + 84, cy - 132], [cx + 82, cy - 46])]; softShade(g, cr, cx, cy - 90, 90, c, mulc(c, [0.8, 0.72, 0.6])); clip(g, cr, () => { g.fillStyle = "#c0392b"; g.fillRect(cx - 100, cy - 78, 200, 22); }); P(g, cr); fillLine(g, null); },
+  pilot: (g, cx, cy, o) => { const c = "#28324f"; const top = [[cx - 92, cy - 40], [cx - 118, cy - 112], ...qc([cx - 118, cy - 112], [cx, cy - 140], [cx + 118, cy - 112]), [cx + 92, cy - 40]]; softShade(g, top, cx, cy - 90, 110, c, mulc(c, 0.7)); P(g, top); fillLine(g, null); P(g, [[cx - 94, cy - 64], [cx + 94, cy - 64], [cx + 92, cy - 40], [cx - 92, cy - 40]]); fillLine(g, "#1a2238"); line(g, [[cx - 90, cy - 58], [cx + 90, cy - 58]], 3.5, "#e5c158"); P(g, [...qc([cx - 80, cy - 42], [cx, cy - 52], [cx + 80, cy - 42]), ...qc([cx + 80, cy - 42], [cx, cy - 14], [cx - 80, cy - 42])]); fillLine(g, "#14182a"); ell(g, cx, cy - 92, 10, 10, "#e5c158", 3); for (const s of [-1, 1]) { P(g, [[cx + s * 8, cy - 96], [cx + s * 40, cy - 104], [cx + s * 34, cy - 88], [cx + s * 8, cy - 86]]); fillLine(g, "#e5c158", 2.5); } },
+  beanie: (g, cx, cy, o) => { const c = o.hatCol ?? "#c0392b"; const d = [[cx - 101, cy - 34], ...qc([cx - 101, cy - 34], [cx - 104, cy - 150], [cx, cy - 146]), ...qc([cx, cy - 146], [cx + 104, cy - 150], [cx + 101, cy - 34])]; softShade(g, d, cx, cy - 90, 100, c, mulc(c, 0.7)); clip(g, d, () => { for (let i = -6; i <= 6; i++) line(g, [[cx + i * 16, cy - 40], [cx + i * 13, cy - 150]], 2, mulc(c, 0.8)); }); P(g, d); fillLine(g, null); P(g, sup(cx, cy - 40, 106, 20, 2.2, 2.2)); fillLine(g, mulc(c, 0.88)); ell(g, cx, cy - 152, 18, 16, mulc(c, 1.15)); },
+  tophat: (g, cx, cy, o) => { const c = "#24222a"; P(g, [[cx - 68, cy - 70], [cx - 74, cy - 230], [cx + 74, cy - 230], [cx + 68, cy - 70]]); fillLine(g, c); g.fillStyle = "#7c2630"; g.fillRect(cx - 69, cy - 104, 138, 26); line(g, [[cx - 69, cy - 104], [cx + 69, cy - 104]], 2.5); line(g, [[cx - 69, cy - 78], [cx + 69, cy - 78]], 2.5); P(g, sup(cx, cy - 70, 112, 16, 2, 2)); fillLine(g, c); line(g, [[cx - 50, cy - 210], [cx - 46, cy - 120]], 5, "#4a4752"); },
+  laurel: (g, cx, cy) => { for (const s of [-1, 1]) for (let i = 0; i < 7; i++) { const a = (205 + i * 20) * D2R, x = cx + s * -Math.cos(a) * 98, y = cy - 20 + Math.sin(a) * 92; ell(g, x, y, 15, 7, i % 2 ? "#79a53e" : "#5f8a30", 2.6, s * (0.7 + i * 0.3)); } },
+  bald: (g, cx, cy, o) => { for (const s of [-1, 1]) ell(g, cx + s * 94, cy - 6, 20, 30, o.hair ?? "#f2f0ea", 3.5); },
+  bun: (g, cx, cy, o) => { HATS.hair(g, cx, cy, o); },
+  long: (g, cx, cy, o) => { HATS.hair(g, cx, cy, o); },
+  pigtails: (g, cx, cy, o) => { HATS.hair(g, cx, cy, o); },
+  curly: (g, cx, cy, o) => { const c = o.hair ?? "#1e1714"; for (let i = 0; i < 9; i++) { const a = (195 + i * 19) * D2R; ell(g, cx + Math.cos(a) * 92, cy - 30 + Math.sin(a) * 86, 30, 28, i % 2 ? c : mulc(c, 1.2), 3.5); } },
+  spiky: (g, cx, cy, o) => { const c = o.hair ?? "#f2f0ea", pts = []; for (let i = 0; i <= 12; i++) { const a = (188 + i * 164 / 12) * D2R, r = i % 2 ? 100 : 140; pts.push([cx + Math.cos(a) * r, cy - 22 + Math.sin(a) * r * 0.95]); } softShade(g, pts, cx, cy - 80, 120, c, mulc(c, 0.8)); P(g, pts); fillLine(g, null); },
+};
+const HAIR_BEHIND = {
+  bun: (g, cx, cy, o) => ell(g, cx + 10, cy - 116, 40, 34, o.hair ?? "#2b211c"),
+  long: (g, cx, cy, o) => { const c = o.hair ?? "#6b4226", pts = sup(cx, cy + 40, 110, 128, 2.2, 3); softShade(g, pts, cx, cy, 130, c, mulc(c, 0.7)); P(g, pts); fillLine(g, null); },
+  pigtails: (g, cx, cy, o) => { for (const s of [-1, 1]) { ell(g, cx + s * 118, cy + 6, 30, 46, o.hair ?? "#5a3b2a", LW, s * -0.4); ell(g, cx + s * 96, cy - 30, 9, 9, "#e2453c", 3); } },
+  curly: (g, cx, cy, o) => { const c = o.hair ?? "#1e1714"; for (let i = 0; i < 12; i++) { const a = (150 + i * 22) * D2R; ell(g, cx + Math.cos(a) * 108, cy - 10 + Math.sin(a) * 100, 36, 34, c, 3.5); } },
+};
+
+// ---------- clothes painted on the pill body ----------
+const OUTFIT = {
+  overalls: (g, b, o) => { const sl = o.coat ?? "#f2b733"; for (const sd of [-1, 1]) { P(g, sup(b.cx + sd * (b.w / 2 - 6), b.y0 + 44, 26, 40, 2, 2)); fillLine(g, mulc(sl, 0.92), 3); }
+    OUTFIT._overalls(g, b, o);
+    g.setLineDash([7, 6]); line(g, [[b.cx - 30, b.y0 + 72], [b.cx + 30, b.y0 + 72], [b.cx + 30, b.y0 + 116], [b.cx - 30, b.y0 + 116], [b.cx - 30, b.y0 + 72]], 2.2, "#f2c14e"); line(g, [[b.x0 - 10, b.y0 + 124], [b.x1 + 10, b.y0 + 128]], 2.2, "#f2c14e"); g.setLineDash([]);
+    for (let i = 0; i < 3; i++) line(g, qc([b.cx - 40 + i * 30, b.y1 - 70], [b.cx - 36 + i * 30, b.y1 - 40], [b.cx - 42 + i * 30, b.y1 - 12]), 2.2, mulc(o.pants ?? "#5d86b8", 0.75)); },
+  _overalls: (g, b, o) => { g.fillStyle = o.coat ?? "#f2b733"; g.fillRect(b.x0 - 20, b.y0 - 20, b.w + 40, b.h + 40); const den = o.pants ?? "#5d86b8"; P(g, [[b.cx - 46, b.y0 + 62], [b.cx + 46, b.y0 + 62], [b.cx + 50, b.y0 + 116], [b.x1 + 20, b.y0 + 120], [b.x1 + 20, b.y1 + 20], [b.x0 - 20, b.y1 + 20], [b.x0 - 20, b.y0 + 120], [b.cx - 50, b.y0 + 116]]); fillLine(g, den, 3); for (const s of [-1, 1]) { line(g, [[b.cx + s * 40, b.y0 + 64], [b.cx + s * 52, b.y0 - 5]], 14, LINE); line(g, [[b.cx + s * 40, b.y0 + 64], [b.cx + s * 52, b.y0 - 5]], 9, den); ell(g, b.cx + s * 38, b.y0 + 70, 6, 6, "#e5c158", 2.5); } P(g, [[b.cx - 26, b.y0 + 80], [b.cx + 26, b.y0 + 80], [b.cx + 26, b.y0 + 112], [b.cx - 26, b.y0 + 112]]); fillLine(g, mulc(den, 0.92), 2.5); g.setLineDash([5, 5]); line(g, [[b.cx - 22, b.y0 + 84], [b.cx + 22, b.y0 + 84]], 1.6, "#e5c158"); g.setLineDash([]); if (o.patch) { P(g, [[b.cx - 12, b.y0 + 88], [b.cx + 12, b.y0 + 88], [b.cx + 12, b.y0 + 108], [b.cx - 12, b.y0 + 108]]); fillLine(g, o.patch, 2); } },
+  suit: (g, b, o) => { const c = o.coat ?? "#2b2f3d"; g.fillStyle = c; g.fillRect(b.x0 - 20, b.y0 - 20, b.w + 40, b.h + 40); P(g, [[b.cx - 30, b.y0 - 10], [b.cx + 30, b.y0 - 10], [b.cx, b.y0 + 96]]); fillLine(g, o.shirt ?? "#f6f3ee", 3); if (o.tie) { P(g, [[b.cx - 7, b.y0 + 8], [b.cx + 7, b.y0 + 8], [b.cx + 12, b.y0 + 74], [b.cx, b.y0 + 90], [b.cx - 12, b.y0 + 74]]); fillLine(g, o.tie, 3); } for (const s of [-1, 1]) { P(g, [[b.cx + s * 30, b.y0 - 10], [b.cx + s * 60, b.y0 + 4], [b.cx + s * 38, b.y0 + 44], [b.cx + s * 6, b.y0 + 110]]); fillLine(g, mulc(c, 1.15), 3); } if (o.trim) for (const s of [-1, 1]) line(g, [[b.cx + s * 31, b.y0 - 6], [b.cx + s * 5, b.y0 + 108]], 3, o.trim); ell(g, b.cx, b.y0 + 132, 4.5, 4.5, LINE, 0); ell(g, b.cx, b.y0 + 168, 4.5, 4.5, LINE, 0); },
+  trench: (g, b, o) => { OUTFIT.suit(g, b, { ...o, coat: o.coat ?? "#c09257" }); g.fillStyle = mulc(o.coat ?? "#c09257", 0.75); g.fillRect(b.x0 - 20, b.y0 + 150, b.w + 40, 16); line(g, [[b.x0 - 20, b.y0 + 150], [b.x1 + 20, b.y0 + 150]], 2.5); line(g, [[b.x0 - 20, b.y0 + 166], [b.x1 + 20, b.y0 + 166]], 2.5); for (const s of [-1, 1]) for (const k of [118, 186]) ell(g, b.cx + s * 26, b.y0 + k, 5, 5, "#4a3222", 2); },
+  lab: (g, b, o) => { OUTFIT.suit(g, b, { ...o, coat: "#f4f6f8", shirt: o.shirt ?? "#8dbbe4" }); P(g, [[b.cx + 22, b.y0 + 96], [b.cx + 52, b.y0 + 96], [b.cx + 52, b.y0 + 120], [b.cx + 22, b.y0 + 120]]); fillLine(g, "#e9edf1", 2.5); line(g, [[b.cx + 30, b.y0 + 86], [b.cx + 30, b.y0 + 104]], 4, "#3d6fb5"); line(g, [[b.cx + 41, b.y0 + 84], [b.cx + 41, b.y0 + 104]], 4, "#c0392b"); },
+  toga: (g, b, o) => { g.fillStyle = "#f3eee2"; g.fillRect(b.x0 - 20, b.y0 - 20, b.w + 40, b.h + 40); P(g, [[b.x0 - 20, b.y0 + 4], [b.x0 + 10, b.y0 - 20], [b.x1 + 20, b.y1 - 40], [b.x1 + 20, b.y1 + 10]]); fillLine(g, o.sash ?? "#6b3c8f", 3); for (let i = 0; i < 3; i++) line(g, qc([b.x0, b.y0 + 70 + i * 40], [b.cx - 10, b.y0 + 84 + i * 40], [b.cx + 30, b.y0 + 110 + i * 40]), 2.2, "#cfc6b2"); },
+  hoodie: (g, b, o) => { const c = o.coat ?? "#3f8f6f"; g.fillStyle = c; g.fillRect(b.x0 - 20, b.y0 - 20, b.w + 40, b.h + 40); P(g, sup(b.cx, b.y0 + 4, 52, 20, 2, 2)); fillLine(g, mulc(c, 0.86), 3); for (const s of [-1, 1]) line(g, [[b.cx + s * 12, b.y0 + 18], [b.cx + s * 14, b.y0 + 62]], 3, "#f4f1ea"); P(g, [[b.cx - 44, b.y0 + 140], [b.cx + 44, b.y0 + 140], [b.cx + 52, b.y0 + 186], [b.cx - 52, b.y0 + 186]]); fillLine(g, mulc(c, 0.92), 3); if (o.print) ell(g, b.cx, b.y0 + 96, 20, 20, o.print, 3); },
+  vest: (g, b, o) => { g.fillStyle = o.coat ?? "#5c6b7a"; g.fillRect(b.x0 - 20, b.y0 - 20, b.w + 40, b.h + 40); for (const s of [-1, 1]) { P(g, [[b.cx + s * 12, b.y0 - 20], [b.cx + s * 90, b.y0 - 20], [b.cx + s * 90, b.y1 + 20], [b.cx + s * 10, b.y1 + 20]]); fillLine(g, "#ff8a1f", 3); } for (const y of [b.y0 + 100, b.y0 + 140]) { g.fillStyle = "#eef3f5"; g.fillRect(b.x0 - 20, y, b.w + 40, 12); line(g, [[b.x0 - 20, y], [b.x1 + 20, y]], 2); line(g, [[b.x0 - 20, y + 12], [b.x1 + 20, y + 12]], 2); } },
+  pilot: (g, b, o) => { OUTFIT.suit(g, b, { ...o, coat: "#28324f", tie: "#1a2238", trim: "#e5c158" }); for (const s of [-1, 1]) { P(g, [[b.cx + s * 40, b.y0 - 2], [b.cx + s * 74, b.y0 + 4], [b.cx + s * 72, b.y0 + 16], [b.cx + s * 40, b.y0 + 12]]); fillLine(g, "#e5c158", 2.5); } },
+  school: (g, b, o) => { g.fillStyle = o.coat ?? "#ffffff"; g.fillRect(b.x0 - 20, b.y0 - 20, b.w + 40, b.h + 40); for (const s of [-1, 1]) { P(g, [[b.cx, b.y0 + 4], [b.cx + s * 34, b.y0 - 6], [b.cx + s * 24, b.y0 + 22]]); fillLine(g, "#ffffff", 2.5); } if (o.tie) { P(g, [[b.cx - 7, b.y0 + 8], [b.cx + 7, b.y0 + 8], [b.cx + 11, b.y0 + 70], [b.cx, b.y0 + 84], [b.cx - 11, b.y0 + 70]]); fillLine(g, o.tie, 3); } g.fillStyle = o.pants ?? "#3b5b9a"; g.fillRect(b.x0 - 20, b.y1 - 46, b.w + 40, 80); line(g, [[b.x0 - 20, b.y1 - 46], [b.x1 + 20, b.y1 - 46]], 3); if (o.backpack) for (const s of [-1, 1]) line(g, [[b.cx + s * 50, b.y0 - 10], [b.cx + s * 56, b.y1 - 50]], 12, o.backpack); },
+  tee: (g, b, o) => { g.fillStyle = o.coat ?? "#4f7fb8"; g.fillRect(b.x0 - 20, b.y0 - 20, b.w + 40, b.h + 40); line(g, qc([b.cx - 26, b.y0 - 4], [b.cx, b.y0 + 20], [b.cx + 26, b.y0 - 4]), 3); g.fillStyle = o.pants ?? "#3b3f52"; g.fillRect(b.x0 - 20, b.y1 - 46, b.w + 40, 80); line(g, [[b.x0 - 20, b.y1 - 46], [b.x1 + 20, b.y1 - 46]], 3); },
+};
+
+// ---------- props (thin outline style) ----------
+const PROPS = {
+  pipe: (g, x, y) => { line(g, qc([x, y], [x + 22, y + 14], [x + 40, y + 14]), 9); line(g, qc([x, y], [x + 22, y + 14], [x + 40, y + 14]), 5, "#3a271c"); P(g, [[x + 34, y - 10], [x + 60, y - 10], [x + 57, y + 20], [x + 46, y + 26], [x + 37, y + 20]]); fillLine(g, "#6a3f22", 3.5); ell(g, x + 47, y - 10, 13, 4, "#ff8a3d", 3); },
+  clipboard: (g, x, y) => { P(g, [[x - 28, y - 40], [x + 28, y - 40], [x + 28, y + 34], [x - 28, y + 34]]); fillLine(g, "#b07a45", 3.5); P(g, [[x - 21, y - 30], [x + 21, y - 30], [x + 21, y + 27], [x - 21, y + 27]]); fillLine(g, "#fff", 2); for (let i = 0; i < 4; i++) line(g, [[x - 14, y - 18 + i * 11], [x + 14, y - 18 + i * 11]], 2, "#8a8a9a"); },
+  flask: (g, x, y) => { const f = [[x - 7, y - 40], [x + 7, y - 40], [x + 7, y - 18], [x + 26, y + 18], [x - 26, y + 18], [x - 7, y - 18]]; P(g, f); fillLine(g, "#e9f6ff", 0); clip(g, f, () => { g.fillStyle = "#55e08a"; g.fillRect(x - 30, y - 2, 60, 24); }); P(g, f); fillLine(g, null, 3.5); ell(g, x + 6, y - 54, 6, 6, "#9cf0b8", 2.5); ell(g, x - 4, y - 70, 4, 4, "#9cf0b8", 2.5); },
+  pitchfork: (g, x, y) => { line(g, [[x, y + 150], [x, y - 140]], 9); line(g, [[x, y + 150], [x, y - 140]], 5, "#a8743f"); line(g, [[x - 22, y - 140], [x + 22, y - 140]], 6); for (const dx of [-22, 0, 22]) line(g, [[x + dx, y - 140], [x + dx, y - 186]], 4.5); },
+  wrench: (g, x, y) => { line(g, [[x, y], [x + 10, y - 60]], 13); line(g, [[x, y], [x + 10, y - 60]], 8, "#b6bec7"); ell(g, x + 12, y - 70, 17, 17, "#b6bec7", 3.5); ell(g, x + 12, y - 82, 7, 9, "#7a4a12", 0); },
+  briefcase: (g, x, y) => { P(g, [[x - 36, y + 8], [x + 36, y + 8], [x + 36, y + 56], [x - 36, y + 56]]); fillLine(g, "#5a3524", 3.5); line(g, qc([x - 12, y + 8], [x, y - 10], [x + 12, y + 8]), 4); P(g, [[x - 5, y + 20], [x + 5, y + 20], [x + 5, y + 30], [x - 5, y + 30]]); fillLine(g, "#e5c158", 2); },
+  scroll: (g, x, y) => { P(g, sup(x, y, 11, 36, 4, 4)); fillLine(g, "#f2e2b8", 3); for (const s of [-1, 1]) ell(g, x, y + s * 36, 15, 6, "#d9c08a", 3); },
+  phone: (g, x, y) => { P(g, sup(x, y, 12, 22, 4, 4)); fillLine(g, "#22232b", 3); P(g, sup(x, y - 1, 9, 17, 4, 4)); fillLine(g, "#7cc4ff", 0); },
+  book: (g, x, y) => { P(g, [[x - 32, y - 22], [x, y - 16], [x + 32, y - 22], [x + 32, y + 22], [x, y + 28], [x - 32, y + 22]]); fillLine(g, "#fff", 3); line(g, [[x, y - 16], [x, y + 28]], 2.5); },
+  magnifier: (g, x, y) => { line(g, [[x, y], [x + 20, y - 24]], 10); line(g, [[x, y], [x + 20, y - 24]], 6, "#5a3524"); ell(g, x + 34, y - 44, 22, 22, "rgba(200,235,255,0.6)", 4.5); },
+  coffee: (g, x, y) => { P(g, [[x - 14, y - 20], [x + 14, y - 20], [x + 11, y + 20], [x - 11, y + 20]]); fillLine(g, "#fff", 3); g.fillStyle = "#b0784a"; g.fillRect(x - 12, y - 6, 24, 10); P(g, [[x - 17, y - 27], [x + 17, y - 27], [x + 17, y - 19], [x - 17, y - 19]]); fillLine(g, "#5a3524", 2.5); },
+  coin: (g, x, y) => { ell(g, x, y, 22, 22, "#f2c14e", 3.5); ell(g, x, y, 15, 15, null, 2); },
+};
+
+// ---------- the character ----------
+// o: { kid, top, pants, shoes, outfit, tie, shirt, trim, hat, hatCol, band, hair, hairStyle, glasses, beard, moustache, goatee, backpack, sash, print, patch, laurel }
+// opts: { pose: "stand"|"sit", expr, look, L, R, propL, propR, lean, headTilt, flip }
+const rickBody = (g, o, opts = {}) => {
+  const { pose = "stand", expr = "neutral", look = 0, L = "hang", R = "hang", propL = null, propR = null, headTilt = 0, weight = 1 } = opts;
+  const kid = !!o.kid, BW = kid ? 62 : 66, BH = kid ? 170 : 225, LL = kid ? 175 : 255;
+  const bodyBot = pose === "sit" ? 0 : -LL, bodyTop = bodyBot - BH;
+  const hcy = bodyTop - 92 + 30, hcx = 0;
+  const legCol = FC, limb = 11.5 * weight;
+  const b = { cx: 0, x0: -BW, x1: BW, y0: bodyTop, y1: bodyBot, w: 2 * BW, h: BH };
+  // legs
+  if (pose === "sit") {
+    for (const s of [-1, 1]) { const hx = s * 22, kx = s * 30, ky = bodyBot + 8, fy = bodyBot + LL * 0.66; limbStroke(g, qc([hx, bodyBot - 10], [kx + s * 2, ky - 4], [kx, ky + 6], 6), limb, limb, legCol); limbStroke(g, qc([kx, ky + 6], [kx + s * 4, (ky + fy) / 2], [kx + s * 2, fy], 10), limb, limb * 0.92, legCol); ell(g, kx + s * 12, fy + 2, 19 * weight, 9.5 * weight, o.shoes ?? FC, 0); }
+  } else {
+    for (const s of [-1, 1]) { const ph = opts.walk == null ? 0 : Math.sin(2 * Math.PI * (opts.walk + (s > 0 ? 0.5 : 0))), up = Math.max(0, ph) * 34, sw = ph * 10;
+      const hx = s * 24, fx = hx + s * 2 + sw, fy = -6 - up; limbStroke(g, qc([hx, bodyBot - 10], [hx + s * 4 + sw * 0.5 + up * 0.4 * s, bodyBot + LL * 0.5 - up * 0.3], [fx, fy], 12), limb, limb * 0.92, legCol); ell(g, fx + s * 12, fy + 1, 19 * weight, 9.5 * weight, o.shoes ?? FC, 0); }
+  }
+  // backpack / long hair behind
+  if (o.backpack) { P(g, sup(0, bodyTop + BH * 0.42, BW + 20, BH * 0.4, 3, 3)); fillLine(g, o.backpack, LW); }
+  // arms (behind-the-body ones first)
+  const sh = (s) => [s * (BW - 8), bodyTop + 52];
+  const ARM = {
+    hang: (s) => [sh(s), [s * (BW + 16), bodyTop + 120], [s * (BW + 12), bodyTop + 190]],
+    hip: (s) => [sh(s), [s * (BW + 50), bodyTop + 110], [s * (BW - 2), bodyTop + 150]],
+    wave: (s) => [sh(s), [s * (BW + 52), bodyTop + 20], [s * (BW + 62), bodyTop - 70]],
+    up: (s) => [sh(s), [s * (BW + 40), bodyTop - 20], [s * (BW + 34), bodyTop - 110]],
+    point: (s) => [sh(s), [s * (BW + 60), bodyTop + 50], [s * (BW + 120), bodyTop + 34]],
+    hold: (s) => [sh(s), [s * (BW + 26), bodyTop + 130], [s * (BW - 30), bodyTop + 118]],
+    holdUp: (s) => [sh(s), [s * (BW + 40), bodyTop + 120], [s * (BW + 34), bodyTop + 50]],
+    staff: (s) => [sh(s), [s * (BW + 30), bodyTop + 120], [s * (BW + 34), bodyTop + 96]],
+    chin: (s) => [sh(s), [s * (BW + 20), bodyTop + 110], [s * 20, hcy + 92]],
+    mouth: (s) => [sh(s), [s * (BW + 34), bodyTop + 90], [s * 44, hcy + 56]],
+    cross: (s) => [sh(s), [s * (BW + 10), bodyTop + 110], [-s * 26, bodyTop + 96]],
+    thumb: (s) => [sh(s), [s * (BW + 44), bodyTop + 80], [s * (BW + 70), bodyTop + 34]],
+  };
+  const front = new Set(["hold", "chin", "mouth", "cross"]);
+  const armPts = (s, pose) => { if (pose && typeof pose === 'object') { const A = (ARM[pose.a] ?? ARM.hang)(s), B = (ARM[pose.b] ?? ARM.hang)(s), t = pose.t; return A.map((p, i) => [p[0] + (B[i][0] - p[0]) * t, p[1] + (B[i][1] - p[1]) * t]); } return (ARM[pose] ?? ARM.hang)(s); };
+  const pname = (p) => (p && typeof p === 'object' ? (p.t < 0.5 ? p.a : p.b) : p);
+  const drawArm = (s, pose0, prop) => {
+    const [a, k, h] = armPts(s, pose0), pose = pname(pose0);
+    limbStroke(g, qc(a, k, h, 10), limb, limb * 0.9);
+    if (prop && PROPS[prop] && prop !== "pipe") PROPS[prop](g, h[0], h[1]);
+    ell(g, h[0], h[1], 10.5 * weight, 10.5 * weight, FC, 0);
+    if (pose === "point") line(g, [[h[0], h[1]], [h[0] + s * 22, h[1] - 3]], 7, FC);
+    if (pose === "thumb") line(g, [[h[0], h[1]], [h[0] + s * 4, h[1] - 22]], 7, FC);
+  };
+  [[-1, L, propL], [1, R, propR]].forEach(([s, p, pr]) => { if (!front.has(pname(p))) drawArm(s, p, pr); });
+  // body pill
+  const bcy = (bodyTop + bodyBot) / 2, pill = sup(0, bcy, BW, BH / 2, 2.2, 2.5).map(([x, y]) => [x * (1 + 0.13 * (y - bcy) / (BH / 2)), y]);
+  g.save(); P(g, pill); g.clip(); (OUTFIT[o.outfit ?? "tee"])(g, b, o);
+  const shg = g.createLinearGradient(-BW, 0, BW, 0); shg.addColorStop(0, "rgba(255,255,255,0.10)"); shg.addColorStop(0.55, "rgba(0,0,0,0)"); shg.addColorStop(1, "rgba(30,15,40,0.22)"); g.fillStyle = shg; g.fillRect(-BW - 10, bodyTop - 10, 2 * BW + 20, BH + 20);
+  g.restore();
+  inkRing(g, pill, 11 * weight, 0.35, Math.PI * 0.5, FC);
+  [[-1, L, propL], [1, R, propR]].forEach(([s, p, pr]) => { if (front.has(pname(p))) drawArm(s, p, pr); });
+  // head
+  g.save(); if (headTilt) { g.translate(hcx, hcy + 90); g.rotate(headTilt * D2R); g.translate(-hcx, -(hcy + 90)); }
+  if (HAIR_BEHIND[o.hairStyle] && !["hardhat", "pilot"].includes(o.hat)) HAIR_BEHIND[o.hairStyle](g, hcx, hcy, o);
+  const hp = sup(hcx, hcy, 102, 95, 2.05, 2.25, 80);
+  softShade(g, hp, hcx, hcy, 100, HEAD, HEAD_SH); inkRing(g, hp, 12 * weight, 0.35, Math.PI * 0.5, FC);
+  if (o.beard) { const bc = o.beard, top = hcy + 62;
+    const bp = [[hcx - 72, top - 18], ...qc([hcx - 72, top - 18], [hcx - 92, top + 70], [hcx - 40, top + 104]), ...qc([hcx - 40, top + 104], [hcx - 20, top + 92], [hcx, top + 118]), ...qc([hcx, top + 118], [hcx + 20, top + 92], [hcx + 40, top + 104]), ...qc([hcx + 40, top + 104], [hcx + 92, top + 70], [hcx + 72, top - 18]), ...qc([hcx + 72, top - 18], [hcx, top + 20], [hcx - 72, top - 18])];
+    softShade(g, bp, hcx, top + 40, 90, bc, mulc(bc, 0.82)); inkRing(g, bp, 9 * weight, 0.3, Math.PI * 0.5, FC);
+    for (const dx of [-36, -12, 12, 36]) line(g, qc([hcx + dx, top + 34], [hcx + dx * 1.15, top + 62], [hcx + dx * 0.9, top + 88]), 3, mulc(bc, 0.78)); }
+  g.save(); g.translate(hcx, hcy - 8); g.scale(1.2, 1.2); g.translate(-hcx, -(hcy - 8));
+  face(g, hcx, hcy, expr, look, { blink: opts.blink, talk: opts.talk, moustache: o.moustache, goatee: o.goatee, browCol: o.beard && o.hairStyle === "bald" ? "#9a958c" : LINE });
+  g.restore();
+  
+  if (o.glasses === "goggles") { line(g, [[hcx - 100, hcy + 6], [hcx + 100, hcy + 6]], 9, "#3b3f52"); for (const s of [-1, 1]) ell(g, hcx + s * 30, hcy + 10, 22, 20, "rgba(190,232,255,0.55)", 5); }
+  else if (o.glasses === "aviator") { for (const s of [-1, 1]) { P(g, [[hcx + s * 6, hcy - 4], [hcx + s * 54, hcy - 6], [hcx + s * 50, hcy + 20], [hcx + s * 30, hcy + 28], [hcx + s * 10, hcy + 16]]); fillLine(g, "#2a2f3a", 3.5); } line(g, [[hcx - 6, hcy - 2], [hcx + 6, hcy - 2]], 3.5); }
+  else if (o.glasses === "round") { for (const s of [-1, 1]) ell(g, hcx + s * 30, hcy + 10, 20, 18, "rgba(255,255,255,0.25)", 4); line(g, [[hcx - 10, hcy + 8], [hcx + 10, hcy + 8]], 4); }
+  const hk = o.hat ?? o.hairStyle ?? (o.hair ? "hair" : null);
+  const FIT = { cap: [14, 1], fedora: [30, 0.9], hardhat: [28, 0.84], straw: [30, 0.95], pilot: [16, 0.86], beanie: [26, 0.84], tophat: [24, 0.95], hair: [10, 1], bun: [10, 1], long: [10, 1], pigtails: [10, 1], spiky: [6, 1], curly: [10, 1] };
+  if (hk && HATS[hk]) { const [dy, sx] = FIT[hk] ?? [0, 1]; g.save(); g.translate(hcx, hcy - dy); g.scale(sx, 1); HATS[hk](g, 0, 0, o); g.restore(); }
+  if (o.laurel) HATS.laurel(g, hcx, hcy, o);
+  if (propL === "pipe" || propR === "pipe") PROPS.pipe(g, hcx + 30, hcy + 30);
+  g.restore();
+};
+const SIT_LIFT = (kid) => 0; // in pose "sit" the origin is the seat (bottom of the body)
+
+// squash & stretch around the feet; everything else lives in rickBody
+const rick = (g, o, opts = {}) => { const q = opts.squash || 0; if (!q) return rickBody(g, o, opts); g.save(); g.scale(1 + q, 1 - q); rickBody(g, o, opts); g.restore(); };
+
+OUTFIT.dress = (g, b, o) => {
+  const c = o.coat ?? "#8a4f7d"; g.fillStyle = c; g.fillRect(b.x0 - 20, b.y0 - 20, b.w + 40, b.h + 40);
+  // white collar, buttons, belt, skirt pleats
+  for (const s of [-1, 1]) { P(g, [[b.cx, b.y0 + 6], [b.cx + s * 40, b.y0 - 6], [b.cx + s * 30, b.y0 + 26]]); fillLine(g, "#f6f1e6", 3); }
+  for (const k of [50, 80]) ell(g, b.cx, b.y0 + k, 5, 5, "#f6f1e6", 2.5);
+  g.fillStyle = mulc(c, 0.7); g.fillRect(b.x0 - 20, b.y0 + 108, b.w + 40, 14); line(g, [[b.x0 - 20, b.y0 + 108], [b.x1 + 20, b.y0 + 108]], 2.5); line(g, [[b.x0 - 20, b.y0 + 122], [b.x1 + 20, b.y0 + 122]], 2.5);
+  for (let i = -2; i <= 2; i++) line(g, [[b.cx + i * 22, b.y0 + 130], [b.cx + i * 30, b.y1 + 10]], 2.2, mulc(c, 0.72));
+};
+
+return { draw: rick, OUTFIT, HATS, PROPS };
+})();
+
+// ===================== ENGINE (keep): inked 3D world, unlit bean-head cards, ink + depth of field + grade =====================
+const ROOT = document.getElementById('world');
+const VARS = window.__hfVariables || {};
+const DURATION = Number(VARS.duration || ROOT.dataset.duration || 18);
+const FPS = 30;
+const LITE = String(VARS.lite ?? 'false') === 'true'; // lite: half-resolution render for computers or cloud renderers without a GPU
+const W = LITE ? 540 : 1080, H = LITE ? 960 : 1920;
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: false, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H, false); renderer.setClearColor(0x000000, 0);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.NoToneMapping;
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(40, W / H, 0.08, 1500);
+const rad = (a) => a * Math.PI / 180;
+const disposables = [];
+const keep = (x) => { disposables.push(x); return x; };
+
+// ---------- deterministic helpers ----------
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const lerp3 = (a, b, t) => a.map((v, i) => lerp(v, b[i], t));
+const ramp = (t, a, b) => clamp((t - a) / (b - a));
+const E = {
+  smooth: (t) => { t = clamp(t); return t * t * t * (t * (t * 6 - 15) + 10); },
+  out: (t) => 1 - Math.pow(1 - clamp(t), 3),
+  back: (t, s = 1.7) => { t = clamp(t) - 1; return t * t * ((s + 1) * t + s) + 1; },
+};
+const rng = (seed) => { let s = seed >>> 0 || 1; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); };
+const q2 = (x) => Math.round(x * 50) / 50; // never quantise motion coarser than 0.02
+/** Camera from keys {t, pos, look, fov, roll, ease}. Fast eased moves between keys; every hold keeps creeping and rolling. */
+const camFromKeys = (K, t) => {
+  let c;
+  if (t <= K[0].t) c = { ...K[0] };
+  else if (t >= K[K.length - 1].t) c = { ...K[K.length - 1] };
+  else {
+    const i = K.findIndex((k, j) => t >= k.t && t <= K[j + 1].t), a = K[i], b = K[i + 1];
+    const u = E[b.ease || 'smooth']((t - a.t) / (b.t - a.t));
+    c = { pos: lerp3(a.pos, b.pos, u), look: lerp3(a.look, b.look, u), fov: lerp(a.fov, b.fov, u), roll: lerp(a.roll || 0, b.roll || 0, u) };
+  }
+  // handheld drift: slow seeded noise, never a parked camera
+  const n = (k) => Math.sin(t * 0.9 + k) * 0.6 + Math.sin(t * 2.3 + k * 2) * 0.25;
+  c.pos = [c.pos[0] + n(1) * 0.04, c.pos[1] + n(2) * 0.03, c.pos[2] + n(3) * 0.04];
+  c.roll = (c.roll || 0) + n(4) * 0.8;
+  return c;
+};
+const idle = (t, seed) => ({ bob: 0.012 * Math.sin((t * 30 + seed * 11) * 0.11), headTilt: 2 * Math.sin((t * 30 + seed * 5) * 0.037 + 1) });
+const blinkAt = (t, seed) => { const f = Math.floor(t * FPS), per = 38 + (seed * 17) % 31, ph = (f + seed * 13) % per; return ph < 3 ? 1 : 0; };
+
+// ---------- painted canvas textures (deterministic) ----------
+const cv = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
+const tex = (c, rx = 1, ry = 1) => { const t = keep(new THREE.CanvasTexture(c)); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; };
+const hsl = (h, s, l, a = 1) => `hsla(${h},${s}%,${l}%,${a})`;
+const PAINT = {
+  planks(seed = 1) { const [c, g] = cv(512, 512), r = rng(seed), n = 8, w = 512 / n;
+    for (let i = 0; i < n; i++) { const L = 52 + r() * 10, Hh = 30 + r() * 6; g.fillStyle = hsl(Hh, 42, L); g.fillRect(i * w, 0, w, 512);
+      for (let k = 0; k < 14; k++) { g.strokeStyle = hsl(Hh - 4, 40, L - 10 - r() * 8, 0.5); g.lineWidth = 1 + r() * 2; g.beginPath(); const x = i * w + 4 + r() * (w - 8); g.moveTo(x, 0); g.bezierCurveTo(x + r() * 6 - 3, 170, x + r() * 6 - 3, 340, x + r() * 4 - 2, 512); g.stroke(); }
+      g.fillStyle = 'rgba(30,18,10,.95)'; g.fillRect(i * w, 0, 3, 512); }
+    return c; },
+  beam(seed = 2, base = [28, 38, 26]) { const [c, g] = cv(256, 512), r = rng(seed); g.fillStyle = hsl(...base); g.fillRect(0, 0, 256, 512);
+    for (let k = 0; k < 40; k++) { g.strokeStyle = hsl(base[0] - 3, base[1], base[2] - 6 - r() * 8, .45); g.lineWidth = 1 + r() * 3; g.beginPath(); const x = r() * 256; g.moveTo(x, 0); g.bezierCurveTo(x + 8, 170, x - 8, 340, x + r() * 10 - 5, 512); g.stroke(); }
+    return c; },
+  cobbles(seed = 3) { const [c, g] = cv(512, 512), r = rng(seed); g.fillStyle = '#6e6458'; g.fillRect(0, 0, 512, 512);
+    for (let row = 0; row < 16; row++) for (let col = 0; col < 12; col++) { const x = col * 44 + (row % 2) * 22 + r() * 6, y = row * 32 + r() * 4, L = 58 + r() * 14;
+      g.fillStyle = hsl(30 + r() * 14, 12 + r() * 8, L); g.beginPath(); g.ellipse(x, y, 19 + r() * 3, 13 + r() * 2, r() * 0.4, 0, 7); g.fill();
+      g.fillStyle = hsl(35, 18, L + 10, .55); g.beginPath(); g.ellipse(x - 5, y - 5, 9, 5, 0, 0, 7); g.fill(); }
+    return c; },
+  plaster(seed = 4, hue = 40, sat = 45, lig = 84) { const [c, g] = cv(256, 256), r = rng(seed); g.fillStyle = hsl(hue, sat, lig); g.fillRect(0, 0, 256, 256);
+    for (let i = 0; i < 40; i++) { g.fillStyle = hsl(hue, sat - 10, lig - 8 + r() * 8, .5); g.beginPath(); g.ellipse(r() * 256, r() * 256, 10 + r() * 30, 6 + r() * 16, 0, 0, 7); g.fill(); }
+    return c; },
+  roof(seed = 5, hue = 12) { const [c, g] = cv(256, 256), r = rng(seed); g.fillStyle = '#5b2418'; g.fillRect(0, 0, 256, 256);
+    for (let row = 0; row < 8; row++) for (let col = 0; col < 9; col++) { const x = col * 32 + (row % 2) * 16 - 16, y = row * 32; g.fillStyle = hsl(hue + r() * 8, 58, 40 + r() * 10);
+      g.beginPath(); g.ellipse(x + 16, y + 16, 14, 17, 0, 0, Math.PI); g.lineTo(x + 2, y); g.fill(); g.fillStyle = 'rgba(255,220,180,.22)'; g.fillRect(x + 6, y + 2, 5, 22); }
+    return c; },
+  sandstone(seed = 6) { const [c, g] = cv(512, 512), r = rng(seed); g.fillStyle = '#b8706a'; g.fillRect(0, 0, 512, 512);
+    for (let row = 0; row < 16; row++) for (let col = 0; col < 8; col++) { const x = col * 64 + (row % 2) * 32, y = row * 32; g.fillStyle = hsl(4 + r() * 8, 38, 52 + r() * 10); g.fillRect(x + 2, y + 2, 60, 28); }
+    return c; },
+  sign(text, bg = '#f3e2b8', fg = '#2e211d', w = 1024, h = 512) { const [c, g] = cv(w, h); g.fillStyle = bg; g.fillRect(0, 0, w, h);
+    g.strokeStyle = fg; g.lineWidth = 22; g.strokeRect(14, 14, w - 28, h - 28);
+    const lines = text.split('|'); let size = Math.floor(h * 0.62 / lines.length);
+    g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle';
+    for (;;) { g.font = `900 ${size}px Georgia, "Times New Roman", serif`; if (Math.max(...lines.map((l) => g.measureText(l).width)) < w * 0.76 || size < 20) break; size -= 4; } // auto-fit sign text
+    lines.forEach((l, i) => g.fillText(l, w / 2, h / 2 + (i - (lines.length - 1) / 2) * size * 1.1));
+    return c; },
+  clockFace() { const [c, g] = cv(512, 512); g.fillStyle = '#f6efd8'; g.beginPath(); g.arc(256, 256, 240, 0, 7); g.fill();
+    g.lineWidth = 26; g.strokeStyle = '#3a2a22'; g.stroke(); g.fillStyle = '#3a2a22';
+    for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; g.save(); g.translate(256 + Math.sin(a) * 190, 256 - Math.cos(a) * 190); g.rotate(a); g.fillRect(-7, -22, 14, 44); g.restore(); }
+    return c; },
+  cloud(seed) { const [c, g] = cv(512, 256), r = rng(seed); g.fillStyle = '#ffffff';
+    for (let i = 0; i < 9; i++) { g.beginPath(); g.ellipse(90 + i * 42 + r() * 20, 150 - Math.sin(i / 8 * Math.PI) * 60 - r() * 20, 50 + r() * 30, 40 + r() * 20, 0, 0, 7); g.fill(); }
+    g.fillStyle = 'rgba(160,185,220,.45)'; g.fillRect(40, 175, 440, 30); return c; },
+};
+
+// ---------- materials ----------
+const grad = (() => { const d = new Uint8Array([96, 96, 96, 255, 255, 255, 255, 255]); const t = keep(new THREE.DataTexture(d, 2, 1)); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
+const toon = (o) => keep(new THREE.MeshToonMaterial({ gradientMap: grad, ...o }));
+const texM = (c, rx = 1, ry = 1, color = '#ffffff') => toon({ map: tex(c, rx, ry), color });
+
+// ---------- geometry helpers ----------
+const add = (geo, mat, x = 0, y = 0, z = 0, into = scene, o = {}) => { keep(geo); const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = o.cast ?? true; m.receiveShadow = true; into.add(m); return m; };
+const box = (w, h, d) => new THREE.BoxGeometry(w, h, d);
+/** box with world-scaled UVs (one texture tile per t metres) */
+const tbox = (w, h, d, t = 2) => { const g = box(w, h, d), uv = g.attributes.uv; const dims = [[d, h], [d, h], [w, d], [w, d], [w, h], [w, h]];
+  for (let f = 0; f < 6; f++) for (let k = 0; k < 4; k++) { const i = f * 4 + k; uv.setXY(i, uv.getX(i) * dims[f][0] / t, uv.getY(i) * dims[f][1] / t); } return g; };
+
+// ---------- sky, lights, fog ----------
+const skyU = { skyHi: { value: new THREE.Color() }, skyLo: { value: new THREE.Color() } };
+const sky = add(new THREE.SphereGeometry(1200, 32, 16), keep(new THREE.ShaderMaterial({ uniforms: skyU, side: THREE.BackSide, depthWrite: false, fog: false,
+  vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+  fragmentShader: 'uniform vec3 skyHi, skyLo; varying vec3 vP; void main(){ float h = clamp(vP.y,0.,1.); gl_FragColor = vec4(mix(skyLo, skyHi, pow(h,.55)),1.); }' })), 0, 0, 0, scene, { cast: false });
+sky.userData.sky = true; sky.receiveShadow = false;
+const hemi = new THREE.HemisphereLight('#ffffff', '#ffffff', 1); scene.add(hemi);
+const sun = new THREE.DirectionalLight('#ffffff', 2); sun.castShadow = true; sun.shadow.mapSize.set(LITE ? 1024 : 2048, LITE ? 1024 : 2048); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.03;
+scene.add(sun); scene.add(sun.target);
+scene.fog = new THREE.Fog('#ffffff', 40, 600);
+const LIGHT_KEYS = ['sky', 'ground', 'sun', 'fog', 'skyTop', 'skyHor', 'gain'];
+const mixLight = (A, B, k) => { const o = {}; for (const key in A) { if (LIGHT_KEYS.includes(key)) o[key] = '#' + new THREE.Color(A[key]).lerp(new THREE.Color(B[key] ?? A[key]), k).getHexString(); else o[key] = lerp(A[key], B[key] ?? A[key], k); } return o; };
+
+// ---------- character cards: 2D bean-head drawings on camera-facing planes, rendered UNLIT so faces stay pure white ----------
+const CW = LITE ? 600 : 900, CH = LITE ? 1000 : 1500, CM = 2.25; // card canvas px and card height in metres (design space 600 x 1000, soles at y 975)
+const cardGeo = keep(new THREE.PlaneGeometry(CM * 0.6, CM)); cardGeo.translate(0, CM / 2 - CM * 0.025, 0);
+const blobTex = (() => { const [c, g] = cv(128, 128); const gr = g.createRadialGradient(64, 64, 4, 64, 64, 62); gr.addColorStop(0, 'rgba(20,14,30,.55)'); gr.addColorStop(1, 'rgba(20,14,30,0)'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); return tex(c); })();
+const cardNd = (map) => keep(new THREE.ShaderMaterial({ uniforms: { map: { value: map } },
+  vertexShader: 'varying vec2 vUv; varying float vD; void main(){ vUv=uv; vec4 mv = modelViewMatrix*vec4(position,1.); vD=-mv.z; gl_Position=projectionMatrix*mv; }',
+  fragmentShader: 'uniform sampler2D map; varying vec2 vUv; varying float vD; void main(){ if(texture2D(map,vUv).a<.5) discard; gl_FragColor=vec4(0.,0.,0.,vD); }', side: THREE.DoubleSide }));
+class Card {
+  constructor() {
+    [this.c, this.g] = cv(CW, CH);
+    this.t = keep(new THREE.CanvasTexture(this.c)); this.t.colorSpace = THREE.SRGBColorSpace; this.t.anisotropy = 4;
+    this.mat = keep(new THREE.MeshBasicMaterial({ map: this.t, transparent: true, alphaTest: 0.02, side: THREE.DoubleSide, fog: false }));
+    this.mesh = new THREE.Mesh(cardGeo, this.mat); this.mesh.userData.nd = cardNd(this.t); this.mesh.castShadow = true;
+    this.mesh.customDepthMaterial = keep(new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, map: this.t, alphaTest: 0.5 }));
+    this.blob = new THREE.Mesh(keep(new THREE.PlaneGeometry(1, 1)), keep(new THREE.MeshBasicMaterial({ map: blobTex, transparent: true, depthWrite: false })));
+    this.blob.rotation.x = -Math.PI / 2; this.blob.userData.ndSkip = true; this.blob.renderOrder = 1;
+    scene.add(this.mesh); scene.add(this.blob); this.key = ''; this.mesh.visible = this.blob.visible = false;
+  }
+  draw(o, opts) {
+    const key = JSON.stringify([o, opts]); if (key === this.key) return; this.key = key;
+    const g = this.g; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, CW, CH); g.setTransform(CW / 600, 0, 0, CH / 1000, 0, 0);
+    g.translate(300, 975); g.scale(1.12, 1.12); BEAN.draw(g, o, opts); this.t.needsUpdate = true;
+  }
+}
+const cards = []; const getCard = (i) => cards[i] || (cards[i] = new Card());
+/** actor: { look: outfit object, opts: drawing options, x, y, z, s, yaw, roll, ground } */
+const drawActors = (list) => {
+  cards.forEach((c) => { c.mesh.visible = c.blob.visible = false; });
+  list.forEach((a, i) => {
+    const c = getCard(i); c.draw(a.look, a.opts); c.mesh.visible = true; c.mesh.position.set(a.x, a.y, a.z);
+    const s = a.s ?? 1; c.mesh.scale.set(s * (a.flip ? -1 : 1), s, s);
+    c.mesh.rotation.set(0, Math.atan2(camera.position.x - a.x, camera.position.z - a.z) + (a.yaw || 0), a.roll || 0);
+    if (s > 0.05) { c.blob.visible = true; c.blob.position.set(a.x, (a.ground ?? 0) + 0.02, a.z); c.blob.scale.set(0.95 * s, 0.6 * s, 1); }
+  });
+};
+
+// ---------- post: normal+depth pass, ink outlines on the world only, grade, vignette, depth of field ----------
+const ndMat = keep(new THREE.ShaderMaterial({ side: THREE.DoubleSide,
+  vertexShader: 'varying vec3 vN; varying float vD; void main(){ vN = normalize(normalMatrix*normal); vec4 mv = modelViewMatrix*vec4(position,1.); vD = -mv.z; gl_Position = projectionMatrix*mv; }',
+  fragmentShader: 'varying vec3 vN; varying float vD; void main(){ vec3 n = normalize(vN); if(!gl_FrontFacing) n = -n; gl_FragColor = vec4(n*.5+.5, vD); }' }));
+const rtColor = keep(new THREE.WebGLRenderTarget(W, H, { samples: LITE ? 0 : 4, type: THREE.HalfFloatType }));
+const rtNd = keep(new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter }));
+const rtInk = keep(new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType }));
+const fsCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), fsGeo = keep(new THREE.PlaneGeometry(2, 2));
+const fs = (mat) => { const s = new THREE.Scene(); s.add(new THREE.Mesh(fsGeo, keep(mat))); return s; };
+const inkU = { col: { value: rtColor.texture }, nd: { value: rtNd.texture }, res: { value: new THREE.Vector2(W, H) }, px: { value: LITE ? 1.0 : 1.6 },
+  sat: { value: 1.08 }, gain: { value: new THREE.Color(1, 1, 1) }, vig: { value: 0.22 }, flash: { value: 0 } };
+const inkScene = fs(new THREE.ShaderMaterial({ uniforms: inkU, vertexShader: 'varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.,1.); }',
+  fragmentShader: `uniform sampler2D col, nd; uniform vec2 res; uniform float px, sat, vig, flash; uniform vec3 gain; varying vec2 vUv;
+  float edgeAt(vec2 uv, float r){
+    vec4 c = texture2D(nd, uv); if (dot(c.rgb,c.rgb) < .01) return 0.; float d = c.a; vec3 n = c.rgb*2.-1.;
+    float e = 0.; float rr = r * clamp(7./d, .62, 1.25);
+    for (int i=0;i<16;i++){ float a = float(i)*.785398 + (i>7 ? .39 : 0.); float k = i>7 ? .5 : 1.;
+      vec2 o = vec2(cos(a), sin(a))*rr*k/res; vec4 s = texture2D(nd, uv+o);
+      float ds = s.a; bool card = dot(s.rgb,s.rgb) < .01;
+      if (card && ds > 0.) continue;
+      if (card) ds = 1e4;
+      vec3 ns = s.rgb*2.-1.;
+      e = max(e, smoothstep(.006, .02, (ds - d)/d));
+      if (!card && abs(ds-d)/d < .06) e = max(e, smoothstep(.88, .72, dot(n, ns)) * .9);
+    }
+    return e * (1. - smoothstep(140., 520., d)*.8);
+  }
+  void main(){
+    vec3 c = texture2D(col, vUv).rgb;
+    c = mix(c, vec3(.012,.01,.014), edgeAt(vUv, px));
+    float l = dot(c, vec3(.299,.587,.114)); c = mix(vec3(l), c, sat); c *= gain;
+    vec2 q = vUv-.5; c *= 1. - vig*dot(q*vec2(1.,.75), q*vec2(1.,.75))*2.2;
+    c = mix(c, vec3(1.), flash);
+    gl_FragColor = vec4(c,1.); }` }));
+const dofU = { src: { value: rtInk.texture }, nd: { value: rtNd.texture }, res: { value: new THREE.Vector2(W, H) }, focus: { value: 5 }, cinf: { value: 0 } };
+const dofScene = fs(new THREE.ShaderMaterial({ uniforms: dofU, vertexShader: 'varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.,1.); }',
+  fragmentShader: `uniform sampler2D src, nd; uniform vec2 res; uniform float focus, cinf; varying vec2 vUv;
+  float coc(vec2 uv){ float d = texture2D(nd, uv).a; if (d <= 0.) d = 2000.; float k = 1. - focus/d; return k > 0. ? cinf*k : min(-k*cinf, cinf*1.4); }
+  void main(){
+    float c0 = coc(vUv);
+    if (cinf < .5 || c0 < .6) { gl_FragColor = linearToOutputTexel(vec4(texture2D(src, vUv).rgb, 1.)); return; }
+    vec3 acc = vec3(0.); float wsum = 0.;
+    for (int i=0;i<32;i++){ float fi = float(i); float r = sqrt((fi+.5)/32.); float a = fi*2.39996;
+      vec2 o = vec2(cos(a), sin(a))*r*c0/res; float cs = coc(vUv+o);
+      float w = smoothstep(r*c0-1.5, r*c0+.5, cs + .5);
+      acc += texture2D(src, vUv+o).rgb*w; wsum += w; }
+    gl_FragColor = linearToOutputTexel(vec4(acc/max(wsum,1e-3), 1.)); }` }));
+const swapForNd = (on) => scene.traverse((o) => {
+  if (!o.isMesh) return;
+  if (on) { o.userData.mat0 = o.material; if (o.userData.ndSkip || o.userData.sky) { o.userData.vis0 = o.visible; o.visible = false; return; } o.material = o.userData.nd || ndMat; }
+  else { o.material = o.userData.mat0; if (o.userData.vis0 !== undefined) { o.visible = o.userData.vis0; delete o.userData.vis0; } }
+});
+const tmpV = new THREE.Vector3();
+const applyLight = (L, focus) => {
+  hemi.color.set(L.sky); hemi.groundColor.set(L.ground); hemi.intensity = L.hemi; sun.color.set(L.sun); sun.intensity = L.sunI;
+  scene.fog.color.set(L.fog); scene.fog.near = L.fogNear; scene.fog.far = L.fogFar; skyU.skyHi.value.set(L.skyTop); skyU.skyLo.value.set(L.skyHor);
+  inkU.sat.value = L.sat; inkU.gain.value.set(L.gain || '#ffffff'); inkU.vig.value = L.vig ?? 0.22;
+  const az = rad(L.az), el = rad(L.el); tmpV.set(Math.cos(el) * Math.cos(az), Math.sin(el), Math.cos(el) * Math.sin(az));
+  sun.position.copy(focus).addScaledVector(tmpV, 80); sun.target.position.copy(focus);
+  const ext = L.shadowExt || 24, sc = sun.shadow.camera; Object.assign(sc, { left: -ext, right: ext, top: ext, bottom: -ext, near: 1, far: 200 }); sc.updateProjectionMatrix();
+};
+const USE_DOF = !LITE && String(VARS.dof ?? 'true') !== 'false';
+function renderFrame(t) {
+  const S = STORY.frame(t);
+  camera.position.set(...S.cam.pos); camera.up.set(0, 1, 0); camera.lookAt(...S.cam.look); camera.rotateZ(rad(S.cam.roll || 0));
+  camera.fov = S.cam.fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld();
+  applyLight(S.light, new THREE.Vector3(...S.cam.look));
+  drawActors(S.actors);
+  sky.position.copy(camera.position);
+  renderer.setRenderTarget(rtColor); renderer.setClearColor(0x000000, 1); renderer.clear(); renderer.render(scene, camera);
+  const fog = scene.fog; scene.fog = null; const sm = renderer.shadowMap.enabled; renderer.shadowMap.enabled = false;
+  swapForNd(true); renderer.setRenderTarget(rtNd); renderer.setClearColor(0x000000, 0); renderer.clear(); renderer.render(scene, camera); swapForNd(false);
+  scene.fog = fog; renderer.shadowMap.enabled = sm;
+  inkU.flash.value = S.flash || 0;
+  renderer.setRenderTarget(rtInk); renderer.render(inkScene, fsCam);
+  dofU.focus.value = Math.hypot(...S.cam.pos.map((v, i) => v - S.cam.look[i])); dofU.cinf.value = USE_DOF ? (S.blur ?? 7) : 0;
+  renderer.setRenderTarget(null); renderer.setClearColor(0x000000, 0); renderer.clear(); renderer.render(dofScene, fsCam);
+}
+// ===================== END ENGINE =====================
+
+// ===================== STORY (rewrite for every video): world, cast, beats, camera flight =====================
+// Worked example: "The Dancing Plague" (Strasbourg, July 1518). 9:16, one continuous camera flight.
+// Beats are word times in seconds from the layer start. Override them with the "beats" variable,
+// for example "street:3.1,stop:5.5,hours:7.6,days:8.75,month:10.2,council:12.3,band:14.8,yousee:16.6,didnt:18.7".
+const BEAT_DEFAULTS = { street: 3.1, stop: 5.5, hours: 7.6, days: 8.75, month: 10.2, council: 12.3, band: 14.8, yousee: 16.6, didnt: 18.7 };
+const B = (() => { const o = { ...BEAT_DEFAULTS }; String(VARS.beats || '').split(',').forEach((p) => { const [k, v] = p.split(':'); if (k && v && !Number.isNaN(Number(v))) o[k.trim()] = Number(v); }); return o; })();
+
+// ---------- lights (bright, 4+ hue families; night is saturated blue, never grey) ----------
+const LIGHTS = {
+  day: { az: 130, el: 48, sky: '#c4d6f2', ground: '#8a8262', hemi: 1.15, sun: '#fff1dc', sunI: 2.5, fog: '#cadcf0', fogNear: 60, fogFar: 700, skyTop: '#3f80d4', skyHor: '#c3daf2', sat: 1.1, gain: '#ffffff', vig: 0.2, shadowExt: 22 },
+  dusk: { az: 20, el: 10, sky: '#9a90c8', ground: '#6a4c40', hemi: 1.0, sun: '#ffb46c', sunI: 2.8, fog: '#f0b88c', fogNear: 50, fogFar: 600, skyTop: '#6f6eb0', skyHor: '#ffc27e', sat: 1.12, gain: '#fff2e2', vig: 0.26, shadowExt: 22 },
+  night: { az: 200, el: 35, sky: '#6f8fe0', ground: '#2c3a70', hemi: 1.05, sun: '#bcd0ff', sunI: 1.2, fog: '#3a55a8', fogNear: 40, fogFar: 500, skyTop: '#1d3a8f', skyHor: '#4f74c8', sat: 1.15, gain: '#dfe8ff', vig: 0.3, shadowExt: 22 },
+};
+
+// ---------- the world: a cobbled street in Strasbourg, half-timbered houses, a well, a stage that rises, the cathedral far away ----------
+const M = {
+  cob: texM(PAINT.cobbles(3), 44, 44), plank: texM(PAINT.planks(1), 2, 1), beam: texM(PAINT.beam(2), 1, 2),
+  roof: texM(PAINT.roof(5), 2, 2), roof2: texM(PAINT.roof(15, 200), 2, 2), sand: texM(PAINT.sandstone(6), 3, 6),
+  stone: toon({ color: '#9a9284' }), dark: toon({ color: '#2b2430' }), wood: toon({ color: '#7a5434' }), red: toon({ color: '#c0392b' }),
+  blue: toon({ color: '#3d6fb5' }), yellow: toon({ color: '#f2c14e' }), green: toon({ color: '#4f9a4a' }), white: toon({ color: '#f4f1ea' }),
+  water: toon({ color: '#4a8fc0' }), hill: toon({ color: '#7aa64c' }),
+};
+const PLASTER = [[42, 60, 84], [198, 40, 80], [96, 30, 78], [12, 55, 82], [48, 70, 76], [270, 25, 82]].map((p, i) => texM(PAINT.plaster(20 + i, ...p), 1, 1));
+const world = new THREE.Group(); scene.add(world);
+const ground = add(new THREE.PlaneGeometry(120, 120), M.cob, 0, 0, -10, world, { cast: false }); ground.rotation.x = -Math.PI / 2;
+const hills = add(new THREE.CircleGeometry(700, 32), M.hill, 0, -0.05, 0, world, { cast: false }); hills.rotation.x = -Math.PI / 2;
+// half-timbered house facing the street (front face toward x = 0)
+const house = (x, z, w, h, side, i) => {
+  const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = side > 0 ? -Math.PI / 2 : Math.PI / 2; world.add(g);
+  const d = 6; add(tbox(w, h, d, 2), PLASTER[i % PLASTER.length], 0, h / 2, 0, g);
+  // timber frame on the front
+  for (const fx of [-w / 2 + 0.15, w / 2 - 0.15, 0]) add(tbox(0.22, h, 0.14, 1), M.beam, fx, h / 2, d / 2 + 0.05, g);
+  for (const fy of [0.15, h * 0.48, h - 0.15]) add(tbox(w, 0.22, 0.14, 1), M.beam, 0, fy, d / 2 + 0.06, g);
+  for (const s of [-1, 1]) { const b = add(tbox(0.18, h * 0.62, 0.12, 1), M.beam, s * w / 4, h * 0.74, d / 2 + 0.05, g); b.rotation.z = s * 0.55; }
+  // windows with shutters and flower boxes
+  for (const s of [-1, 1]) for (const fy of [h * 0.27, h * 0.72]) {
+    add(box(0.8, 0.95, 0.1), M.dark, s * w / 4, fy, d / 2 + 0.07, g, { cast: false });
+    for (const k of [-1, 1]) add(box(0.36, 0.95, 0.08), i % 2 ? M.green : M.blue, s * w / 4 + k * 0.6, fy, d / 2 + 0.1, g);
+    if (fy > h / 2) { add(box(0.9, 0.18, 0.25), M.wood, s * w / 4, fy - 0.56, d / 2 + 0.16, g); for (let k = 0; k < 3; k++) add(new THREE.SphereGeometry(0.1, 8, 6), k % 2 ? M.red : M.yellow, s * w / 4 - 0.28 + k * 0.28, fy - 0.42, d / 2 + 0.2, g); }
+  }
+  add(box(0.95, 1.9, 0.1), M.wood, 0, 0.95, d / 2 + 0.06, g, { cast: false });
+  // steep gable roof
+  const shape = new THREE.Shape(); shape.moveTo(-w / 2 - 0.3, 0); shape.lineTo(w / 2 + 0.3, 0); shape.lineTo(0, w * 0.75); shape.closePath();
+  const roof = add(new THREE.ExtrudeGeometry(shape, { depth: d + 0.6, bevelEnabled: false }), i % 3 ? M.roof : M.roof2, 0, h, -d / 2 - 0.3, g);
+  // chimney
+  add(tbox(0.5, 1.6, 0.5, 1), M.stone, w * 0.25, h + w * 0.45, -1, g);
+  return { g, local: new THREE.Vector3(w * 0.25, h + w * 0.45 + 0.9, -1), chimney: new THREE.Vector3(), roof };
+};
+const houses = [];
+{ const r = rng(12); let i = 0;
+  for (const side of [-1, 1]) for (let z = 10; z > -46; z -= 6.2) {
+    const w = 5 + r() * 0.8, h = 5.5 + r() * 2.5, x = side * (z < -6 && z > -22 ? 11 : 8);
+    houses.push(house(x, z, w, h, side, i++));
+  } }
+world.updateMatrixWorld(true);
+houses.forEach((hh) => { hh.chimney.copy(hh.local).applyMatrix4(hh.g.matrixWorld); });
+// the cathedral (red sandstone) at the end of the street
+const cath = new THREE.Group(); cath.position.set(4, 0, -140); world.add(cath);
+add(tbox(16, 24, 14, 3), M.sand, 0, 12, 0, cath); add(tbox(7, 46, 7, 3), M.sand, -4.5, 23, 3, cath);
+add(new THREE.ConeGeometry(4.2, 30, 8), M.sand, -4.5, 61, 3, cath); add(new THREE.CylinderGeometry(2.6, 2.6, 0.6, 24), toon({ color: '#5a7fc0' }), 3, 16, 7.1, cath).rotation.x = Math.PI / 2;
+{ const gs = new THREE.Shape(); gs.moveTo(-8, 0); gs.lineTo(8, 0); gs.lineTo(0, 9); gs.closePath(); add(new THREE.ExtrudeGeometry(gs, { depth: 14, bevelEnabled: false }), M.roof2, 0, 24, -7, cath); }
+// the well, a sign post, barrels
+const WELL = [3.2, 0, -3.5];
+add(new THREE.CylinderGeometry(1.0, 1.05, 0.9, 20), M.stone, WELL[0], 0.45, WELL[2], world);
+add(new THREE.CylinderGeometry(0.86, 0.86, 0.1, 20), M.water, WELL[0], 0.86, WELL[2], world, { cast: false });
+for (const s of [-1, 1]) add(tbox(0.14, 2.2, 0.14, 1), M.wood, WELL[0] + s * 0.95, 1.5, WELL[2], world);
+add(new THREE.ConeGeometry(1.4, 0.8, 4), M.roof, WELL[0], 2.9, WELL[2], world).rotation.y = Math.PI / 4;
+const post = add(tbox(0.16, 2.6, 0.16, 1), M.wood, -2.6, 1.3, 1.2, world);
+const yearSign = add(new THREE.BoxGeometry(1.8, 0.9, 0.08), [M.wood, M.wood, M.wood, M.wood, texM(PAINT.sign('STRASBOURG|JULY 1518')), M.wood], -2.6, 2.4, 1.24, world);
+yearSign.rotation.y = 0.5;
+for (const [x, z] of [[5.6, 2.5], [6.1, 1.6], [-5.8, -8]]) add(new THREE.CylinderGeometry(0.42, 0.42, 0.95, 14), M.wood, x, 0.48, z, world);
+// town clock on a house front (left side), hands spin on "hours"
+const CLOCK = new THREE.Group(); CLOCK.position.set(-4.9, 4.3, -2.4); CLOCK.rotation.y = Math.PI / 2; world.add(CLOCK);
+add(new THREE.CylinderGeometry(0.85, 0.85, 0.12, 32), [M.dark, toon({ map: tex(PAINT.clockFace()) }), M.dark], 0, 0, 0, CLOCK).rotation.x = Math.PI / 2;
+const handH = add(box(0.08, 0.45, 0.04), M.dark, 0, 0, 0.1, CLOCK); const handM = add(box(0.06, 0.65, 0.04), M.dark, 0, 0, 0.12, CLOCK);
+handH.geometry.translate(0, 0.2, 0); handM.geometry.translate(0, 0.3, 0);
+// bunting across the street
+const flags = [];
+for (const [z, y] of [[-1, 5.2], [-8, 5.6]]) for (let i = 0; i < 14; i++) {
+  const u = i / 13, x = -7.6 + u * 15.2, sag = Math.sin(u * Math.PI) * 0.9;
+  const f = add(new THREE.ConeGeometry(0.22, 0.5, 3), [M.red, M.yellow, M.blue, M.green][i % 4], x, y - sag, z, world); f.rotation.x = Math.PI; f.userData.base = f.position.clone(); flags.push(f);
+}
+// the stage that the council builds (rises on "band")
+const STAGE = new THREE.Group(); STAGE.position.set(-1.8, 0, -15); world.add(STAGE);
+add(tbox(5.2, 0.9, 3.4, 1.5), M.plank, 0, 0.45, 0, STAGE);
+for (const sx of [-2.4, 2.4]) add(tbox(0.18, 3.2, 0.18, 1), M.wood, sx, 1.6, -1.5, STAGE);
+add(tbox(5.0, 0.2, 0.2, 1), M.wood, 0, 3.2, -1.5, STAGE);
+const cureSign = add(new THREE.BoxGeometry(3.4, 1.1, 0.1), [M.wood, M.wood, M.wood, M.wood, texM(PAINT.sign('CURE:|MORE DANCING', '#fff3c4', '#7a1f1f')), M.wood], 0, 2.6, -1.45, STAGE);
+const drum = new THREE.Group(); drum.position.set(1.2, 0.9, -0.4); STAGE.add(drum);
+add(new THREE.CylinderGeometry(0.42, 0.42, 0.55, 18), M.red, 0, 0.3, 0, drum); add(new THREE.CylinderGeometry(0.43, 0.43, 0.04, 18), M.white, 0, 0.58, 0, drum);
+// council table with a scroll
+const TABLE = [3.6, 0, -9.6];
+add(tbox(1.8, 0.1, 0.9, 1), M.wood, TABLE[0], 0.95, TABLE[2], world); for (const [dx, dz] of [[-0.8, -0.35], [0.8, -0.35], [-0.8, 0.35], [0.8, 0.35]]) add(tbox(0.1, 0.95, 0.1, 1), M.wood, TABLE[0] + dx, 0.47, TABLE[2] + dz, world);
+add(new THREE.CylinderGeometry(0.08, 0.08, 0.7, 10), toon({ color: '#f2e2b8' }), TABLE[0] - 0.2, 1.05, TABLE[2], world).rotation.z = Math.PI / 2;
+// 3D "!" over the councilman (real geometry, inked)
+const BANG = new THREE.Group(); world.add(BANG); add(box(0.16, 0.5, 0.16), M.yellow, 0, 0.3, 0, BANG); add(new THREE.SphereGeometry(0.1, 10, 8), M.yellow, 0, -0.08, 0, BANG);
+// living environment: pigeons, chimney smoke, clouds
+const birds = [];
+for (let i = 0; i < 6; i++) { const b = new THREE.Group(); world.add(b); add(new THREE.SphereGeometry(0.16, 10, 8), toon({ color: '#8d97a8' }), 0, 0, 0, b).scale.set(1.4, 1, 1);
+  add(new THREE.SphereGeometry(0.09, 8, 6), toon({ color: '#6f7a8c' }), 0.2, 0.08, 0, b); add(new THREE.ConeGeometry(0.03, 0.08, 5), M.yellow, 0.3, 0.07, 0, b).rotation.z = -Math.PI / 2;
+  const wl = add(box(0.06, 0.02, 0.36), toon({ color: '#7d8798' }), 0, 0.05, 0.18, b), wr = add(box(0.06, 0.02, 0.36), toon({ color: '#7d8798' }), 0, 0.05, -0.18, b);
+  b.userData = { wl, wr, seed: i }; birds.push(b); }
+const puffs = [];
+houses.forEach((hh, i) => { if (i % 3) return; for (let k = 0; k < 5; k++) { const p = add(new THREE.SphereGeometry(0.32, 10, 8), toon({ color: '#e9e6ef' }), 0, 0, 0, world, { cast: false }); p.userData = { base: hh.chimney, k }; puffs.push(p); } });
+for (let i = 0; i < 9; i++) { const r = rng(90 + i); const m = new THREE.Mesh(keep(new THREE.PlaneGeometry(1, 0.5)), keep(new THREE.MeshBasicMaterial({ map: tex(PAINT.cloud(i + 3)), transparent: true, fog: false, depthWrite: false })));
+  const a = -Math.PI / 2 + (r() - 0.5) * 2.2, d = 500 + r() * 200; m.position.set(Math.cos(a) * d, 140 + r() * 140, Math.sin(a) * d); m.scale.setScalar(170 + r() * 120); m.lookAt(0, m.position.y, 0); m.userData.ndSkip = true; m.renderOrder = -1; scene.add(m); }
+
+// ---------- cast (new for every video; locked bean-head look) ----------
+const CAST = {
+  troffea: { outfit: 'dress', coat: '#c0392b', hairStyle: 'bun', hair: '#5a3b2a', shoes: '#3a2a22' },
+  council: { outfit: 'suit', coat: '#3a2e4a', trim: '#e5c158', tie: '#e5c158', beard: '#9a958c', hairStyle: 'bald', hair: '#d8d4cc' },
+  drummer: { outfit: 'tee', coat: '#3d6fb5', pants: '#3b3f52', hat: 'cap', hatCol: '#4f9a4a' },
+  piper: { outfit: 'tee', coat: '#f2b733', pants: '#6b3c8f', hairStyle: 'curly', hair: '#2b211c' },
+  d1: { outfit: 'overalls', coat: '#f2b733', pants: '#5d86b8', hat: 'straw', hatCol: '#e8c46a' },
+  d2: { outfit: 'dress', coat: '#3f8f6f', hairStyle: 'pigtails', hair: '#6b4226' },
+  d3: { outfit: 'vest', coat: '#5c6b7a', hairStyle: 'hair', hair: '#3a2a22' },
+  d4: { outfit: 'dress', coat: '#8a4f7d', hairStyle: 'long', hair: '#2b211c' },
+};
+/** A dancer: arms swing between poses, legs step, the card hops and rolls. Seeded so every dancer is different. */
+const dancer = (look, t, seed, x, z, o = {}) => {
+  const ph = t * (1.6 + (seed % 3) * 0.25) + seed * 0.37, a = 0.5 + 0.5 * Math.sin(ph * Math.PI * 2);
+  const hop = Math.abs(Math.sin(ph * Math.PI * 2)) * 0.12 * (o.hop ?? 1), id = idle(t, seed);
+  return { look, x, y: (o.y ?? 0) + hop + id.bob, z, ground: o.y ?? 0, s: o.s ?? 1, roll: Math.sin(ph * Math.PI * 2) * 0.1, yaw: Math.sin(ph * Math.PI) * 0.25,
+    opts: { expr: o.expr ?? (Math.sin(ph * 0.7) > 0 ? 'beam' : 'grin'), look: q2(Math.sin(ph * 1.3) * 0.6), headTilt: q2(Math.sin(ph * Math.PI * 2) * 8),
+      L: { a: 'up', b: 'wave', t: q2(a) }, R: { a: 'wave', b: 'up', t: q2(a) }, walk: q2(ph % 1), blink: blinkAt(t, seed), squash: q2(Math.sin(ph * Math.PI * 4) * 0.03) } };
+};
+const pop = (t, at, dur = 0.45) => E.back(ramp(t, at, at + dur));
+
+// ---------- the camera flight: a fast eased move into each composition, then a slow drift (times are beats) ----------
+const K = () => [
+  { t: 0, pos: [1.4, 1.9, 2.9], look: [0, 1.65, 0], fov: 40, roll: -2 },
+  { t: 1.6, pos: [-1.7, 2.1, 3.0], look: [0, 1.6, 0], fov: 41, roll: 2, ease: 'smooth' },
+  { t: B.street - 0.1, pos: [-1.9, 2.15, 3.2], look: [0, 1.6, 0], fov: 41, roll: 1 },
+  { t: B.street + 0.45, pos: [-3.4, 2.3, 4.6], look: [-0.9, 1.8, 0.2], fov: 46, roll: -2, ease: 'out' },
+  { t: B.stop - 0.2, pos: [-2.2, 2.4, 4.0], look: [-0.2, 1.7, -0.5], fov: 43, roll: 1 },
+  { t: B.stop + 0.45, pos: [-3.2, 4.4, 9.5], look: [0, 1.6, -3], fov: 46, roll: -1, ease: 'out' },
+  { t: B.hours - 0.15, pos: [-2.6, 4.2, 9.0], look: [0, 1.7, -3], fov: 45, roll: 0 },
+  { t: B.hours + 0.4, pos: [2.6, 2.3, 4.6], look: [-2.0, 2.9, -1.3], fov: 50, roll: 2, ease: 'out' },
+  { t: B.days - 0.1, pos: [2.2, 2.4, 4.2], look: [-2.1, 3.0, -1.4], fov: 48, roll: 1 },
+  { t: B.days + 0.5, pos: [3.4, 6.5, 8.5], look: [-0.5, 2.6, -4], fov: 48, roll: -2, ease: 'out' },
+  { t: B.month - 0.1, pos: [3.0, 6.8, 8.8], look: [-0.5, 2.4, -4], fov: 48, roll: -1 },
+  { t: B.month + 0.55, pos: [0.5, 8.5, 15], look: [0, 1.4, -2.5], fov: 46, roll: 1, ease: 'out' },
+  { t: B.council - 0.15, pos: [-2.2, 8.0, 14.0], look: [0, 1.4, -3], fov: 45, roll: -1 },
+  { t: B.council + 0.45, pos: [1.6, 1.9, -6.0], look: [3.7, 1.55, -8.7], fov: 44, roll: 3, ease: 'out' }, // passes left of the well, never through its roof
+  { t: B.band - 0.15, pos: [1.9, 1.9, -6.5], look: [3.7, 1.55, -8.7], fov: 42, roll: 1 },
+  { t: B.band + 0.5, pos: [2.2, 3.4, -6.5], look: [-1.8, 2.0, -15], fov: 46, roll: -2, ease: 'out' },
+  { t: B.yousee - 0.1, pos: [1.4, 3.2, -7.4], look: [-1.8, 2.2, -15], fov: 44, roll: -1 },
+  { t: B.yousee + 0.5, pos: [-5.4, 4.0, -8.6], look: [-1.8, 2.5, -15.5], fov: 42, roll: 2, ease: 'out' },
+  { t: B.didnt - 0.1, pos: [-5.0, 4.2, -9.4], look: [-1.8, 2.6, -15.5], fov: 40, roll: 1 },
+  { t: B.didnt + 0.6, pos: [2.6, 11.0, 2.0], look: [-0.8, 0.8, -10], fov: 50, roll: -3, ease: 'out' },
+  { t: B.didnt + 4, pos: [3.2, 12.5, 3.2], look: [-0.8, 0.8, -10], fov: 50, roll: -2 },
+];
+
+const STORY = {
+  frame(t) {
+    const KEYS = K(), cam = camFromKeys(KEYS, t);
+    // light: day, then "for days" flicks through dusk and night and back
+    let light = LIGHTS.day;
+    if (t > B.days && t < B.month + 0.4) { const u = (t - B.days) / (B.month + 0.4 - B.days), c = (u * 3) % 1, seq = ['day', 'dusk', 'night', 'day'], i = Math.min(2, Math.floor(u * 3));
+      light = mixLight(LIGHTS[seq[i]], LIGHTS[seq[i + 1]], E.smooth(c)); }
+    // living environment, always on
+    flags.forEach((f, i) => { f.position.copy(f.userData.base); f.position.y += Math.sin(t * 3 + i) * 0.04; f.rotation.z = Math.sin(t * 2.6 + i * 0.7) * 0.25; });
+    birds.forEach((b) => { const s = b.userData.seed, u = ((t * 0.09 + s * 0.17) % 1), a = u * Math.PI * 2;
+      b.position.set(Math.cos(a + s) * (9 + s), 7 + s * 0.6 + Math.sin(t * 2 + s) * 0.3, -6 + Math.sin(a + s) * (12 + s)); b.rotation.y = -a - s - Math.PI / 2;
+      const fl = Math.sin(t * 22 + s) * 0.9; b.userData.wl.rotation.x = fl; b.userData.wr.rotation.x = -fl; });
+    puffs.forEach((p) => { const u = ((t * 0.35 + p.userData.k / 5) % 1); p.position.copy(p.userData.base); p.position.y += u * 3.2; p.position.x += Math.sin(u * 4 + p.userData.k) * 0.4 + u * 1.2; p.scale.setScalar(0.5 + u * 1.6); p.visible = u < 0.92; });
+    // story actions on the words
+    const spin = t < B.hours ? t * 0.02 : t * 0.02 + E.out(ramp(t, B.hours, B.days + 1.2)) * 30; // the clock races through the hours
+    handM.rotation.z = -spin * Math.PI * 2; handH.rotation.z = -spin * Math.PI * 2 / 12;
+    const st = E.back(ramp(t, B.band, B.band + 0.6), 1.2); STAGE.scale.set(1, Math.max(0.001, st), 1); STAGE.visible = t > B.band - 0.05;
+    cureSign.scale.setScalar(Math.max(0.001, pop(t, B.yousee + 0.2)));
+    drum.rotation.y = Math.sin(t * 9) * 0.05;
+    const bang = pop(t, B.council + 0.35) * (1 - ramp(t, B.band - 0.3, B.band));
+    BANG.position.set(TABLE[0] + 0.35, 2.45 + Math.sin(t * 6) * 0.05, TABLE[2] + 0.9); BANG.scale.setScalar(Math.max(0.001, bang)); BANG.rotation.z = Math.sin(t * 5) * 0.15;
+    // cast
+    const actors = [];
+    actors.push(dancer(CAST.troffea, t, 1, 0, 0, { expr: t > B.days ? (t > B.month ? 'laugh' : 'sleepy') : 'beam', hop: t > B.days && t < B.month ? 0.5 : 1 }));
+    const extras = [[CAST.d1, -1.6, -1.2], [CAST.d2, 1.5, -1.6], [CAST.d3, -0.6, -2.8], [CAST.d4, 1.9, 0.6]];
+    extras.forEach(([look, x, z], i) => { const s = pop(t, B.month + i * 0.25); if (s > 0.01) actors.push(dancer(look, t, 3 + i, x, z, { s })); });
+    // councilman at his table: thinks, gets the idea, points; shocked on "it didn't"
+    const cx = TABLE[0] + 0.1, cz = TABLE[2] + 0.9, ci = idle(t, 9);
+    const cExpr = t > B.didnt ? 'shock' : t > B.yousee ? 'smugsmile' : t > B.council + 0.35 ? 'grin' : 'think';
+    const cArm = t > B.council + 0.35 && t < B.band + 0.6 ? { a: 'hang', b: 'up', t: q2(E.out(ramp(t, B.council + 0.3, B.council + 0.6))) } : t > B.didnt ? 'up' : 'chin';
+    actors.push({ look: CAST.council, x: cx, y: ci.bob, z: cz, opts: { expr: cExpr, L: 'hip', R: cArm, headTilt: q2(ci.headTilt), blink: blinkAt(t, 9), talk: t > B.council && t < B.band ? q2(0.5 + 0.5 * Math.sin(t * 22)) : 0, look: -0.4 } });
+    // the band on the stage
+    if (t > B.band + 0.3) { const bs = pop(t, B.band + 0.3);
+      actors.push({ look: CAST.drummer, x: STAGE.position.x + 0.7, y: 0.9 + Math.abs(Math.sin(t * 9)) * 0.03, z: STAGE.position.z - 0.4, ground: 0.9, s: bs, opts: { expr: 'grin', L: { a: 'holdUp', b: 'hold', t: q2(0.5 + 0.5 * Math.sin(t * 9)) }, R: { a: 'hold', b: 'holdUp', t: q2(0.5 + 0.5 * Math.sin(t * 9)) }, blink: blinkAt(t, 11) } });
+      actors.push({ look: CAST.piper, x: STAGE.position.x - 1.1, y: 0.9 + idle(t, 12).bob, z: STAGE.position.z - 0.2, ground: 0.9, s: pop(t, B.band + 0.5), opts: { expr: 'smugsmile', L: 'mouth', R: 'mouth', headTilt: q2(Math.sin(t * 4) * 6), blink: blinkAt(t, 12) } }); }
+    // "you see": more dancers on the stage; "it didn't": the square fills up
+    if (t > B.yousee + 0.3) [[CAST.d2, -0.2], [CAST.d1, 1.8]].forEach(([look, dx], i) => actors.push(dancer(look, t, 20 + i, STAGE.position.x + dx, STAGE.position.z + 0.6, { y: 0.9, s: pop(t, B.yousee + 0.3 + i * 0.2) })));
+    if (t > B.didnt) for (let i = 0; i < 6; i++) { const r = rng(40 + i); actors.push(dancer([CAST.d3, CAST.d4, CAST.d1, CAST.d2][i % 4], t, 30 + i, -4 + r() * 8, -4 - r() * 8, { s: pop(t, B.didnt + 0.1 + i * 0.08) })); }
+    return { cam, light, actors, blur: t > B.didnt + 0.3 ? 3 : 5 };
+  },
+};
+// ===================== END STORY =====================
+
+
+// ===================== HyperFrames seek protocol =====================
+const onSeek = (event) => renderFrame(Math.max(0, Math.min(DURATION, event.detail.time)));
+window.addEventListener('hf-seek', onSeek);
+window.addEventListener('pagehide', () => {
+  window.removeEventListener('hf-seek', onSeek);
+  scene.traverse((o) => { if (o.isMesh && o.userData.nd && o.userData.nd.dispose) o.userData.nd.dispose(); });
+  disposables.forEach((d) => { if (d && d.dispose) d.dispose(); });
+  renderer.dispose();
+});
+renderFrame(window.__hfThreeTime || 0);
+</script>
+</body>
+</html>
