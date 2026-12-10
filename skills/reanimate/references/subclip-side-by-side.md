@@ -19,9 +19,11 @@ Media item position and size are fractions of the canvas's shorter side (1080 on
 
 Read the timeline back (`read_project_section`) and look at one frame (`view_frame`) before comparing: the two panels must have the same size and the same at-rest crop.
 
+To frame the panels on a white canvas, give the reference item `shadow` and `roundness` rather than a border: in our test a `borderWidthPx` border on a contained video lost its right and bottom edges. The rebuild layer can draw the same card itself: make the root a little larger than the reference crop (for example 2000 by 1160 around a 1920 by 1080 card with a soft `box-shadow`) and scale the item rectangle by the same ratio so the card keeps the panel's size.
+
 ## The three views
 
-1. **Same instants, one image.** `get_timeline_contact_sheet` with `times` at every 0.04 s from T to T + window (up to 200 times; a sheet holds 42 tiles, so long windows come back as several sheets). Use `detail: "balanced"` when small parts matter. Each tile is the reference and the rebuild at the same instant.
+1. **Same instants, one image.** `get_timeline_contact_sheet` with `times` one project frame apart (1/30 s on a 30 fps project) from T to T + window (up to 200 times; a sheet holds 42 tiles, so long windows come back as several sheets). Off-frame times snap to the nearest frame, so a 0.04 s step on a 30 fps project skips frames. Use `detail: "balanced"` when small parts matter. Each tile is the reference and the rebuild at the same instant.
 2. **Each side alone.** `get_item_contact_sheet` with `isolate: true` and the same `times`, once with the reference item and once with the layer. Same labels on both sheets, so tile 12 on one is tile 12 on the other.
 3. **Close looks.** `view_frame` with up to 8 `times` where the last round was worst; `view_current_frame` for one full-size frame at the end.
 
@@ -29,11 +31,11 @@ Optional, when the creator's plan allows exports: export the comparison window (
 
 ## Pass criteria
 
-Motion-faithful, per spec row, read at 25 fps (one tile = 40 ms):
+Motion-faithful, per spec row, read one frame per tile:
 
-- start and end within 2 tiles (80 ms); duration within 2 tiles
+- start and end within 80 ms (2 tiles at 25 or 30 fps); duration within 80 ms
 - the same easing family: the rebuild covers about the same share of its travel at one third and at two thirds of the duration
-- stagger order the same and gaps within 1 tile (40 ms)
+- stagger order the same and gaps within 40 ms (1 tile)
 - travel within 10 percent relative to the element size, in the same direction
 - nothing moves on one side that is still on the other
 - at every tile, the same visual state, allowing for different words and colours
@@ -50,6 +52,7 @@ Mixed: the recreated part passes one of the above; the additions are shown on a 
 | rebuild shorter and front-loaded | ease too strong (expo where quint), or a duration read from the visible window only | use the measured duration; step the ease down |
 | rebuild ends on time but starts late | delay too long and duration too short | fix both together |
 | even change per tile where the reference is quick then slow | linear or in-out where the reference eases out | change the easing family |
+| a word or group shrinks on time but the rebuild looks smaller for a few frames after | the reference keeps a long ease-out tail on the whole group | scale the whole row with a strong ease out (for example `power4.out` over about 0.45 s) after the fast part |
 | reference overshoots, rebuild does not | bezier where the reference springs | use `springEase` or a back ease tuned to the overshoot |
 | stagger gaps differ | the per-item step or the order | `start + index * step`; check which item is index 0 |
 | motion in the rebuild where the reference is still | a stray tween or an extra element | remove it |

@@ -55,9 +55,9 @@ Never claim to have seen a reference you only know by name.
 ### 2. Read it frame by frame
 
 1. `get_media_context` with `includeContactSheet: true` for the whole file. Look at up to six moments with `fileId` and `inspectAtSeconds` to find the time range and the crop.
-2. `get_media_contact_sheet` on the reference: a first pass with `everySeconds: 0.5` over the whole file, then the motion window at 25 fps (`everySeconds: 0.04`, `from`, `to`) with `crop` set to the widget. Crop out cursors, browser bars and recorder overlays. One sheet holds 42 tiles (1.68 s at 25 fps); continue from where the result says. Every tile carries its time and source frame number.
+2. `get_media_contact_sheet` on the reference: a first pass with `everySeconds: 0.25` over the whole file, then the motion window one frame apart (`everySeconds` = 1 / the file's frame rate, 0.0333 for 30 fps, with `from` and `to`) and `crop` set to the widget. Crop out cursors, browser bars and recorder overlays, but keep the crop at least about a third of the frame tall: on a very flat crop the tile labels cover the content. One call gives up to 96 tiles, 42 per sheet. Every tile carries its time and source frame number.
 3. Read every sheet, row by row. Do not judge from the first and last frame only: the easing lives in the middle frames.
-4. `extract_video_frames` at exact times for a full-size look at the frames that decide a row (first change, peak, settle).
+4. `extract_video_frames` at exact times for a full-size look at the frames that decide a row (first change, peak, settle). For a take made with the Subclip recorder, `get_frames` returns up to 8 raw screen frames by recording time.
 
 Details in [references/subclip-capture-and-spec.md](references/subclip-capture-and-spec.md).
 
@@ -88,11 +88,11 @@ Easing equivalents (CSS, GSAP, Remotion), spring maths and a layer skeleton: [re
 
 Lay the reference (`place_source_range` with the window, muted, then `update_media_item` for its crop and panel) and the rebuild side by side on the timeline at the same start time and the same pixel size, then compare the same instants:
 
-1. `get_timeline_contact_sheet` with `times` at every 0.04 s of the motion window (or the spec's key moments for longer pieces). Each tile shows the reference and the rebuild at the same instant.
+1. `get_timeline_contact_sheet` with `times` one project frame apart (1/30 s on a 30 fps project) across the motion window, or the spec's key moments for longer pieces. Times between frames snap to the nearest frame, so a 0.04 s step on a 30 fps project skips some frames and repeats none. Each tile shows the reference and the rebuild at the same instant; judge cuts by what this sheet shows, not by the file's frame numbers.
 2. `get_item_contact_sheet` with `isolate: true` and the same `times` on the reference item and on the layer, for a closer look at each side with identical labels.
 3. `view_frame` (up to 8 times) at the worst moments of the round; `view_current_frame` for the final full-size check.
 
-Per spec row, motion-faithful passes when: start and end are within 2 frames at 25 fps (80 ms), duration within 2 frames, the same easing family, stagger gaps within 1 frame (40 ms), travel within 10 percent relative to the element size in the same direction, and nothing moves in one that is still in the other. Pixel-faithful adds: the same fonts, colours and assets, and at-rest frames that cannot be told apart.
+Per spec row, motion-faithful passes when: start and end are within 80 ms (2 frames at 25 or 30 fps), duration within 80 ms, the same easing family, stagger gaps within 40 ms (1 frame), travel within 10 percent relative to the element size in the same direction, and nothing moves in one that is still in the other. Pixel-faithful adds: the same fonts, colours and assets, and at-rest frames that cannot be told apart.
 
 Each round, change the smallest thing the sheets point at, then compare again. Expect 2 to 5 rounds. After 5 rounds without progress on a row, stop and report it with its numbers and the reason (missing font, an asset the creator may not copy, a spring you approximated). Never quietly loosen a threshold or drop a row.
 
@@ -121,11 +121,17 @@ The original traces GPU calls on live sites; Subclip has no such trace. Rebuild 
 - A recording that starts mid-motion: re-record from rest, or set t = 0 at the first frame before the trigger.
 - Scroll-linked motion in a recording is a function of how fast it was scrolled. Read it per scroll step, or record the reference with a steady scroll and treat that as the clock.
 - Springs: GSAP and Framer springs ignore playback rate. Measure the overshoot and settle time and tune the spring to them.
+- A shrink or grow that seems to end early often keeps a long ease-out tail on the whole group. Compare the total width of the moving words on every frame until it stops changing, not only the first word.
+- A tool call that times out may still have been applied (`create_project`, `add_runtime_layer`). Re-read with `list_projects` or `get_project_outline` before you retry, so you do not add the layer twice.
 - Recordings of someone's screen have compression noise and a non-integer scale. Crop, and convert distances: distance in the layer = distance in the video times (layer root width / crop width).
 
 ## Optional local tooling
 
 `upstream/reanimate/scripts/` keeps the original's pure analysis scripts unchanged: `frames.ts` (frames from a file), `compare.ts` (frame-by-frame mismatch, activity curve, timing error), `easing.ts` (fits a measured curve to named easings, finds overshoot) and their helper `lib.ts`. They only read files on the creator's computer and write reports. Subclip never runs them and the workflow above does not need them. A creator who has Bun can run them by hand on two frame folders, for example the reference sheet frames and a segment export, to add numbers to a round. The original's recorder, browser hooks and install script are left out; they are in the original repo.
+
+## Reference
+
+[examples/reanimate-test-side-by-side.mp4](examples/reanimate-test-side-by-side.mp4) is our test of this skill: 3.5 s of a title sequence from our own motionmaxxing preview (left) and its HyperFrames rebuild (right), checked one frame apart in four rounds until every row landed within one frame, then Subclip title cards. [examples/reanimate-test-contact-sheet.jpg](examples/reanimate-test-contact-sheet.jpg) shows one frame per second. The spec and the rounds are in [references/worked-example.md](references/worked-example.md). The [silent preview](preview.mp4) is the hero. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP, no AI generation model; one cloud render.
 
 ## Files
 
@@ -134,6 +140,7 @@ The original traces GPU calls on live sites; Subclip has no such trace. Rebuild 
 | `references/subclip-capture-and-spec.md` | bringing the reference in, reading frames, the spec template |
 | `references/subclip-build.md` | the HyperFrames layer skeleton, easing table, springs, Remotion notes |
 | `references/subclip-side-by-side.md` | the comparison layout, the three views, pass criteria and fixes |
+| `references/worked-example.md` | our test: a 3.5 s title sequence rebuilt in four rounds, with its spec and what each round fixed |
 | `upstream/reanimate/` | the original SKILL.md (as `SKILL.original.md`), its five references and four analysis scripts; unchanged except that a middle dot used as a multiplication sign is written `*`, because this repo forbids middle dots |
 | `LICENSE` | MIT, unchanged from the original |
 

@@ -512,7 +512,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/reanimate"><img src="skills/reanimate/cover.svg" alt="reanimate preview" width="100%"></a><br>
+<a href="skills/reanimate"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate.gif" alt="reanimate preview" width="100%"></a><br>
 <h4><a href="skills/reanimate">reanimate</a></h4>
 <sub>Recreate an animation or copy animation from a video as an editable HyperFrames layer, then prove it moves the same on side-by-side contact sheets.</sub><br>
 <sub>Adapted from <a href="https://github.com/NiazMorshed2007/reanimate">NiazMorshed2007/reanimate</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/reanimate">View on subclip.app</a></sub>

@@ -5328,7 +5328,8 @@
       "skills": [
         "reanimate"
       ],
-      "cover": "skills/reanimate/cover.svg",
+      "cover": "skills/reanimate/cover.jpg",
+      "preview": "skills/reanimate/preview.mp4",
       "adaptedBySubclip": true,
       "license": "MIT",
       "upstream": {
@@ -5344,32 +5345,32 @@
       "updatedAt": "2026-12-10",
       "examples": [
         {
+          "path": "skills/reanimate/examples/reanimate-test-side-by-side.mp4",
+          "kind": "video",
+          "caption": "Our example: 3.5 s of a title sequence (left) rebuilt as a HyperFrames layer (right) in four checked rounds. No AI model."
+        },
+        {
+          "path": "skills/reanimate/examples/reanimate-test-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example: one frame per second of the test film, reference and rebuild side by side, then the title cards. No AI model."
+        },
+        {
           "path": "skills/reanimate/examples/reanimate-demo-ask.mp4",
           "kind": "video",
-          "caption": "1. Original author's demo: say what to recreate and where, from a site, a gif or a clip. Made in code, no AI model."
+          "caption": "Original author's demo: say what to recreate and where, from a site, a gif or a clip. Made in code, no AI model."
         },
         {
           "path": "skills/reanimate/examples/reanimate-demo-record-spec-build.mp4",
           "kind": "video",
-          "caption": "2. Original author's demo: record the reference, write the motion spec, build the copy. Made in code, no AI model."
+          "caption": "Original author's demo: record the reference, write the motion spec, build the copy. Made in code, no AI model."
         },
         {
           "path": "skills/reanimate/examples/reanimate-demo-verify-repeat.mp4",
           "kind": "video",
-          "caption": "3. Original author's demo: verify and repeat until 12.8 percent of pixels differing drops to 0.14. No AI model."
-        },
-        {
-          "path": "skills/reanimate/examples/reanimate-cube-reference-vs-copy.mp4",
-          "kind": "video",
-          "caption": "4. Original author's study: a site's hero cube (top) and his three.js copy (bottom), same frames. No AI model."
-        },
-        {
-          "path": "skills/reanimate/examples/reanimate-stars-reference-vs-copy.mp4",
-          "kind": "video",
-          "caption": "5. Original author's study: React Bits Pro Fading Stars (top) and his WebGL2 copy (bottom). No AI model."
+          "caption": "Original author's demo: verify and repeat until 12.8 percent of pixels differing drops to 0.14. No AI model."
         }
       ],
-      "examplesCredit": "Clips 1 to 5 are by Niaz Morshed from github.com/NiazMorshed2007/reanimate (MIT), trimmed to under 10 s, sound removed. Clips 4 and 5 record third-party websites as a study of the technique; those designs belong to their owners.",
+      "examplesCredit": "Our examples were made with this adaptation in Subclip for 1 cloud render and no AI model, edited by Claude Opus 5.5 over MCP; the reference is our own motionmaxxing preview. The demo clips are by Niaz Morshed from github.com/NiazMorshed2007/reanimate (MIT), trimmed to under 10 s, sound removed.",
       "examplesKind": "original"
     },
     {

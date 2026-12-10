@@ -16,7 +16,7 @@ If a reference is behind a login or cannot be fetched, ask for a screen recordin
 
 1. `get_media_context` with `includeContactSheet: true`. If the file has no context yet, `generate_media_context` in an editing run, then `describe_media` with what you actually saw.
 2. Find the window and the crop: `get_media_context` with `fileId` and up to six `inspectAtSeconds`, or `get_media_contact_sheet` with `everySeconds: 0.5`.
-3. Read the window at 25 fps: `get_media_contact_sheet` with `everySeconds: 0.04`, `from` and `to` a little outside the motion, and `crop` around the widget (source pixels, or four fractions from 0 to 1). Use 30 fps (`0.0333`) for a 30 fps source when frame numbers matter more than round times. Lower `tileSize` when a sheet gets too dense; raise it to read small text.
+3. Read the window one frame apart: `get_media_contact_sheet` with `everySeconds` = 1 / the file's frame rate (0.0333 for 30 fps, 0.04 for 25 fps), `from` and `to` a little outside the motion, and `crop` around the widget (source pixels, or four fractions from 0 to 1). Keep the crop at least about a third of the frame tall, or the tile labels cover the content. One call returns up to 96 tiles, 42 per sheet. Lower `tileSize` when a sheet gets too dense; raise it to read small text.
 4. `extract_video_frames` with exact `timesSeconds` and `maxDimension` up to 1920 for the frames that decide a row.
 
 A screen recording of a browser has a non-integer scale (Retina, zoom). Note it: distance in CSS pixels = distance in the video times (reference viewport width / crop width).
@@ -28,7 +28,7 @@ Put this in the director brief, or in `set_project_data` under `reanimate-spec` 
 ```markdown
 # <name> motion spec
 
-Target: <file + time range | url + section>   Crop: x,y,w,h   Read at: 25 fps
+Target: <file + time range | url + section>   Crop: x,y,w,h   Read at: the file's frame rate
 Destination: <layer name> on <project>, <x,y,w,h on the canvas>, HyperFrames | Remotion
 Fidelity: motion-faithful | pixel-faithful | mixed (additions: ...)
 t = 0 is <the first frame before the trigger, at 0:12.36 in the file>

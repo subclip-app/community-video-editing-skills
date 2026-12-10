@@ -30,6 +30,10 @@ Subclip already had motion craft skills that design motion. This one measures mo
 
 Code layers, frame reading and contact sheets cost 0 credits. No AI generation is needed.
 
+## Reference
+
+[Our test](examples/reanimate-test-side-by-side.mp4): 3.5 s of a title sequence from our own motionmaxxing preview (left) rebuilt as a HyperFrames layer (right), checked one frame apart in four rounds until every move landed within one frame. [One frame per second](examples/reanimate-test-contact-sheet.jpg), and the spec and rounds in [references/worked-example.md](references/worked-example.md). The [silent preview](preview.mp4) is the hero. Edited by Claude Opus 5.5 driving Subclip over MCP, no AI generation model.
+
 ## Related skills
 
 [motion-polish](../motion-polish/), [motion-design-principles](../motion-design-principles/), [figma-to-motion](../figma-to-motion/), [transitions-dev](../transitions-dev/), [motionmaxxing](../motionmaxxing/), [hyperframes-motion-layers](../hyperframes-motion-layers/) and [remotion-motion-layers](../remotion-motion-layers/).
@@ -37,7 +41,7 @@ Code layers, frame reading and contact sheets cost 0 credits. No AI generation i
 ## Folder
 
 - `SKILL.md`: the Subclip workflow.
-- `references/`: bringing the reference in and the spec, building the layer, the side-by-side check.
+- `references/`: bringing the reference in and the spec, building the layer, the side-by-side check, and our worked example.
 - `upstream/reanimate/`: the original SKILL.md, its references and its pure analysis scripts (`frames.ts`, `compare.ts`, `easing.ts`, `lib.ts`), kept for reading. Subclip never runs them. The original's recorder and install script are left out.
 - `LICENSE`: MIT, unchanged.
 
@@ -51,16 +55,16 @@ The original's examples recreate parts of public websites as a study of the tech
 
 ## Examples
 
-<p align="center"><a href="examples/reanimate-demo-ask.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate/reanimate-demo-ask.gif" alt="1. Original author's demo: say what to recreate and where, from a site, a gif or a clip. Made in code, no AI model." width="480"></a><br><sub>1. Original author's demo: say what to recreate and where, from a site, a gif or a clip. Made in code, no AI model. <a href="examples/reanimate-demo-ask.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/reanimate-test-side-by-side.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate/reanimate-test-side-by-side.gif" alt="Our example: 3.5 s of a title sequence (left) rebuilt as a HyperFrames layer (right) in four checked rounds. No AI model." width="480"></a><br><sub>Our example: 3.5 s of a title sequence (left) rebuilt as a HyperFrames layer (right) in four checked rounds. No AI model. <a href="examples/reanimate-test-side-by-side.mp4">Play with sound</a></sub></p>
 
-<p align="center"><a href="examples/reanimate-demo-record-spec-build.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate/reanimate-demo-record-spec-build.gif" alt="2. Original author's demo: record the reference, write the motion spec, build the copy. Made in code, no AI model." width="480"></a><br><sub>2. Original author's demo: record the reference, write the motion spec, build the copy. Made in code, no AI model. <a href="examples/reanimate-demo-record-spec-build.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="examples/reanimate-test-contact-sheet.jpg" alt="Our example: one frame per second of the test film, reference and rebuild side by side, then the title cards. No AI model." width="720"><br><sub>Our example: one frame per second of the test film, reference and rebuild side by side, then the title cards. No AI model.</sub></p>
 
-<p align="center"><a href="examples/reanimate-demo-verify-repeat.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate/reanimate-demo-verify-repeat.gif" alt="3. Original author's demo: verify and repeat until 12.8 percent of pixels differing drops to 0.14. No AI model." width="480"></a><br><sub>3. Original author's demo: verify and repeat until 12.8 percent of pixels differing drops to 0.14. No AI model. <a href="examples/reanimate-demo-verify-repeat.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/reanimate-demo-ask.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate/reanimate-demo-ask.gif" alt="Original author's demo: say what to recreate and where, from a site, a gif or a clip. Made in code, no AI model." width="480"></a><br><sub>Original author's demo: say what to recreate and where, from a site, a gif or a clip. Made in code, no AI model. <a href="examples/reanimate-demo-ask.mp4">Play with sound</a></sub></p>
 
-<p align="center"><a href="examples/reanimate-cube-reference-vs-copy.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate/reanimate-cube-reference-vs-copy.gif" alt="4. Original author's study: a site's hero cube (top) and his three.js copy (bottom), same frames. No AI model." width="480"></a><br><sub>4. Original author's study: a site's hero cube (top) and his three.js copy (bottom), same frames. No AI model. <a href="examples/reanimate-cube-reference-vs-copy.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/reanimate-demo-record-spec-build.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate/reanimate-demo-record-spec-build.gif" alt="Original author's demo: record the reference, write the motion spec, build the copy. Made in code, no AI model." width="480"></a><br><sub>Original author's demo: record the reference, write the motion spec, build the copy. Made in code, no AI model. <a href="examples/reanimate-demo-record-spec-build.mp4">Play with sound</a></sub></p>
 
-<p align="center"><a href="examples/reanimate-stars-reference-vs-copy.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate/reanimate-stars-reference-vs-copy.gif" alt="5. Original author's study: React Bits Pro Fading Stars (top) and his WebGL2 copy (bottom). No AI model." width="480"></a><br><sub>5. Original author's study: React Bits Pro Fading Stars (top) and his WebGL2 copy (bottom). No AI model. <a href="examples/reanimate-stars-reference-vs-copy.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/reanimate-demo-verify-repeat.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate/reanimate-demo-verify-repeat.gif" alt="Original author's demo: verify and repeat until 12.8 percent of pixels differing drops to 0.14. No AI model." width="480"></a><br><sub>Original author's demo: verify and repeat until 12.8 percent of pixels differing drops to 0.14. No AI model. <a href="examples/reanimate-demo-verify-repeat.mp4">Play with sound</a></sub></p>
 
-<p align="center"><sub>Clips 1 to 5 are by Niaz Morshed from github.com/NiazMorshed2007/reanimate (MIT), trimmed to under 10 s, sound removed. Clips 4 and 5 record third-party websites as a study of the technique; those designs belong to their owners.</sub></p>
+<p align="center"><sub>Our examples were made with this adaptation in Subclip for 1 cloud render and no AI model, edited by Claude Opus 5.5 over MCP; the reference is our own motionmaxxing preview. The demo clips are by Niaz Morshed from github.com/NiazMorshed2007/reanimate (MIT), trimmed to under 10 s, sound removed.</sub></p>
 
 <!-- examples:end -->
