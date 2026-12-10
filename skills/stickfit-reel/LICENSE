@@ -1,0 +1,29 @@
+Source and license notice
+
+This skill is adapted for Subclip from the free "StickFit reel" Claude skill kit
+by Deser (@Deserclaude on X, https://x.com/Deserclaude/status/2130767099593138369),
+shared through https://dsrx.vercel.app/r/stickfit-reel-skill.
+
+The kit states no license for its skill file, scripts or example files. Only
+its bundled Inter font carries a license (SIL Open Font License); the font is
+not included here. The method was rewritten in our own words for Subclip, the
+Blender MCP and the Subclip recorder. No text, code, images or example frames
+from the kit are copied here: the references, the Blender stage code, the
+HyperFrames overlay layer and the light vs heavy test in this folder are our
+own. When a creator runs this skill, it uses the kit's own scripts/rig.py from
+the creator's own download of the kit; that file is not included here.
+
+The reel format the kit imitates is by the gym app account @appforthegym
+(https://www.tiktok.com/@appforthegym). Their videos are linked, never
+included.
+
+The credit to the creator is part of this skill and must stay with it.
+
+Because no license is stated for the kit, the rights to adapt and redistribute
+the creator's method have not been granted in writing. Before relying on this
+skill, confirm permission with the creator. If the creator asks for changes or
+removal, this skill will be changed or removed.
+
+The original wording and code in this folder are offered under the MIT License
+of the community-video-editing-skills repository (see the LICENSE file at the
+repository root). This notice is not a license grant from the creator.

@@ -68,7 +68,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>96 skills</b> in 13 categories</p>
+<p align="center"><b>97 skills</b> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -429,20 +429,25 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/riddle-studio/">theoardley.orderly-oak.workers.dev/r/riddle-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/riddle-studio">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="skills/stickfit-reel"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/stickfit-reel.gif" alt="StickFit reel preview" width="100%"></a><br>
+<h4><a href="skills/stickfit-reel">StickFit reel</a></h4>
+<sub>Exercise animation in the viral gym A vs B format. Stick figure workout reels built in Blender via MCP, with real study results, bars and verdict.</sub><br>
+<sub>Adapted from <a href="https://dsrx.vercel.app/r/stickfit-reel-skill">dsrx.vercel.app/r/stickfit-reel-skill</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/stickfit-reel">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="skills/stickman-whatif-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/stickman-whatif-studio.gif" alt="Stickman what-if studio preview" width="100%"></a><br>
 <h4><a href="skills/stickman-whatif-studio">Stickman what-if studio</a></h4>
 <sub>A true history or what-if Short with flat cartoon people in saturated Blender 3D sets, a moving camera, local narration and 1 to 3 word captions.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/">theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/stickman-whatif-studio">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/story-video-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/story-video-studio.gif" alt="Story video studio preview" width="100%"></a><br>
 <h4><a href="skills/story-video-studio">Story video studio</a></h4>
 <sub>A 60 to 90 s second-person survival thriller - flat stickmen in real 3D low-poly sets, rule stickers, a twist and a two-choice ending to vote on.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/story-video-studio/">theoardley.orderly-oak.workers.dev/r/story-video-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/story-video-studio">View on subclip.app</a></sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
