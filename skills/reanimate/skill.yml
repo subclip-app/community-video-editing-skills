@@ -1,0 +1,28 @@
+slug: reanimate
+name: reanimate
+seoTitle: "Recreate an Animation From a Video and Prove It Moves the Same (reanimate for Claude Code Skills)"
+summary: Recreate an animation or copy animation from a video as an editable HyperFrames layer, then prove it moves the same on side-by-side contact sheets.
+category: motion
+tags: [recreate-animation, copy-animation-from-video, motion-spec, frame-by-frame, hyperframes, side-by-side, claude-code-skills]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: MIT
+upstream: { repo: NiazMorshed2007/reanimate, author: Niaz Morshed, license: MIT, commit: "3f7a55a2986a84ca2173e86ee9127eefe31d046d", syncedAt: "2026-12-10", note: "By Niaz Morshed (x.com/niazmorshed_, reanimate.niazmorshed.dev). Found through the X article by @woodxbt, x.com/woodxbt/status/2130694007047032835. The original's browser recorder, GPU tracer and install script are left out; its pure analysis scripts are kept for reading only." }
+addedAt: 2026-12-10
+allowlist:
+  - code: html-injection
+    file: references/subclip-build.md
+    reason: The skeleton shows the HyperFrames document an agent passes to add_runtime_layer, so it contains script tags by design. Nothing in it runs outside a Subclip layer.
+examples:
+  - file: examples/reanimate-test-side-by-side.mp4
+    caption: "Our example: 3.5 s of a title sequence (left) rebuilt as a HyperFrames layer (right) in four checked rounds. No AI model."
+  - file: examples/reanimate-test-contact-sheet.jpg
+    caption: "Our example: one frame per second of the test film, reference and rebuild side by side, then the title cards. No AI model."
+  - file: examples/reanimate-demo-ask.mp4
+    caption: "Original author's demo: say what to recreate and where, from a site, a gif or a clip. Made in code, no AI model."
+  - file: examples/reanimate-demo-record-spec-build.mp4
+    caption: "Original author's demo: record the reference, write the motion spec, build the copy. Made in code, no AI model."
+  - file: examples/reanimate-demo-verify-repeat.mp4
+    caption: "Original author's demo: verify and repeat until 12.8 percent of pixels differing drops to 0.14. No AI model."
+examplesCredit: "Our examples were made with this adaptation in Subclip for 1 cloud render and no AI model, edited by Claude Opus 5.5 over MCP; the reference is our own motionmaxxing preview. The demo clips are by Niaz Morshed from github.com/NiazMorshed2007/reanimate (MIT), trimmed to under 10 s, sound removed."
