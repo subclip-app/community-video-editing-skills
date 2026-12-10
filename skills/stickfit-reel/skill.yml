@@ -1,0 +1,23 @@
+slug: stickfit-reel
+name: StickFit reel
+seoTitle: "Exercise Animation Reels: Stick Figure Workout A vs B Study Videos in Blender, Finished in Subclip"
+summary: Exercise animation in the viral gym A vs B format. Stick figure workout reels built in Blender via MCP, with real study results, bars and verdict.
+category: animation
+tags: [exercise-animation, stick-figure-workout, workout-animation, blender-animation, blender-mcp, fitness-content-creator, gym-reels, viewport-recording, hyperframes]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: Not stated
+upstream: { url: "https://dsrx.vercel.app/r/stickfit-reel-skill", author: "Deser (@Deserclaude)", license: Not stated, note: "Free Claude skill kit shared on X (https://x.com/Deserclaude/status/2130767099593138369). No license stated (only its Inter font is OFL). Rewritten in our own words with our own Blender stage code, overlay layer and test; the kit's rig.py runs from the creator's own download. Format by @appforthegym on TikTok. Permission must be confirmed with the creator." }
+addedAt: 2026-12-10
+allowlist:
+  - code: html-injection
+    file: references/overlay-layer.md
+    reason: The reference shows the HyperFrames document an agent passes to add_runtime_layer, so it contains script tags by design. Nothing in it runs outside a Subclip layer.
+examples:
+  - file: examples/stickfit-light-vs-heavy-test.mp4
+    caption: "Our example: Light vs heavy, 16 s, Schoenfeld 2015 numbers. Blender via MCP, viewport recorded, HyperFrames overlay. No AI model."
+  - file: examples/stickfit-light-vs-heavy-contact-sheet.jpg
+    caption: "Our example: one frame per second, from the headline through weeks 1 to 8 to the verdict, chips and source. No AI model."
+examplesCredit: "Our own test of this skill: Blender 5.3 driven through the Blender MCP with the kit's rig, recorded with the Subclip recorder, words and bars in one HyperFrames layer, edited by Claude Opus 5.5 over MCP. Music: Hip Hop 05 by tyops (CC BY 4.0, Freesound). 1 cloud render credit."
+examplesKind: test
