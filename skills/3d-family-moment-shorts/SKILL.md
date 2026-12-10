@@ -82,7 +82,7 @@ Follow `references/subclip-assembly.md`:
 - Shots in order, hard cuts, trimmed with `trim_media_item` (slow no lower than 0.8), payoff held 2 to 3 s.
 - Music from `generate_music` or `search_public_audio`, its build landing on the gesture, `fadeOut` 1.5 s.
 - Optional narration with `generate_local_speech` (tests) or `generate_speech` (final), placed near the end.
-- Captions with narration: `transcribe_project` (local) on the narration item, `arrange_dynamic_caption_pages` with 3 words at most, `update_caption_style` for bold rounded soft white text at about 70% height with a pop.
+- Captions with narration: `transcribe_project` (local) on the narration item, `arrange_dynamic_caption_pages` with 3 words at most, `update_caption_style` for bold rounded soft white text at about 70% height with a soft fade (a pop squeezed the word gaps in our test).
 - Levels: narration at -14 LUFS with `normalize_audio_loudness`, music low with `update_audio_item` and ducked under the voice with `duck_audio_under_speech`.
 
 ## Step 7: Review and export
@@ -97,8 +97,9 @@ End your plan message with what to generate first and the number of clips and se
 
 ## Reference
 
-- The creator's own 3D family moment, from the post that shared the kit: [setup](examples/creator-dad-and-daughter-setup.mp4) and [gesture and payoff](examples/creator-dad-and-daughter-payoff.mp4) (cropped from his launch video, sound removed).
-- Our Subclip test of this skill: pending, see README.
+Our test of this skill in Subclip: [Grandma's crooked scarf](examples/grandma-crooked-scarf.mp4), 19 s with sound. A girl sneaks around a doorway hiding yarn (the question), her grandmother sits cold by a rainy window, the girl holds out a lopsided striped scarf, and the hug answers it with one closing line: "Seven tries. One crooked scarf. Grandma never took it off." Style lock and 4 key frames on `nano-banana-2.1` (1K), 3 clips of 5 s on `wan-3` at 480p, one key frame as a still with a push in, local voice, local captions and a free CC0 piano track: 46.2 credits, plus 1 for the cloud render on the saver tier. [Silent hero](preview.mp4).
+
+The creator's own example is in his post: https://x.com/linusscales/status/2130265564014645565
 
 ---
 

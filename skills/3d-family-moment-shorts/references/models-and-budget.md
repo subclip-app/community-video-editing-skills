@@ -4,7 +4,7 @@ The original format names no image or video model. It asks for the best video mo
 
 ## Before any paid step: the creator's own generators
 
-- Images: if the creator's Codex CLI is signed in and working, offer it first for the style lock and the key frames (no Subclip credits). Read `read_subclip_skill` for `subclip-ai-generation`, file `references/creator-cli-generators.md`, for the check and the commands. Bring each file in with `import_external_media`.
+- Images: if the creator's Codex CLI is signed in and working, offer it first for the style lock and the key frames (no Subclip credits). Read `read_subclip_skill` for `subclip-ai-generation`, file `references/creator-cli-generators.md`, for the check and the commands. Bring each file in with `import_external_media`. A Codex CLI signed in with an API key only (no ChatGPT login) has no image tool: check first, and fall back to Subclip.
 - Video: the Grok CLI may be offered when it is signed in and working. Otherwise use Subclip.
 - Ask once, then respect the choice.
 
@@ -27,8 +27,13 @@ Why these: Kling 3 animates from an exact start frame, so the key frame made fro
 
 - `aspectRatio: "9:16"`, `durationSeconds` 4 to 6, one action per shot.
 - `generateAudio: false` (music and room sound come later), unless the creator wants model room sound.
-- `sourceAssets`: for start-frame models `[{ sourceItemId: <key frame>, role: "start_frame" }]`; for reference models the style lock first, then the character sheets, each `role: "reference"`.
+- `sourceAssets`: the reference file must be in the project first (`import_external_media` with `addToTimeline: false`, or an imported generation), then pass its `sourceFileId`. For start-frame models `[{ sourceItemId: <key frame>, role: "start_frame" }]`; for reference models the style lock first, then the character sheets, each `role: "reference"`.
+- Video models may return a clip with a sound track even with `generateAudio: false`; mute the clip on the timeline.
 - Never submit a duplicate for a slow job. Keep the operation ID and check `get_ai_operation` every 15 to 30 seconds.
+
+## What our test cost
+
+A 19 s test film (style lock, 4 key frames at 1K on `nano-banana-2.1`, 3 clips of 5 s on `wan-3` at 480p, one still with a push in, local voice, free music) cost 46.2 credits in December 2026: 5 images at 2.86 and 3 clips at 10.63. Its cloud render on the saver tier at 720p cost 1 more. At 480p the clips are soft on a 1080 x 1920 export; use 720p or Kling 3 for a film you will post.
 
 ## Budget formula
 

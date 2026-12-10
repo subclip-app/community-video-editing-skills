@@ -53,7 +53,7 @@ Short and warm, with one emoji at most (a heart or a teary face). Name the relat
 
 ## Captions
 
-- With narration: captions on, because most people watch muted. Bold rounded sans serif, 1 to 3 words at a time, soft white with a gentle shadow, centred at about 70% of the frame height, a quick pop as each group appears.
+- With narration: captions on, because most people watch muted. Bold rounded sans serif, 1 to 3 words at a time, soft white with a gentle shadow, centred at about 70% of the frame height, a soft fade as each group appears (keep normal word spacing).
 - Silent film mode: no captions, or one small closing line. Never caption music.
 - Never put words inside the generated frames. All text is added in the edit.
 

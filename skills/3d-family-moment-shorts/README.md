@@ -21,7 +21,7 @@ The agent:
 1. Asks only what is missing: the idea, organic or ad, length, voice or silent, and which image and video generators to use.
 2. Sends a package for approval: 3 titles, the beat plan with the one question, a shot list, the cast and style-lock prompt, shot prompts, voice and music direction, ad hook variants, and a credit quote.
 3. Makes the style-lock image, then key frames and clips with the style lock as a reference in every generation. Drafts cheap, finishes once.
-4. Cuts the shots in order on the timeline, lines the music build up with the payoff, adds the optional voice, 1 to 3 word captions with a pop at about 70% height, sets levels with ducking, reviews real frames and exports a 1080 x 1920 MP4 when you ask.
+4. Cuts the shots in order on the timeline, lines the music build up with the payoff, adds the optional voice, 1 to 3 word captions with a soft fade at about 70% height, sets levels with ducking, reviews real frames and exports a 1080 x 1920 MP4 when you ask.
 
 ## Which skill?
 
@@ -46,22 +46,20 @@ The kit's other two formats (cartoon history and stickman explainer) are not par
 
 The original kit ends with a terminal script that stitches clips, burns in captions and mixes audio. Here every step is a native Subclip edit: shots are timeline items trimmed with `trim_media_item`, captions come from `transcribe_project` and `update_caption_style`, levels from `normalize_audio_loudness`, `update_audio_item` and `duck_audio_under_speech`, and the export from `export_video`. Generation runs through `generate_ai_media` with a credit quote first, or through your own Codex CLI for images.
 
-## Test status
+## Finished reference
 
-A Subclip test of this skill (style lock, 4 short clips at 720p, local voice, captions) and our own hero video are still to be made. They will be added here as examples.
+[Grandma's crooked scarf](examples/grandma-crooked-scarf.mp4): our 19 s test, made with this skill in Subclip. The hook asks what the girl is hiding; the last 3 seconds answer it with the scarf, the hug and one soft line. Nano Banana 2.1 for the style lock and key frames, Wan 3 at 480p for three clips, a local voice, local captions and a CC0 piano track: 46.2 credits for generation plus 1 for the cloud render. [Watch the silent hero](preview.mp4). The creator's own 3D family video is in [his post](https://x.com/linusscales/status/2130265564014645565).
 
 <!-- examples:start -->
 
 ## Examples
 
-<p align="center"><a href="examples/creator-dad-and-daughter-setup.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/3d-family-moment-shorts/creator-dad-and-daughter-setup.gif" alt="Original author's 3D family moment, first half: a tired dad, a toddler and her teddy. Cropped from his launch post, sound removed." width="480"></a><br><sub>Original author's 3D family moment, first half: a tired dad, a toddler and her teddy. Cropped from his launch post, sound removed. <a href="examples/creator-dad-and-daughter-setup.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/grandma-crooked-scarf.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/3d-family-moment-shorts/grandma-crooked-scarf.gif" alt="Our example: Grandma's crooked scarf, 19 s with sound. Images: nano-banana-2.1. Video: wan-3 480p. Local voice and captions." width="480"></a><br><sub>Our example: Grandma's crooked scarf, 19 s with sound. Images: nano-banana-2.1. Video: wan-3 480p. Local voice and captions. <a href="examples/grandma-crooked-scarf.mp4">Play with sound</a></sub></p>
 
-<p align="center"><a href="examples/creator-dad-and-daughter-payoff.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/3d-family-moment-shorts/creator-dad-and-daughter-payoff.gif" alt="Original author's 3D family moment, second half: the crayon drawing, his smile and the hug. Cropped from his post, sound removed." width="480"></a><br><sub>Original author's 3D family moment, second half: the crayon drawing, his smile and the hug. Cropped from his post, sound removed. <a href="examples/creator-dad-and-daughter-payoff.mp4">Play with sound</a></sub></p>
-
-<p align="center"><sub>Videos by Linus (@linusscales), from x.com/linusscales/status/2130265564014645565: the 3D family panel of his launch video, cut into two 10 s halves, silent. Models not stated by the author.</sub></p>
+<p align="center"><sub>Made in Subclip with this skill: style lock and 4 key frames on nano-banana-2.1, 3 clips on wan-3 at 480p, a local TTS voice, local captions and a CC0 piano loop by blankie.rest (Freesound). 47.2 credits with the cloud render.</sub></p>
 
 <!-- examples:end -->
 
 ## License
 
-No license is stated for the original kit. This skill is written in our own words; see [LICENSE](LICENSE). The two example clips are the creator's own video, shown with credit. Permission from the creator is being confirmed.
+No license is stated for the original kit. This skill is written in our own words; see [LICENSE](LICENSE). Permission from the creator is being confirmed.

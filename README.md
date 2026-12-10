@@ -545,7 +545,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/3d-family-moment-shorts"><img src="skills/3d-family-moment-shorts/cover.svg" alt="3D family moment shorts preview" width="100%"></a><br>
+<a href="skills/3d-family-moment-shorts"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/3d-family-moment-shorts.gif" alt="3D family moment shorts preview" width="100%"></a><br>
 <h4><a href="skills/3d-family-moment-shorts">3D family moment shorts</a></h4>
 <sub>An AI short film in a 3D animated-film look: one small family moment, a style-lock image, 3D animation AI clips, warm music and captions, cut in Subclip.</sub><br>
 <sub>Adapted from <a href="https://linusscales.com/">linusscales.com/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/3d-family-moment-shorts">View on subclip.app</a></sub>

@@ -33,8 +33,8 @@ Pass the same `projectId` on every call. Make one editing call at a time and re-
 
 ## 4. Levels and ducking
 
-- Narration: `normalize_audio_loudness` with `target: "dialogue"` and `targetLufs: -14`.
-- Music with narration: `update_audio_item` with `volume` about 0.2 on the music, then `duck_audio_under_speech` with the music `musicItemIds` and `duckDb` about 10, so the music sits far under the voice while it speaks and comes back in the gaps.
+- Narration: `normalize_audio_loudness` with `target: "items"`, the narration `itemIds` and `targetLufs: -14` (in our test `target: "dialogue"` found no dialogue once the video clips were muted). A quiet local voice may stop a little short at the -1 dB peak limit; about -15 LUFS is fine.
+- Music with narration: set the music level first (`normalize_audio_loudness` with `target: "items"` on the music, about -20 to -23 LUFS, or `update_audio_item` `volume`; a quiet free track may need volume 2), then `duck_audio_under_speech` with the music `musicItemIds` and `duckDb` about 10, so the music sits far under the voice while it speaks and comes back in the gaps.
 - Silent film (music only): `normalize_audio_loudness` with `target: "mix"` and `targetLufs: -14`, peak at -1 dB.
 - You cannot hear the mix. Tell the creator which moments need a listen (the payoff swell and the voice line).
 
@@ -42,8 +42,8 @@ Pass the same `projectId` on every call. Make one editing call at a time and re-
 
 1. `transcribe_project` with `mode: "local"`, `language`, and the narration's `audioItemId` (one job, wait for it; external clients poll `get_transcription_status`). Do not use `allTimelineClips`.
 2. Fix misheard words with `update_caption_words`.
-3. `arrange_dynamic_caption_pages` with `byPhrase: { maxWords: 3 }` so each caption shows 1 to 3 words.
-4. `update_caption_style`: a bold rounded sans serif from the Captions panel font list, `fontWeight` 800, `textColor` a soft white such as `#FFF8EE`, a soft dark shadow (`shadowColor` `#000000`, `shadowColorOpacity` about 45, `shadowBlur` about 12), `strokeWidth` 0, `textAlign: "center"`, `positionX` 50, `positionY` about 70, `animationWordType: "pop"`, `highlightMode: "none"`.
+3. `arrange_dynamic_caption_pages` so each caption shows 1 to 3 words. For a line of one or two sentences, pass explicit `pages` (word IDs from `read_project_section` lane `captions`) that follow the sentences, for example "Seven tries" / "One crooked scarf"; local Whisper drops the full stops, and its own 3-word pages can run across a sentence end. For longer narration use `byPhrase: { maxWords: 3 }`.
+4. `update_caption_style`: a bold rounded sans serif (`list_fonts`; we used `Nunito`), `fontSize` about 88 on 1080 x 1920, `fontStyle: "normal"`, `letterSpacing` 0, `fontWeight` 800, `textColor` a soft white such as `#FFF8EE`, a soft dark shadow (`shadowColor` `#000000`, `shadowColorOpacity` about 45, `shadowBlur` about 12), `strokeWidth` 0, `textAlign: "center"`, `positionX` 50, `positionY` about 70 to 72, `animationWordType: "fade"`, `highlightMode: "none"`. In our test `pop` squeezed the gaps between words ("Grandmanever") in the rendered frames; `fade` keeps normal word spacing. Check a frame at full size after any caption style change.
 5. Check the caption pages on `get_timeline_contact_sheet`: captions never sit on a face, a hand holding the signature prop or the payoff hug. Nudge `positionY` if they do.
 
 Silent film: skip captions, or add one short closing line with `add_text_overlay` in the same soft white, clear of faces.

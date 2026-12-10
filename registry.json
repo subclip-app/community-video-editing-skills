@@ -24,7 +24,8 @@
       "skills": [
         "3d-family-moment-shorts"
       ],
-      "cover": "skills/3d-family-moment-shorts/cover.svg",
+      "cover": "skills/3d-family-moment-shorts/cover.jpg",
+      "preview": "skills/3d-family-moment-shorts/preview.mp4",
       "adaptedBySubclip": true,
       "license": "Not stated",
       "upstream": {
@@ -37,18 +38,13 @@
       "updatedAt": "2026-12-10",
       "examples": [
         {
-          "path": "skills/3d-family-moment-shorts/examples/creator-dad-and-daughter-setup.mp4",
+          "path": "skills/3d-family-moment-shorts/examples/grandma-crooked-scarf.mp4",
           "kind": "video",
-          "caption": "Original author's 3D family moment, first half: a tired dad, a toddler and her teddy. Cropped from his launch post, sound removed."
-        },
-        {
-          "path": "skills/3d-family-moment-shorts/examples/creator-dad-and-daughter-payoff.mp4",
-          "kind": "video",
-          "caption": "Original author's 3D family moment, second half: the crayon drawing, his smile and the hug. Cropped from his post, sound removed."
+          "caption": "Our example: Grandma's crooked scarf, 19 s with sound. Images: nano-banana-2.1. Video: wan-3 480p. Local voice and captions."
         }
       ],
-      "examplesCredit": "Videos by Linus (@linusscales), from x.com/linusscales/status/2130265564014645565: the 3D family panel of his launch video, cut into two 10 s halves, silent. Models not stated by the author.",
-      "examplesKind": "original"
+      "examplesCredit": "Made in Subclip with this skill: style lock and 4 key frames on nano-banana-2.1, 3 clips on wan-3 at 480p, a local TTS voice, local captions and a CC0 piano loop by blankie.rest (Freesound). 47.2 credits with the cloud render.",
+      "examplesKind": "test"
     },
     {
       "slug": "3d-myth-short",
