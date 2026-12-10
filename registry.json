@@ -5922,51 +5922,53 @@
       "examplesKind": "test"
     },
     {
-      "slug": "stickfit-reel",
-      "name": "StickFit reel",
-      "seoTitle": "Exercise Animation Reels: Stick Figure Workout A vs B Study Videos in Blender, Finished in Subclip",
-      "summary": "Exercise animation in the viral gym A vs B format. Stick figure workout reels built in Blender via MCP, with real study results, bars and verdict.",
-      "category": "animation",
+      "slug": "self-install-reel",
+      "name": "Self-install reel",
+      "seoTitle": "Photo to Video AI Reel Generator: Job Photos That Install Themselves (Trades Marketing)",
+      "summary": "Photo to video AI for trades: job photos become a reel where the job installs itself, start and end frame clips, hook box, music, 9:16.",
+      "category": "promos",
       "tags": [
-        "exercise-animation",
-        "stick-figure-workout",
-        "workout-animation",
-        "blender-animation",
-        "blender-mcp",
-        "fitness-content-creator",
-        "gym-reels",
-        "viewport-recording",
-        "hyperframes"
+        "photo-to-video-ai",
+        "ai-video-from-photos",
+        "ai-reel-generator",
+        "image-to-video-ai",
+        "start-and-end-frame",
+        "trades-marketing",
+        "electrician-marketing",
+        "before-and-after-video",
+        "install-reel",
+        "p-video",
+        "seedream"
       ],
-      "path": "skills/stickfit-reel",
+      "path": "skills/self-install-reel",
       "skills": [
-        "stickfit-reel"
+        "self-install-reel"
       ],
-      "cover": "skills/stickfit-reel/cover.jpg",
-      "preview": "skills/stickfit-reel/preview.mp4",
+      "cover": "skills/self-install-reel/cover.jpg",
+      "preview": "skills/self-install-reel/preview.mp4",
       "adaptedBySubclip": true,
       "license": "Not stated",
       "upstream": {
-        "url": "https://dsrx.vercel.app/r/stickfit-reel-skill",
-        "author": "Deser (@Deserclaude)",
+        "url": "https://dsrx.vercel.app/",
+        "author": "Deserclaude",
         "license": "Not stated",
-        "note": "Free Claude skill kit shared on X (https://x.com/Deserclaude/status/2130767099593138369). No license stated (only its Inter font is OFL). Rewritten in our own words with our own Blender stage code, overlay layer and test; the kit's rig.py runs from the creator's own download. Format by @appforthegym on TikTok. Permission must be confirmed with the creator."
+        "note": "Free self-install reel Claude skill kit by Deser (x.com/Deserclaude), shared in x.com/Deserclaude/status/2130424842985873538. The format it copies is by @suneelbasi on Instagram. No license file. Rewritten in our own words; permission to adapt must be confirmed with the creator."
       },
       "addedAt": "2026-12-10",
       "updatedAt": "2026-12-10",
       "examples": [
         {
-          "path": "skills/stickfit-reel/examples/stickfit-light-vs-heavy-test.mp4",
+          "path": "skills/self-install-reel/examples/floating-shelf-test.mp4",
           "kind": "video",
-          "caption": "Our example: Light vs heavy, 16 s, Schoenfeld 2015 numbers. Blender via MCP, viewport recorded, HyperFrames overlay. No AI model."
+          "caption": "Our example: a floating shelf installs itself, 14.5 s with music. Photos: gpt-image-2.5-flare, seedream-5-lite. Clips: p-video."
         },
         {
-          "path": "skills/stickfit-reel/examples/stickfit-light-vs-heavy-contact-sheet.jpg",
+          "path": "skills/self-install-reel/examples/floating-shelf-test-sheet.jpg",
           "kind": "image",
-          "caption": "Our example: one frame per second, from the headline through weeks 1 to 8 to the verdict, chips and source. No AI model."
+          "caption": "The same reel at one frame a second: bracket, board, decor, with the 3 s hook box at the start."
         }
       ],
-      "examplesCredit": "Our own test of this skill: Blender 5.3 driven through the Blender MCP with the kit's rig, recorded with the Subclip recorder, words and bars in one HyperFrames layer, edited by Claude Opus 5.5 over MCP. Music: Hip Hop 05 by tyops (CC BY 4.0, Freesound). 1 cloud render credit.",
+      "examplesCredit": "Made in Subclip with this skill: 1 first photo on gpt-image-2.5-flare, 3 edits on seedream-5-lite (crop and paste with edit_screenshot), 3 p-video 720p clips with start and end frames (one retake), CC0 beat by kontraamusic (Freesound).",
       "examplesKind": "test"
     },
     {
