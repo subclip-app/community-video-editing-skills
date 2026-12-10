@@ -6,8 +6,9 @@ The original kit finished the ad with a local script. Here every step is a nativ
 |---|---|
 | Vertical 1080 by 1920, 30 fps | `set_canvas_properties` with preset `vertical` |
 | Trim each hook to its length (models often add a few frames or a smile at the end) | `trim_media_item` with `sourceEndTime`; 2 to 3 s, never past 4 s |
-| Phone grade: a touch less saturation, a touch more contrast, film grain, light sharpening | `add_media_effect` on each hook: `saturation`, `contrast`, `noise`. Read the parameter names and ranges in `list_element_catalog`. Sharpening is not needed. |
+| Phone grade: a touch less saturation, a touch more contrast, film grain, light sharpening | `add_media_effect` on each hook: `saturation` (`amount` 0.88), `contrast` (`amount` 1.08), `noise` (`amount` 0.06). Each effect takes one `amount`; `list_element_catalog` does not show it. Sharpening is not needed. |
 | Sound under each hook (owned sound, the filmed clip's room tone, or silence) | `update_media_item` with `muted: true` on generated clips, then an owned sound via `import_external_media`, a short track from `search_public_audio`, or nothing. Adjust with `update_audio_item`. |
+| App demo as a still (a phone screenshot of the app) | `import_external_media` with `durationSeconds` 4 to 5, then two `add_media_keyframe` calls: `scale` 1 at the cut and about 1.12 at the end with easing `ease-in-out-sine` for a slow push-in |
 | Join hooks, then the demo with a hard cut | `place_source_ranges` for a gapless sequence, or import the demo and set `startTime` to the end of the last hook. No transition. |
 | Caption in white with a black outline, on through the demo or only over the hooks | `add_text_overlay` (`look: "plain"`, white, bold), then `update_text_item` with `strokeWidth` and `strokeColor: "#000000"`. Set its `startTime` and `duration` to cover the hooks only when the demo has its own text there. |
 | Small "AI" tag over the hooks | `add_text_overlay` with the default card look, text "AI", small `fontSize`, top corner, timed to the hooks |

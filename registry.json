@@ -530,7 +530,8 @@
       "skills": [
         "ai-reaction-hooks"
       ],
-      "cover": "skills/ai-reaction-hooks/cover.svg",
+      "cover": "skills/ai-reaction-hooks/cover.jpg",
+      "preview": "skills/ai-reaction-hooks/preview.mp4",
       "adaptedBySubclip": true,
       "license": "Not stated",
       "upstream": {
@@ -543,13 +544,13 @@
       "updatedAt": "2026-12-10",
       "examples": [
         {
-          "path": "skills/ai-reaction-hooks/examples/maubaron-reaction-hooks.mp4",
+          "path": "skills/ai-reaction-hooks/examples/subclip-reaction-hook-test.mp4",
           "kind": "video",
-          "caption": "Original author's example by @maubaron: reaction hooks with an AI character (his kit uses gpt-image and Wan). First 10 s, silent."
+          "caption": "Our example: 7 s hook, no-clip route. Portrait: nano-banana-2.1. Reaction: wan-3 480p. Caption, AI tag and demo cut in Subclip."
         }
       ],
-      "examplesCredit": "Example video by Mau Baron (@maubaron), from his post https://x.com/maubaron/status/2130764492246327362. Trimmed to 10 s, sound removed. No license stated; shown with credit only.",
-      "examplesKind": "original"
+      "examplesCredit": "Made in Subclip with this skill: a fictional character on nano-banana-2.1, one wan-3 reaction at 480p, native grade, caption, AI tag and a cut to the subclip.app page. Riser by magnuswaker (CC0, Freesound), whoosh from the Subclip SFX library. 11.4 credits plus a 1 credit cloud render.",
+      "examplesKind": "test"
     },
     {
       "slug": "ai-style-atlas",

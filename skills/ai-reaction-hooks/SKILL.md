@@ -19,7 +19,7 @@ CHARACTER -> REACTION CLIP -> FACE SWAP -> FINISH -> REVIEW -> EXPORT
 
 ## Reference
 
-[The original author's example](examples/maubaron-reaction-hooks.mp4) (first 10 s of his post, silent) shows the target look: front-camera framing, mid-reaction from frame 0, ordinary rooms, several short hooks in a row. It is a style reference only; never use it, or any other found footage, as a reaction clip to swap.
+[Our example](examples/subclip-reaction-hook-test.mp4) is a 7 s hook made with this skill's no-clip route in Subclip: a fictional character portrait on `nano-banana-2.1`, a `wan-3` reaction at 480p, a hard cut to the subclip.app home page with a slow push-in, a stroked caption, an AI tag and free sound effects. It cost 11.4 credits for generation. For the creator's own hooks, see his post (link in Credit below); never use his clips, or any other found footage, as a reaction clip to swap.
 
 ## Consent and labelling rules (read first, never skip)
 
@@ -35,7 +35,7 @@ These come before any prompt. Stop and ask the creator if one of them is not met
 
 Read Subclip's `subclip-ai-generation` skill first (`read_subclip_skill`), including `references/creator-cli-generators.md`.
 
-- **Character images:** offer the creator's own Codex CLI first when it is signed in and its image tool works. Otherwise use `generate_ai_media` with kind `image` and the gpt-image model the kit names (gpt-image 2.6). If `list_ai_models` does not list 2.6, use the newest gpt-image model it lists (for example `gpt-image-2.5-sunburst`, quality `medium`) and say so.
+- **Character images:** offer the creator's own Codex CLI first when it is signed in and its image tool works. Otherwise use `generate_ai_media` with kind `image`. The kit names gpt-image 2.6, which Subclip did not list on 2026-12-10; the closest are `gpt-image-2.5-sunburst` or `gpt-image-2.5-flare` (quality `medium`, 4 credits). `nano-banana-2.1` (1K, 2.86 credits) gave a very believable phone selfie in our test and is the cheaper choice. Say which one you used.
 - **Face swap (clip in, new face out):** the kit used Wan 3.0 Prime in reference-video mode. Subclip's `wan-3` takes only a prompt and an optional first-frame image, with no reference video, so it cannot do this swap. Use `p-video-replace` (Pruna P-Video Replace): a source video for motion and sound plus 1 to 3 identity images. For stubborn clips, `seedance-2.5` in reference mode (reference videos plus reference images) is the closest to the kit's settings but costs far more per second. Details in `references/subclip-models.md`.
 - **No clip yet:** `wan-3` image-to-video from the character portrait with a reaction prompt. It is less convincing than a swap on real footage, but it needs no reference clip and no one else's face.
 - Call `list_ai_models` to confirm the ids and settings, then `estimate_ai_generation` for the exact seconds and resolution, and `get_ai_credit_status`. Quote: model, number of outputs, seconds, resolution, estimated total and a retry allowance (one retry per hook is normal). A direct request for the exact job counts as approval; a bigger bill needs a new decision. Never ask for outside accounts or keys.
@@ -62,7 +62,13 @@ Import it (`import_attachment_to_timeline` or `import_external_media`), call `ge
 
 ### No clip yet
 
-When the creator has no consented clip, make the reaction from the portrait with `wan-3` image-to-video: a 9:16 version of the portrait as the start frame (Wan 3 keeps the start image's shape and ignores the aspect ratio setting), 720p, 4 or 5 seconds, prompt from `references/prompts.md` (reaction motion section). Trim the best 2 to 3 seconds later. Say plainly that this route is fully generated and usually less believable.
+When the creator has no consented clip, make the reaction from the portrait with `wan-3` image-to-video: the portrait as the start frame (`sourceAssets` with `role: "start_frame"`), prompt and negative prompt from `references/prompts.md` (reaction motion section), `settings: { "enable_prompt_expansion": false }`, 4 seconds. 480p costs 8.5 credits for 4 s and is enough for a phone-look hook; 720p doubles it. Say plainly that this route is fully generated and usually less believable.
+
+What the test showed:
+
+- Make the portrait at 9:16 from the start (Wan 3 keeps the start image's shape and ignores the aspect ratio setting). There is no need for a separate 3:4 portrait on this route.
+- The first output frame is the start image, so a calm portrait means a calm first half second. Trim about 0.5 s off the start (`trim_media_item`, `sourceStartTime: 0.5`) so the hook opens mid-reaction, then keep the best 2 to 3 seconds.
+- `wan-3` returned a sound track even with `generateAudio: false`. Mute the clip (`update_media_item`, `muted: true`) before you add your own sound.
 
 ## Step 3: Swap the identity
 
@@ -87,11 +93,11 @@ Build the ad natively, one edit call at a time, with the same `projectId` on eve
 
 1. `set_canvas_properties` with preset `vertical`.
 2. Hook: trim each swapped clip to 2 to 3 seconds (never past 4) with `trim_media_item`. For a compilation, chain 3 or 4 hooks with different characters and the same caption, about 15 to 20 seconds in total.
-3. Phone look: on each hook add `saturation` (slightly down), `contrast` (slightly up) and a light `noise` grain with `add_media_effect`. Read the parameter ranges in `list_element_catalog` first.
-4. Demo: import the app demo as a second media item right after the last hook, with a hard cut (no transition). A real phone in a hand or a screen recording, 4 to 6 seconds, showing only the moment the app does the caption's promise. `place_source_ranges` makes the hook plus demo sequence gapless.
-5. Caption: one `add_text_overlay` with `look: "plain"`, white text, then `update_text_item` for a black outline (`strokeWidth`, `strokeColor`), lower middle of the frame (about 62% down), clear of the face and the platform buttons. It stays on through the demo unless the demo has its own text there. Ideas in `references/caption-hooks.md`.
+3. Phone look: on each hook add `saturation` (slightly down), `contrast` (slightly up) and a light `noise` grain with `add_media_effect`. Each takes one `amount` parameter (`list_element_catalog` lists the effects but not their parameters). Values that worked: `saturation` 0.88, `contrast` 1.08, `noise` 0.06. Change them later with `update_media_effect`.
+4. Demo: import the app demo as a second media item right after the last hook, with a hard cut (no transition). A real phone in a hand or a screen recording, 4 to 6 seconds, showing only the moment the app does the caption's promise. A phone screenshot of the app also works: show it 4 to 5 seconds with a slow push-in (two `add_media_keyframe` calls, `scale` 1 at the cut and about 1.12 at the end, easing `ease-in-out-sine`). `place_source_ranges` makes the hook plus demo sequence gapless.
+5. Caption: one `add_text_overlay` with `look: "plain"`, white text, then `update_text_item` for a black outline (`strokeWidth`, `strokeColor`), lower middle of the frame (about 62% down), clear of the face and the platform buttons. It stays on through the demo unless the demo has its own text there; then end it at the cut (`update_text_item` with `endTime`), as in our test, where the caption ran into the demo page's own headline and buttons. Ideas in `references/caption-hooks.md`.
 6. AI tag: a small `add_text_overlay` card reading "AI" in a top corner over the hooks.
-7. Sound: no speech in the hook. Mute the generated clips with `update_media_item` (`muted: true`) unless the room sound is wanted, then add a sound the creator owns, a short track from `search_public_audio`, or keep the demo's own sound. Keep music under the demo quiet.
+7. Sound: no speech in the hook. Mute the generated clips with `update_media_item` (`muted: true`) unless the room sound is wanted, then add a sound the creator owns, a short track from `search_public_audio`, or keep the demo's own sound. A tension riser under the hook that peaks on the cut, plus a whoosh starting about 0.3 s before the cut, works well (both free in `search_public_audio`). Keep music under the demo quiet.
 8. `set_project_duration` to the end of the demo. No blank tail.
 
 ## Step 5: Review before export

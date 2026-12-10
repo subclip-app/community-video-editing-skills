@@ -4,16 +4,17 @@ seoTitle: "AI UGC Reaction Hooks: AI Face Swap Video for App Ads (maubaron Kit)"
 summary: AI UGC reaction hooks for app ads. A made-up character, an AI face swap video on a clip you filmed, a hard cut to your app demo and a caption.
 category: promos
 tags: [ai-ugc, ugc-ads, face-swap, reaction-video, hooks, app-ads, vertical]
-cover: cover.svg
+cover: cover.jpg
+preview: preview.mp4
 adaptedBySubclip: true
 license: Not stated
 upstream: { url: "https://sauce.maubaron.com/r/reactions", author: "Mau Baron (@maubaron)", license: Not stated, note: "AI reactions kit with no stated license, announced at https://x.com/maubaron/status/2130764492246327362. Rewritten in our own words; no prompts, captions, scripts or character images copied. Permission to adapt must be confirmed with the creator." }
 addedAt: 2026-12-10
 allowlist:
   - code: external-provider
-    reason: "Model names (Wan, Seedance, P-Video, gpt-image, Codex) describe Subclip's live list_ai_models catalog and the kit's origin, and higgsfield-to-subclip is a related skill folder; the workflow uses Subclip tools only, no outside provider calls."
+    reason: "Model names (Wan, Seedance, P-Video, gpt-image, Nano Banana, Codex) describe Subclip's live list_ai_models catalog and the kit's origin, and higgsfield-to-subclip is a related skill folder; the workflow uses Subclip tools only, no outside provider calls."
 examples:
-  - file: examples/maubaron-reaction-hooks.mp4
-    caption: "Original author's example by @maubaron: reaction hooks with an AI character (his kit uses gpt-image and Wan). First 10 s, silent."
-examplesCredit: "Example video by Mau Baron (@maubaron), from his post https://x.com/maubaron/status/2130764492246327362. Trimmed to 10 s, sound removed. No license stated; shown with credit only."
-examplesKind: original
+  - file: examples/subclip-reaction-hook-test.mp4
+    caption: "Our example: 7 s hook, no-clip route. Portrait: nano-banana-2.1. Reaction: wan-3 480p. Caption, AI tag and demo cut in Subclip."
+examplesCredit: "Made in Subclip with this skill: a fictional character on nano-banana-2.1, one wan-3 reaction at 480p, native grade, caption, AI tag and a cut to the subclip.app page. Riser by magnuswaker (CC0, Freesound), whoosh from the Subclip SFX library. 11.4 credits plus a 1 credit cloud render."
+examplesKind: test

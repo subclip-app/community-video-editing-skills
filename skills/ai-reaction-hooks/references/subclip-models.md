@@ -6,9 +6,9 @@ Everything runs through Subclip's MCP tools and the creator's Subclip AI credits
 
 | Step | Default | Alternatives | Rough price (credits) |
 |---|---|---|---|
-| Character portrait and sheet | The creator's Codex CLI image tool (no Subclip credits) | `generate_ai_media` image with gpt-image 2.6 if listed, else `gpt-image-2.5-sunburst` at quality `medium`; `nano-banana-2.1` for the sheet if gpt-image drifts | about 4 per gpt-image image at medium |
-| Face swap on a filmed clip | `p-video-replace`, 720p | `seedance-2.5` reference mode, 720p | about 2.6 per output second; Seedance with a video input is about 82 per second |
-| Reaction with no clip | `wan-3` image-to-video, 720p | `seedance-2.5` with the portrait as first frame | about 4.3 per second |
+| Character portrait and sheet | The creator's Codex CLI image tool (no Subclip credits) | `generate_ai_media` image with `nano-banana-2.1` (used in our test) or `gpt-image-2.5-sunburst` / `gpt-image-2.5-flare` at quality `medium`. gpt-image 2.6 from the kit was not listed on 2026-12-10 | 2.86 for nano-banana-2.1 at 1K; 4 per gpt-image 2.5 image at medium |
+| Face swap on a filmed clip | `p-video-replace`, 720p | `seedance-2.5` reference mode, 720p | 2.55 per output second (7.65 for a 3 s clip, quoted 2026-12-10); Seedance with a video input is about 82 per second |
+| Reaction with no clip | `wan-3` image-to-video, 480p (used in our test) or 720p | `seedance-2.5` with the portrait as first frame | 2.125 per second at 480p (8.5 for 4 s), 4.25 per second at 720p |
 | Sound under the hook | A sound the creator owns, or `search_public_audio` | `generate_music` for a short bed | free from the public library |
 | Captions and AI tag | `add_text_overlay` | none needed | free |
 
@@ -19,6 +19,8 @@ Prices are credits from the catalog rates at the time of writing. Quote live bef
 The kit swapped faces with Wan 3.0 Prime in reference-video mode: a reaction clip as Video 1, the sheet and the portrait as Image 1 and Image 2, 9:16, 720p, duration rounded up to a whole second. That mode works like Wan Animate's character replacement. Subclip's `wan-3` exposes only `prompt`, an optional first-frame `image`, `duration` (2 to 30 s), `resolution` (480p, 720p, 1080p), `aspect_ratio` (ignored when an image is given) and `negative_prompt`. It has no reference-video input, so it cannot copy motion from a clip. If a later catalog adds a Wan reference-video or Wan Animate model, prefer it and update this file.
 
 ## p-video-replace (default swap)
+
+Our 2026-12-10 test did not run this model (no consented reaction clip). The inputs below come from the catalog; check them with `list_ai_models` and quote before the first run.
 
 Inputs, as Subclip passes them:
 
@@ -38,8 +40,11 @@ Output length follows the source clip, so trim the clip to 2 to 3 seconds before
 ## wan-3 (no clip yet)
 
 - `sourceAssets`: a 9:16 version of the portrait with `role: "start_frame"` (or the legacy `sourceFileId`).
-- `resolution: "720p"`, `durationSeconds` 4 or 5, prompt from the reaction motion section of `prompts.md`.
-- Set `settings: { "enable_prompt_expansion": false }` when the model adds actions you did not ask for.
+- `resolution: "480p"` (enough for a phone look, 8.5 credits for 4 s) or `"720p"`, `durationSeconds` 4, prompt and negative prompt from the reaction motion section of `prompts.md`.
+- Set `settings: { "enable_prompt_expansion": false }` so the model does not add actions you did not ask for. In our test the hand rose to the mouth exactly as written.
+- Frame 0 is the start image. With a calm portrait, trim about 0.5 s off the start so the hook opens mid-reaction.
+- The output carried a sound track although `generateAudio` was false. Mute it on the timeline.
+- The listing's price label shows the 720p rate; `estimate_ai_generation` with `resolution: "480p"` gives the real, lower quote.
 
 ## Operations
 

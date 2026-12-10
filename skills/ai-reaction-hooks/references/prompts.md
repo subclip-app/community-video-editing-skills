@@ -43,7 +43,7 @@ Why it is built this way:
 
 ## 4. Reaction motion (no clip yet, image-to-video)
 
-Use with `wan-3` and a 9:16 portrait as the start frame. Describe the reaction already happening, a handheld phone, and nothing else.
+Use with `wan-3` and a 9:16 portrait as the start frame. Describe the reaction already happening, a handheld phone, and nothing else. For this route, write the portrait prompt above as vertical 9:16 instead of 3:4.
 
 ```
 Handheld front-camera phone video, vertical, the same person and room as the image. She is already shocked from the first frame: [one reaction: her jaw drops and a hand slowly covers her mouth / both hands go to the top of her head / she leans toward the phone with wide eyes]. Small natural hand shake from holding the phone, slight auto-exposure drift, real skin texture. She does not speak. The camera does not zoom or cut. No text, no music.

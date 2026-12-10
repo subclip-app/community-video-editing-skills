@@ -648,7 +648,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/ai-reaction-hooks"><img src="skills/ai-reaction-hooks/cover.svg" alt="AI reaction hooks preview" width="100%"></a><br>
+<a href="skills/ai-reaction-hooks"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-reaction-hooks.gif" alt="AI reaction hooks preview" width="100%"></a><br>
 <h4><a href="skills/ai-reaction-hooks">AI reaction hooks</a></h4>
 <sub>AI UGC reaction hooks for app ads. A made-up character, an AI face swap video on a clip you filmed, a hard cut to your app demo and a caption.</sub><br>
 <sub>Adapted from <a href="https://sauce.maubaron.com/r/reactions">sauce.maubaron.com/r/reactions</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ai-reaction-hooks">View on subclip.app</a></sub>

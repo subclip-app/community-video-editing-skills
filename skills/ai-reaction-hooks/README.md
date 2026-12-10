@@ -25,13 +25,13 @@ character -> your reaction clip -> face swap -> trim, grade, caption, demo -> re
 
 > Make an AI UGC reaction hook for my habit tracker app. Here is my reaction clip and a screen recording of the streak screen.
 
-The agent makes a character portrait and sheet (your Codex CLI first, then Subclip's gpt-image model), quotes the credits, swaps the face onto your clip with Subclip's P-Video Replace model, then trims, grades, captions and cuts to your demo on the timeline. It reviews the frames for the usual AI tells before you export.
+The agent makes a character portrait and sheet (your Codex CLI first, then a Subclip image model), quotes the credits, swaps the face onto your clip with Subclip's P-Video Replace model, then trims, grades, captions and cuts to your demo on the timeline. It reviews the frames for the usual AI tells before you export.
 
 ## Models
 
-- Character images: Codex CLI first, else gpt-image in Subclip.
+- Character images: Codex CLI first, else Nano Banana 2.1 or gpt-image 2.5 in Subclip (the kit's gpt-image 2.6 is not in Subclip's catalog yet).
 - Face swap: the original kit used Wan 3.0 Prime in reference-video mode (a Wan Animate style character swap). Subclip's Wan 3 has no reference-video input, so the swap runs on P-Video Replace, with Seedance 2.5 reference mode as the dearer fallback.
-- No clip yet: Wan 3 image-to-video from the character portrait.
+- No clip yet: Wan 3 image-to-video from the character portrait. Our test used 480p for 4 s (8.5 credits) and trimmed the calm first half second.
 
 ## Files
 
@@ -57,9 +57,9 @@ The agent makes a character portrait and sheet (your Codex CLI first, then Subcl
 
 ## Examples
 
-<p align="center"><a href="examples/maubaron-reaction-hooks.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-reaction-hooks/maubaron-reaction-hooks.gif" alt="Original author's example by @maubaron: reaction hooks with an AI character (his kit uses gpt-image and Wan). First 10 s, silent." width="480"></a><br><sub>Original author's example by @maubaron: reaction hooks with an AI character (his kit uses gpt-image and Wan). First 10 s, silent. <a href="examples/maubaron-reaction-hooks.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/subclip-reaction-hook-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-reaction-hooks/subclip-reaction-hook-test.gif" alt="Our example: 7 s hook, no-clip route. Portrait: nano-banana-2.1. Reaction: wan-3 480p. Caption, AI tag and demo cut in Subclip." width="480"></a><br><sub>Our example: 7 s hook, no-clip route. Portrait: nano-banana-2.1. Reaction: wan-3 480p. Caption, AI tag and demo cut in Subclip. <a href="examples/subclip-reaction-hook-test.mp4">Play with sound</a></sub></p>
 
-<p align="center"><sub>Example video by Mau Baron (@maubaron), from his post https://x.com/maubaron/status/2130764492246327362. Trimmed to 10 s, sound removed. No license stated; shown with credit only.</sub></p>
+<p align="center"><sub>Made in Subclip with this skill: a fictional character on nano-banana-2.1, one wan-3 reaction at 480p, native grade, caption, AI tag and a cut to the subclip.app page. Riser by magnuswaker (CC0, Freesound), whoosh from the Subclip SFX library. 11.4 credits plus a 1 credit cloud render.</sub></p>
 
 <!-- examples:end -->
 
