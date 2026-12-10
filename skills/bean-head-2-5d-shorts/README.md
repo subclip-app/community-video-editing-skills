@@ -50,7 +50,7 @@ The kit is not affiliated with or endorsed by the channel it studies, and neithe
 
 ## Test status
 
-Tested in Subclip on 2026-12-10 with local speech, local transcription, captions and one world layer, exported in the Subclip cloud (saver tier, `lite: true`, 4 credits). One camera move in that test passed through a roof for about 0.2 s; the template's camera keys were fixed afterwards. See the Reference section of SKILL.md. Not yet tested: music and sound effects, and a full 40 to 65 s film with several layers.
+Tested in Subclip on 2026-12-10 with local speech, local transcription, captions and one world layer, exported in the Subclip cloud (saver tier, `lite: true`, 4 credits). In the first export one camera move passed through a roof for about 0.2 s; we fixed the template's camera keys and exported the test again. See the Reference section of SKILL.md. Not yet tested: music and sound effects, and a full 40 to 65 s film with several layers.
 
 <!-- examples:start -->
 

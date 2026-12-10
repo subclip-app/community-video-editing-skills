@@ -73,7 +73,7 @@ Our test in Subclip on 2026-12-10, made by following this skill: [dancing-plague
 - Voice: Subclip local speech (voice Jean), word times from local transcription, three misheard words fixed with `update_caption_words`.
 - Captions: the default preset changed to Archivo Black 78 px, normal style (the preset had italic words), white text, a dark outline, letter spacing 1, pages of 2 words (a few keep 3 short words), lowered to 80% of the height so no page sits on a face.
 - Export: Subclip cloud, saver tier, 720p, with `lite: true` on the layer, 4 credits. The first full-quality cloud export stalled at frame 268 of 579 and failed (not charged).
-- Found after the export: during the fast move on "council" (about 12.4 s) the camera passed through the well's roof for about 0.2 s. The straight line between two camera keys crossed the well. The keys in the asset were moved after the test, so the example still shows it. Check every fast move at 0.1 s steps and keep each straight key-to-key path clear of roofs, walls and the well.
+- Found after the first export: during the fast move on "council" (about 12.4 s) the camera passed through the well's roof for about 0.2 s. The straight line between two camera keys crossed the well. We moved the keys in the asset and exported the test again, so the example above is clean. Check every fast move at 0.1 s steps and keep each straight key-to-key path clear of roofs, walls and the well.
 - No music or sound effects in this short test. No AI model.
 - The [stills sheet](examples/our-layer-stills-sheet.jpg) shows the layer at 1 s steps.
 
