@@ -5310,6 +5310,69 @@
       "examplesKind": "original"
     },
     {
+      "slug": "reanimate",
+      "name": "reanimate",
+      "seoTitle": "Recreate an Animation From a Video and Prove It Moves the Same (reanimate for Claude Code Skills)",
+      "summary": "Recreate an animation or copy animation from a video as an editable HyperFrames layer, then prove it moves the same on side-by-side contact sheets.",
+      "category": "motion",
+      "tags": [
+        "recreate-animation",
+        "copy-animation-from-video",
+        "motion-spec",
+        "frame-by-frame",
+        "hyperframes",
+        "side-by-side",
+        "claude-code-skills"
+      ],
+      "path": "skills/reanimate",
+      "skills": [
+        "reanimate"
+      ],
+      "cover": "skills/reanimate/cover.svg",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "repo": "NiazMorshed2007/reanimate",
+        "url": "https://github.com/NiazMorshed2007/reanimate",
+        "author": "Niaz Morshed",
+        "license": "MIT",
+        "commit": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
+        "syncedAt": "2026-12-10",
+        "note": "By Niaz Morshed (x.com/niazmorshed_, reanimate.niazmorshed.dev). Found through the X article by @woodxbt, x.com/woodxbt/status/2130694007047032835. The original's browser recorder, GPU tracer and install script are left out; its pure analysis scripts are kept for reading only."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/reanimate/examples/reanimate-demo-ask.mp4",
+          "kind": "video",
+          "caption": "1. Original author's demo: say what to recreate and where, from a site, a gif or a clip. Made in code, no AI model."
+        },
+        {
+          "path": "skills/reanimate/examples/reanimate-demo-record-spec-build.mp4",
+          "kind": "video",
+          "caption": "2. Original author's demo: record the reference, write the motion spec, build the copy. Made in code, no AI model."
+        },
+        {
+          "path": "skills/reanimate/examples/reanimate-demo-verify-repeat.mp4",
+          "kind": "video",
+          "caption": "3. Original author's demo: verify and repeat until 12.8 percent of pixels differing drops to 0.14. No AI model."
+        },
+        {
+          "path": "skills/reanimate/examples/reanimate-cube-reference-vs-copy.mp4",
+          "kind": "video",
+          "caption": "4. Original author's study: a site's hero cube (top) and his three.js copy (bottom), same frames. No AI model."
+        },
+        {
+          "path": "skills/reanimate/examples/reanimate-stars-reference-vs-copy.mp4",
+          "kind": "video",
+          "caption": "5. Original author's study: React Bits Pro Fading Stars (top) and his WebGL2 copy (bottom). No AI model."
+        }
+      ],
+      "examplesCredit": "Clips 1 to 5 are by Niaz Morshed from github.com/NiazMorshed2007/reanimate (MIT), trimmed to under 10 s, sound removed. Clips 4 and 5 record third-party websites as a study of the technique; those designs belong to their owners.",
+      "examplesKind": "original"
+    },
+    {
       "slug": "remotion-motion-layers",
       "name": "Remotion motion layers",
       "seoTitle": "Remotion Motion Graphics in Subclip: Editable React Video Layers (Remotion)",
