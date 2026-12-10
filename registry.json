@@ -5922,6 +5922,56 @@
       "examplesKind": "test"
     },
     {
+      "slug": "self-install-reel",
+      "name": "Self-install reel",
+      "seoTitle": "Photo to Video AI Reel Generator: Job Photos That Install Themselves (Trades Marketing)",
+      "summary": "Photo to video AI for trades: job photos become a reel where the job installs itself, start and end frame clips, hook box, music, 9:16.",
+      "category": "promos",
+      "tags": [
+        "photo-to-video-ai",
+        "ai-video-from-photos",
+        "ai-reel-generator",
+        "image-to-video-ai",
+        "start-and-end-frame",
+        "trades-marketing",
+        "electrician-marketing",
+        "before-and-after-video",
+        "install-reel",
+        "p-video",
+        "seedream"
+      ],
+      "path": "skills/self-install-reel",
+      "skills": [
+        "self-install-reel"
+      ],
+      "cover": "skills/self-install-reel/cover.jpg",
+      "preview": "skills/self-install-reel/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://dsrx.vercel.app/",
+        "author": "Deserclaude",
+        "license": "Not stated",
+        "note": "Free self-install reel Claude skill kit by Deser (x.com/Deserclaude), shared in x.com/Deserclaude/status/2130424842985873538. The format it copies is by @suneelbasi on Instagram. No license file. Rewritten in our own words; permission to adapt must be confirmed with the creator."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/self-install-reel/examples/floating-shelf-test.mp4",
+          "kind": "video",
+          "caption": "Our example: a floating shelf installs itself, 14.5 s with music. Photos: gpt-image-2.5-flare, seedream-5-lite. Clips: p-video."
+        },
+        {
+          "path": "skills/self-install-reel/examples/floating-shelf-test-sheet.jpg",
+          "kind": "image",
+          "caption": "The same reel at one frame a second: bracket, board, decor, with the 3 s hook box at the start."
+        }
+      ],
+      "examplesCredit": "Made in Subclip with this skill: 1 first photo on gpt-image-2.5-flare, 3 edits on seedream-5-lite (crop and paste with edit_screenshot), 3 p-video 720p clips with start and end frames (one retake), CC0 beat by kontraamusic (Freesound).",
+      "examplesKind": "test"
+    },
+    {
       "slug": "stickman-video-director",
       "name": "Stickman video director",
       "seoTitle": "Stickman Animated Explainer Videos From a Script (stickman-video-director)",
