@@ -72,7 +72,8 @@ Add about 15 percent for re-rolls to the quote. A larger bill needs a new approv
 A 23.6 s cut of the Violet Jessop story (Olympic 1911, Titanic 1912, Britannic 1916) in project `Test-1210-ink-true-story-shorts`:
 
 - One Nano Banana 2.1 character sheet (1K, 16:9, 2.86 credits) and one hook start frame (2K, 9:16, the sheet as a reference, 4.29 credits).
+- Two more painted 2K stills (4.29 credits each) with the sheet and the hook start frame as references: a Titanic 1912 flashback on the tilted boat deck and a name reveal portrait in the rescue boat, each with a slow `sourceZoom` and focus push.
 - Two Wan 3 clips of 4 s at 480p from that start frame (8.5 credits each): a fast push-in to her shocked face, and the jump with a whip up to the propellers.
 - Local voice `javert`, one call per line, tightened on the timeline; local Whisper captions in the yellow spec; a CC0 pizzicato bed with one stop-down before the name reveal; whooshes, a whip and an impact on the cuts.
-- Generation total 24.15 credits, plus the saver cloud render.
-- What we changed after the test: tighten local speech by importing one copy per sentence, put punctuation back into captions, and prefer start frame crops or clip moments over sheet crops for the extra shots.
+- Generation total 32.73 credits, plus the saver cloud renders.
+- What we changed after the test: tighten local speech by importing one copy per sentence, and put punctuation back into captions. The first cut used crops of the white character sheet for two shots; they broke the painted look, so we replaced them with the two painted stills above. Never show the sheet itself in the film.

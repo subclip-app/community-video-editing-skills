@@ -77,7 +77,7 @@ Read `references/camera-and-clips.md`. Choose a route per clip and say which in 
 
 Write each clip prompt as timed shots with whips between them (`SHOT 1 (0.0 to 1.4 s): [shot], WHIP RIGHT TO SHOT 2 (1.4 to 2.8 s): [shot]`). Camera never stops; foreground passes beside the lens, never through objects; keeps moving until the last frame. Ask for no music and no text. Pass `generateAudio: false` unless you want the model's sound effects. Draft at 480p, check the first clip against the sheets before generating the rest, re-roll a miss once with the problem named, then make keepers at 720p if the budget allows. Keep every operation ID, poll `get_ai_operation`, import with `import_ai_operation_to_timeline`, and set each shot's window with `update_media_item` and `trim_media_item`. A clip can feed several shots: import it again and trim each copy.
 
-Shots you do not animate get a native push-in or lateral drift with `add_media_keyframe` (`sourceZoom` from about 1.3 to 1.5, or `focusX` / `focusY` moving across the picture), never a still frame. Crops of a 9:16 start frame read well. Crops of a white-background character sheet break the painted look and are hard to frame on a 9:16 canvas; when the budget allows, make one more start frame instead, or reuse a moment of a generated clip.
+Shots you do not animate get a native push-in or lateral drift with `add_media_keyframe` (`sourceZoom` from about 1.3 to 1.5, or `focusX` / `focusY` moving across the picture), never a still frame. Crops of a 9:16 start frame read well. Crops of a white-background character sheet break the painted look and are hard to frame on a 9:16 canvas; make one more painted start frame instead (about 4.3 credits; in our test two extra stills fixed exactly this), or reuse a moment of a generated clip.
 
 ## Step 8: Captions
 
@@ -104,7 +104,7 @@ Quote with `estimate_ai_generation` for the exact inputs. Examples from the cata
 - `references/sound-and-captions.md`: voice casting, caption spec, effects on cuts, music and stop-downs, levels.
 - `references/subclip-workflow.md`: tool map from the kit to Subclip, budget formula, operations.
 - `references/overlap.md`: neighbouring community skills.
-- `examples/violet-jessop-test.mp4`: 7.8 s of our own 23.6 s test short (Violet Jessop, three sinking ships), made with this skill in Subclip for 24.15 generation credits. `references/subclip-workflow.md` lists what the test changed.
+- `examples/violet-jessop-test.mp4`: the first 10 s of our own 23.6 s test short (Violet Jessop, three sinking ships), made with this skill in Subclip for 32.73 generation credits. `references/subclip-workflow.md` lists what the test changed.
 
 ## Credit
 

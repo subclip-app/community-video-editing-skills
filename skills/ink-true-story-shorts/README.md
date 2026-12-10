@@ -31,7 +31,7 @@ The kit drives Higgsfield for images and clips and runs local scripts for voice,
 
 ## Our test
 
-We ran the skill in Subclip on the story of Violet Jessop, the nurse who served on the Olympic, the Titanic and the Britannic. One Nano Banana 2.1 character sheet, one start frame and two 4 s Wan 3 clips at 480p made a 23.6 s short with a local voice, yellow captions and public sound effects for 24.15 generation credits. `examples/violet-jessop-test.mp4` is its first 7.8 s, and the preview on the skill page is cut from the same test. Lessons from the run are in `references/subclip-workflow.md`.
+We ran the skill in Subclip on the story of Violet Jessop, the nurse who served on the Olympic, the Titanic and the Britannic. One Nano Banana 2.1 character sheet, one start frame, two painted stills and two 4 s Wan 3 clips at 480p made a 23.6 s short with a local voice, yellow captions and public sound effects for 32.73 generation credits. Our first cut used crops of the white character sheet for two shots, and they looked out of style next to the painted frames, so we replaced them with two painted stills made from the sheet and the start frame, each with a slow push-in. `examples/violet-jessop-test.mp4` is its first 10 s, and the preview on the skill page is cut from the same test. Lessons from the run are in `references/subclip-workflow.md`.
 
 ## Neighbouring skills
 
@@ -41,9 +41,9 @@ We ran the skill in Subclip on the story of Violet Jessop, the nurse who served 
 
 ## Examples
 
-<p align="center"><a href="examples/violet-jessop-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ink-true-story-shorts/violet-jessop-test.gif" alt="Our example: the Violet Jessop hook, 7.8 s of our 23.6 s test. Nano Banana 2.1 sheet and start frame, two Wan 3 clips, local voice." width="480"></a><br><sub>Our example: the Violet Jessop hook, 7.8 s of our 23.6 s test. Nano Banana 2.1 sheet and start frame, two Wan 3 clips, local voice. <a href="examples/violet-jessop-test.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/violet-jessop-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ink-true-story-shorts/violet-jessop-test.gif" alt="Our example: the Violet Jessop hook and Titanic flashback, the first 10 s of our test. Nano Banana 2.1 stills, Wan 3 clips, local voice." width="480"></a><br><sub>Our example: the Violet Jessop hook and Titanic flashback, the first 10 s of our test. Nano Banana 2.1 stills, Wan 3 clips, local voice. <a href="examples/violet-jessop-test.mp4">Play with sound</a></sub></p>
 
-<p align="center"><sub>Made by us with this adaptation in Subclip: one Nano Banana 2.1 character sheet and start frame, two Wan 3 clips at 480p, local voice and captions, 24.15 credits for generation. Trimmed, sound removed. No media from the original kit.</sub></p>
+<p align="center"><sub>Made by us with this adaptation in Subclip: one Nano Banana 2.1 character sheet, one start frame and two painted stills, two Wan 3 clips at 480p, local voice and captions, 32.73 credits for generation. Trimmed, sound removed. No media from the original kit.</sub></p>
 
 <!-- examples:end -->
 
