@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#fff"/>
+<text x="90" y="170" font-family="Helvetica,Arial,sans-serif" font-size="104" font-weight="700" fill="#153592">PS2 sitcom shorts</text>
+<text x="94" y="240" font-family="Helvetica,Arial,sans-serif" font-size="46" fill="#26c9d5">Adapted for Subclip</text>
+<rect x="90" y="270" width="260" height="8" rx="4" fill="#26c9d5"/>
+<text x="90" y="345" font-family="Helvetica,Arial,sans-serif" font-size="34" fill="#444">Early 2000s console cutscene look, recurring cast, yellow subtitles</text>
+<g transform="translate(980 390)"><rect width="250" height="444" rx="26" fill="#153592"/><rect x="12" y="12" width="226" height="420" rx="16" fill="#cfd8e3"/>
+<polygon points="125,90 168,120 160,176 125,196 90,176 82,120" fill="#c58b5c"/><polygon points="125,90 168,120 125,140 82,120" fill="#9c6a43"/><polygon points="90,176 125,196 160,176 125,230" fill="#b07a4f"/>
+<polygon points="60,250 190,250 214,432 36,432" fill="#e0a526"/><polygon points="105,250 145,250 125,300" fill="#fff"/>
+<text x="125" y="388" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#FFE600" stroke="#000" stroke-width="3" paint-order="stroke">Noted.</text></g>
+<g transform="translate(1260 390)"><rect width="250" height="444" rx="26" fill="#153592"/><rect x="12" y="12" width="226" height="420" rx="16" fill="#dfe6d8"/>
+<polygon points="125,86 166,112 162,172 125,196 88,172 84,112" fill="#8a5a3c"/><polygon points="80,96 125,66 170,96 170,130 150,104 100,104 80,130" fill="#111"/>
+<polygon points="58,250 192,250 214,432 36,432" fill="#1a9aa0"/>
+<text x="125" y="388" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#FFE600" stroke="#000" stroke-width="3" paint-order="stroke">On floor four?!</text></g>
+<g font-family="Helvetica,Arial,sans-serif" font-size="32" fill="#153592">
+<text x="90" y="450">1. Cast sheets and empty sets</text>
+<text x="90" y="520">2. Seedance clips with reference images</text>
+<text x="90" y="590">3. 1.5x speed with the pitch kept</text>
+<text x="90" y="660">4. Yellow captions, 9:16 export</text>
+</g>
+<text x="90" y="800" font-family="Helvetica,Arial,sans-serif" font-size="28" fill="#666">Method by Mau Baron (@maubaron), rewritten for Subclip</text>
+</svg>

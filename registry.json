@@ -5240,6 +5240,37 @@
       "examplesKind": "test"
     },
     {
+      "slug": "ps2-sitcom-shorts",
+      "name": "PS2 sitcom shorts",
+      "seoTitle": "PS2 Graphics AI Sitcom Shorts: Early 2000s Aesthetic With Seedance (maubaron)",
+      "summary": "AI sitcom shorts in PS2 graphics, the early 2000s aesthetic: recurring cast sheets, Seedance prompts with reference images, 1.5x speed, yellow captions.",
+      "category": "animation",
+      "tags": [
+        "ps2-aesthetic",
+        "ai-sitcom",
+        "retro-game",
+        "seedance",
+        "nano-banana",
+        "vertical-video",
+        "comedy"
+      ],
+      "path": "skills/ps2-sitcom-shorts",
+      "skills": [
+        "ps2-sitcom-shorts"
+      ],
+      "cover": "skills/ps2-sitcom-shorts/cover.svg",
+      "adaptedBySubclip": true,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://sauce.maubaron.com/r/ps2",
+        "author": "Mau Baron (@maubaron)",
+        "license": "Not stated",
+        "note": "Free PS2 sitcom kit shared on X (https://x.com/maubaron/status/2130682170108977659). No license stated. Rewritten in our own words with our own cast; permission must be confirmed with the creator."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10"
+    },
+    {
       "slug": "r3f-physics-and-effects",
       "name": "R3F Physics and Effects",
       "seoTitle": "R3F Physics and Effects: React Three Fiber Scenes for Video (react-three-rapier)",
