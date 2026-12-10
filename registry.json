@@ -3,6 +3,50 @@
   "repository": "subclip-app/community-video-editing-skills",
   "skills": [
     {
+      "slug": "3d-family-moment-shorts",
+      "name": "3D family moment shorts",
+      "seoTitle": "AI Short Film Maker: 3D Animation AI for Emotional Family Shorts (Kling, Seedance, Nano Banana)",
+      "summary": "An AI short film in a 3D animated-film look: one small family moment, a style-lock image, 3D animation AI clips, warm music and captions, cut in Subclip.",
+      "category": "3d",
+      "tags": [
+        "ai-short-film",
+        "ai-3d-animation",
+        "3d-cartoon-video",
+        "family-short-film",
+        "emotional-short-film",
+        "ai-youtube-shorts",
+        "style-lock",
+        "kling",
+        "seedance",
+        "ads"
+      ],
+      "path": "skills/3d-family-moment-shorts",
+      "skills": [
+        "3d-family-moment-shorts"
+      ],
+      "cover": "skills/3d-family-moment-shorts/cover.jpg",
+      "preview": "skills/3d-family-moment-shorts/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://linusscales.com/",
+        "author": "linusscales",
+        "license": "Not stated",
+        "note": "Format 3 (3D Family Moment) of the free AI video kit by Linus (x.com/linusscales), shared in x.com/linusscales/status/2130265564014645565. No license file. Rewritten in our own words; permission to adapt must be confirmed with the creator."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/3d-family-moment-shorts/examples/grandma-crooked-scarf.mp4",
+          "kind": "video",
+          "caption": "Our example: Grandma's crooked scarf, 19 s with sound. Images: nano-banana-2.1. Video: wan-3 480p. Local voice and captions."
+        }
+      ],
+      "examplesCredit": "Made in Subclip with this skill: style lock and 4 key frames on nano-banana-2.1, 3 clips on wan-3 at 480p, a local TTS voice, local captions and a CC0 piano loop by blankie.rest (Freesound). 47.2 credits with the cloud render.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "3d-myth-short",
       "name": "3D myth short",
       "seoTitle": "3D Myth Short Video Workflow for AI Agents",
@@ -510,6 +554,47 @@
       ],
       "examplesCredit": "Example images from the guides by sferro21 (instagram.com/sferro21)",
       "examplesKind": "original"
+    },
+    {
+      "slug": "ai-reaction-hooks",
+      "name": "AI reaction hooks",
+      "seoTitle": "AI UGC Reaction Hooks: AI Face Swap Video for App Ads (maubaron Kit)",
+      "summary": "AI UGC reaction hooks for app ads. A made-up character, an AI face swap video on a clip you filmed, a hard cut to your app demo and a caption.",
+      "category": "promos",
+      "tags": [
+        "ai-ugc",
+        "ugc-ads",
+        "face-swap",
+        "reaction-video",
+        "hooks",
+        "app-ads",
+        "vertical"
+      ],
+      "path": "skills/ai-reaction-hooks",
+      "skills": [
+        "ai-reaction-hooks"
+      ],
+      "cover": "skills/ai-reaction-hooks/cover.jpg",
+      "preview": "skills/ai-reaction-hooks/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://sauce.maubaron.com/r/reactions",
+        "author": "Mau Baron (@maubaron)",
+        "license": "Not stated",
+        "note": "AI reactions kit with no stated license, announced at https://x.com/maubaron/status/2130764492246327362. Rewritten in our own words; no prompts, captions, scripts or character images copied. Permission to adapt must be confirmed with the creator."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/ai-reaction-hooks/examples/subclip-reaction-hook-test.mp4",
+          "kind": "video",
+          "caption": "Our example: 7 s hook, no-clip route. Portrait: nano-banana-2.1. Reaction: wan-3 480p. Caption, AI tag and demo cut in Subclip."
+        }
+      ],
+      "examplesCredit": "Made in Subclip with this skill: a fictional character on nano-banana-2.1, one wan-3 reaction at 480p, native grade, caption, AI tag and a cut to the subclip.app page. Riser by magnuswaker (CC0, Freesound), whoosh from the Subclip SFX library. 11.4 credits plus a 1 credit cloud render.",
+      "examplesKind": "test"
     },
     {
       "slug": "ai-style-atlas",
@@ -1269,6 +1354,64 @@
         }
       ],
       "examplesCredit": "Stills by bangtutorial, MIT, from github.com/bangtutorial/bang-motion. Clips 1 to 5 are our own deterministic code animations of those compositions, and the hero preview is a reel cut from them, made in Subclip with no image, video or audio model.",
+      "examplesKind": "original"
+    },
+    {
+      "slug": "bean-head-2-5d-shorts",
+      "name": "Bean-head 2.5D story shorts",
+      "seoTitle": "2.5D Animation Story Shorts: Bean-Head Cartoon Cards in an Inked Three.js World",
+      "summary": "2.5D animation story shorts: bean-head cards in an inked three.js world, one continuous camera flight, local voice and 1 to 2 word captions.",
+      "category": "animation",
+      "tags": [
+        "2-5d-animation",
+        "bean-head",
+        "threejs",
+        "hyperframes",
+        "history-shorts",
+        "story-shorts",
+        "camera-flight",
+        "captions",
+        "faceless"
+      ],
+      "path": "skills/bean-head-2-5d-shorts",
+      "skills": [
+        "bean-head-2-5d-shorts"
+      ],
+      "cover": "skills/bean-head-2-5d-shorts/cover.jpg",
+      "preview": "skills/bean-head-2-5d-shorts/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://stickstyle.pages.dev/",
+        "author": "caesarscales",
+        "license": "MIT",
+        "note": "Ricks Clips Style Kit (ricksclips-style-kit.zip) by caesar, @caesarscales, MIT. Creator post: https://x.com/caesarscales/status/2125199782557991411"
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/bean-head-2-5d-shorts/examples/dancing-plague-reference.mp4",
+          "kind": "video",
+          "caption": "Our test made with this skill in Subclip: The Dancing Plague 1518, 19.3 s, local voice, one three.js world layer and captions. No AI model."
+        },
+        {
+          "path": "skills/bean-head-2-5d-shorts/examples/our-layer-stills-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example layer, The Dancing Plague 1518: one frame per second, drawn in code with three.js. No AI model."
+        },
+        {
+          "path": "skills/bean-head-2-5d-shorts/examples/creator-soldier-stills.jpg",
+          "kind": "image",
+          "caption": "The Soldier Who Never Left: stills from the creator's three.js example in the original kit."
+        },
+        {
+          "path": "skills/bean-head-2-5d-shorts/examples/creator-cast-roster.jpg",
+          "kind": "image",
+          "caption": "The creator's bean-head roster, drawn in code with the same character renderer."
+        }
+      ],
+      "examplesCredit": "The first two examples were made for this adaptation in Subclip from the layer in assets/, no AI model. The other two are by caesar (@caesarscales), from the Ricks Clips Style Kit, MIT.",
       "examplesKind": "original"
     },
     {
@@ -3448,6 +3591,48 @@
       "examplesKind": "test"
     },
     {
+      "slug": "ink-true-story-shorts",
+      "name": "Ink true story shorts",
+      "seoTitle": "Story Shorts for a Faceless YouTube Channel: True Story Animation in 2D Ink (Nano Banana, Wan, Seedance)",
+      "summary": "Animated true story shorts for a faceless YouTube channel in 2D ink, built in Subclip with a moving camera, a calm narrator and yellow captions.",
+      "category": "animation",
+      "tags": [
+        "story-shorts",
+        "faceless-youtube-channel",
+        "true-story-animation",
+        "2d-animation-ai",
+        "nano-banana",
+        "seedance",
+        "wan-3",
+        "captions"
+      ],
+      "path": "skills/ink-true-story-shorts",
+      "skills": [
+        "ink-true-story-shorts"
+      ],
+      "cover": "skills/ink-true-story-shorts/cover.jpg",
+      "preview": "skills/ink-true-story-shorts/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://zelvastyle.pages.dev/",
+        "author": "caesarscales",
+        "license": "Not stated",
+        "note": "Zelva Style Kit by caesarscales (x.com/caesarscales), shared in x.com/caesarscales/status/2130447106364276810. No license file. Rewritten in our own words; permission to adapt must be confirmed with the creator."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/ink-true-story-shorts/examples/violet-jessop-test.mp4",
+          "kind": "video",
+          "caption": "Our example: the Violet Jessop hook, 7.8 s of our 23.6 s test. Nano Banana 2.1 sheet and start frame, two Wan 3 clips, local voice."
+        }
+      ],
+      "examplesCredit": "Made by us with this adaptation in Subclip: one Nano Banana 2.1 character sheet and start frame, two Wan 3 clips at 480p, local voice and captions, 24.15 credits for generation. Trimmed, sound removed. No media from the original kit.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "long-to-shorts",
       "name": "Subclip Long to Short Video",
       "seoTitle": "Subclip Long to Short Video Agent Skill: Podcast Clips With Captions and Hooks",
@@ -5292,6 +5477,47 @@
       "examplesKind": "test"
     },
     {
+      "slug": "ps2-sitcom-shorts",
+      "name": "PS2 sitcom shorts",
+      "seoTitle": "PS2 Graphics AI Sitcom Shorts: Early 2000s Aesthetic With Seedance (maubaron)",
+      "summary": "AI sitcom shorts in PS2 graphics, the early 2000s aesthetic: recurring cast sheets, Seedance prompts with reference images, 1.5x speed, yellow captions.",
+      "category": "animation",
+      "tags": [
+        "ps2-aesthetic",
+        "ai-sitcom",
+        "retro-game",
+        "seedance",
+        "nano-banana",
+        "vertical-video",
+        "comedy"
+      ],
+      "path": "skills/ps2-sitcom-shorts",
+      "skills": [
+        "ps2-sitcom-shorts"
+      ],
+      "cover": "skills/ps2-sitcom-shorts/cover.jpg",
+      "preview": "skills/ps2-sitcom-shorts/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://sauce.maubaron.com/r/ps2",
+        "author": "Mau Baron (@maubaron)",
+        "license": "Not stated",
+        "note": "Free PS2 sitcom kit shared on X (https://x.com/maubaron/status/2130682170108977659). No license stated. Rewritten in our own words with our own cast; permission must be confirmed with the creator."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/ps2-sitcom-shorts/examples/ps2-sitcom-test-hot-tub.mp4",
+          "kind": "video",
+          "caption": "Our test: a hot tub on floor four. Nano Banana cast and set, a 4 s Seedance 2.5 clip, 1.5x with pitch kept, yellow captions."
+        }
+      ],
+      "examplesCredit": "Made with this adaptation in Subclip: two Nano Banana 2.1 stills (5.72 credits), one 4 s Seedance 2.5 clip at 480p (34.96 credits) and cloud renders, edited by Claude Opus 5.5 over MCP. Our own cast, not the creator's. The creator's own episodes are on x.com/maubaron.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "r3f-physics-and-effects",
       "name": "R3F Physics and Effects",
       "seoTitle": "R3F Physics and Effects: React Three Fiber Scenes for Video (react-three-rapier)",
@@ -5359,6 +5585,70 @@
         }
       ],
       "examplesCredit": "Examples 3 to 7 by Poimandres, MIT, from github.com/pmndrs/react-three-rapier. Examples 1 and 2 made with this skill in Subclip, rendered in code with Three.js: no image or video model. Sound: CC0 clips from Freesound and a Subclip whoosh.",
+      "examplesKind": "original"
+    },
+    {
+      "slug": "reanimate",
+      "name": "reanimate",
+      "seoTitle": "Recreate an Animation From a Video and Prove It Moves the Same (reanimate for Claude Code Skills)",
+      "summary": "Recreate an animation or copy animation from a video as an editable HyperFrames layer, then prove it moves the same on side-by-side contact sheets.",
+      "category": "motion",
+      "tags": [
+        "recreate-animation",
+        "copy-animation-from-video",
+        "motion-spec",
+        "frame-by-frame",
+        "hyperframes",
+        "side-by-side",
+        "claude-code-skills"
+      ],
+      "path": "skills/reanimate",
+      "skills": [
+        "reanimate"
+      ],
+      "cover": "skills/reanimate/cover.jpg",
+      "preview": "skills/reanimate/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "repo": "NiazMorshed2007/reanimate",
+        "url": "https://github.com/NiazMorshed2007/reanimate",
+        "author": "Niaz Morshed",
+        "license": "MIT",
+        "commit": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
+        "syncedAt": "2026-12-10",
+        "note": "By Niaz Morshed (x.com/niazmorshed_, reanimate.niazmorshed.dev). Found through the X article by @woodxbt, x.com/woodxbt/status/2130694007047032835. The original's browser recorder, GPU tracer and install script are left out; its pure analysis scripts are kept for reading only."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/reanimate/examples/reanimate-test-side-by-side.mp4",
+          "kind": "video",
+          "caption": "Our example: 3.5 s of a title sequence (left) rebuilt as a HyperFrames layer (right) in four checked rounds. No AI model."
+        },
+        {
+          "path": "skills/reanimate/examples/reanimate-test-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example: one frame per second of the test film, reference and rebuild side by side, then the title cards. No AI model."
+        },
+        {
+          "path": "skills/reanimate/examples/reanimate-demo-ask.mp4",
+          "kind": "video",
+          "caption": "Original author's demo: say what to recreate and where, from a site, a gif or a clip. Made in code, no AI model."
+        },
+        {
+          "path": "skills/reanimate/examples/reanimate-demo-record-spec-build.mp4",
+          "kind": "video",
+          "caption": "Original author's demo: record the reference, write the motion spec, build the copy. Made in code, no AI model."
+        },
+        {
+          "path": "skills/reanimate/examples/reanimate-demo-verify-repeat.mp4",
+          "kind": "video",
+          "caption": "Original author's demo: verify and repeat until 12.8 percent of pixels differing drops to 0.14. No AI model."
+        }
+      ],
+      "examplesCredit": "Our examples were made with this adaptation in Subclip for 1 cloud render and no AI model, edited by Claude Opus 5.5 over MCP; the reference is our own motionmaxxing preview. The demo clips are by Niaz Morshed from github.com/NiazMorshed2007/reanimate (MIT), trimmed to under 10 s, sound removed.",
       "examplesKind": "original"
     },
     {
@@ -6488,6 +6778,60 @@
         "channel": "Website Learners",
         "license": "Standard YouTube License"
       }
+    },
+    {
+      "slug": "video-breakdown-remake",
+      "name": "Video breakdown and remake",
+      "seoTitle": "Video Breakdown: Shot List, Is This Video AI, and a Plan to Recreate It (rea-video)",
+      "summary": "Video breakdown in Subclip: a shot list from any video, how each shot was made, is it AI, sound and real footage, then a plan to recreate it.",
+      "category": "workflow",
+      "tags": [
+        "video-breakdown",
+        "shot-list",
+        "recreate-video",
+        "remake",
+        "is-it-ai",
+        "reverse-engineer",
+        "reference-video"
+      ],
+      "path": "skills/video-breakdown-remake",
+      "skills": [
+        "video-breakdown-remake"
+      ],
+      "cover": "skills/video-breakdown-remake/cover.jpg",
+      "preview": "skills/video-breakdown-remake/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "Apache-2.0",
+      "upstream": {
+        "repo": "JuneYaooo/rea-video",
+        "url": "https://github.com/JuneYaooo/rea-video",
+        "author": "June (@yao_june12106)",
+        "license": "Apache-2.0",
+        "commit": "e8aa32263b465a2534843d8d160e069f9b1aa3c7",
+        "syncedAt": "2026-12-10",
+        "note": "rea-video Claude Code plugin by June, https://www.reavideo.ai/. Found through @woodxbt's article https://x.com/woodxbt/status/2130694007047032835. Translated from Chinese and rewritten for Subclip tools; LICENSE and NOTICE kept unchanged."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/video-breakdown-remake/examples/video-breakdown-remake-test.mp4",
+          "kind": "video",
+          "caption": "Our example: our own 3D myth short split into 4 labelled shots, shot 1 remade in code beside the original. No new AI generation."
+        },
+        {
+          "path": "skills/video-breakdown-remake/examples/video-breakdown-remake-test-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example: one frame per second of the test, original vs code remake, then each shot named by how it was made."
+        },
+        {
+          "path": "skills/video-breakdown-remake/examples/rea-video-worked-example.jpg",
+          "kind": "image",
+          "caption": "Original author's diagram: one product video cut into 5 shots, evidence per shot, a verdict and a remake plan. No AI model."
+        }
+      ],
+      "examplesCredit": "Ours: made with this skill in Subclip by Claude Opus 5.5 over MCP from our own 3d-myth-short preview, remake as a HyperFrames layer, 1 cloud render. Diagram by June (JuneYaooo), Apache-2.0, from github.com/JuneYaooo/rea-video. Its case videos are third-party clips, so not copied.",
+      "examplesKind": "original"
     },
     {
       "slug": "video-explainer",
@@ -7850,6 +8194,86 @@
         "https://raw.githubusercontent.com/naomimetzger/cookbook/4cbd025f07769fa835163066afbefe75585ef58a/assets/previews/clipsonwhite.gif"
       ],
       "galleryCredit": "Preview: Naomi Metzger's demo of the cookbook (from her post on X). Gallery: the bigwords and clipsonwhite preview GIFs from her repo README. All by Naomi Metzger."
+    },
+    {
+      "slug": "giky-b2b-explainer-motion",
+      "name": "Giky B2B Explainer Motion",
+      "repo": "shisan12323/giky-api-visual-planner",
+      "url": "https://github.com/shisan12323/giky-api-visual-planner",
+      "category": "broll",
+      "examples": [
+        {
+          "path": "install-yourself/giky-b2b-explainer-motion/examples/example.mp4",
+          "kind": "video",
+          "caption": "Our own test: its brief format with Wan 3 at 480p in Subclip. A card moves between three trays under a local voice and captions."
+        },
+        {
+          "path": "install-yourself/giky-b2b-explainer-motion/examples/handoff.jpg",
+          "kind": "image",
+          "caption": "Our own test: the card lands in the third tray as the line says packing. Wan 3, 480p, 4 s, 8.5 credits."
+        }
+      ],
+      "references": [
+        {
+          "group": "Original skill by shisan12323",
+          "links": [
+            {
+              "label": "giky-b2b-explainer-motion SKILL.md (pinned commit)",
+              "url": "https://github.com/shisan12323/giky-api-visual-planner/tree/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-b2b-explainer-motion"
+            },
+            {
+              "label": "giky-api-visual-planner repo (Gemini CLI extension)",
+              "url": "https://github.com/shisan12323/giky-api-visual-planner"
+            },
+            {
+              "label": "Licence: not stated (the repo has no LICENSE file)",
+              "url": "https://github.com/shisan12323/giky-api-visual-planner"
+            },
+            {
+              "label": "Submission: issue #3",
+              "url": "https://github.com/subclip-app/community-video-editing-skills/issues/3"
+            }
+          ]
+        },
+        {
+          "group": "Giky API (paid, third party)",
+          "links": [
+            {
+              "label": "Giky API",
+              "url": "https://gikyapi.com/"
+            },
+            {
+              "label": "Model catalog",
+              "url": "https://gikyapi.com/api/catalog"
+            },
+            {
+              "label": "MCP setup",
+              "url": "https://gikyapi.com/docs/mcp/"
+            },
+            {
+              "label": "Billing and credits",
+              "url": "https://gikyapi.com/docs/billing/"
+            }
+          ]
+        },
+        {
+          "group": "Do the same in Subclip",
+          "links": [
+            {
+              "label": "gbro-collage-broll: one spoken line into one approved B-roll cutaway",
+              "url": "https://www.subclip.app/agent-skills/community/gbro-collage-broll"
+            },
+            {
+              "label": "gbro-collage-broll in this repo",
+              "url": "https://github.com/subclip-app/community-video-editing-skills/tree/main/skills/gbro-collage-broll"
+            }
+          ]
+        }
+      ],
+      "what": "Plans one short cutaway for a narrated B2B explainer video: a shot brief with one visual action that tracks the narration (no product UI), a proposed text-to-video input (Kling 4.0 as the example), in and out cues, and a priced quote to review before anything is generated.",
+      "why": "No licence is stated, so Subclip cannot copy or adapt it. It only plans: it reads the public Giky API catalog, and generation runs on the paid third-party Giky API in a separate client. In Subclip, gbro-collage-broll does the same job with Subclip models. Our test used its brief format with Wan 3 at 480p: a 4 s card handoff between three trays for 8.5 credits.",
+      "preview": "https://opengraph.githubassets.com/1/shisan12323/giky-api-visual-planner",
+      "gallery": []
     }
   ]
 }
