@@ -68,7 +68,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>88 skills</b> in 13 categories</p>
+<p align="center"><b>89 skills</b> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -700,7 +700,12 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>A talking-head edit method: retake-aware cuts, a measured reference style, real visuals timed to the words, and a ban list of AI-made looks.</sub><br>
 <sub>Adapted from <a href="https://github.com/nextwork-projects/ai-video-editor-cooked">nextwork-projects/ai-video-editor-cooked</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ai-video-editor-cooked">View on subclip.app</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="skills/video-breakdown-remake"><img src="skills/video-breakdown-remake/cover.svg" alt="Video breakdown and remake preview" width="100%"></a><br>
+<h4><a href="skills/video-breakdown-remake">Video breakdown and remake</a></h4>
+<sub>Video breakdown in Subclip: a shot list from any video, how each shot was made, is it AI, sound and real footage, then a plan to recreate it.</sub><br>
+<sub>Adapted from <a href="https://github.com/JuneYaooo/rea-video">JuneYaooo/rea-video</a> &nbsp;|&nbsp; Apache-2.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/video-breakdown-remake">View on subclip.app</a></sub>
+</td>
 </tr>
 </table>
 

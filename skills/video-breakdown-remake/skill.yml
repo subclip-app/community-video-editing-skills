@@ -1,0 +1,20 @@
+slug: video-breakdown-remake
+name: Video breakdown and remake
+seoTitle: "Video Breakdown: Shot List, Is This Video AI, and a Plan to Recreate It (rea-video)"
+summary: "Video breakdown in Subclip: a shot list from any video, how each shot was made, is it AI, sound and real footage, then a plan to recreate it."
+category: workflow
+tags: [video-breakdown, shot-list, recreate-video, remake, is-it-ai, reverse-engineer, reference-video]
+cover: cover.svg
+adaptedBySubclip: true
+license: Apache-2.0
+upstream: { repo: JuneYaooo/rea-video, author: "June (@yao_june12106)", license: Apache-2.0, commit: "e8aa32263b465a2534843d8d160e069f9b1aa3c7", syncedAt: "2026-12-10", note: "rea-video Claude Code plugin by June, https://www.reavideo.ai/. Found through @woodxbt's article https://x.com/woodxbt/status/2130694007047032835. Translated from Chinese and rewritten for Subclip tools; LICENSE and NOTICE kept unchanged." }
+addedAt: 2026-12-10
+updatedAt: 2026-12-10
+allowlist:
+  - code: external-provider
+    reason: "Model names (MiniMax H3, Seedance, Wan, Kling, P-Video, LTX, GPT Image, Nano Banana) and the higgsfield-to-subclip folder name refer to Subclip's live list_ai_models catalog and a related skill; generation runs only through Subclip tools or the creator's own Codex."
+examples:
+  - file: examples/rea-video-worked-example.jpg
+    caption: "Original author's diagram: one product video cut into 5 shots, evidence per shot, a verdict and a remake plan. No AI model."
+examplesCredit: "Diagram by June (JuneYaooo), Apache-2.0, from github.com/JuneYaooo/rea-video (docs/flow/rea-flow_en.svg, rendered to JPG). The repo's case videos are third-party clips, so they are not copied here."
+examplesKind: original
