@@ -304,3 +304,31 @@
         - { label: "Her post on X: how I edit videos with Claude Code", url: "https://x.com/naometzger/status/2130265071389692001" }
         - { label: "YouTube walkthrough", url: "https://www.youtube.com/watch?v=C1B2T_gu4Bo" }
         - { label: "Licence: free for your own videos, not for resale", url: "https://github.com/naomimetzger/cookbook/blob/main/LICENSE" }
+- slug: giky-b2b-explainer-motion
+  name: Giky B2B Explainer Motion
+  repo: shisan12323/giky-api-visual-planner
+  category: broll
+  what: "Plans one short cutaway for a narrated B2B explainer video: a shot brief with one visual action that tracks the narration (no product UI), a proposed text-to-video input (Kling 4.0 as the example), in and out cues, and a priced quote to review before anything is generated."
+  why: "No licence is stated, so Subclip cannot copy or adapt it. It only plans: it reads the public Giky API catalog, and generation runs on the paid third-party Giky API in a separate client. In Subclip, gbro-collage-broll does the same job with Subclip models. Our test used its brief format with Wan 3 at 480p: a 4 s card handoff between three trays for 8.5 credits."
+  examples:
+    - file: install-yourself/giky-b2b-explainer-motion/examples/example.mp4
+      caption: "Our own test: its brief format with Wan 3 at 480p in Subclip. A card moves between three trays under a local voice and captions."
+    - file: install-yourself/giky-b2b-explainer-motion/examples/handoff.jpg
+      caption: "Our own test: the card lands in the third tray as the line says packing. Wan 3, 480p, 4 s, 8.5 credits."
+  references:
+    - group: "Original skill by shisan12323"
+      links:
+        - { label: "giky-b2b-explainer-motion SKILL.md (pinned commit)", url: "https://github.com/shisan12323/giky-api-visual-planner/tree/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-b2b-explainer-motion" }
+        - { label: "giky-api-visual-planner repo (Gemini CLI extension)", url: "https://github.com/shisan12323/giky-api-visual-planner" }
+        - { label: "Licence: not stated (the repo has no LICENSE file)", url: "https://github.com/shisan12323/giky-api-visual-planner" }
+        - { label: "Submission: issue #3", url: "https://github.com/subclip-app/community-video-editing-skills/issues/3" }
+    - group: "Giky API (paid, third party)"
+      links:
+        - { label: "Giky API", url: "https://gikyapi.com/" }
+        - { label: "Model catalog", url: "https://gikyapi.com/api/catalog" }
+        - { label: "MCP setup", url: "https://gikyapi.com/docs/mcp/" }
+        - { label: "Billing and credits", url: "https://gikyapi.com/docs/billing/" }
+    - group: "Do the same in Subclip"
+      links:
+        - { label: "gbro-collage-broll: one spoken line into one approved B-roll cutaway", url: "https://www.subclip.app/agent-skills/community/gbro-collage-broll" }
+        - { label: "gbro-collage-broll in this repo", url: "https://github.com/subclip-app/community-video-editing-skills/tree/main/skills/gbro-collage-broll" }
