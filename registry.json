@@ -2747,6 +2747,67 @@
       "examplesKind": "original"
     },
     {
+      "slug": "desktop-mockup-video",
+      "name": "Desktop mockup video (Desktop Kit)",
+      "seoTitle": "Desktop Mockup Video: Animated Mac App Demos Without Screen Recording, Built in Subclip",
+      "summary": "Desktop mockup video kit: a Mac rebuilt in code for app demo videos. Chrome with a real page, Claude Code and more, in 16:9 and 9:16, no screen recording.",
+      "category": "ui-saas",
+      "tags": [
+        "desktop-mockup",
+        "app-demo-video",
+        "saas-demo-video",
+        "fake-desktop",
+        "mac-desktop-mockup",
+        "product-demo-animation",
+        "screen-recording-without-recording",
+        "browser-mockup",
+        "claude-code",
+        "remotion"
+      ],
+      "path": "skills/desktop-mockup-video",
+      "skills": [
+        "desktop-mockup-video"
+      ],
+      "cover": "skills/desktop-mockup-video/cover.jpg",
+      "preview": "skills/desktop-mockup-video/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "repo": "kelano86/desktop-kit",
+        "url": "https://github.com/kelano86/desktop-kit",
+        "author": "kelano86",
+        "license": "MIT",
+        "commit": "245f16dfd4acc0d095cd9a75d6eff074eab3ccee",
+        "syncedAt": "2026-12-10"
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/desktop-mockup-video/examples/desktop-mockup-subclip-16x9.mp4",
+          "kind": "video",
+          "caption": "Our 16:9 test: Chrome opens subclip.app from the Dock, then Claude Code adds captions with Subclip. 16 s, one Remotion layer, no AI model."
+        },
+        {
+          "path": "skills/desktop-mockup-video/examples/desktop-mockup-subclip-9x16.mp4",
+          "kind": "video",
+          "caption": "The same scene in 9:16: narrower windows and a 600-unit crop that follows the typing. One Remotion layer, no AI model."
+        },
+        {
+          "path": "skills/desktop-mockup-video/examples/desktop-mockup-subclip-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "The 16:9 test at one frame a second: Dock, omnibox, captured page, highlight, Terminal prompt, tool rows, pull-out. No AI model."
+        },
+        {
+          "path": "skills/desktop-mockup-video/examples/original-kit-demo.jpg",
+          "kind": "image",
+          "caption": "From the original kit by kelano86 (MIT): Chrome, Claude Code, a DaVinci Resolve timeline and the whole rebuilt desktop."
+        }
+      ],
+      "examplesCredit": "Made in Subclip with this skill: the kit in one Remotion layer per format, a real capture of subclip.app, Chill Background Music by Seth_Makes_Sounds (CC0, Freesound). 0 credits. Last still: kelano86, MIT.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "documentary-case-file",
       "name": "Documentary case file",
       "seoTitle": "Documentary Case File: AI Documentary Video Workflow",
