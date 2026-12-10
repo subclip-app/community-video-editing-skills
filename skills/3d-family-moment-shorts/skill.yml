@@ -1,0 +1,20 @@
+slug: 3d-family-moment-shorts
+name: 3D family moment shorts
+seoTitle: "AI Short Film Maker: 3D Animation AI for Emotional Family Shorts (Kling, Seedance, Nano Banana)"
+summary: "An AI short film in a 3D animated-film look: one small family moment, a style-lock image, 3D animation AI clips, warm music and captions, cut in Subclip."
+category: 3d
+tags: [ai-short-film, ai-3d-animation, 3d-cartoon-video, family-short-film, emotional-short-film, ai-youtube-shorts, style-lock, kling, seedance, ads]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: Not stated
+upstream: { url: "https://linusscales.com/", author: linusscales, license: Not stated, note: "Format 3 (3D Family Moment) of the free AI video kit by Linus (x.com/linusscales), shared in x.com/linusscales/status/2130265564014645565. No license file. Rewritten in our own words; permission to adapt must be confirmed with the creator." }
+addedAt: 2026-12-10
+allowlist:
+  - code: external-provider
+    reason: "Model and tool names (Kling, Seedance, Wan, P-Video, Veo, Nano Banana, GPT Image, Seedream, Lyria, ElevenLabs, Codex, Grok) describe what to pick in Subclip's live list_ai_models catalog and the creator's own CLI option, not direct provider API calls."
+examples:
+  - file: examples/grandma-crooked-scarf.mp4
+    caption: "Our example: Grandma's crooked scarf, 19 s with sound. Images: nano-banana-2.1. Video: wan-3 480p. Local voice and captions."
+examplesCredit: "Made in Subclip with this skill: style lock and 4 key frames on nano-banana-2.1, 3 clips on wan-3 at 480p, a local TTS voice, local captions and a CC0 piano loop by blankie.rest (Freesound). 47.2 credits with the cloud render."
+examplesKind: test
