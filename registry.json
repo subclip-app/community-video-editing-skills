@@ -3,6 +3,54 @@
   "repository": "subclip-app/community-video-editing-skills",
   "skills": [
     {
+      "slug": "3d-family-moment-shorts",
+      "name": "3D family moment shorts",
+      "seoTitle": "AI Short Film Maker: 3D Animation AI for Emotional Family Shorts (Kling, Seedance, Nano Banana)",
+      "summary": "An AI short film in a 3D animated-film look: one small family moment, a style-lock image, 3D animation AI clips, warm music and captions, cut in Subclip.",
+      "category": "3d",
+      "tags": [
+        "ai-short-film",
+        "ai-3d-animation",
+        "3d-cartoon-video",
+        "family-short-film",
+        "emotional-short-film",
+        "ai-youtube-shorts",
+        "style-lock",
+        "kling",
+        "seedance",
+        "ads"
+      ],
+      "path": "skills/3d-family-moment-shorts",
+      "skills": [
+        "3d-family-moment-shorts"
+      ],
+      "cover": "skills/3d-family-moment-shorts/cover.svg",
+      "adaptedBySubclip": true,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://linusscales.com/",
+        "author": "linusscales",
+        "license": "Not stated",
+        "note": "Format 3 (3D Family Moment) of the free AI video kit by Linus (x.com/linusscales), shared in x.com/linusscales/status/2130265564014645565. No license file. Rewritten in our own words; permission to adapt must be confirmed with the creator."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/3d-family-moment-shorts/examples/creator-dad-and-daughter-setup.mp4",
+          "kind": "video",
+          "caption": "Original author's 3D family moment, first half: a tired dad, a toddler and her teddy. Cropped from his launch post, sound removed."
+        },
+        {
+          "path": "skills/3d-family-moment-shorts/examples/creator-dad-and-daughter-payoff.mp4",
+          "kind": "video",
+          "caption": "Original author's 3D family moment, second half: the crayon drawing, his smile and the hug. Cropped from his post, sound removed."
+        }
+      ],
+      "examplesCredit": "Videos by Linus (@linusscales), from x.com/linusscales/status/2130265564014645565: the 3D family panel of his launch video, cut into two 10 s halves, silent. Models not stated by the author.",
+      "examplesKind": "original"
+    },
+    {
       "slug": "3d-myth-short",
       "name": "3D myth short",
       "seoTitle": "3D Myth Short Video Workflow for AI Agents",

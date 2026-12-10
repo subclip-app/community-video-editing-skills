@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+  <title id="t">3D family moment shorts, adapted for Subclip</title>
+  <desc id="d">An AI short film in a 3D animated-film look about one small family moment.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#153592"/><stop offset="1" stop-color="#26c9d5"/></linearGradient>
+    <radialGradient id="lamp" cx="0.72" cy="0.28" r="0.8"><stop offset="0" stop-color="#ffd59a"/><stop offset="0.45" stop-color="#c9773f"/><stop offset="1" stop-color="#2a1d2b"/></radialGradient>
+    <radialGradient id="skin" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#ffd8bf"/><stop offset="1" stop-color="#e59f7d"/></radialGradient>
+    <radialGradient id="skin2" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#f6c7a6"/><stop offset="1" stop-color="#c9825f"/></radialGradient>
+    <clipPath id="phone"><rect x="18" y="18" width="334" height="622" rx="22"/></clipPath>
+  </defs>
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <rect x="0" y="0" width="24" height="900" fill="url(#g)"/>
+  <text x="84" y="270" font-family="Arial, Helvetica, sans-serif" font-size="118" font-weight="900" letter-spacing="-4" fill="#153592">3D FAMILY</text>
+  <text x="84" y="395" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="900" letter-spacing="-3" fill="#26c9d5">MOMENT SHORTS</text>
+  <text x="90" y="485" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#3a4466">One small moment. One question. Hold the hug.</text>
+  <rect x="90" y="545" width="420" height="68" rx="34" fill="url(#g)"/>
+  <text x="300" y="590" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">Adapted for Subclip</text>
+  <g transform="translate(1110 120)">
+    <rect x="0" y="0" width="370" height="658" rx="36" fill="#1b1d26" stroke="#153592" stroke-width="10"/>
+    <g clip-path="url(#phone)">
+      <rect x="18" y="18" width="334" height="622" fill="url(#lamp)"/>
+      <rect x="18" y="470" width="334" height="170" fill="#3b2a33"/>
+      <ellipse cx="250" cy="300" rx="78" ry="92" fill="url(#skin2)"/>
+      <path d="M172 285 q10 -95 85 -98 q70 5 72 90 q-30 -40 -80 -38 q-50 2 -77 46z" fill="#3a2a24"/>
+      <ellipse cx="226" cy="300" rx="9" ry="11" fill="#2b1d18"/>
+      <ellipse cx="278" cy="300" rx="9" ry="11" fill="#2b1d18"/>
+      <path d="M225 345 q27 22 54 0" fill="none" stroke="#7a3b2a" stroke-width="6" stroke-linecap="round"/>
+      <path d="M150 470 q100 -90 210 0 v170 h-210z" fill="#7d8da8"/>
+      <circle cx="125" cy="410" r="82" fill="url(#skin)"/>
+      <path d="M45 405 q0 -100 82 -100 q85 0 82 100 q-20 -55 -82 -58 q-62 3 -82 58z" fill="#7a4a2c"/>
+      <ellipse cx="98" cy="415" rx="17" ry="21" fill="#ffffff"/>
+      <ellipse cx="150" cy="415" rx="17" ry="21" fill="#ffffff"/>
+      <circle cx="100" cy="418" r="11" fill="#2b1d18"/>
+      <circle cx="152" cy="418" r="11" fill="#2b1d18"/>
+      <circle cx="104" cy="413" r="3.5" fill="#ffffff"/>
+      <circle cx="156" cy="413" r="3.5" fill="#ffffff"/>
+      <path d="M110 452 q15 12 30 0" fill="none" stroke="#a0473a" stroke-width="5" stroke-linecap="round"/>
+      <g transform="rotate(-8 160 540)">
+        <rect x="92" y="490" width="140" height="104" rx="4" fill="#fffaf0"/>
+        <path d="M162 560 l-22 -20 a12 12 0 0 1 22 -16 a12 12 0 0 1 22 16z" fill="#e3443b"/>
+        <circle cx="118" cy="525" r="7" fill="none" stroke="#333" stroke-width="3"/>
+        <path d="M118 532 v26 M108 542 h20" stroke="#333" stroke-width="3"/>
+        <circle cx="208" cy="520" r="8" fill="none" stroke="#333" stroke-width="3"/>
+        <path d="M208 528 v30 M196 540 h24" stroke="#333" stroke-width="3"/>
+      </g>
+    </g>
+  </g>
+  <text x="90" y="800" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#6b7280">Format 3 of the free AI video kit by @linusscales</text>
+</svg>
