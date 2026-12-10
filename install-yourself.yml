@@ -320,7 +320,7 @@
       links:
         - { label: "giky-b2b-explainer-motion SKILL.md (pinned commit)", url: "https://github.com/shisan12323/giky-api-visual-planner/tree/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-b2b-explainer-motion" }
         - { label: "giky-api-visual-planner repo (Gemini CLI extension)", url: "https://github.com/shisan12323/giky-api-visual-planner" }
-        - { label: "Licence: not stated (the repo has no LICENSE file)", url: "https://github.com/shisan12323/giky-api-visual-planner" }
+        - { label: "Licence: not stated (the repo has no LICENSE file)", url: "https://github.com/shisan12323/giky-api-visual-planner/tree/7e894edac96bd933d539e4aea6cf74e843b023b6" }
         - { label: "Submission: issue #3", url: "https://github.com/subclip-app/community-video-editing-skills/issues/3" }
     - group: "Giky API (paid, third party)"
       links:
