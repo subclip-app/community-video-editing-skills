@@ -409,6 +409,14 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="skills/ps2-sitcom-shorts"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ps2-sitcom-shorts.gif" alt="PS2 sitcom shorts preview" width="100%"></a><br>
+<h4><a href="skills/ps2-sitcom-shorts">PS2 sitcom shorts</a></h4>
+<sub>AI sitcom shorts in PS2 graphics, the early 2000s aesthetic: recurring cast sheets, Seedance prompts with reference images, 1.5x speed, yellow captions.</sub><br>
+<sub>Adapted from <a href="https://sauce.maubaron.com/r/ps2">sauce.maubaron.com/r/ps2</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ps2-sitcom-shorts">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="skills/riddle-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/riddle-studio.gif" alt="Riddle Studio preview" width="100%"></a><br>
 <h4><a href="skills/riddle-studio">Riddle Studio</a></h4>
 <sub>A new logic riddle, proved to have one answer, animated as a 40 to 60 s painted Short with a public-domain cast, a countdown and a step-by-step reveal.</sub><br>

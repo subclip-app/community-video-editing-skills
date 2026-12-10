@@ -5326,6 +5326,47 @@
       "examplesKind": "test"
     },
     {
+      "slug": "ps2-sitcom-shorts",
+      "name": "PS2 sitcom shorts",
+      "seoTitle": "PS2 Graphics AI Sitcom Shorts: Early 2000s Aesthetic With Seedance (maubaron)",
+      "summary": "AI sitcom shorts in PS2 graphics, the early 2000s aesthetic: recurring cast sheets, Seedance prompts with reference images, 1.5x speed, yellow captions.",
+      "category": "animation",
+      "tags": [
+        "ps2-aesthetic",
+        "ai-sitcom",
+        "retro-game",
+        "seedance",
+        "nano-banana",
+        "vertical-video",
+        "comedy"
+      ],
+      "path": "skills/ps2-sitcom-shorts",
+      "skills": [
+        "ps2-sitcom-shorts"
+      ],
+      "cover": "skills/ps2-sitcom-shorts/cover.jpg",
+      "preview": "skills/ps2-sitcom-shorts/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://sauce.maubaron.com/r/ps2",
+        "author": "Mau Baron (@maubaron)",
+        "license": "Not stated",
+        "note": "Free PS2 sitcom kit shared on X (https://x.com/maubaron/status/2130682170108977659). No license stated. Rewritten in our own words with our own cast; permission must be confirmed with the creator."
+      },
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "examples": [
+        {
+          "path": "skills/ps2-sitcom-shorts/examples/ps2-sitcom-test-hot-tub.mp4",
+          "kind": "video",
+          "caption": "Our test: a hot tub on floor four. Nano Banana cast and set, a 4 s Seedance 2.5 clip, 1.5x with pitch kept, yellow captions."
+        }
+      ],
+      "examplesCredit": "Made with this adaptation in Subclip: two Nano Banana 2.1 stills (5.72 credits), one 4 s Seedance 2.5 clip at 480p (34.96 credits) and cloud renders, edited by Claude Opus 5.5 over MCP. Our own cast, not the creator's. The creator's own episodes are on x.com/maubaron.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "r3f-physics-and-effects",
       "name": "R3F Physics and Effects",
       "seoTitle": "R3F Physics and Effects: React Three Fiber Scenes for Video (react-three-rapier)",
