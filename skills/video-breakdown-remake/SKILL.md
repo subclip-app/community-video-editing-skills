@@ -103,8 +103,13 @@ Read `references/remake-in-subclip.md` before you write it.
 - Do not start paid generation before the creator approves the quoted scope.
 - Do not claim you heard audio or saw a frame you did not check.
 
+## Reference
+
+[examples/video-breakdown-remake-test.mp4](examples/video-breakdown-remake-test.mp4) is our test of this skill on our own 3d-myth-short preview (12.5 s). The breakdown found 4 shots with hard cuts at 3.967, 5.433 and 8.867 s: shot 1 AI video (about 80%: features re-form between frames, photo-like fur, a floating push-in), shot 2 a code title card, shots 3 and 4 code cards with a still that leans AI image, no audio. That matches how the video was made (Seedance 2 shot, gpt-image-2 stills, code layers). A Wan 3 480p remake of shot 1 was quoted at 8.5 credits, above our 8 credit cap, so shot 1 was remade as a HyperFrames layer for 0 credits and checked side by side with the original. [examples/video-breakdown-remake-test-contact-sheet.jpg](examples/video-breakdown-remake-test-contact-sheet.jpg) shows one frame per second. The [silent preview](preview.mp4) is the hero. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP; no new AI generation, one cloud render.
+
 ## Related skills
 
+- `reanimate`: rebuild one animated or code-rendered shot from the breakdown as an editable HyperFrames layer and prove it moves the same on side-by-side contact sheets.
 - `video-shotcraft`: shot recipes for product promos when you design new shots instead of copying a structure.
 - `camera-angle-prompts-guide`: names and prompts for the camera angles you find in the breakdown.
 - `higgsfield-to-subclip`: relight or swap the background of the creator's own live action footage.

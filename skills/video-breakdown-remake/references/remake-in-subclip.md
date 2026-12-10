@@ -71,6 +71,8 @@ If a named model is missing, take the closest one and say which and why.
 - Shots not made yet stay as muted reference placeholders with a clear name ("ref shot 4, to replace").
 - Captions: after the new voice exists, `transcribe_project` on it, then `apply_dynamic_caption_preset` with no preset id (house default), then `update_caption_style` to match the measured look where the creator wants it. Titles and labels with `add_text_overlay` or a runtime layer, timed to the matching script line, not the old seconds. Layers that stayed across cuts in the original go on once for the whole range.
 - Sound: three tracks, see `sound.md`.
+- Side-by-side check: on a white canvas, put the reference shot and the remake at the same size next to each other for the shot's range, with a short label under each, then `view_frame` at the start, the key moment and the end of the shot. `adjust_media_transform` positions and sizes media in canvas-height units (a full 16:9 width is 1.778) from the top-left with `anchor: "top-left"`; `update_runtime_layer` x and y are the layer centre in percent and width and height are percent of the canvas.
+- Over budget: when a generation quote is above what the creator allows, an AI shot with simple shapes can be approximated as a HyperFrames layer for 0 credits. Say it is an approximation and keep the paid route in the plan.
 - Before export: every reference placeholder removed or replaced (unless the reference is the creator's own video), `get_timeline_contact_sheet` checked, `set_project_duration` with no blank tail.
 
 ## Partial remakes

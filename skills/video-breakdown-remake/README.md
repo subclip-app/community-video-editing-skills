@@ -42,14 +42,18 @@ The full original, with its own command line tool and the cases it was tested on
 
 ## Related skills
 
-`video-shotcraft`, `camera-angle-prompts-guide`, `higgsfield-to-subclip`, `cut-to-the-beat`.
+[reanimate](../reanimate/) (rebuild one animated shot in code and prove it moves the same), `video-shotcraft`, `camera-angle-prompts-guide`, `higgsfield-to-subclip`, `cut-to-the-beat`.
 
 <!-- examples:start -->
 
 ## Examples
 
+<p align="center"><a href="examples/video-breakdown-remake-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/video-breakdown-remake/video-breakdown-remake-test.gif" alt="Our example: our own 3D myth short split into 4 labelled shots, shot 1 remade in code beside the original. No new AI generation." width="480"></a><br><sub>Our example: our own 3D myth short split into 4 labelled shots, shot 1 remade in code beside the original. No new AI generation. <a href="examples/video-breakdown-remake-test.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/video-breakdown-remake-test-contact-sheet.jpg" alt="Our example: one frame per second of the test, original vs code remake, then each shot named by how it was made." width="720"><br><sub>Our example: one frame per second of the test, original vs code remake, then each shot named by how it was made.</sub></p>
+
 <p align="center"><img src="examples/rea-video-worked-example.jpg" alt="Original author's diagram: one product video cut into 5 shots, evidence per shot, a verdict and a remake plan. No AI model." width="720"><br><sub>Original author's diagram: one product video cut into 5 shots, evidence per shot, a verdict and a remake plan. No AI model.</sub></p>
 
-<p align="center"><sub>Diagram by June (JuneYaooo), Apache-2.0, from github.com/JuneYaooo/rea-video (docs/flow/rea-flow_en.svg, rendered to JPG). The repo's case videos are third-party clips, so they are not copied here.</sub></p>
+<p align="center"><sub>Ours: made with this skill in Subclip by Claude Opus 5.5 over MCP from our own 3d-myth-short preview, remake as a HyperFrames layer, 1 cloud render. Diagram by June (JuneYaooo), Apache-2.0, from github.com/JuneYaooo/rea-video. Its case videos are third-party clips, so not copied.</sub></p>
 
 <!-- examples:end -->

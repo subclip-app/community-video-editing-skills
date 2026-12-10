@@ -6456,7 +6456,8 @@
       "skills": [
         "video-breakdown-remake"
       ],
-      "cover": "skills/video-breakdown-remake/cover.svg",
+      "cover": "skills/video-breakdown-remake/cover.jpg",
+      "preview": "skills/video-breakdown-remake/preview.mp4",
       "adaptedBySubclip": true,
       "license": "Apache-2.0",
       "upstream": {
@@ -6472,12 +6473,22 @@
       "updatedAt": "2026-12-10",
       "examples": [
         {
+          "path": "skills/video-breakdown-remake/examples/video-breakdown-remake-test.mp4",
+          "kind": "video",
+          "caption": "Our example: our own 3D myth short split into 4 labelled shots, shot 1 remade in code beside the original. No new AI generation."
+        },
+        {
+          "path": "skills/video-breakdown-remake/examples/video-breakdown-remake-test-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example: one frame per second of the test, original vs code remake, then each shot named by how it was made."
+        },
+        {
           "path": "skills/video-breakdown-remake/examples/rea-video-worked-example.jpg",
           "kind": "image",
           "caption": "Original author's diagram: one product video cut into 5 shots, evidence per shot, a verdict and a remake plan. No AI model."
         }
       ],
-      "examplesCredit": "Diagram by June (JuneYaooo), Apache-2.0, from github.com/JuneYaooo/rea-video (docs/flow/rea-flow_en.svg, rendered to JPG). The repo's case videos are third-party clips, so they are not copied here.",
+      "examplesCredit": "Ours: made with this skill in Subclip by Claude Opus 5.5 over MCP from our own 3d-myth-short preview, remake as a HyperFrames layer, 1 cloud render. Diagram by June (JuneYaooo), Apache-2.0, from github.com/JuneYaooo/rea-video. Its case videos are third-party clips, so not copied.",
       "examplesKind": "original"
     },
     {
