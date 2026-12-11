@@ -1,0 +1,41 @@
+Source and license notice
+
+This skill is adapted for Subclip from the free "finn-vox-maps" Claude kit by
+Finn Ardley (@finnardley, https://x.com/finnardley), shared in
+https://x.com/finnardley/status/2131019245681050075 and offered at
+https://finnardley.com/kits.
+
+The kit's skill text, scripts, template and blueprints ship with no license
+file, and neither the kit page nor the post names a license, so no license is
+stated for them. The method was rewritten in our own words for Subclip's tools.
+No text, scripts, template code or blueprints from the kit are copied here; the
+kit helper (kit/vox-map-kit.mjs), the example generator and the six layer
+templates are new code written for this skill.
+
+The example video examples/creator-taiwan-demo.mp4 is the creator's own demo
+from the post above, included only as a credited example. The reference film,
+its contact sheet, the hero (preview.mp4) and the cover were made by us with
+this skill in Subclip.
+
+The visual style the kit copies is that of Vox (youtube.com/@Vox) and Johnny
+Harris (youtube.com/@johnnyharris). Their videos are only linked, never copied
+or re-hosted.
+
+Map data used by default at render time, all openly licensed:
+- Sentinel-2 cloudless 2016 by EOX IT Services GmbH (https://cloudless.eox.at),
+  contains modified Copernicus Sentinel data 2016, Creative Commons Attribution
+  4.0 International. The on-screen credit line is required.
+- ASTER GDEM shaded relief (METI and NASA) and NASA Blue Marble through NASA
+  GIBS, under the NASA Earthdata data use policy (no restrictions).
+- Natural Earth borders through the world-atlas package (public domain).
+Esri basemaps appear in the kit only as an optional source; they are not open
+and need the user's own Esri license.
+
+Because no license is stated, the rights to adapt and redistribute the kit's
+ideas have not been granted in writing. Before relying on this skill, confirm
+permission with the creator. If the creator asks for changes or removal, this
+skill will be changed or removed.
+
+The original wording and code in this folder are offered under the MIT License
+of the community-video-editing-skills repository (see the LICENSE file at the
+repository root). This notice is not a license grant from the creator.

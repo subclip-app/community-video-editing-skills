@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><style>
+@font-face{font-family:"VoxSans";font-weight:700;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/files/inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"VoxSans";font-weight:900;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/files/inter-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"VoxSerif";font-style:italic;font-weight:600;src:url(https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5.0.19/files/source-serif-4-latin-600-italic.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+#scene{position:relative;width:1920px;height:1080px;overflow:hidden;background:#0c1116;font-family:"VoxSans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.cam{position:absolute;inset:0;perspective:1500px;perspective-origin:960px 540px;overflow:hidden}
+.plane{position:absolute;left:0;top:0;transform-style:preserve-3d;will-change:transform}
+.tiles img{width:256px;height:256px;display:block}
+.ov{position:absolute;left:0;top:0;overflow:visible}
+.pin{position:absolute;width:0;height:0}
+.pin-in{position:absolute;left:0;bottom:0;transform-origin:50% 100%;display:flex;flex-direction:column;align-items:center}
+.pop{display:flex;flex-direction:column;align-items:center}
+.pill{background:#191d24;color:#fff;font-weight:700;font-size:34px;letter-spacing:.04em;padding:7px 18px;border-radius:3px;box-shadow:0 6px 16px rgba(0,0,0,.5);white-space:nowrap;text-transform:uppercase}
+.pill.blue{background:#4d67ba}.pill.amber{background:#f5d142;color:#14161a;font-weight:900}.pill.red{background:#c53636}
+.stem{width:2px;height:16px;background:#fff;box-shadow:0 0 6px rgba(255,255,255,.9)}
+.dot{width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid #fb923c;box-shadow:0 0 10px rgba(251,146,60,.95)}
+.dof-top,.dof-bot{position:absolute;left:0;right:0;pointer-events:none}
+.dof-top{top:0;height:280px;backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(#000,rgba(0,0,0,.55) 45%,transparent);mask-image:linear-gradient(#000,rgba(0,0,0,.55) 45%,transparent)}
+.dof-bot{bottom:0;height:220px;backdrop-filter:blur(5px);-webkit-mask-image:linear-gradient(to top,#000,rgba(0,0,0,.5) 40%,transparent);mask-image:linear-gradient(to top,#000,rgba(0,0,0,.5) 40%,transparent)}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 56%,rgba(8,10,14,.45) 100%)}
+.sky{position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(#cdd6dc,#8d9aa3 60%,rgba(141,154,163,0))}
+.credit{position:absolute;right:22px;bottom:14px;font-size:13px;color:rgba(255,255,255,.72);letter-spacing:.02em}
+.strip{background:#111;color:#fff;font-weight:900;font-size:40px;letter-spacing:.06em;text-transform:uppercase;padding:4px 18px 6px;white-space:nowrap}</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script></head>
+<body><div id="scene" data-composition-id="cut2" data-start="0" data-duration="4.5" data-width="1920" data-height="1080">
+<div class="cam"><div class="plane" style="width:2048px;height:1792px;background:#d9e3eb">
+<svg class="ov" width="2048" height="1792">
+<defs><g id="landShapes"><path class="land" id="cSpain" d="M2338 291L2334 294L2322 291L2304 291L2303 282L2306 275L2309 269L2320 282L2338 284L2338 291ZM2311 234L2305 248L2277 243L2271 237L2276 221L2285 219L2285 207L2293 195L2333 186L2342 194L2344 206L2320 230L2311 234ZM2568 -520L2568 -431L2468 -374L2438 -338L2427 -330L2333 -308L2267 -284L2236 -276L2196 -235L2178 -218L2193 -214L2210 -194L2204 -185L2179 -172L2168 -168L2162 -170L2157 -168L2115 -97L2077 -47L2056 -25L2035 8L1989 93L1988 117L2011 200L2023 222L2042 240L2077 256L2084 271L2073 286L2039 311L1979 346L1953 374L1948 400L1930 412L1924 449L1913 474L1911 482L1900 500L1898 514L1917 532L1907 540L1898 544L1877 546L1807 548L1750 588L1721 624L1695 689L1664 728L1650 735L1628 718L1601 715L1575 721L1562 734L1540 741L1519 735L1475 732L1455 732L1423 743L1396 736L1351 732L1253 741L1241 745L1229 761L1197 789L1150 790L1107 807L1096 819L1078 850L1072 873L1069 873L1064 867L1057 869L1054 887L1037 894L1024 897L991 883L963 862L949 861L925 828L915 807L907 784L909 776L907 768L886 759L881 738L896 711L909 700L917 696L898 698L884 715L866 687L795 632L799 620L799 613L787 627L778 631L742 629L700 636L688 579L683 557L682 543L693 510L705 496L721 469L740 446L761 440L770 437L777 419L782 404L778 402L755 405L711 341L713 331L718 316L722 296L723 281L734 268L751 255L765 237L772 218L774 201L766 189L742 183L718 135L713 105L707 102L692 88L678 63L676 59L691 54L752 54L765 49L767 47L778 26L790 -7L793 -27L789 -35L768 -55L768 -61L771 -71L783 -81L799 -93L808 -103L806 -111L801 -119L801 -127L804 -136L804 -169L807 -178L804 -207L800 -231L787 -263L789 -270L795 -276L814 -287L830 -313L853 -334L882 -351L903 -371L911 -386L917 -390L915 -397L911 -407L900 -416L884 -422L867 -422L857 -424L854 -432L855 -452L854 -473L851 -483L843 -490L827 -488L814 -494L804 -495L798 -491L768 -492L756 -495L747 -499L742 -497L738 -493L738 -486L736 -478L725 -471L700 -463L681 -464L662 -469L656 -473L648 -477L611 -472L606 -475L593 -468L574 -458L564 -458L560 -460L559 -464L551 -478L553 -486L568 -508L567 -514L561 -520L492 -520L485 -517L468 -506L450 -489L437 -486L432 -491L431 -520Z"/>
+<path class="land" id="cPortugal" d="M450 -489L468 -506L485 -517L492 -520L561 -520L567 -514L568 -508L553 -486L551 -478L559 -464L560 -460L564 -458L574 -458L593 -468L606 -475L611 -472L648 -477L656 -473L662 -469L681 -464L700 -463L725 -471L736 -478L738 -486L738 -493L742 -497L747 -499L756 -495L768 -492L798 -491L804 -495L814 -494L827 -488L843 -490L851 -483L854 -473L855 -452L854 -432L857 -424L867 -422L884 -422L900 -416L911 -407L915 -397L917 -390L911 -386L903 -371L882 -351L853 -334L830 -313L814 -287L795 -276L789 -270L787 -263L800 -231L804 -207L807 -178L804 -169L804 -136L801 -127L801 -119L806 -111L808 -103L799 -93L783 -81L771 -71L768 -61L768 -55L789 -35L793 -27L790 -7L778 26L767 47L765 49L752 54L691 54L676 59L678 63L692 88L707 102L713 105L718 135L742 183L766 189L774 201L772 218L765 237L751 255L734 268L723 281L722 296L718 316L713 331L711 341L755 405L778 402L782 404L777 419L770 437L761 440L740 446L721 469L705 496L693 510L682 543L683 557L688 579L700 636L684 638L622 675L603 675L567 659L504 654L483 649L457 660L437 659L421 673L410 669L423 639L443 578L443 541L447 509L442 477L432 457L445 405L444 378L432 344L470 349L458 335L446 327L435 329L425 328L392 342L376 346L371 343L373 322L364 295L377 288L393 286L406 274L414 260L409 237L421 215L447 196L434 199L418 211L393 253L385 275L363 282L344 285L335 283L323 277L322 262L323 249L331 224L334 188L346 156L344 148L341 135L352 123L364 115L382 87L409 21L439 -49L437 -58L430 -64L433 -83L451 -166L458 -177L467 -201L469 -241L472 -268L472 -282L469 -298L457 -330L445 -397L444 -419L454 -430L437 -432L430 -447L432 -463L450 -489Z"/>
+<path class="land" id="cMorocco" d="M1644 1104L1649 1120L1660 1133L1698 1163L1721 1182L1722 1188L1714 1203L1712 1214L1717 1225L1731 1238L1732 1245L1729 1252L1722 1267L1737 1309L1740 1350L1736 1379L1736 1396L1738 1410L1751 1443L1742 1497L1752 1526L1766 1550L1773 1593L1784 1613L1802 1630L1812 1636L1831 1651L1846 1663L1854 1681L1837 1696L1822 1709L1818 1723L1825 1746L1825 1759L1816 1763L1779 1762L1750 1760L1717 1759L1671 1757L1642 1756L1602 1754L1589 1755L1552 1761L1527 1766L1523 1767L1514 1773L1509 1790L1504 1809L1499 1817L1422 1845L1392 1849L1375 1846L1362 1848L1352 1854L1348 1863L1347 1875L1350 1886L1357 1902L1358 1918L1354 1929L1352 1941L1350 1953L1354 1960L1362 1961L1369 1966L1379 1972L1388 1981L1388 1995L1381 2003L1374 2007L1345 2011L1322 2014L1293 2036L1261 2059L1223 2075L1207 2079L1178 2090L1143 2108L1126 2138L1105 2172L1084 2194L1056 2216L1030 2224L997 2234L955 2242L926 2245L917 2246L891 2247L878 2245L869 2244L865 2247L863 2252L863 2264L861 2278L853 2290L847 2295L840 2297L818 2294L800 2290L757 2285L748 2286L745 2288L731 2296L710 2312L207 2312L226 2282L255 2247L274 2215L288 2183L296 2132L291 2112L269 2079L254 2071L250 2055L258 2028L258 1980L263 1905L287 1844L346 1763L358 1730L364 1677L365 1658L439 1583L483 1525L498 1511L537 1485L671 1426L747 1385L792 1354L818 1319L892 1176L964 975L970 951L1002 944L1025 942L1043 934L1065 919L1087 925L1076 935L1076 960L1092 990L1118 1023L1168 1064L1206 1081L1260 1091L1323 1073L1358 1072L1376 1064L1394 1076L1430 1080L1464 1073L1491 1056L1507 1036L1510 1046L1510 1057L1516 1063L1525 1088L1531 1098L1551 1097L1568 1102L1607 1099L1644 1104Z"/>
+<path class="land" id="cAlgeria" d="M2568 2312L710 2312L731 2296L745 2288L748 2286L757 2285L800 2290L818 2294L840 2297L847 2295L853 2290L861 2278L863 2264L863 2252L865 2247L869 2244L878 2245L891 2247L917 2246L926 2245L955 2242L997 2234L1030 2224L1056 2216L1084 2194L1105 2172L1126 2138L1143 2108L1178 2090L1207 2079L1223 2075L1261 2059L1293 2036L1322 2014L1345 2011L1374 2007L1381 2003L1388 1995L1388 1981L1379 1972L1369 1966L1362 1961L1354 1960L1350 1953L1352 1941L1354 1929L1358 1918L1357 1902L1350 1886L1347 1875L1348 1863L1352 1854L1362 1848L1375 1846L1392 1849L1422 1845L1499 1817L1504 1809L1509 1790L1514 1773L1523 1767L1527 1766L1552 1761L1589 1755L1602 1754L1642 1756L1671 1757L1717 1759L1750 1760L1779 1762L1816 1763L1825 1759L1825 1746L1818 1723L1822 1709L1837 1696L1854 1681L1846 1663L1831 1651L1812 1636L1802 1630L1784 1613L1773 1593L1766 1550L1752 1526L1742 1497L1751 1443L1738 1410L1736 1396L1736 1379L1740 1350L1737 1309L1722 1267L1729 1252L1732 1245L1731 1238L1717 1225L1712 1214L1714 1203L1722 1188L1721 1182L1698 1163L1660 1133L1649 1120L1644 1104L1681 1108L1700 1106L1744 1086L1778 1059L1805 1045L1829 1016L1850 998L1881 978L1970 934L1984 934L2014 944L2039 941L2057 925L2076 889L2105 867L2142 844L2192 823L2225 803L2277 786L2408 775L2474 765L2520 767L2566 736L2568 735Z"/></g><clipPath id="landclip"><use href="#cSpain"/><use href="#cMorocco"/><use href="#cPortugal"/><use href="#cAlgeria"/></clipPath></defs>
+<use href="#landShapes" fill="#f2efe7" stroke="#b9b2a2" stroke-width="1.2"/>
+<use id="spainFill" href="#cSpain" fill="#c96c4c"/>
+<use id="moroccoFill" href="#cMorocco" fill="#91ad61"/>
+</svg>
+<div class="tiles" style="position:absolute;left:0;top:0;display:grid;clip-path:url(#landclip);mix-blend-mode:multiply;opacity:.55;filter:brightness(1.3) contrast(1.6);grid-template-columns:repeat(8,256px)">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/97/120.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/97/121.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/97/122.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/97/123.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/97/124.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/97/125.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/97/126.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/97/127.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/98/120.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/98/121.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/98/122.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/98/123.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/98/124.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/98/125.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/98/126.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/98/127.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/99/120.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/99/121.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/99/122.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/99/123.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/99/124.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/99/125.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/99/126.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/99/127.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/100/120.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/100/121.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/100/122.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/100/123.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/100/124.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/100/125.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/100/126.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/100/127.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/101/120.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/101/121.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/101/122.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/101/123.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/101/124.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/101/125.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/101/126.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/101/127.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/102/120.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/102/121.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/102/122.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/102/123.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/102/124.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/102/125.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/102/126.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/102/127.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/103/120.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/103/121.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/103/122.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/103/123.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/103/124.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/103/125.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/103/126.jpg">
+<img alt="" src="https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/8/103/127.jpg">
+</div>
+<svg class="ov" width="2048" height="1792"><line id="dim" x1="1034.9" y1="901.7" x2="1051.1" y2="922.8" stroke="#14161a" stroke-width="3" stroke-dasharray="1" />
+<circle cx="1034.9" cy="901.7" r="5" fill="#14161a" class="dimEnd"/><circle cx="1051.1" cy="922.8" r="5" fill="#14161a" class="dimEnd"/>
+</svg>
+<div class="pin" style="left:1083.2px;top:830.9px"><div class="pin-in"><div class="pop" id="lStrait"><div class="strip" style="transform:rotate(-4deg)">Strait of Gibraltar</div></div></div></div>
+<div class="pin" style="left:1092.3px;top:808.3px"><div class="pin-in"><div class="pop" id="lSpain"><div class="strip" style="transform:rotate(-3deg)">Spain</div></div></div></div>
+<div class="pin" style="left:992.1px;top:1048.7px"><div class="pin-in"><div class="pop" id="lMorocco"><div class="strip" style="transform:rotate(-3deg)">Morocco</div></div></div></div>
+<div class="pin" style="left:1094px;top:902.25px"><div class="pin-in"><div class="pop" id="lKm"><div class="pill amber">14 km</div></div></div></div>
+</div></div><div class="vig" style="opacity:.25"></div><div class="credit" style="color:rgba(20,22,26,.6)">Relief: ASTER GDEM (METI and NASA) via NASA GIBS. Borders: Natural Earth</div>
+</div>
+<script>
+
+const plane = document.querySelector('.plane');
+const pins = Array.from(document.querySelectorAll('.pin-in'));
+const cam = {fx:1065,fy:812.8,pitch:0,s:1.0};
+function applyCam(){
+  plane.style.transformOrigin = cam.fx + 'px ' + cam.fy + 'px';
+  plane.style.transform = 'translate3d(' + (960 - cam.fx) + 'px,' + (540 - cam.fy) + 'px,0) rotateX(' + cam.pitch + 'deg) scale(' + cam.s + ')';
+  for (const p of pins) p.style.transform = 'translateX(-50%) rotateX(' + (-cam.pitch) + 'deg) scale(' + (1 / cam.s) + ')';
+}
+applyCam();
+const tl = gsap.timeline({ paused: true, onUpdate: applyCam });
+
+tl.to(cam,{fx:1043.1,fy:907.6,s:2.3,duration:4.5,ease:'power2.inOut'},0);
+tl.fromTo('#spainFill',{opacity:0},{opacity:0.9,duration:0.4},3.3);
+tl.fromTo('#moroccoFill',{opacity:0},{opacity:0.9,duration:0.4},3.85);
+tl.fromTo('#lStrait',{autoAlpha:0,y:10},{autoAlpha:1,y:0,duration:0.35},0.4);
+tl.to('#lStrait',{autoAlpha:0,duration:0.3},1.7);
+tl.fromTo('#dim',{strokeDasharray:'0 400'},{strokeDasharray:'400 0',duration:0.6,ease:'power2.out'},1.7);
+tl.fromTo('.dimEnd',{opacity:0},{opacity:1,duration:0.2},1.7);
+tl.fromTo('#lKm',{autoAlpha:0,scale:0.8},{autoAlpha:1,scale:1,duration:0.35,ease:'back.out(2)'},1.85);
+tl.fromTo('#lSpain',{autoAlpha:0,y:10},{autoAlpha:1,y:0,duration:0.3},3.3);
+tl.fromTo('#lMorocco',{autoAlpha:0,y:10},{autoAlpha:1,y:0,duration:0.3},3.85);
+window.__timelines['cut2'] = tl;
+</script></body></html>

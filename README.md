@@ -68,7 +68,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>99 skills</b> in 13 categories</p>
+<p align="center"><b>100 skills</b> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -158,6 +158,15 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Any topic, doc or URL to a tight 60 to 75 second explainer in Motion, Illustrated or 3D, with narration, word-timed animation and captions.</sub><br>
 <sub>Adapted from <a href="https://github.com/petergyang/video-explainer">petergyang/video-explainer</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/video-explainer">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/vox-map-animation"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-map-animation.gif" alt="Vox map animation (finn-vox-maps) preview" width="100%"></a><br>
+<h4><a href="skills/vox-map-animation">Vox map animation (finn-vox-maps)</a></h4>
+<sub>Map animation like Vox: tilted satellite, printed-atlas relief, photo splits and a giant climax number, timed to the voice. Real maps, no AI model.</sub><br>
+<sub>Adapted from <a href="https://finnardley.com/kits">finnardley.com/kits</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/vox-map-animation">View on subclip.app</a></sub>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 

@@ -7270,6 +7270,61 @@
       "examplesKind": "test"
     },
     {
+      "slug": "vox-map-animation",
+      "name": "Vox map animation (finn-vox-maps)",
+      "seoTitle": "Map Animation in the Vox Style: Animated Map Explainers with Real Satellite Maps, Built in Subclip",
+      "summary": "Map animation like Vox: tilted satellite, printed-atlas relief, photo splits and a giant climax number, timed to the voice. Real maps, no AI model.",
+      "category": "explainers",
+      "tags": [
+        "map-animation",
+        "animated-map",
+        "animated-map-maker",
+        "vox-style-animation",
+        "vox-style-video",
+        "map-explainer-video",
+        "geography-explainer",
+        "satellite-map",
+        "johnny-harris-style",
+        "documentary",
+        "hyperframes"
+      ],
+      "path": "skills/vox-map-animation",
+      "skills": [
+        "vox-map-animation"
+      ],
+      "cover": "skills/vox-map-animation/cover.jpg",
+      "preview": "skills/vox-map-animation/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://finnardley.com/kits",
+        "author": "Finn Ardley",
+        "license": "Not stated",
+        "note": "Free finn-vox-maps Claude kit by Finn Ardley (x.com/finnardley), shared in x.com/finnardley/status/2131019245681050075. The style it copies is Vox and Johnny Harris map explainers. No license file. Rewritten in our own words with new code; permission to adapt must be confirmed with the creator."
+      },
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "examples": [
+        {
+          "path": "skills/vox-map-animation/examples/gibraltar-vox-map-reference.mp4",
+          "kind": "video",
+          "caption": "Our example: the Strait of Gibraltar, 25 s, six looks on a local voice. Sentinel-2 cloudless (CC BY) and NASA relief. No AI model."
+        },
+        {
+          "path": "skills/vox-map-animation/examples/gibraltar-vox-map-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example at one frame a second: satellite tilt, paper atlas, ships, photo split, the gap closing, the climax. No AI model."
+        },
+        {
+          "path": "skills/vox-map-animation/examples/creator-taiwan-demo.mp4",
+          "kind": "video",
+          "caption": "The creator's demo made with the original kit: the Taiwan Strait chip chokepoint, 34 s, by Finn Ardley (@finnardley)."
+        }
+      ],
+      "examplesCredit": "Our example: made in Subclip with this skill, local jean voice, Sentinel-2 cloudless 2016 by EOX (CC BY 4.0), ASTER relief via NASA GIBS, Natural Earth, NASA ISS photo, music by ViraMiller (CC BY 4.0). Last video: Finn Ardley (x.com/finnardley).",
+      "examplesKind": "test"
+    },
+    {
       "slug": "wan-animation-styles",
       "name": "Wan animation styles",
       "seoTitle": "Wan Animation Styles: AI Video Style Prompts (sferro21)",

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><style>
+@font-face{font-family:"VoxSans";font-weight:700;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/files/inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"VoxSans";font-weight:900;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/files/inter-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"VoxSerif";font-style:italic;font-weight:600;src:url(https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5.0.19/files/source-serif-4-latin-600-italic.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+#scene{position:relative;width:1920px;height:1080px;overflow:hidden;background:#0c1116;font-family:"VoxSans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.cam{position:absolute;inset:0;perspective:1500px;perspective-origin:960px 540px;overflow:hidden}
+.plane{position:absolute;left:0;top:0;transform-style:preserve-3d;will-change:transform}
+.tiles img{width:256px;height:256px;display:block}
+.ov{position:absolute;left:0;top:0;overflow:visible}
+.pin{position:absolute;width:0;height:0}
+.pin-in{position:absolute;left:0;bottom:0;transform-origin:50% 100%;display:flex;flex-direction:column;align-items:center}
+.pop{display:flex;flex-direction:column;align-items:center}
+.pill{background:#191d24;color:#fff;font-weight:700;font-size:34px;letter-spacing:.04em;padding:7px 18px;border-radius:3px;box-shadow:0 6px 16px rgba(0,0,0,.5);white-space:nowrap;text-transform:uppercase}
+.pill.blue{background:#4d67ba}.pill.amber{background:#f5d142;color:#14161a;font-weight:900}.pill.red{background:#c53636}
+.stem{width:2px;height:16px;background:#fff;box-shadow:0 0 6px rgba(255,255,255,.9)}
+.dot{width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid #fb923c;box-shadow:0 0 10px rgba(251,146,60,.95)}
+.dof-top,.dof-bot{position:absolute;left:0;right:0;pointer-events:none}
+.dof-top{top:0;height:280px;backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(#000,rgba(0,0,0,.55) 45%,transparent);mask-image:linear-gradient(#000,rgba(0,0,0,.55) 45%,transparent)}
+.dof-bot{bottom:0;height:220px;backdrop-filter:blur(5px);-webkit-mask-image:linear-gradient(to top,#000,rgba(0,0,0,.5) 40%,transparent);mask-image:linear-gradient(to top,#000,rgba(0,0,0,.5) 40%,transparent)}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 56%,rgba(8,10,14,.45) 100%)}
+.sky{position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(#cdd6dc,#8d9aa3 60%,rgba(141,154,163,0))}
+.credit{position:absolute;right:22px;bottom:14px;font-size:13px;color:rgba(255,255,255,.72);letter-spacing:.02em}
+.tiles img{filter:saturate(.92) brightness(.94)}.ringd{position:absolute;width:140px;height:140px;border-radius:50%;border:6px solid #fffbeb;box-shadow:0 0 14px #f97316,inset 0 0 10px #f97316}</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script></head>
+<body><div id="scene" data-composition-id="cut1" data-start="0" data-duration="3.8" data-width="1920" data-height="1080">
+<div class="sky"></div><div class="cam"><div class="plane" style="width:2560px;height:2816px">
+<div class="tiles" style="position:absolute;left:0;top:0;display:grid;grid-template-columns:repeat(10,256px)">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/43/58.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/43/59.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/43/60.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/43/61.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/43/62.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/43/63.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/43/64.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/43/65.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/43/66.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/43/67.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/44/58.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/44/59.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/44/60.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/44/61.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/44/62.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/44/63.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/44/64.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/44/65.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/44/66.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/44/67.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/45/58.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/45/59.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/45/60.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/45/61.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/45/62.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/45/63.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/45/64.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/45/65.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/45/66.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/45/67.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/46/58.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/46/59.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/46/60.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/46/61.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/46/62.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/46/63.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/46/64.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/46/65.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/46/66.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/46/67.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/47/58.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/47/59.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/47/60.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/47/61.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/47/62.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/47/63.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/47/64.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/47/65.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/47/66.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/47/67.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/48/58.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/48/59.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/48/60.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/48/61.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/48/62.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/48/63.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/48/64.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/48/65.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/48/66.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/48/67.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/49/58.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/49/59.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/49/60.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/49/61.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/49/62.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/49/63.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/49/64.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/49/65.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/49/66.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/49/67.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/50/58.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/50/59.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/50/60.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/50/61.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/50/62.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/50/63.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/50/64.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/50/65.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/50/66.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/50/67.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/51/58.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/51/59.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/51/60.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/51/61.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/51/62.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/51/63.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/51/64.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/51/65.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/51/66.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/51/67.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/52/58.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/52/59.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/52/60.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/52/61.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/52/62.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/52/63.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/52/64.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/52/65.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/52/66.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/52/67.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/53/58.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/53/59.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/53/60.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/53/61.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/53/62.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/53/63.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/53/64.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/53/65.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/53/66.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/7/53/67.jpg">
+</div>
+<svg class="ov" width="2560" height="2816" style="overflow:visible"><defs><filter id="seaBlur" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="3"/></filter><mask id="seaMask" maskUnits="userSpaceOnUse" x="0" y="0" width="2560" height="2816"><rect x="0" y="0" width="2560" height="2816" fill="#fff"/><g fill="#000" filter="url(#seaBlur)"><path d="M1681 1554L1664 1554L1667 1542L1672 1549L1681 1550L1681 1554ZM1822 1422L1831 1426L1840 1423L1850 1426L1847 1442L1841 1450L1836 1459L1831 1470L1823 1476L1816 1480L1800 1472L1791 1470L1786 1455L1776 1450L1764 1459L1760 1453L1752 1448L1790 1415L1800 1408L1824 1401L1827 1410L1824 1417L1822 1422ZM1927 1416L1897 1404L1888 1402L1886 1393L1906 1388L1921 1393L1929 1407L1927 1416ZM1668 1525L1664 1532L1651 1530L1650 1518L1655 1512L1659 1506L1678 1501L1684 1511L1672 1523L1668 1525ZM1373 982L1376 992L1388 997L1402 999L1408 1003L1406 1014L1401 1024L1409 1029L1416 1021L1429 1030L1451 1039L1467 1040L1483 1058L1492 1057L1505 1054L1513 1057L1523 1064L1529 1069L1554 1067L1564 1071L1583 1072L1594 1071L1596 1057L1606 1053L1628 1060L1637 1065L1646 1068L1659 1071L1666 1083L1666 1095L1671 1103L1680 1100L1689 1095L1705 1100L1712 1104L1717 1112L1727 1109L1736 1104L1752 1108L1770 1114L1778 1112L1782 1106L1792 1103L1799 1100L1814 1101L1823 1103L1831 1111L1837 1121L1829 1124L1823 1136L1829 1142L1832 1163L1823 1173L1810 1185L1746 1221L1731 1239L1679 1254L1646 1266L1630 1270L1610 1291L1601 1299L1609 1301L1617 1311L1602 1322L1593 1323L1569 1359L1550 1385L1540 1396L1529 1412L1506 1454L1506 1466L1518 1508L1524 1519L1533 1528L1550 1536L1554 1544L1548 1551L1531 1564L1501 1581L1489 1595L1486 1608L1477 1614L1474 1633L1469 1645L1462 1658L1470 1674L1461 1680L1451 1681L1415 1682L1387 1702L1372 1720L1360 1752L1344 1772L1337 1775L1326 1767L1313 1766L1300 1768L1293 1775L1282 1779L1272 1776L1249 1774L1239 1774L1224 1780L1210 1776L1188 1774L1138 1778L1126 1789L1111 1802L1087 1803L1065 1812L1060 1817L1051 1833L1048 1844L1039 1851L1031 1855L1007 1850L994 1839L975 1822L969 1811L966 1800L955 1788L952 1777L960 1764L966 1758L954 1766L945 1751L909 1724L911 1714L905 1722L883 1723L862 1726L856 1697L854 1686L859 1663L864 1656L872 1642L882 1631L892 1628L901 1618L903 1610L889 1611L868 1579L871 1566L873 1556L879 1542L887 1536L895 1526L898 1517L895 1503L883 1499L871 1476L868 1461L858 1452L851 1440L858 1435L888 1435L895 1432L901 1421L907 1405L908 1395L896 1380L903 1367L912 1362L916 1356L913 1348L914 1323L914 1304L912 1292L905 1277L910 1270L919 1265L927 1252L939 1241L953 1232L963 1223L968 1215L968 1205L962 1200L954 1197L940 1196L940 1182L939 1171L934 1163L919 1161L911 1163L896 1162L885 1158L881 1165L874 1173L862 1177L852 1176L843 1174L836 1170L817 1172L809 1174L799 1179L791 1176L787 1169L796 1154L792 1148L788 1140L779 1142L759 1148L746 1155L737 1163L728 1162L727 1143L738 1130L745 1122L734 1121L738 1112L742 1106L734 1098L734 1087L734 1077L718 1084L714 1074L723 1062L713 1056L705 1049L695 1035L701 1011L708 1006L715 1003L728 991L747 993L759 991L769 985L785 978L782 965L795 954L807 946L821 944L835 937L845 942L853 940L862 946L875 958L893 963L908 959L934 959L947 960L970 957L983 958L1004 952L1020 960L1052 963L1071 970L1124 981L1144 981L1171 975L1182 970L1192 973L1208 968L1225 976L1259 986L1268 978L1299 981L1323 992L1336 992L1355 990L1370 983L1373 982ZM49 2680L42 2704L34 2713L20 2719L7 2704L1 2689L3 2681L29 2678L50 2662L69 2660L49 2680ZM288 2625L282 2632L278 2615L294 2604L304 2601L307 2594L311 2600L309 2615L302 2620L288 2625ZM244 2702L231 2714L219 2711L229 2706L241 2697L248 2677L259 2656L262 2646L272 2642L278 2648L278 2659L274 2677L268 2693L244 2702ZM134 2704L136 2720L135 2732L131 2739L120 2746L111 2744L97 2731L97 2720L105 2713L108 2704L129 2705L134 2704ZM-28 2717L-36 2715L-41 2707L-35 2698L-23 2703L-21 2711L-28 2717ZM-92 2739L-101 2756L-112 2750L-117 2744L-106 2743L-95 2735L-92 2739ZM-87 2668L-92 2661L-103 2641L-96 2632L-84 2632L-79 2638L-80 2648L-80 2661L-87 2668Z"/>
+<path d="M-29 2205L-16 2211L-5 2208L9 2216L3 2229L-13 2227L-27 2221L-32 2216L-29 2205ZM737 1163L746 1155L754 1150L779 1142L788 1140L792 1148L796 1154L788 1165L791 1176L799 1179L809 1174L815 1170L836 1170L843 1174L852 1176L862 1177L874 1173L880 1169L883 1160L896 1162L911 1163L919 1161L926 1164L938 1167L940 1182L939 1192L946 1197L962 1200L968 1205L971 1213L963 1223L953 1232L939 1241L927 1252L919 1265L910 1270L905 1277L912 1292L914 1304L916 1319L914 1340L915 1352L912 1362L903 1367L898 1373L906 1391L907 1405L901 1421L896 1431L888 1435L858 1435L850 1437L858 1452L866 1459L871 1476L883 1499L895 1503L899 1509L895 1526L887 1536L879 1542L873 1549L871 1566L868 1573L889 1611L901 1609L897 1626L882 1631L872 1642L864 1656L859 1663L853 1679L856 1697L862 1726L823 1746L813 1746L795 1738L764 1735L753 1732L741 1738L731 1738L723 1745L724 1727L734 1697L733 1679L736 1662L733 1646L728 1636L735 1610L734 1597L728 1580L747 1583L741 1576L735 1572L725 1572L708 1579L700 1581L698 1569L694 1555L701 1552L715 1545L719 1538L717 1527L723 1516L736 1506L721 1513L708 1535L705 1545L694 1549L684 1551L674 1547L674 1533L678 1520L679 1502L685 1486L683 1476L688 1469L694 1465L703 1451L716 1419L732 1384L727 1376L728 1367L738 1325L746 1307L746 1288L748 1274L746 1259L741 1243L735 1210L734 1199L739 1193L727 1185L737 1163Z"/>
+<path d="M1334 1960L1337 1968L1342 1975L1361 1990L1373 1999L1369 2010L1371 2020L1378 2027L1373 2041L1381 2063L1382 2083L1380 2097L1381 2113L1387 2129L1383 2156L1388 2171L1395 2183L1399 2204L1404 2214L1413 2223L1428 2233L1435 2239L1439 2248L1430 2256L1423 2263L1424 2281L1420 2289L1402 2289L1387 2288L1371 2288L1347 2287L1333 2286L1313 2285L1288 2289L1275 2291L1267 2303L1264 2312L1223 2331L1208 2333L1199 2331L1188 2335L1186 2345L1191 2359L1189 2373L1187 2385L1196 2391L1206 2399L1202 2409L1185 2413L1173 2415L1158 2426L1143 2438L1124 2445L1115 2448L1101 2453L1084 2462L1075 2477L1065 2494L1054 2505L1040 2516L1027 2520L1010 2525L990 2529L975 2530L958 2531L946 2530L943 2540L939 2553L932 2557L921 2555L912 2553L890 2551L878 2556L867 2564L860 2572L842 2577L813 2598L784 2618L777 2623L771 2628L757 2640L748 2645L746 2655L746 2671L746 2686L746 2708L746 2730L746 2755L733 2755L736 2768L736 2779L735 2791L739 2802L736 2810L727 2811L717 2813L698 2812L685 2812L672 2817L665 2823L655 2831L650 2836L635 2837L628 2833L620 2831L609 2836L593 2832L582 2826L566 2822L557 2820L542 2821L531 2825L521 2828L511 2831L499 2834L502 2843L506 2854L498 2865L492 2871L484 2883L477 2894L473 2902L469 2913L455 2917L447 2919L438 2924L437 2937L432 2951L428 2960L425 2972L423 2982L419 2999L416 3014L411 3028L407 3037L398 3048L386 3057L379 3062L369 3068L361 3073L354 3078L347 3085L342 3095L338 3103L332 3116L327 3123L317 3130L309 3134L300 3138L293 3142L282 3146L272 3155L268 3162L263 3172L260 3183L253 3214L251 3228L249 3237L246 3248L244 3264L244 3278L242 3292L237 3299L227 3311L220 3318L214 3323L209 3331L204 3336L-5 3336L8 3307L17 3296L33 3290L47 3264L52 3240L61 3229L64 3221L61 3214L70 3201L80 3182L85 3169L97 3150L98 3140L93 3145L88 3152L81 3157L89 3140L100 3129L117 3117L153 3077L167 3070L179 3053L184 3037L185 3003L189 2984L197 2970L207 2943L214 2931L219 2907L224 2898L233 2894L246 2882L266 2874L289 2858L300 2849L308 2835L316 2807L329 2778L337 2755L349 2743L358 2728L372 2722L401 2719L445 2706L484 2688L495 2680L508 2665L527 2646L565 2622L582 2609L608 2576L625 2549L639 2531L649 2516L656 2500L660 2474L657 2464L647 2448L639 2443L641 2422L641 2398L643 2361L655 2330L685 2290L691 2273L694 2247L694 2237L732 2200L754 2171L761 2164L781 2150L848 2121L886 2100L908 2085L921 2067L958 1996L994 1895L997 1884L1013 1880L1024 1879L1034 1875L1045 1867L1056 1870L1050 1876L1050 1888L1058 1903L1071 1919L1096 1940L1115 1948L1142 1953L1173 1944L1191 1944L1200 1940L1209 1946L1227 1948L1244 1945L1257 1936L1266 1926L1267 1936L1275 1952L1288 1956L1296 1959L1315 1958L1334 1960Z"/>
+<path d="M2399 1057L2397 1075L2402 1084L2406 1136L2394 1160L2391 1189L2385 1202L2378 1222L2372 1231L2355 1220L2346 1215L2341 1210L2340 1201L2345 1193L2334 1188L2330 1180L2333 1172L2326 1166L2320 1161L2328 1151L2323 1142L2318 1136L2320 1124L2321 1114L2322 1104L2329 1088L2338 1081L2355 1077L2363 1069L2373 1066L2381 1071L2386 1062L2385 1040L2388 1031L2397 1035L2399 1050L2399 1057ZM2229 438L2218 444L2212 456L2204 459L2192 459L2186 452L2170 457L2164 465L2172 470L2169 482L2157 496L2145 510L2139 517L2124 524L2121 540L2119 550L2108 560L2097 569L2092 582L2088 589L2093 600L2091 613L2085 618L2080 630L2090 630L2100 624L2107 616L2103 609L2112 598L2121 593L2135 592L2151 595L2154 608L2153 628L2160 638L2169 647L2174 655L2168 667L2156 674L2154 684L2162 693L2170 704L2175 715L2185 725L2184 735L2180 749L2172 752L2159 762L2145 761L2140 771L2145 777L2149 790L2155 795L2163 797L2171 799L2176 816L2170 821L2162 835L2159 842L2163 853L2164 864L2170 872L2187 882L2202 890L2228 886L2234 892L2233 903L2227 912L2221 918L2217 924L2218 937L2208 938L2197 946L2190 950L2161 978L2147 986L2142 1000L2134 1008L2127 1011L2110 1015L2093 1024L2085 1020L2065 1020L2052 1010L2028 1004L2020 990L2009 989L1998 987L1997 977L1989 979L1980 981L1972 983L1965 986L1957 984L1937 977L1921 973L1910 962L1892 962L1887 968L1881 975L1833 1009L1824 1023L1814 1043L1813 1053L1817 1083L1827 1099L1814 1101L1806 1099L1792 1103L1782 1106L1778 1112L1770 1114L1752 1108L1736 1104L1727 1109L1721 1113L1714 1108L1705 1100L1691 1094L1694 1085L1679 1078L1669 1080L1659 1071L1646 1068L1637 1065L1628 1060L1606 1053L1596 1057L1595 1070L1583 1072L1570 1070L1559 1071L1532 1071L1523 1064L1517 1059L1509 1054L1500 1056L1486 1057L1469 1044L1460 1039L1429 1030L1419 1025L1411 1028L1403 1026L1406 1014L1408 1003L1402 999L1388 997L1380 994L1373 986L1387 978L1401 962L1414 905L1423 836L1429 823L1438 819L1431 810L1425 820L1428 759L1431 735L1438 711L1450 720L1461 730L1466 739L1473 767L1478 774L1486 779L1478 768L1469 730L1464 719L1456 710L1430 691L1426 680L1442 684L1439 675L1436 659L1433 623L1432 609L1423 607L1409 604L1373 582L1361 559L1348 543L1346 535L1352 512L1346 502L1336 496L1341 488L1351 481L1361 483L1370 487L1356 476L1322 480L1314 478L1306 466L1315 454L1310 449L1293 447L1284 449L1287 437L1276 435L1266 437L1257 434L1249 424L1239 425L1227 421L1217 416L1181 405L1166 403L1152 408L1138 399L1133 387L1110 377L1115 371L1125 370L1137 365L1142 360L1133 353L1125 351L1119 343L1135 343L1150 341L1145 335L1136 333L1124 332L1107 333L1103 321L1106 309L1124 298L1167 286L1185 287L1198 285L1213 278L1220 271L1242 267L1263 274L1282 300L1291 309L1313 294L1347 294L1354 303L1363 287L1370 296L1405 295L1401 287L1394 272L1392 217L1382 202L1371 177L1366 162L1367 150L1381 150L1391 152L1412 146L1422 150L1421 162L1424 176L1427 183L1432 191L1449 191L1466 195L1489 196L1521 204L1535 199L1548 189L1574 183L1561 181L1548 174L1548 161L1553 147L1592 125L1620 118L1649 105L1664 93L1674 76L1681 69L1677 63L1680 0L1683 -12L1688 -21L1697 -29L1710 -37L1759 -48L1766 -52L1771 -36L1771 -25L1779 -11L1787 -2L1794 4L1802 1L1811 -4L1819 -6L1826 1L1830 11L1832 21L1834 29L1852 34L1863 37L1870 59L1877 56L1887 57L1904 59L1916 70L1913 80L1918 92L1914 102L1916 111L1934 113L1950 111L1960 105L1964 91L1970 85L1979 86L1972 111L1977 117L1977 127L1979 135L1992 136L2003 144L2011 149L2019 154L2031 168L2037 174L2047 172L2056 170L2066 175L2076 179L2083 183L2093 178L2104 176L2114 182L2124 184L2131 190L2134 197L2138 205L2149 223L2157 221L2163 216L2173 220L2175 228L2191 229L2202 227L2210 224L2221 233L2229 237L2246 239L2264 244L2272 247L2277 261L2257 287L2250 296L2246 308L2243 327L2237 344L2229 361L2226 374L2229 382L2227 396L2222 413L2221 427L2225 436L2229 438ZM1429 662L1425 674L1420 663L1411 654L1410 645L1419 649L1429 662Z"/>
+<path d="M2317 1753L2319 1765L2310 1770L2298 1788L2285 1798L2292 1808L2296 1818L2292 1838L2290 1854L2287 1874L2290 1891L2293 1898L2294 1907L2293 1926L2297 1938L2300 1949L2293 1962L2290 1974L2287 1990L2287 2001L2282 2011L2275 2020L2268 2025L2260 2030L2250 2037L2241 2054L2224 2068L2218 2084L2219 2100L2222 2113L2230 2131L2238 2151L2240 2162L2253 2172L2271 2181L2283 2199L2292 2224L2294 2240L2311 2253L2326 2265L2341 2276L2357 2288L2365 2315L2370 2339L2376 2366L2381 2392L2388 2423L2392 2441L2397 2462L2403 2487L2393 2492L2384 2499L2391 2512L2405 2533L2413 2550L2416 2557L2423 2577L2428 2597L2432 2619L2429 2662L2433 2715L2439 2742L2430 2765L2423 2788L2424 2800L2428 2818L2431 2831L2437 2838L2436 2860L2433 2868L2418 2879L2400 2890L2395 2899L2394 2909L2396 2917L2408 2935L2426 2962L2446 2991L2448 2999L2449 3020L2457 3046L2466 3057L2469 3066L2476 3072L2482 3076L2509 3070L2547 3081L2583 3093L2594 3111L2607 3135L2617 3155L2625 3173L2578 3203L2531 3233L2484 3263L2437 3293L2390 3323L2370 3336L1534 3336L1508 3317L1478 3296L1448 3275L1418 3254L1388 3233L1359 3212L1329 3190L1299 3169L1269 3148L1240 3126L1210 3105L1180 3084L1150 3062L1125 3044L1097 3025L1076 3011L1056 2997L1034 2982L1019 2973L1002 2961L985 2950L968 2939L951 2928L934 2917L917 2906L900 2894L882 2883L865 2872L848 2861L831 2849L814 2838L797 2827L780 2815L763 2804L746 2793L746 2772L746 2755L746 2730L746 2708L746 2686L746 2671L746 2655L748 2645L757 2640L771 2628L777 2623L784 2618L808 2602L837 2579L855 2575L867 2564L878 2556L884 2552L912 2553L921 2555L932 2557L939 2553L943 2540L944 2531L958 2531L970 2531L990 2529L1010 2525L1027 2520L1040 2516L1054 2505L1065 2494L1075 2477L1084 2462L1101 2453L1115 2448L1124 2445L1143 2438L1158 2426L1173 2415L1185 2413L1199 2412L1206 2406L1202 2394L1193 2388L1188 2378L1191 2367L1187 2351L1186 2340L1193 2332L1208 2333L1223 2331L1261 2317L1267 2303L1269 2294L1288 2289L1307 2285L1333 2286L1347 2287L1371 2288L1387 2288L1402 2289L1420 2289L1424 2281L1421 2270L1430 2256L1439 2248L1435 2239L1428 2233L1418 2226L1404 2214L1399 2204L1395 2183L1388 2171L1383 2156L1387 2129L1381 2113L1380 2097L1382 2083L1381 2063L1373 2041L1377 2034L1371 2020L1369 2010L1373 2002L1361 1990L1342 1975L1337 1968L1334 1960L1352 1962L1362 1961L1384 1951L1401 1938L1414 1931L1426 1916L1437 1907L1453 1897L1497 1875L1519 1880L1532 1878L1540 1871L1550 1853L1564 1841L1583 1830L1608 1819L1624 1809L1651 1801L1716 1795L1749 1791L1772 1792L1795 1776L1807 1771L1856 1770L1880 1758L1969 1758L1980 1762L1991 1768L2009 1783L2018 1786L2030 1783L2057 1769L2088 1762L2105 1753L2112 1741L2126 1737L2135 1746L2167 1755L2186 1753L2195 1750L2192 1736L2213 1740L2229 1746L2245 1760L2256 1763L2276 1757L2317 1753Z"/></g></mask></defs><rect x="0" y="0" width="2560" height="2816" fill="#0a2033" opacity="0.8" mask="url(#seaMask)"/></svg>
+<div class="ringd" id="ring" style="left:956.3px;top:1792.9px"></div>
+<div class="pin" style="left:1199.2px;top:1373.5px"><div class="pin-in"><div class="pop" id="pEurope"><div class="pill ">Europe</div><div class="stem"></div><div class="dot"></div></div></div></div>
+<div class="pin" style="left:1080.9px;top:2037.8px"><div class="pin-in"><div class="pop" id="pAfrica"><div class="pill ">Africa</div><div class="stem"></div><div class="dot"></div></div></div></div>
+</div></div><div class="dof-top"></div><div class="dof-bot"></div><div class="vig"></div><div class="credit">Imagery: Sentinel-2 cloudless 2016 by EOX, CC BY 4.0 (contains modified Copernicus Sentinel data 2016)</div>
+</div>
+<script>
+
+const plane = document.querySelector('.plane');
+const pins = Array.from(document.querySelectorAll('.pin-in'));
+const cam = {fx:1244.7,fy:1700.6,pitch:32,s:1.12};
+function applyCam(){
+  plane.style.transformOrigin = cam.fx + 'px ' + cam.fy + 'px';
+  plane.style.transform = 'translate3d(' + (960 - cam.fx) + 'px,' + (540 - cam.fy) + 'px,0) rotateX(' + cam.pitch + 'deg) scale(' + cam.s + ')';
+  for (const p of pins) p.style.transform = 'translateX(-50%) rotateX(' + (-cam.pitch) + 'deg) scale(' + (1 / cam.s) + ')';
+}
+applyCam();
+const tl = gsap.timeline({ paused: true, onUpdate: applyCam });
+
+tl.to(cam,{fx:1153.7,fy:1859.5,pitch:40,s:1.3,duration:3.8,ease:'power1.inOut'},0);
+tl.fromTo('#pEurope',{autoAlpha:0,y:14},{autoAlpha:1,y:0,duration:0.4,ease:'power2.out'},1.0);
+tl.fromTo('#pAfrica',{autoAlpha:0,y:14},{autoAlpha:1,y:0,duration:0.4,ease:'power2.out'},1.5);
+tl.fromTo('#ring',{autoAlpha:0,scale:2.2},{autoAlpha:1,scale:1,duration:0.5,ease:'power3.out'},2.4);
+tl.to('#ring',{scale:1.18,duration:0.45,yoyo:true,repeat:1,ease:'sine.inOut'},2.9);
+window.__timelines['cut1'] = tl;
+</script></body></html>
