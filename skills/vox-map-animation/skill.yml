@@ -1,0 +1,24 @@
+slug: vox-map-animation
+name: Vox map animation (finn-vox-maps)
+seoTitle: "Map Animation in the Vox Style: Animated Map Explainers with Real Satellite Maps, Built in Subclip"
+summary: "Map animation like Vox: tilted satellite, printed-atlas relief, photo splits and a giant climax number, timed to the voice. Real maps, no AI model."
+category: explainers
+tags: [map-animation, animated-map, animated-map-maker, vox-style-animation, vox-style-video, map-explainer-video, geography-explainer, satellite-map, johnny-harris-style, documentary, hyperframes]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: Not stated
+upstream: { url: "https://finnardley.com/kits", author: Finn Ardley, license: Not stated, note: "Free finn-vox-maps Claude kit by Finn Ardley (x.com/finnardley), shared in x.com/finnardley/status/2131019245681050075. The style it copies is Vox and Johnny Harris map explainers. No license file. Rewritten in our own words with new code; permission to adapt must be confirmed with the creator." }
+addedAt: 2026-12-11
+allowlist:
+  - code: external-provider
+    reason: "ElevenLabs is named only as a model in Subclip's live list_ai_models catalog (generate_speech), and Esri and Natural Earth are public map data credited on screen, not direct provider API calls."
+examples:
+  - file: examples/gibraltar-vox-map-reference.mp4
+    caption: "Our example: the Strait of Gibraltar, 25 s, six looks timed to a local voice. Esri imagery, Natural Earth borders. No AI model."
+  - file: examples/gibraltar-vox-map-contact-sheet.jpg
+    caption: "Our example at one frame a second: satellite tilt, paper atlas, ships, photo split, the gap closing, the climax. No AI model."
+  - file: examples/creator-taiwan-demo.mp4
+    caption: "The creator's demo made with the original kit: the Taiwan Strait chip chokepoint, 34 s, by Finn Ardley (@finnardley)."
+examplesCredit: "Our example was made in Subclip with this skill: HyperFrames layers, local jean voice, Esri tiles, Natural Earth borders, NASA ISS photo (public domain), Journey of Discovery by ViraMiller (CC BY 4.0). The last video is by Finn Ardley, from x.com/finnardley/status/2131019245681050075."
+examplesKind: test

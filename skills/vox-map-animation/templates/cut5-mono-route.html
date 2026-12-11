@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><style>
+@font-face{font-family:"VoxSans";font-weight:700;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/files/inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"VoxSans";font-weight:900;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/files/inter-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"VoxSerif";font-style:italic;font-weight:600;src:url(https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5.0.19/files/source-serif-4-latin-600-italic.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+#scene{position:relative;width:1920px;height:1080px;overflow:hidden;background:#0c1116;font-family:"VoxSans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.cam{position:absolute;inset:0;perspective:1500px;perspective-origin:960px 540px;overflow:hidden}
+.plane{position:absolute;left:0;top:0;transform-style:preserve-3d;will-change:transform}
+.tiles img{width:256px;height:256px;display:block}
+.ov{position:absolute;left:0;top:0;overflow:visible}
+.pin{position:absolute;width:0;height:0}
+.pin-in{position:absolute;left:0;bottom:0;transform-origin:50% 100%;display:flex;flex-direction:column;align-items:center}
+.pop{display:flex;flex-direction:column;align-items:center}
+.pill{background:#191d24;color:#fff;font-weight:700;font-size:34px;letter-spacing:.04em;padding:7px 18px;border-radius:3px;box-shadow:0 6px 16px rgba(0,0,0,.5);white-space:nowrap;text-transform:uppercase}
+.pill.blue{background:#4d67ba}.pill.amber{background:#f5d142;color:#14161a;font-weight:900}.pill.red{background:#c53636}
+.stem{width:2px;height:16px;background:#fff;box-shadow:0 0 6px rgba(255,255,255,.9)}
+.dot{width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid #fb923c;box-shadow:0 0 10px rgba(251,146,60,.95)}
+.dof-top,.dof-bot{position:absolute;left:0;right:0;pointer-events:none}
+.dof-top{top:0;height:280px;backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(#000,rgba(0,0,0,.55) 45%,transparent);mask-image:linear-gradient(#000,rgba(0,0,0,.55) 45%,transparent)}
+.dof-bot{bottom:0;height:220px;backdrop-filter:blur(5px);-webkit-mask-image:linear-gradient(to top,#000,rgba(0,0,0,.5) 40%,transparent);mask-image:linear-gradient(to top,#000,rgba(0,0,0,.5) 40%,transparent)}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 56%,rgba(8,10,14,.45) 100%)}
+.sky{position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(#cdd6dc,#8d9aa3 60%,rgba(141,154,163,0))}
+.credit{position:absolute;right:22px;bottom:14px;font-size:13px;color:rgba(255,255,255,.72);letter-spacing:.02em}
+.tiles img{filter:grayscale(.92) contrast(1.28) brightness(.74)}
+.head{position:absolute;left:0;right:0;top:64px;text-align:center;font-family:"VoxSerif",Georgia,serif;font-style:italic;font-weight:600;font-size:72px;color:#f4f1ea;white-space:nowrap}</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script></head>
+<body><div id="scene" data-composition-id="cut5" data-start="0" data-duration="2.6" data-width="1920" data-height="1080">
+<div class="sky" style="background:linear-gradient(#59626a,#2a3036 60%,rgba(42,48,54,0))"></div><div class="cam"><div class="plane" style="width:1536px;height:1536px">
+<div class="tiles" style="position:absolute;left:0;top:0;display:grid;grid-template-columns:repeat(6,256px)">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/21/28">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/21/29">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/21/30">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/21/31">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/21/32">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/21/33">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/22/28">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/22/29">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/22/30">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/22/31">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/22/32">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/22/33">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/23/28">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/23/29">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/23/30">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/23/31">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/23/32">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/23/33">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/24/28">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/24/29">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/24/30">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/24/31">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/24/32">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/24/33">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/25/28">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/25/29">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/25/30">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/25/31">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/25/32">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/25/33">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/26/28">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/26/29">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/26/30">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/26/31">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/26/32">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/26/33">
+</div>
+<svg class="ov" width="1536" height="1536">
+<defs><linearGradient id="fadeN" gradientUnits="userSpaceOnUse" x1="0" y1="639.5" x2="0" y2="779.5"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="seaMask"><rect x="781.1" y="0" width="1536" height="1536" fill="url(#fadeN)"/><g fill="#000"><path d="M1097 905L1088 905L1089 901L1092 903L1097 903L1097 905ZM1167 839L1172 841L1176 839L1181 841L1182 845L1179 849L1177 853L1174 858L1172 863L1168 866L1164 868L1156 864L1151 863L1149 856L1144 853L1138 858L1136 854L1132 852L1151 835L1156 832L1168 828L1170 833L1168 836L1167 839ZM1219 836L1205 830L1200 829L1199 825L1209 822L1216 825L1220 832L1219 836ZM1090 890L1088 894L1081 893L1081 887L1083 884L1085 881L1095 879L1098 881L1092 890L1090 890ZM942 619L944 624L950 627L957 628L960 632L958 638L959 642L963 640L971 643L982 647L986 648L990 650L997 657L1002 657L1006 656L1010 655L1015 658L1018 660L1020 663L1033 662L1038 663L1048 664L1053 664L1054 657L1056 654L1070 658L1075 660L1079 662L1085 664L1089 669L1089 675L1090 679L1096 678L1100 676L1109 678L1112 680L1114 684L1119 682L1124 680L1132 682L1141 685L1145 684L1147 681L1152 680L1156 678L1163 679L1167 680L1171 683L1174 685L1171 690L1167 696L1171 699L1172 709L1167 715L1161 720L1129 739L1122 747L1119 749L1095 755L1079 761L1071 763L1061 773L1057 778L1065 784L1057 789L1053 790L1041 808L1031 820L1026 826L1021 834L1009 855L1009 861L1015 882L1018 888L1022 892L1031 896L1033 900L1030 903L1022 910L1007 919L1000 925L999 932L995 935L993 944L990 950L987 957L991 965L987 968L981 969L964 969L949 979L942 988L936 1004L928 1014L925 1016L919 1011L912 1011L906 1012L903 1016L897 1017L892 1016L881 1015L876 1015L868 1018L861 1016L850 1015L825 1017L819 1022L811 1029L800 1029L789 1034L786 1037L781 1045L780 1050L776 1049L775 1054L771 1056L760 1053L753 1048L749 1047L743 1039L741 1034L739 1028L733 1022L732 1017L736 1010L739 1007L733 1011L729 1004L711 990L712 985L709 989L697 989L687 991L684 977L683 971L685 960L688 956L692 949L697 943L702 942L706 937L707 933L701 933L690 917L692 911L693 906L695 899L700 896L703 891L705 886L706 882L703 879L698 878L692 866L690 858L685 854L682 848L685 846L700 846L703 844L707 839L710 830L710 825L704 818L705 814L708 812L712 809L714 806L712 802L713 798L713 790L713 780L712 774L709 766L711 763L716 760L720 754L725 748L733 744L738 739L740 736L740 730L737 728L733 727L726 726L726 719L726 714L723 710L716 709L704 709L699 707L696 710L693 714L687 716L682 716L678 715L674 713L665 714L660 715L656 717L652 716L650 712L654 705L652 702L650 698L645 699L635 702L629 706L625 710L621 711L620 700L625 693L628 689L623 689L625 684L627 681L623 677L623 671L615 670L613 665L617 659L613 656L609 653L606 650L604 646L606 634L610 631L613 629L620 623L630 625L635 623L641 620L649 617L648 613L648 608L654 605L660 601L667 600L674 596L678 599L683 598L687 601L693 607L703 610L710 608L723 607L729 608L741 607L747 607L758 604L766 608L782 610L792 613L818 618L828 618L841 615L847 613L852 615L860 612L868 616L886 621L890 617L905 619L918 624L924 624L933 623L941 619L942 619ZM281 1468L277 1480L273 1485L266 1487L260 1480L257 1473L255 1470L258 1468L262 1469L270 1467L281 1459L290 1458L281 1468ZM400 1441L397 1444L393 1443L395 1435L403 1430L408 1428L410 1425L412 1428L411 1436L407 1438L400 1441ZM378 1479L372 1485L365 1484L371 1481L376 1477L380 1467L386 1456L387 1451L392 1449L395 1452L395 1457L393 1467L390 1475L378 1479ZM323 1480L324 1488L324 1494L322 1497L316 1501L312 1500L305 1494L305 1488L309 1484L310 1480L321 1481L323 1480ZM242 1487L238 1486L236 1482L239 1477L244 1480L246 1483L242 1487ZM210 1498L206 1506L200 1503L198 1500L203 1500L208 1496L210 1498ZM212 1462L210 1459L205 1449L208 1444L214 1444L217 1447L216 1452L217 1456L212 1462Z"/>
+<path d="M923 1108L924 1112L927 1115L937 1123L942 1127L941 1133L941 1138L945 1142L943 1149L946 1159L947 1169L946 1177L946 1184L950 1193L948 1206L950 1214L954 1220L955 1230L958 1235L963 1240L970 1245L974 1248L976 1252L971 1256L968 1259L967 1263L968 1269L966 1273L957 1272L950 1272L941 1272L930 1271L923 1271L913 1270L909 1271L900 1272L894 1273L891 1275L889 1279L888 1284L867 1293L860 1294L853 1294L850 1296L849 1301L851 1308L852 1312L850 1317L851 1322L854 1324L859 1327L857 1333L848 1335L843 1335L835 1341L827 1347L818 1351L814 1352L807 1355L798 1359L794 1366L788 1375L783 1381L776 1386L770 1388L761 1391L751 1392L743 1393L735 1394L729 1393L728 1398L727 1402L724 1406L717 1406L712 1405L701 1403L695 1406L690 1410L686 1414L677 1416L674 1418L663 1427L660 1429L648 1437L645 1440L642 1442L635 1448L630 1451L629 1456L629 1464L629 1471L629 1482L629 1493L629 1505L623 1505L624 1512L624 1518L624 1523L626 1529L624 1533L619 1534L614 1534L605 1534L598 1534L592 1536L588 1540L584 1544L581 1546L577 1547L570 1545L566 1544L560 1546L553 1544L547 1541L539 1539L534 1538L527 1539L521 1541L517 1542L511 1544L506 1545L507 1550L509 1555L505 1560L502 1564L498 1570L494 1575L492 1579L491 1585L483 1586L477 1588L474 1594L473 1598L359 1600L363 1594L365 1582L368 1577L373 1575L379 1569L389 1565L401 1557L406 1553L410 1546L414 1532L421 1517L424 1506L431 1500L435 1492L442 1489L457 1487L479 1481L498 1472L504 1468L510 1461L520 1451L538 1439L547 1433L560 1416L568 1403L576 1394L581 1386L584 1378L586 1365L585 1360L579 1352L576 1350L575 1346L577 1339L577 1327L578 1308L584 1293L599 1273L601 1265L603 1251L622 1228L633 1213L637 1210L646 1203L680 1189L699 1178L710 1171L717 1162L735 1126L753 1076L754 1070L762 1068L768 1067L773 1066L778 1062L784 1063L781 1066L781 1072L785 1079L792 1088L804 1098L813 1102L827 1105L843 1100L852 1100L856 1098L861 1101L870 1102L878 1100L885 1096L889 1091L890 1096L893 1104L895 1107L900 1106L904 1107L914 1107L923 1108Z"/>
+<path d="M1414 1005L1416 1011L1411 1013L1408 1015L1405 1022L1399 1027L1402 1032L1404 1037L1402 1047L1401 1055L1399 1065L1401 1074L1403 1077L1403 1091L1405 1097L1406 1102L1402 1109L1401 1115L1400 1123L1399 1128L1397 1133L1394 1138L1390 1141L1386 1143L1381 1146L1377 1155L1368 1162L1366 1165L1365 1170L1365 1178L1367 1184L1371 1194L1375 1204L1376 1209L1383 1214L1392 1219L1398 1227L1402 1240L1403 1248L1412 1255L1419 1261L1427 1266L1435 1272L1438 1286L1441 1298L1444 1311L1447 1324L1450 1340L1452 1349L1455 1359L1457 1372L1453 1374L1448 1378L1451 1384L1458 1394L1463 1403L1468 1417L1470 1427L1472 1438L1471 1459L1473 1485L1475 1499L1471 1511L1468 1522L1468 1528L1470 1537L1472 1543L1474 1547L1474 1558L1473 1562L1465 1568L1456 1573L1454 1577L1453 1582L1454 1587L1460 1596L1463 1600L744 1600L740 1598L732 1592L723 1586L714 1581L706 1575L697 1570L689 1564L680 1558L672 1553L663 1547L655 1541L646 1536L637 1530L629 1524L629 1514L629 1505L629 1493L629 1482L629 1471L629 1464L629 1456L630 1451L635 1448L642 1442L645 1440L648 1437L660 1429L663 1427L674 1418L677 1416L683 1415L690 1410L695 1406L698 1404L712 1405L717 1406L722 1406L725 1404L728 1398L729 1393L735 1394L741 1394L751 1392L761 1391L770 1388L776 1386L783 1381L788 1375L794 1366L798 1359L807 1355L814 1352L818 1351L827 1347L835 1341L843 1335L848 1335L856 1334L859 1331L857 1325L852 1322L850 1317L852 1312L851 1308L849 1304L849 1298L853 1294L860 1294L867 1293L887 1286L889 1279L891 1275L894 1273L900 1272L909 1271L913 1270L923 1271L930 1271L941 1272L950 1272L957 1272L966 1273L968 1269L967 1263L968 1259L971 1256L976 1252L974 1248L970 1245L965 1241L958 1235L955 1230L954 1220L950 1214L948 1206L950 1193L946 1184L946 1177L947 1169L946 1159L943 1149L944 1145L941 1138L941 1133L943 1129L937 1123L927 1115L924 1112L923 1108L932 1109L937 1108L948 1104L956 1097L963 1093L969 1086L974 1081L982 1076L1005 1066L1015 1068L1022 1067L1026 1063L1031 1054L1038 1049L1048 1043L1060 1038L1068 1033L1081 1029L1114 1026L1131 1023L1142 1024L1154 1016L1159 1013L1184 1013L1196 1007L1241 1007L1246 1009L1251 1012L1261 1020L1265 1021L1271 1020L1285 1013L1300 1009L1308 1005L1312 999L1319 996L1323 1001L1339 1006L1349 1004L1353 1003L1352 996L1362 998L1370 1001L1379 1008L1384 1009L1394 1006L1414 1005Z"/></g></mask></defs>
+<rect id="salt" x="0" y="0" width="1536" height="1536" fill="#f1ece0" mask="url(#seaMask)"/>
+<path id="routeGlow" d="M523.4,1035.2L682.7,1057.8L769.1,1059.5L864.7,1046.5L1046.8,984L1228.8,909" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="route" d="M523.4,1035.2L682.7,1057.8L769.1,1059.5L864.7,1046.5L1046.8,984L1228.8,909" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect id="bar" x="760.1" y="1025.5" width="18" height="68" fill="#c53636"/>
+</svg>
+<div class="pin" style="left:546.1px;top:1035.2px"><div class="pin-in"><div class="pop" id="pAtl"><div class="pill blue">Atlantic</div><div class="stem"></div><div class="dot"></div></div></div></div>
+</div></div><div class="vig"></div>
+<div class="head">Close the gap</div><div class="credit">Imagery: Esri, Maxar, Earthstar Geographics</div>
+</div>
+<script>
+
+const plane = document.querySelector('.plane');
+const pins = Array.from(document.querySelectorAll('.pin-in'));
+const cam = {fx:819.2,fy:966.8,pitch:38,s:1.65};
+function applyCam(){
+  plane.style.transformOrigin = cam.fx + 'px ' + cam.fy + 'px';
+  plane.style.transform = 'translate3d(' + (960 - cam.fx) + 'px,' + (540 - cam.fy) + 'px,0) rotateX(' + cam.pitch + 'deg) scale(' + cam.s + ')';
+  for (const p of pins) p.style.transform = 'translateX(-50%) rotateX(' + (-cam.pitch) + 'deg) scale(' + (1 / cam.s) + ')';
+}
+applyCam();
+const tl = gsap.timeline({ paused: true, onUpdate: applyCam });
+
+const len = document.getElementById('route').getTotalLength();
+gsap.set(['#route','#routeGlow'],{strokeDasharray:len});
+tl.to(cam,{fx:869.3,fy:989.7,pitch:44,s:1.85,duration:2.6,ease:'power1.inOut'},0);
+tl.fromTo(['#route','#routeGlow'],{strokeDashoffset:len},{strokeDashoffset:0,duration:0.8,ease:'none'},0);
+tl.fromTo('#pAtl',{autoAlpha:0,y:12},{autoAlpha:1,y:0,duration:0.3},0.05);
+tl.fromTo('.head',{autoAlpha:0,y:-10},{autoAlpha:1,y:0,duration:0.3},0.1);
+tl.fromTo('#bar',{opacity:0},{opacity:1,duration:0.15},0.75);
+tl.to(['#route','#routeGlow'],{opacity:0.15,duration:0.4},0.95);
+tl.fromTo('#salt',{opacity:0},{opacity:0.9,duration:0.8,ease:'power1.in'},1.6);
+window.__timelines['cut5'] = tl;
+</script></body></html>

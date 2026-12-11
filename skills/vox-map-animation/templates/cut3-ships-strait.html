@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><style>
+@font-face{font-family:"VoxSans";font-weight:700;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/files/inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"VoxSans";font-weight:900;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/files/inter-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"VoxSerif";font-style:italic;font-weight:600;src:url(https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5.0.19/files/source-serif-4-latin-600-italic.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+#scene{position:relative;width:1920px;height:1080px;overflow:hidden;background:#0c1116;font-family:"VoxSans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.cam{position:absolute;inset:0;perspective:1500px;perspective-origin:960px 540px;overflow:hidden}
+.plane{position:absolute;left:0;top:0;transform-style:preserve-3d;will-change:transform}
+.tiles img{width:256px;height:256px;display:block}
+.ov{position:absolute;left:0;top:0;overflow:visible}
+.pin{position:absolute;width:0;height:0}
+.pin-in{position:absolute;left:0;bottom:0;transform-origin:50% 100%;display:flex;flex-direction:column;align-items:center}
+.pop{display:flex;flex-direction:column;align-items:center}
+.pill{background:#191d24;color:#fff;font-weight:700;font-size:34px;letter-spacing:.04em;padding:7px 18px;border-radius:3px;box-shadow:0 6px 16px rgba(0,0,0,.5);white-space:nowrap;text-transform:uppercase}
+.pill.blue{background:#4d67ba}.pill.amber{background:#f5d142;color:#14161a;font-weight:900}.pill.red{background:#c53636}
+.stem{width:2px;height:16px;background:#fff;box-shadow:0 0 6px rgba(255,255,255,.9)}
+.dot{width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid #fb923c;box-shadow:0 0 10px rgba(251,146,60,.95)}
+.dof-top,.dof-bot{position:absolute;left:0;right:0;pointer-events:none}
+.dof-top{top:0;height:280px;backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(#000,rgba(0,0,0,.55) 45%,transparent);mask-image:linear-gradient(#000,rgba(0,0,0,.55) 45%,transparent)}
+.dof-bot{bottom:0;height:220px;backdrop-filter:blur(5px);-webkit-mask-image:linear-gradient(to top,#000,rgba(0,0,0,.5) 40%,transparent);mask-image:linear-gradient(to top,#000,rgba(0,0,0,.5) 40%,transparent)}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 56%,rgba(8,10,14,.45) 100%)}
+.sky{position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(#cdd6dc,#8d9aa3 60%,rgba(141,154,163,0))}
+.credit{position:absolute;right:22px;bottom:14px;font-size:13px;color:rgba(255,255,255,.72);letter-spacing:.02em}
+.tiles img{filter:saturate(1.05) contrast(1.08)}
+.ship{position:absolute;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:0 0 10px 3px rgba(255,251,235,.85)}
+#stat{position:absolute;left:0;right:0;top:70px;display:flex;justify-content:center;align-items:baseline;gap:20px;white-space:nowrap}
+.kbig{background:#f6f2e8;color:#b52b27;font-weight:900;font-size:110px;line-height:1;padding:6px 22px 10px;border-radius:3px;box-shadow:0 14px 36px rgba(0,0,0,.38)}
+.ksub{background:#111;color:#fff;font-weight:700;font-size:44px;padding:6px 16px;text-transform:uppercase;letter-spacing:.04em}</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script></head>
+<body><div id="scene" data-composition-id="cut3" data-start="0" data-duration="4.6" data-width="1920" data-height="1080">
+<div class="sky"></div><div class="cam"><div class="plane" style="width:3072px;height:1792px">
+<div class="tiles" style="position:absolute;left:0;top:0;display:grid;grid-template-columns:repeat(12,256px)">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/242">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/243">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/244">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/245">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/246">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/247">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/248">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/249">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/250">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/251">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/252">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/253">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/242">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/243">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/244">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/245">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/246">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/247">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/248">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/249">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/250">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/251">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/252">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/253">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/242">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/243">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/244">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/245">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/246">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/247">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/248">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/249">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/250">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/251">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/252">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/253">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/242">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/243">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/244">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/245">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/246">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/247">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/248">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/249">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/250">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/251">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/252">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/253">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/242">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/243">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/244">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/245">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/246">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/247">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/248">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/249">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/250">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/251">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/252">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/253">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/242">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/243">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/244">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/245">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/246">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/247">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/248">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/249">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/250">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/251">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/252">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/253">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/242">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/243">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/244">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/245">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/246">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/247">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/248">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/249">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/250">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/251">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/252">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/253">
+</div>
+<svg class="ov" width="3072" height="1792">
+<polyline points="889.7,1163.9 1326.6,1101.1 1545.1,1067.3 1727.1,1049.4 2164.1,1015.6" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-dasharray="10 12"/>
+<polyline points="2164.1,961.5 1727.1,1024.6 1545.1,1042.6 1326.6,1044.9 889.7,948" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-dasharray="10 12"/>
+</svg>
+<div class="ship" id="s0"></div><div class="ship" id="s1"></div><div class="ship" id="s2"></div><div class="ship" id="s3"></div><div class="ship" id="s4"></div><div class="ship" id="s5"></div><div class="ship" id="s6"></div><div class="ship" id="s7"></div><div class="ship" id="s8"></div><div class="ship" id="s9"></div><div class="ship" id="s10"></div><div class="ship" id="s11"></div><div class="ship" id="s12"></div><div class="ship" id="s13"></div><div class="ship" id="s14"></div><div class="ship" id="s15"></div>
+</div></div><div class="dof-top"></div><div class="dof-bot"></div><div class="vig"></div>
+<div id="stat"><span class="kbig">300</span><span class="ksub">ships a day</span></div>
+<div class="credit">Imagery: Esri, Maxar, Earthstar Geographics</div>
+</div>
+<script>
+
+const plane = document.querySelector('.plane');
+const pins = Array.from(document.querySelectorAll('.pin-in'));
+const cam = {fx:1454.1,fy:1015.6,pitch:34,s:1.05};
+function applyCam(){
+  plane.style.transformOrigin = cam.fx + 'px ' + cam.fy + 'px';
+  plane.style.transform = 'translate3d(' + (960 - cam.fx) + 'px,' + (540 - cam.fy) + 'px,0) rotateX(' + cam.pitch + 'deg) scale(' + cam.s + ')';
+  for (const p of pins) p.style.transform = 'translateX(-50%) rotateX(' + (-cam.pitch) + 'deg) scale(' + (1 / cam.s) + ')';
+}
+applyCam();
+const tl = gsap.timeline({ paused: true, onUpdate: applyCam });
+
+const lanes = { E: [[889.7,1163.9],[1326.6,1101.1],[1545.1,1067.3],[1727.1,1049.4],[2164.1,1015.6]], W: [[2164.1,961.5],[1727.1,1024.6],[1545.1,1042.6],[1326.6,1044.9],[889.7,948]] };
+function along(pts, u) {
+  const segs = []; let total = 0;
+  for (let i = 1; i < pts.length; i++) { const l = Math.hypot(pts[i][0] - pts[i-1][0], pts[i][1] - pts[i-1][1]); segs.push(l); total += l; }
+  let d = ((u % 1) + 1) % 1 * total;
+  for (let i = 0; i < segs.length; i++) { if (d <= segs[i]) { const k = d / segs[i]; return [pts[i][0] + (pts[i+1][0] - pts[i][0]) * k, pts[i][1] + (pts[i+1][1] - pts[i][1]) * k]; } d -= segs[i]; }
+  return pts[pts.length - 1];
+}
+const ships = [{"lane":"E","p0":-0.04},{"lane":"E","p0":0.08499999999999999},{"lane":"E","p0":0.21},{"lane":"E","p0":0.335},{"lane":"E","p0":0.46},{"lane":"E","p0":0.585},{"lane":"E","p0":0.71},{"lane":"E","p0":0.835},{"lane":"W","p0":0.03},{"lane":"W","p0":0.155},{"lane":"W","p0":0.28},{"lane":"W","p0":0.405},{"lane":"W","p0":0.53},{"lane":"W","p0":0.655},{"lane":"W","p0":0.78},{"lane":"W","p0":0.905}];
+const flow = { u: 0 };
+function placeShips() {
+  ships.forEach((sh, i) => { const [x, y] = along(lanes[sh.lane], sh.p0 + flow.u); const el = document.getElementById('s' + i); el.style.transform = 'translate(' + x + 'px,' + y + 'px)'; });
+}
+tl.eventCallback('onUpdate', () => { applyCam(); placeShips(); });
+placeShips();
+tl.to(flow,{u:0.16,duration:4.6,ease:'none'},0);
+tl.to(cam,{fx:1563.3,fy:1051.6,pitch:42,s:1.3,duration:4.6,ease:'power1.inOut'},0);
+tl.fromTo('.kbig',{autoAlpha:0,scale:0.86},{autoAlpha:1,scale:1,duration:0.35,ease:'back.out(2)'},0.85);
+tl.fromTo('.ksub',{autoAlpha:0,x:-20},{autoAlpha:1,x:0,duration:0.3},1.2);
+tl.to('#stat',{autoAlpha:0,duration:0.3},2.7);
+window.__timelines['cut3'] = tl;
+</script></body></html>

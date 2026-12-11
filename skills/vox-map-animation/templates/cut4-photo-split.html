@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><style>
+@font-face{font-family:"VoxSans";font-weight:700;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/files/inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"VoxSans";font-weight:900;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/files/inter-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"VoxSerif";font-style:italic;font-weight:600;src:url(https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5.0.19/files/source-serif-4-latin-600-italic.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+#scene{position:relative;width:1920px;height:1080px;overflow:hidden;background:#0c1116;font-family:"VoxSans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.cam{position:absolute;inset:0;perspective:1500px;perspective-origin:960px 540px;overflow:hidden}
+.plane{position:absolute;left:0;top:0;transform-style:preserve-3d;will-change:transform}
+.tiles img{width:256px;height:256px;display:block}
+.ov{position:absolute;left:0;top:0;overflow:visible}
+.pin{position:absolute;width:0;height:0}
+.pin-in{position:absolute;left:0;bottom:0;transform-origin:50% 100%;display:flex;flex-direction:column;align-items:center}
+.pop{display:flex;flex-direction:column;align-items:center}
+.pill{background:#191d24;color:#fff;font-weight:700;font-size:34px;letter-spacing:.04em;padding:7px 18px;border-radius:3px;box-shadow:0 6px 16px rgba(0,0,0,.5);white-space:nowrap;text-transform:uppercase}
+.pill.blue{background:#4d67ba}.pill.amber{background:#f5d142;color:#14161a;font-weight:900}.pill.red{background:#c53636}
+.stem{width:2px;height:16px;background:#fff;box-shadow:0 0 6px rgba(255,255,255,.9)}
+.dot{width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid #fb923c;box-shadow:0 0 10px rgba(251,146,60,.95)}
+.dof-top,.dof-bot{position:absolute;left:0;right:0;pointer-events:none}
+.dof-top{top:0;height:280px;backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(#000,rgba(0,0,0,.55) 45%,transparent);mask-image:linear-gradient(#000,rgba(0,0,0,.55) 45%,transparent)}
+.dof-bot{bottom:0;height:220px;backdrop-filter:blur(5px);-webkit-mask-image:linear-gradient(to top,#000,rgba(0,0,0,.5) 40%,transparent);mask-image:linear-gradient(to top,#000,rgba(0,0,0,.5) 40%,transparent)}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 56%,rgba(8,10,14,.45) 100%)}
+.sky{position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(#cdd6dc,#8d9aa3 60%,rgba(141,154,163,0))}
+.credit{position:absolute;right:22px;bottom:14px;font-size:13px;color:rgba(255,255,255,.72);letter-spacing:.02em}
+.tiles img{filter:grayscale(.6) brightness(.8)}
+.wash{position:absolute;inset:0;background:rgba(145,42,36,.82)}
+.split{position:absolute;inset:0;display:flex;align-items:center;padding:0 88px;gap:64px}
+.frame{flex:0 0 900px;height:600px;border:6px solid #f4f1ea;box-shadow:0 28px 72px rgba(0,0,0,.58);overflow:hidden;position:relative;background:#0e1116}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.cap{position:absolute;left:18px;bottom:18px;background:rgba(16,18,22,.86);color:#f4f1ea;font-size:16px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-left:4px solid #f5d142}
+.copy{flex:1;font-size:66px;font-weight:700;line-height:1.2;letter-spacing:-.02em;color:#f9f6f0}
+.kw{display:inline-block;opacity:0}
+.kbox{display:inline-block;background:#f6f2e8;color:#b52b27;padding:0 14px 4px;border-radius:2px;box-shadow:0 6px 18px rgba(0,0,0,.28);opacity:0}
+.kbox.dark{color:#161b24}</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script></head>
+<body><div id="scene" data-composition-id="cut4" data-start="0" data-duration="4" data-width="1920" data-height="1080">
+<div class="cam"><div class="plane" style="width:1280px;height:1024px"><div class="tiles" style="position:absolute;left:0;top:0;display:grid;grid-template-columns:repeat(5,256px)">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/23/29">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/23/30">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/23/31">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/23/32">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/23/33">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/24/29">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/24/30">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/24/31">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/24/32">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/24/33">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/25/29">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/25/30">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/25/31">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/25/32">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/25/33">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/26/29">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/26/30">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/26/31">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/26/32">
+<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/6/26/33">
+</div></div></div>
+<div class="wash"></div><div class="vig"></div>
+<div class="split"><div class="frame"><img id="photo" src="PHOTO_URL" alt=""><div class="cap">Strait of Gibraltar from the ISS, 2015. NASA</div></div>
+<div class="copy"><span class="kw" id="w0">The</span> <span class="kw" id="w1">Mediterranean</span> <span class="kw" id="w2">loses</span> <span class="kbox" id="w3">more water</span> <span class="kw" id="w4">to</span> <span class="kbox" id="w5">the sun</span> <span class="kw" id="w6">than</span> <span class="kw" id="w7">its</span> <span class="kw" id="w8">rivers</span> <span class="kw" id="w9">can</span> <span class="kbox dark" id="w10">replace.</span></div></div>
+</div>
+<script>
+
+const plane = document.querySelector('.plane');
+const pins = Array.from(document.querySelectorAll('.pin-in'));
+const cam = {fx:586,fy:517.5,pitch:0,s:1.6};
+function applyCam(){
+  plane.style.transformOrigin = cam.fx + 'px ' + cam.fy + 'px';
+  plane.style.transform = 'translate3d(' + (960 - cam.fx) + 'px,' + (540 - cam.fy) + 'px,0) rotateX(' + cam.pitch + 'deg) scale(' + cam.s + ')';
+  for (const p of pins) p.style.transform = 'translateX(-50%) rotateX(' + (-cam.pitch) + 'deg) scale(' + (1 / cam.s) + ')';
+}
+applyCam();
+const tl = gsap.timeline({ paused: true, onUpdate: applyCam });
+
+tl.to(cam,{s:1.75,duration:4,ease:'none'},0);
+tl.fromTo('#photo',{scale:1.02},{scale:1.11,duration:4,ease:'none'},0);
+tl.fromTo('#w0',{opacity:0,y:10},{opacity:1,y:0,duration:0.18,ease:'power2.out'},0.26);
+tl.fromTo('#w1',{opacity:0,y:10},{opacity:1,y:0,duration:0.18,ease:'power2.out'},0.58);
+tl.fromTo('#w2',{opacity:0,y:10},{opacity:1,y:0,duration:0.18,ease:'power2.out'},1.08);
+tl.fromTo('#w3',{opacity:0,y:10},{opacity:1,y:0,duration:0.18,ease:'power2.out'},1.34);
+tl.fromTo('#w4',{opacity:0,y:10},{opacity:1,y:0,duration:0.18,ease:'power2.out'},1.84);
+tl.fromTo('#w5',{opacity:0,y:10},{opacity:1,y:0,duration:0.18,ease:'power2.out'},1.96);
+tl.fromTo('#w6',{opacity:0,y:10},{opacity:1,y:0,duration:0.18,ease:'power2.out'},2.36);
+tl.fromTo('#w7',{opacity:0,y:10},{opacity:1,y:0,duration:0.18,ease:'power2.out'},2.52);
+tl.fromTo('#w8',{opacity:0,y:10},{opacity:1,y:0,duration:0.18,ease:'power2.out'},2.74);
+tl.fromTo('#w9',{opacity:0,y:10},{opacity:1,y:0,duration:0.18,ease:'power2.out'},2.98);
+tl.fromTo('#w10',{opacity:0,y:10},{opacity:1,y:0,duration:0.18,ease:'power2.out'},3.3);
+window.__timelines['cut4'] = tl;
+</script></body></html>
