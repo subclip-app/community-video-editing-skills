@@ -55,6 +55,6 @@ The kit renders one big HTML page frame by frame with a headless browser and a v
 
 <p align="center"><img src="examples/mona-lisa-theft-sheet.jpg" alt="Our example, one frame a second: aerial dive, pill, cutaway, evidence board, corridor walk, node graph, 28 MONTHS, globe, closing pill." width="720"><br><sub>Our example, one frame a second: aerial dive, pill, cutaway, evidence board, corridor walk, node graph, 28 MONTHS, globe, closing pill.</sub></p>
 
-<p align="center"><sub>Made in Subclip with this skill: HyperFrames and Three.js layers, the map-explainer globe, a local TTS voice, local captions, public-domain Wikimedia Commons photos, a CC0 drone by pryanic and paper slaps by nahmandub (Freesound), Subclip SFX. 4 credits for the cloud render.</sub></p>
+<p align="center"><sub>Made in Subclip with this skill: HyperFrames and Three.js layers, the map-explainer globe, a local TTS voice, local captions, public-domain Wikimedia Commons photos, a CC0 drone by pryanic and paper slaps by nahmandub (Freesound), Subclip SFX. 2 credits for the final cloud render (saver, 720p).</sub></p>
 
 <!-- examples:end -->

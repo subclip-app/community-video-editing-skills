@@ -14,7 +14,9 @@
 
 ## Captions
 
-`transcribe_project` writes captions in the owner's default preset. Keep it, fix words with `update_caption_words`, and move them low with `update_caption_style` (`positionY: 86`, `verticalAnchor: "bottom"`).
+`transcribe_project` writes captions in the owner's default preset. Fix words with `update_caption_words` and move them low with `update_caption_style` (`positionY: 86`, `verticalAnchor: "bottom"`).
+
+Check the word spacing before you export. In our test the default Spotlight preset (a condensed serif with negative letter spacing) rendered words that ran together ("hooksbehindglass"), in frame previews and in the export, and setting `letterSpacing` or `wordRenderMode` did not open the gaps. `update_caption_style` with `houseStyle: "dark"` (Inter, white text on a near-black card) fixed it and suits the documentary look. Look at two or three caption pages with `view_frame` after any style change.
 
 ## Archival photos
 

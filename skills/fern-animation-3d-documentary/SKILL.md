@@ -39,7 +39,7 @@ Deliver:
 1. **Fact sheet**: date, place with decimal coordinates, the key numbers, the people (and whether a public-domain photo exists), each with two source links.
 2. **Script**: 75 to 95 words, short flat sentences, concrete numbers, the twist in the last line. Rules in `references/script-and-timing.md`.
 3. **Cut plan**: the nine cuts from `references/visual-grammar.md` with the line each one carries, the tags, the stat and the two pill phrases.
-4. **Cost**: local speech and code layers are free; the cloud render costs a few credits (our 30 s test reserved 13 and was charged 4 on the saver tier). Cloud narration costs credits; quote it with the live catalog.
+4. **Cost**: local speech and code layers are free; the cloud render costs a few credits (our 30 s test was charged 2 to 4 per render on the saver tier). Cloud narration costs credits; quote it with the live catalog.
 
 Wait for approval unless the creator says "do it all". Save it with `update_project_director_brief`.
 
@@ -63,7 +63,7 @@ Dark drone bed under the voice and short cues on the cuts: whoosh into each cut,
 
 ## Step 7: Captions
 
-Use the owner's default: keep the preset `transcribe_project` applied (or `apply_dynamic_caption_preset` with no preset id). Move them low (`update_caption_style` `positionY` about 86, `verticalAnchor: "bottom"`) so they clear tags and cards. Captions off is fine for this format if the creator prefers.
+Start from the preset `transcribe_project` applies, then check word spacing with `view_frame` on a few pages: if words run together (our test with the default Spotlight preset did), switch with `update_caption_style` `houseStyle: "dark"`, a white subtitle on a near-black card that fits the documentary look. Keep them low (`positionY` about 86 to 89) so they clear tags and cards. Captions off is fine for this format if the creator prefers.
 
 ## Step 8: Review and export
 
