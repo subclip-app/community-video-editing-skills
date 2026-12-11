@@ -3019,6 +3019,55 @@
       "examplesKind": "test"
     },
     {
+      "slug": "fern-animation-3d-documentary",
+      "name": "Fern animation 3D documentary",
+      "seoTitle": "Fern Animation Style 3D Documentary Maker: Dark Heist and True Story Explainers in Code, Built in Subclip",
+      "summary": "Fern animation style 3D documentary shorts in code: night aerial dive, glowing pills, 3D cutaway, evidence board, POV walk, node graph and a big number.",
+      "category": "3d",
+      "tags": [
+        "fern-animation",
+        "fern-style-video",
+        "3d-documentary",
+        "heist-documentary",
+        "true-crime-explainer",
+        "threejs",
+        "hyperframes",
+        "documentary-style-video",
+        "faceless-channel",
+        "no-ai-video"
+      ],
+      "path": "skills/fern-animation-3d-documentary",
+      "skills": [
+        "fern-animation-3d-documentary"
+      ],
+      "cover": "skills/fern-animation-3d-documentary/cover.jpg",
+      "preview": "skills/fern-animation-3d-documentary/preview.mp4",
+      "adaptedBySubclip": true,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://finnardley.com/kits",
+        "author": "finnardley",
+        "license": "Not stated",
+        "note": "finn-fern-3d kit (Fern-style 3D documentary scenes) by Finn, @finnardley, a free drop on finnardley.com/kits; creator post: https://x.com/finnardley/status/2130591936708833594. No license stated. Rewritten in our own words with new layer code; permission to adapt must be confirmed with the creator. Format: the Fern YouTube channel, https://www.youtube.com/@fern-tv (link only)."
+      },
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "examples": [
+        {
+          "path": "skills/fern-animation-3d-documentary/examples/mona-lisa-theft-reference.mp4",
+          "kind": "video",
+          "caption": "Our example: the 1911 Mona Lisa theft, 30 s with sound. Nine code-built cuts, local voice and captions. No AI model."
+        },
+        {
+          "path": "skills/fern-animation-3d-documentary/examples/mona-lisa-theft-sheet.jpg",
+          "kind": "image",
+          "caption": "Our example, one frame a second: aerial dive, pill, cutaway, evidence board, corridor walk, node graph, 28 MONTHS, globe, closing pill."
+        }
+      ],
+      "examplesCredit": "Made in Subclip with this skill: HyperFrames and Three.js layers, the map-explainer globe, a local TTS voice, local captions, public-domain Wikimedia Commons photos, a CC0 drone by pryanic and paper slaps by nahmandub (Freesound), Subclip SFX. 4 credits for the cloud render.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "figma-to-motion",
       "name": "Figma to motion",
       "seoTitle": "Figma to Motion in Subclip: Storyboard Frames Become States of One Moving Element (HyperFrames figma skill)",

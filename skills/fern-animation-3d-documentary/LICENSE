@@ -1,0 +1,35 @@
+Source and license notice
+
+This skill is adapted for Subclip from the finn-fern-3d kit (Fern-style 3D
+documentary scenes) by Finn (@finnardley, https://x.com/finnardley), offered
+as a free drop at https://finnardley.com/kits and shared from his X account
+(https://x.com/finnardley/status/2130591936708833594).
+
+The kit ships no license file and names no license, and the kit page states
+none, so no license is stated.
+
+The method was rewritten in our own words for Subclip's tools. No text,
+code, prompts, blueprints, scripts or media from the kit are copied here.
+The layer files in assets/layers/ were written from scratch for this
+adaptation. The kit's satellite tile download script was not carried over:
+the tile service it used (Esri World Imagery) is licensed under the Esri
+Master License Agreement and is not intended for exporting tiles for
+offline use.
+
+No media from the creator is included. The example video, the hero and the
+cover were made by us with this skill in Subclip. The archival photographs
+in the example are public-domain files from Wikimedia Commons.
+
+The format the kit recreates is the Fern YouTube channel
+(https://www.youtube.com/@fern-tv). This skill is not affiliated with, or
+endorsed by, Fern or Finn.
+
+Because no license is stated, the rights to adapt and redistribute the
+creator's ideas have not been granted in writing. Before relying on this
+skill, confirm permission with the creator. If the creator asks for changes
+or removal, this skill will be changed or removed.
+
+The original wording and code in this folder are offered under the MIT
+License of the community-video-editing-skills repository (see the LICENSE
+file at the repository root). This notice is not a license grant from the
+creator.

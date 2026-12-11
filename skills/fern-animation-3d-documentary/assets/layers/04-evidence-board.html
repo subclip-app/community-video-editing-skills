@@ -1,0 +1,67 @@
+<!doctype html>
+<!-- Starter layer from the fern-animation-3d-documentary skill (Subclip community skills, MIT). Example content: the 1911 Mona Lisa theft. Pass your own text and timings as HyperFrames variables. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+  #collage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #08090b; font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+  .felt { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, #15171b 0%, #08090b 70%); }
+  .felt::after { content: ""; position: absolute; inset: 0; opacity: 0.08; background-image: radial-gradient(rgba(255,255,255,0.7) 0.7px, transparent 0); background-size: 4px 4px; }
+  .card { position: absolute; background: #ece9e1; padding: 18px; box-shadow: 0 24px 50px rgba(0,0,0,0.65); }
+  .card img { display: block; width: 100%; height: 100%; object-fit: cover; filter: grayscale(0.35) contrast(1.08); }
+  .tape { position: absolute; left: 50%; bottom: -34px; transform: translateX(-50%) rotate(-2deg); background: #d9e368; color: #14160a; font-size: 24px; font-weight: 700; letter-spacing: 0.08em; padding: 10px 22px; white-space: nowrap; box-shadow: 0 6px 14px rgba(0,0,0,0.4); }
+  .wrap { position: absolute; }
+  #w1 { left: 170px; top: 150px; width: 506px; height: 686px; }
+  #w3 { left: 1270px; top: 130px; width: 506px; height: 726px; }
+  #w1 .card, #w3 .card { inset: 0; }
+  #c2 { left: 740px; top: 200px; width: 440px; height: 600px; background: #101216; padding: 0; border: 2px solid #3a3f48; }
+  .chart { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent 0, transparent 39px, rgba(255,255,255,0.12) 39px, rgba(255,255,255,0.12) 40px); }
+  .sil { position: absolute; left: 50%; bottom: 0; width: 300px; height: 470px; transform: translateX(-50%); }
+  .bar { position: absolute; left: 0; right: 0; top: 0; height: 64px; background: #b4232f; color: #fff; font-size: 30px; font-weight: 800; letter-spacing: 0.18em; display: flex; align-items: center; justify-content: center; }
+  .stamp { position: absolute; right: 22px; bottom: 26px; border: 4px solid #e2404c; color: #e2404c; font-size: 26px; font-weight: 800; letter-spacing: 0.12em; padding: 6px 14px; transform: rotate(-8deg); }
+  .sub { position: absolute; left: 0; right: 0; top: 76px; text-align: center; color: #cfd6e0; font-size: 22px; letter-spacing: 0.14em; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+</head>
+<body>
+<div id="collage" data-composition-id="collage" data-start="0" data-duration="5.7" data-width="1920" data-height="1080">
+  <div class="felt"></div>
+  <div class="wrap" id="w1"><div class="card torn"><img id="img1" alt="Empty wall in the Louvre after the 1911 theft" src="subclip-media://asset/PHOTO1_FILE_ID" /></div><div class="tape" id="tape1">MONDAY 21 AUG 1911  MUSEUM CLOSED</div></div>
+  <div class="card" id="c2">
+    <div class="chart"></div>
+    <svg class="sil" viewBox="0 0 300 470"><circle cx="150" cy="120" r="78" fill="#2a2f38"/><path d="M20 470 C20 300 80 230 150 230 C220 230 280 300 280 470 Z" fill="#2a2f38"/></svg>
+    <div class="bar" id="subject">SUBJECT 01</div>
+    <div class="sub" id="subjectNote">FORMER LOUVRE GLAZIER</div>
+    <div class="stamp">CASE FILE</div>
+  </div>
+  <div class="wrap" id="w3"><div class="card torn"><img id="img2" alt="The Mona Lisa" src="subclip-media://asset/PHOTO2_FILE_ID" /></div><div class="tape" id="tape2">UNDER HIS SMOCK</div></div>
+</div>
+<script>
+  const V = window.__hfVariables || {};
+  if (window.__hfVariables && window.__hfVariables.photo1) document.getElementById("img1").src = window.__hfVariables.photo1;
+  if (window.__hfVariables && window.__hfVariables.photo2) document.getElementById("img2").src = window.__hfVariables.photo2;
+  ["tape1", "tape2", "subject", "subjectNote"].forEach((n) => { if (V[n]) document.getElementById(n).textContent = String(V[n]); });
+  const T1 = Number(V.t1 ?? 0.42), T2 = Number(V.t2 ?? 3.06), T3 = Number(V.t3 ?? 4.58);
+  let seed = 4242;
+  const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+  document.querySelectorAll(".torn").forEach((el) => {
+    const pts = [];
+    const steps = 26;
+    for (let i = 0; i <= steps; i++) pts.push(`${(i / steps) * 100}% ${rnd() * 2.2}%`);
+    for (let i = 0; i <= steps; i++) pts.push(`${100 - rnd() * 1.8}% ${(i / steps) * 100}%`);
+    for (let i = steps; i >= 0; i--) pts.push(`${(i / steps) * 100}% ${100 - rnd() * 2.2}%`);
+    for (let i = steps; i >= 0; i--) pts.push(`${rnd() * 1.8}% ${(i / steps) * 100}%`);
+    el.style.clipPath = `polygon(${pts.join(",")})`;
+  });
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(".felt", { scale: 1.0 }, { scale: 1.06, duration: 5.7, ease: "none" }, 0);
+  const slap = (sel, t, rot) => tl.fromTo(sel, { autoAlpha: 0, scale: 1.25, rotation: rot * 2.2, y: -30 }, { autoAlpha: 1, scale: 1, rotation: rot, y: 0, duration: 0.22, ease: "power4.out" }, t);
+  slap("#w1", T1, -4);
+  slap("#c2", T2, 1.5);
+  slap("#w3", T3, 3.5);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["collage"] = tl;
+</script>
+</body>
+</html>

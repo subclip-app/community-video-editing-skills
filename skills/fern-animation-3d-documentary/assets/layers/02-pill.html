@@ -1,0 +1,37 @@
+<!doctype html>
+<!-- Starter layer from the fern-animation-3d-documentary skill (Subclip community skills, MIT). Example content: the 1911 Mona Lisa theft. Pass your own text and timings as HyperFrames variables. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+  #pill { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #07080b; }
+  .stage { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; perspective: 1100px; }
+  .p { max-width: 1640px; padding: 44px 92px; border: 6px solid #f4f6f9; border-radius: 999px; background: rgba(8,10,14,0.75);
+       font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 72px; font-weight: 500; color: #f6f8fb; text-align: center; white-space: normal; overflow-wrap: break-word;
+       box-shadow: 0 0 28px rgba(255,255,255,0.28), 0 0 72px rgba(180,210,255,0.18), inset 0 0 24px rgba(255,255,255,0.14);
+       text-shadow: 0 0 22px rgba(255,255,255,0.45), 0 0 48px rgba(170,205,255,0.22); }
+  .note { position: absolute; top: 26px; right: 34px; font-family: Inter, "Helvetica Neue", Arial, sans-serif; font-size: 15px; color: rgba(235,238,244,0.5); letter-spacing: 0.04em; }
+  .grain { position: absolute; inset: 0; opacity: 0.06; background-image: radial-gradient(rgba(255,255,255,0.65) 0.75px, transparent 0); background-size: 3px 3px; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+</head>
+<body>
+<div id="pill" data-composition-id="pill" data-start="0" data-duration="3.1" data-width="1920" data-height="1080">
+  <div class="grain"></div>
+  <div class="note">Abstract visualization</div>
+  <div class="stage"><div class="p" id="p">the most famous painting</div></div>
+</div>
+<script>
+  const V = window.__hfVariables || {};
+  if (V.phrase) document.getElementById("p").textContent = String(V.phrase);
+  const D = 3.1;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#p", { autoAlpha: 0, scale: 0.86, rotationY: -18, rotationZ: -2 }, { autoAlpha: 1, scale: 1, rotationY: 6, rotationZ: 1, duration: 0.45, ease: "power3.out" }, 0);
+  tl.to("#p", { rotationY: -6, rotationZ: -1, scale: 1.04, duration: D - 0.75, ease: "sine.inOut" }, 0.45);
+  tl.to("#p", { autoAlpha: 0, duration: 0.2, ease: "power1.in" }, D - 0.25);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["pill"] = tl;
+</script>
+</body>
+</html>
