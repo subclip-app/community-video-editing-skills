@@ -1,0 +1,23 @@
+slug: zack-d-films-ai-video
+name: Zack D Films style AI video
+seoTitle: "Zack D Films AI Video: Make 3D What-Happens-If Story Reels With AI in Subclip"
+summary: "Zack D Films style AI video: a 3D what-happens-if story reel with cutaway shots, a laughing neighbor, a true fact and a twist, from AI stills and clips."
+category: 3d
+tags: [zack-d-films, zack-d-films-ai, 3d-explainer, what-happens-if, cutaway, story-reel, shorts, gpt-image-2, seedance, captions]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: Not stated
+upstream: { url: "https://dsrx.vercel.app/r/zack-style-explainer-skill", author: "Deser (@Deserclaude)", license: Not stated, note: "explainer3d-reel kit (The Claude 3D explainer skill) with no stated license, announced at https://x.com/Deserclaude/status/2131088324253344150. Rewritten in our own words; no prompts, scripts or code copied. Permission to adapt must be confirmed with the creator." }
+addedAt: 2026-12-11
+allowlist:
+  - code: external-provider
+    reason: "Model names (gpt-image-2, Seedance, Codex) describe Subclip's live list_ai_models catalog and the kit's origin; the workflow uses Subclip tools only and calls no outside provider."
+examples:
+  - file: examples/garage-garden-reference.mp4
+    caption: "Our example: garage roof garden, 26 s, 8 shots. Stills: gpt-image-2. 5 clips: seedance-1-5-pro 720p. Local voice. 154 credits."
+  - file: examples/garage-garden-stills-sheet.jpg
+    caption: "Our 8 gpt-image-2 stills, no redos: hook, haul, neighbor, sagging ceiling, car on the roof, steel posts, engineer, twist."
+  - file: examples/creator-stills-sheet.jpg
+    caption: "The creator's 19 stills for the kit's worked example, bury a shipping container as a bunker, made with gpt-image-2."
+examplesCredit: "Our reel was made in Subclip with this skill: gpt-image-2 stills, seedance-1-5-pro clips, local voice marius, short ukulele loop by reasanka (Freesound, CC0) and Subclip whooshes. Last image by Deser (@Deserclaude), from the kit."
