@@ -21,9 +21,15 @@ The visual style the kit copies is that of Vox (youtube.com/@Vox) and Johnny
 Harris (youtube.com/@johnnyharris). Their videos are only linked, never copied
 or re-hosted.
 
-Map data used by the skill at render time: Esri World Imagery and World Shaded
-Relief tiles (Esri terms apply; keep the on-screen credit) and Natural Earth
-borders through the world-atlas package (public domain).
+Map data used by default at render time, all openly licensed:
+- Sentinel-2 cloudless 2016 by EOX IT Services GmbH (https://cloudless.eox.at),
+  contains modified Copernicus Sentinel data 2016, Creative Commons Attribution
+  4.0 International. The on-screen credit line is required.
+- ASTER GDEM shaded relief (METI and NASA) and NASA Blue Marble through NASA
+  GIBS, under the NASA Earthdata data use policy (no restrictions).
+- Natural Earth borders through the world-atlas package (public domain).
+Esri basemaps appear in the kit only as an optional source; they are not open
+and need the user's own Esri license.
 
 Because no license is stated, the rights to adapt and redistribute the kit's
 ideas have not been granted in writing. Before relying on this skill, confirm

@@ -12,13 +12,13 @@ upstream: { url: "https://finnardley.com/kits", author: Finn Ardley, license: No
 addedAt: 2026-12-11
 allowlist:
   - code: external-provider
-    reason: "ElevenLabs is named only as a model in Subclip's live list_ai_models catalog (generate_speech), and Esri and Natural Earth are public map data credited on screen, not direct provider API calls."
+    reason: "ElevenLabs is named only as a model in Subclip's live list_ai_models catalog (generate_speech), and EOX Sentinel-2 cloudless, NASA GIBS and Natural Earth are open map data credited on screen, not direct provider API calls."
 examples:
   - file: examples/gibraltar-vox-map-reference.mp4
-    caption: "Our example: the Strait of Gibraltar, 25 s, six looks timed to a local voice. Esri imagery, Natural Earth borders. No AI model."
+    caption: "Our example: the Strait of Gibraltar, 25 s, six looks on a local voice. Sentinel-2 cloudless (CC BY) and NASA relief. No AI model."
   - file: examples/gibraltar-vox-map-contact-sheet.jpg
     caption: "Our example at one frame a second: satellite tilt, paper atlas, ships, photo split, the gap closing, the climax. No AI model."
   - file: examples/creator-taiwan-demo.mp4
     caption: "The creator's demo made with the original kit: the Taiwan Strait chip chokepoint, 34 s, by Finn Ardley (@finnardley)."
-examplesCredit: "Our example was made in Subclip with this skill: HyperFrames layers, local jean voice, Esri tiles, Natural Earth borders, NASA ISS photo (public domain), Journey of Discovery by ViraMiller (CC BY 4.0). The last video is by Finn Ardley, from x.com/finnardley/status/2131019245681050075."
+examplesCredit: "Our example: made in Subclip with this skill, local jean voice, Sentinel-2 cloudless 2016 by EOX (CC BY 4.0), ASTER relief via NASA GIBS, Natural Earth, NASA ISS photo, music by ViraMiller (CC BY 4.0). Last video: Finn Ardley (x.com/finnardley)."
 examplesKind: test

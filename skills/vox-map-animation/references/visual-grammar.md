@@ -4,9 +4,10 @@ A Vox map explainer changes look on every cut. Use each look at least once in a 
 
 ## 1. Tilted satellite with a shallow depth of field
 
-- Esri `World_Imagery` tiles on a flat plane tilted 30 to 46 degrees toward the horizon (CSS `perspective` on the camera, `rotateX` on the plane).
+- Sentinel-2 cloudless tiles (kit source `s2cloudless-2016`) on a flat plane tilted 30 to 46 degrees toward the horizon (CSS `perspective` on the camera, `rotateX` on the plane).
 - Blur the top and bottom bands slightly (`backdrop-filter: blur(5px to 6px)` with a fading mask) so the middle band is sharp, like a miniature. Never put text under the blur.
 - The camera moves slowly the whole cut: a push in and a small pan toward the subject. It never stops.
+- A flat dark sea (kit `sea`, `#0a2033` at 0.7 to 0.8) over the water hides the seams in open imagery and gives the deep Vox sea. Grade the tiles slightly down (`saturate(.92) brightness(.94)`).
 - Pins stand upright: they live inside the plane at the place's pixel, counter-rotate by the tilt and counter-scale by the zoom, so they never drift off their place.
 - Pins: a short dark label, a white stem and a small dot with a warm glow. One pin per idea; two or three at most.
 - A warm ring or a thin warm line marks the subject (the gap, the border).
@@ -15,7 +16,7 @@ A Vox map explainer changes look on every cut. Use each look at least once in a 
 
 - Pale blue sea (`#d9e3eb`), ivory land (`#f2efe7`), thin warm grey borders.
 - Muted fills that fade in on the word: terracotta `#c96c4c`, sage `#91ad61`, cobalt `#4d67ba`.
-- Real relief: Esri `World_Shaded_Relief` tiles multiplied at 0.32 to 0.38 opacity, clipped to the land shapes. This is what makes it look printed, not flat.
+- Real relief: ASTER GDEM greyscale shaded relief from NASA GIBS (kit source `aster-relief`), brightened (`brightness(1.3) contrast(1.6)`) and multiplied at about 0.55 opacity, clipped to the land shapes. This is what makes it look printed, not flat.
 - Labels: bold condensed capitals, white on a black strip, tilted 3 to 4 degrees.
 - Measurements: a thin black line between two verified points, with an amber label beside it, never on top of the gap.
 - For size comparisons, scale the comparison shape by the cosine of the latitudes so areas stay honest.

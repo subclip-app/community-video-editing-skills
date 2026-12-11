@@ -6,7 +6,7 @@ Adapted for Subclip from the free finn-vox-maps kit (https://finnardley.com/kits
 > Install from your terminal: `npx @subclip/community-skills install vox-map-animation`
 <!-- cli:end -->
 
-Map animation in the Vox and Johnny Harris style: one topic in, a 20 to 40 second documentary map explainer out. Real satellite imagery tilts in 3D with a soft depth of field, a printed-atlas paper map gets real hillshade and country fills on the spoken word, an archival photo sits beside words that pop in with the voice, thin white routes cross a grey map, and a giant number lands the ending. Every cut is a short HyperFrames layer in your Subclip project, built from real Esri tiles and Natural Earth borders, so it stays editable and renders the same in the cloud. No AI image or video model is needed.
+Map animation in the Vox and Johnny Harris style: one topic in, a 20 to 40 second documentary map explainer out. Real satellite imagery tilts in 3D with a soft depth of field, a printed-atlas paper map gets real hillshade and country fills on the spoken word, an archival photo sits beside words that pop in with the voice, thin white routes cross a grey map, and a giant number lands the ending. Every cut is a short HyperFrames layer in your Subclip project, built from openly licensed Sentinel-2 cloudless imagery (EOX, CC BY 4.0), NASA relief and Natural Earth borders, so it stays editable and renders the same in the cloud. No AI image or video model is needed.
 
 ## The format this copies
 
@@ -24,12 +24,12 @@ Tell your agent: "Use vox-map-animation to explain why the Strait of Hormuz matt
 - `references/visual-grammar.md`: the five looks.
 - `references/subclip-assembly.md`: the tool map, the layer contract and what we learned in our test.
 - `references/topic-starters.md`: topics that suit the format.
-- `kit/vox-map-kit.mjs`: writes tile grids, clipped country shapes and exact pixel points (Node 18, no dependencies).
+- `kit/vox-map-kit.mjs`: writes tile grids from open sources, clipped country shapes, a sea overlay and exact pixel points (Node 18, no dependencies). Esri is listed only as an optional source you must license yourself.
 - `kit/build-example.mjs` and `templates/`: the six layers of our Gibraltar film, ready to copy.
 
 ## Examples
 
-Our test of this skill in Subclip: [The Strait of Gibraltar](examples/gibraltar-vox-map-reference.mp4), 25 s with a local voice and music, and its [one second contact sheet](examples/gibraltar-vox-map-contact-sheet.jpg). Six cuts: a tilted satellite view with a ring on the strait, a paper atlas zoom to the 14 km gap, ships moving through the strait, the ISS photo with boxed words, a grey map where the gap closes and the sea turns to salt, and "6 million years ago". Voice: local `jean`. Imagery: Esri. Borders: Natural Earth. Photo: NASA (public domain). Music: Journey of Discovery by ViraMiller (CC BY 4.0). No AI model; the 1080p cloud render cost 6 credits. [Silent hero](preview.mp4).
+Our test of this skill in Subclip: [The Strait of Gibraltar](examples/gibraltar-vox-map-reference.mp4), 25 s with a local voice and music, and its [one second contact sheet](examples/gibraltar-vox-map-contact-sheet.jpg). Six cuts: a tilted satellite view with a ring on the strait, a paper atlas zoom to the 14 km gap, ships moving through the strait, the ISS photo with boxed words, a grey map where the gap closes and the sea turns to salt, and "6 million years ago". Voice: local `jean`. Imagery: Sentinel-2 cloudless 2016 by EOX (CC BY 4.0, contains modified Copernicus Sentinel data 2016). Relief: ASTER GDEM via NASA GIBS. Borders: Natural Earth. Photo: NASA (public domain). Music: Journey of Discovery by ViraMiller (CC BY 4.0). No AI model; the 1080p cloud render cost 6 credits. [Silent hero](preview.mp4).
 
 The creator's own demo, made with the original kit: [Taiwan Strait](examples/creator-taiwan-demo.mp4), by Finn Ardley, from his post.
 
@@ -41,12 +41,12 @@ Adapted for Subclip from the free finn-vox-maps kit by Finn Ardley (@finnardley,
 
 ## Examples
 
-<p align="center"><a href="examples/gibraltar-vox-map-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-map-animation/gibraltar-vox-map-reference.gif" alt="Our example: the Strait of Gibraltar, 25 s, six looks timed to a local voice. Esri imagery, Natural Earth borders. No AI model." width="480"></a><br><sub>Our example: the Strait of Gibraltar, 25 s, six looks timed to a local voice. Esri imagery, Natural Earth borders. No AI model. <a href="examples/gibraltar-vox-map-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/gibraltar-vox-map-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-map-animation/gibraltar-vox-map-reference.gif" alt="Our example: the Strait of Gibraltar, 25 s, six looks on a local voice. Sentinel-2 cloudless (CC BY) and NASA relief. No AI model." width="480"></a><br><sub>Our example: the Strait of Gibraltar, 25 s, six looks on a local voice. Sentinel-2 cloudless (CC BY) and NASA relief. No AI model. <a href="examples/gibraltar-vox-map-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/gibraltar-vox-map-contact-sheet.jpg" alt="Our example at one frame a second: satellite tilt, paper atlas, ships, photo split, the gap closing, the climax. No AI model." width="720"><br><sub>Our example at one frame a second: satellite tilt, paper atlas, ships, photo split, the gap closing, the climax. No AI model.</sub></p>
 
 <p align="center"><a href="examples/creator-taiwan-demo.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-map-animation/creator-taiwan-demo.gif" alt="The creator's demo made with the original kit: the Taiwan Strait chip chokepoint, 34 s, by Finn Ardley (@finnardley)." width="480"></a><br><sub>The creator's demo made with the original kit: the Taiwan Strait chip chokepoint, 34 s, by Finn Ardley (@finnardley). <a href="examples/creator-taiwan-demo.mp4">Play with sound</a></sub></p>
 
-<p align="center"><sub>Our example was made in Subclip with this skill: HyperFrames layers, local jean voice, Esri tiles, Natural Earth borders, NASA ISS photo (public domain), Journey of Discovery by ViraMiller (CC BY 4.0). The last video is by Finn Ardley, from x.com/finnardley/status/2131019245681050075.</sub></p>
+<p align="center"><sub>Our example: made in Subclip with this skill, local jean voice, Sentinel-2 cloudless 2016 by EOX (CC BY 4.0), ASTER relief via NASA GIBS, Natural Earth, NASA ISS photo, music by ViraMiller (CC BY 4.0). Last video: Finn Ardley (x.com/finnardley).</sub></p>
 
 <!-- examples:end -->

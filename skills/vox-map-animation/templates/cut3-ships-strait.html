@@ -23,7 +23,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
 .vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 56%,rgba(8,10,14,.45) 100%)}
 .sky{position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(#cdd6dc,#8d9aa3 60%,rgba(141,154,163,0))}
 .credit{position:absolute;right:22px;bottom:14px;font-size:13px;color:rgba(255,255,255,.72);letter-spacing:.02em}
-.tiles img{filter:saturate(1.05) contrast(1.08)}
+.tiles img{filter:saturate(.92) brightness(.94)}
 .ship{position:absolute;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:0 0 10px 3px rgba(255,251,235,.85)}
 #stat{position:absolute;left:0;right:0;top:70px;display:flex;justify-content:center;align-items:baseline;gap:20px;white-space:nowrap}
 .kbig{background:#f6f2e8;color:#b52b27;font-weight:900;font-size:110px;line-height:1;padding:6px 22px 10px;border-radius:3px;box-shadow:0 14px 36px rgba(0,0,0,.38)}
@@ -32,91 +32,94 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
 <body><div id="scene" data-composition-id="cut3" data-start="0" data-duration="4.6" data-width="1920" data-height="1080">
 <div class="sky"></div><div class="cam"><div class="plane" style="width:3072px;height:1792px">
 <div class="tiles" style="position:absolute;left:0;top:0;display:grid;grid-template-columns:repeat(12,256px)">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/242">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/243">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/244">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/245">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/246">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/247">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/248">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/249">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/250">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/251">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/252">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/197/253">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/242">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/243">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/244">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/245">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/246">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/247">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/248">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/249">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/250">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/251">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/252">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/198/253">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/242">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/243">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/244">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/245">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/246">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/247">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/248">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/249">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/250">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/251">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/252">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/199/253">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/242">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/243">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/244">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/245">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/246">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/247">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/248">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/249">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/250">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/251">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/252">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/200/253">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/242">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/243">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/244">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/245">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/246">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/247">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/248">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/249">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/250">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/251">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/252">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/201/253">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/242">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/243">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/244">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/245">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/246">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/247">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/248">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/249">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/250">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/251">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/252">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/202/253">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/242">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/243">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/244">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/245">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/246">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/247">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/248">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/249">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/250">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/251">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/252">
-<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/203/253">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/242.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/243.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/244.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/245.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/246.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/247.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/248.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/249.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/250.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/251.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/252.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/197/253.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/242.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/243.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/244.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/245.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/246.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/247.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/248.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/249.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/250.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/251.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/252.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/198/253.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/242.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/243.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/244.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/245.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/246.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/247.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/248.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/249.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/250.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/251.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/252.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/199/253.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/242.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/243.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/244.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/245.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/246.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/247.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/248.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/249.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/250.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/251.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/252.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/200/253.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/242.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/243.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/244.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/245.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/246.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/247.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/248.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/249.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/250.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/251.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/252.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/201/253.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/242.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/243.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/244.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/245.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/246.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/247.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/248.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/249.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/250.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/251.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/252.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/202/253.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/242.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/243.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/244.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/245.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/246.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/247.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/248.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/249.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/250.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/251.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/252.jpg">
+<img alt="" src="https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/9/203/253.jpg">
 </div>
+<svg class="ov" width="3072" height="1792" style="overflow:visible"><defs><filter id="seaBlur" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="3"/></filter><mask id="seaMask" maskUnits="userSpaceOnUse" x="0" y="0" width="3072" height="1792"><rect x="0" y="0" width="3072" height="1792" fill="#fff"/><g fill="#000" filter="url(#seaBlur)"><path d="M3468 -520L3510 -368L3535 -324L3572 -288L3592 -279L3592 -166L3565 -145L3446 -76L3395 -21L3384 32L3349 56L3336 130L3315 179L3309 195L3287 233L3285 259L3321 297L3303 313L3285 320L3243 324L3101 329L2987 408L2929 479L2878 610L2815 687L2788 701L2745 667L2691 662L2638 674L2612 700L2569 715L2527 702L2438 695L2397 697L2334 718L2281 704L2190 697L1993 713L1970 722L1945 754L1882 809L1788 812L1701 847L1680 870L1644 932L1632 977L1625 978L1616 967L1602 970L1595 1005L1562 1021L1536 1026L1469 998L1414 956L1385 954L1338 888L1317 845L1303 801L1305 783L1301 768L1259 750L1249 708L1280 655L1305 631L1321 625L1283 627L1256 662L1220 606L1077 496L1086 472L1085 458L1062 487L1045 495L971 490L887 504L865 389L854 345L852 317L874 252L898 225L929 170L968 123L1009 113L1027 105L1042 70L1051 40L1045 36L997 43L911 -85L913 -106L924 -137L932 -175L933 -206L955 -232L989 -258L1018 -295L1033 -332L1037 -366L1020 -389L972 -402L924 -498L920 -520Z"/>
+<path d="M920 -520L924 -498L972 -402L1020 -389L1037 -366L1033 -332L1018 -295L989 -258L955 -232L933 -206L932 -175L924 -137L913 -106L911 -85L997 43L1045 36L1051 40L1042 70L1027 105L1009 113L968 123L929 170L898 225L874 252L852 317L854 345L865 389L887 504L856 508L731 583L693 583L621 550L495 539L453 530L402 551L363 550L330 578L308 570L334 509L375 388L373 314L383 250L372 186L351 146L379 41L376 -13L351 -80L428 -70L404 -97L380 -114L358 -110L338 -111L272 -85L240 -76L229 -81L233 -123L216 -178L242 -193L274 -197L300 -220L316 -247L307 -293L330 -338L383 -376L355 -370L324 -346L274 -262L258 -219L215 -205L177 -198L158 -203L135 -213L132 -245L135 -270L151 -320L156 -392L179 -455L177 -473L170 -498L189 -520Z"/>
+<path d="M2776 1439L2786 1472L2807 1498L2885 1559L2931 1595L2932 1609L2916 1639L2911 1659L2923 1682L2950 1708L2953 1721L2946 1737L2932 1765L2962 1850L2967 1932L2959 1990L2959 2023L2963 2051L2990 2117L2973 2226L2992 2284L3008 2312L432 2312L455 2282L485 2254L562 2201L831 2085L983 2002L1072 1941L1124 1869L1271 1585L1415 1182L1427 1134L1491 1121L1537 1115L1574 1101L1619 1069L1662 1082L1641 1103L1641 1153L1671 1211L1725 1277L1823 1360L1899 1393L2008 1413L2134 1377L2205 1376L2240 1361L2277 1384L2349 1391L2417 1379L2469 1344L2502 1304L2507 1324L2509 1345L2519 1358L2539 1409L2551 1428L2590 1425L2624 1435L2701 1430L2776 1439Z"/></g></mask></defs><rect x="0" y="0" width="3072" height="1792" fill="#0a2033" opacity="0.7" mask="url(#seaMask)"/></svg>
 <svg class="ov" width="3072" height="1792">
 <polyline points="889.7,1163.9 1326.6,1101.1 1545.1,1067.3 1727.1,1049.4 2164.1,1015.6" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-dasharray="10 12"/>
 <polyline points="2164.1,961.5 1727.1,1024.6 1545.1,1042.6 1326.6,1044.9 889.7,948" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-dasharray="10 12"/>
@@ -124,7 +127,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
 <div class="ship" id="s0"></div><div class="ship" id="s1"></div><div class="ship" id="s2"></div><div class="ship" id="s3"></div><div class="ship" id="s4"></div><div class="ship" id="s5"></div><div class="ship" id="s6"></div><div class="ship" id="s7"></div><div class="ship" id="s8"></div><div class="ship" id="s9"></div><div class="ship" id="s10"></div><div class="ship" id="s11"></div><div class="ship" id="s12"></div><div class="ship" id="s13"></div><div class="ship" id="s14"></div><div class="ship" id="s15"></div>
 </div></div><div class="dof-top"></div><div class="dof-bot"></div><div class="vig"></div>
 <div id="stat"><span class="kbig">300</span><span class="ksub">ships a day</span></div>
-<div class="credit">Imagery: Esri, Maxar, Earthstar Geographics</div>
+<div class="credit">Imagery: Sentinel-2 cloudless 2016 by EOX, CC BY 4.0 (contains modified Copernicus Sentinel data 2016)</div>
 </div>
 <script>
 

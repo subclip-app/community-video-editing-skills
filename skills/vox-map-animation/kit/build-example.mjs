@@ -3,7 +3,11 @@
 // validate_runtime_layer_source and add_runtime_layer (kind "hyperframes", full frame).
 //   node kit/build-example.mjs <out-folder> <photo-url-from-list_editor_assets>
 import fs from "node:fs";
-import { grid, project, tilesHtml, shapesSvg } from "./vox-map-kit.mjs";
+import { grid, project, tilesHtml, shapesSvg, seaSvg, SOURCES, DEFAULT_IMAGERY, DEFAULT_RELIEF } from "./vox-map-kit.mjs";
+
+const IMAGERY = process.argv[4] || DEFAULT_IMAGERY;
+const CREDIT = SOURCES[IMAGERY].credit;
+const SAT_CREDIT = `<div class="credit">${CREDIT}</div>`;
 
 const OUT = process.argv[2] || "layers";
 fs.mkdirSync(OUT, { recursive: true });
@@ -79,12 +83,13 @@ const CIRES = [-5.476, 35.912]; // Point Cires, Morocco
   const [sx, sy] = project(g, ...STRAIT);
   const f0 = project(g, -3.2, 37.4), f1 = project(g, -4.2, 36.0);
   const body = `<div class="sky"></div><div class="cam"><div class="plane" style="width:${g.width}px;height:${g.height}px">
-${tilesHtml(g, "World_Imagery")}
+${tilesHtml(g, IMAGERY)}
+${seaSvg(g, await shapesSvg(g, bbox, ["Spain", "Portugal", "Morocco", "Algeria", "France"], 10), "#0a2033", 0.8)}
 <div class="ringd" id="ring" style="left:${sx - 70}px;top:${sy - 70}px"></div>
 ${pinHtml("pEurope", project(g, -3.7, 40.2), "Europe", "")}
 ${pinHtml("pAfrica", project(g, -5.0, 34.4), "Africa", "")}
-</div></div><div class="dof-top"></div><div class="dof-bot"></div><div class="vig"></div><div class="credit">Imagery: Esri, Maxar, Earthstar Geographics</div>`;
-  const css = `.tiles img{filter:saturate(1.08) contrast(1.06)}.ringd{position:absolute;width:140px;height:140px;border-radius:50%;border:6px solid #fffbeb;box-shadow:0 0 14px #f97316,inset 0 0 10px #f97316}`;
+</div></div><div class="dof-top"></div><div class="dof-bot"></div><div class="vig"></div>${SAT_CREDIT}`;
+  const css = `.tiles img{filter:saturate(.92) brightness(.94)}.ringd{position:absolute;width:140px;height:140px;border-radius:50%;border:6px solid #fffbeb;box-shadow:0 0 14px #f97316,inset 0 0 10px #f97316}`;
   const js = CAM_JS.replace("CAM0", `{fx:${f0[0]},fy:${f0[1]},pitch:32,s:1.12}`) + `
 tl.to(cam,{fx:${f1[0]},fy:${f1[1]},pitch:40,s:1.3,duration:3.8,ease:'power1.inOut'},0);
 tl.fromTo('#pEurope',{autoAlpha:0,y:14},{autoAlpha:1,y:0,duration:0.4,ease:'power2.out'},1.0);
@@ -103,7 +108,7 @@ window.__timelines['cut1'] = tl;`;
   const [ox, oy] = project(g, ...OLIVEROS), [cx, cy] = project(g, ...CIRES);
   const [mx, my] = [(ox + cx) / 2, (oy + cy) / 2];
   const f0 = project(g, -5.4, 36.4), f1 = project(g, -5.52, 35.98);
-  const relief = tilesHtml(g, "World_Shaded_Relief").replace('grid-template-columns', 'clip-path:url(#landclip);mix-blend-mode:multiply;opacity:.38;grid-template-columns');
+  const relief = tilesHtml(g, DEFAULT_RELIEF).replace('grid-template-columns', 'clip-path:url(#landclip);mix-blend-mode:multiply;opacity:.55;filter:brightness(1.3) contrast(1.6);grid-template-columns');
   const lbl = (id, p, text, rot) => `<div class="pin" style="left:${p[0]}px;top:${p[1]}px"><div class="pin-in"><div class="pop" id="${id}"><div class="strip" style="transform:rotate(${rot}deg)">${text}</div></div></div></div>`;
   const body = `<div class="cam"><div class="plane" style="width:${g.width}px;height:${g.height}px;background:#d9e3eb">
 <svg class="ov" width="${g.width}" height="${g.height}">
@@ -120,7 +125,7 @@ ${lbl("lStrait", project(g, -5.3, 36.32), "Strait of Gibraltar", -4)}
 ${lbl("lSpain", project(g, -5.25, 36.42), "Spain", -3)}
 ${lbl("lMorocco", project(g, -5.8, 35.35), "Morocco", -3)}
 <div class="pin" style="left:${mx + 51}px;top:${my - 10}px"><div class="pin-in"><div class="pop" id="lKm"><div class="pill amber">14 km</div></div></div></div>
-</div></div><div class="vig" style="opacity:.25"></div><div class="credit" style="color:rgba(20,22,26,.6)">Relief: Esri. Borders: Natural Earth</div>`;
+</div></div><div class="vig" style="opacity:.25"></div><div class="credit" style="color:rgba(20,22,26,.6)">${SOURCES[DEFAULT_RELIEF].credit}. Borders: Natural Earth</div>`;
   const css = `.strip{background:#111;color:#fff;font-weight:900;font-size:40px;letter-spacing:.06em;text-transform:uppercase;padding:4px 18px 6px;white-space:nowrap}`;
   const js = CAM_JS.replace("CAM0", `{fx:${f0[0]},fy:${f0[1]},pitch:0,s:1.0}`) + `
 tl.to(cam,{fx:${f1[0]},fy:${f1[1]},s:2.3,duration:4.5,ease:'power2.inOut'},0);
@@ -148,7 +153,8 @@ window.__timelines['cut2'] = tl;`;
   for (let i = 0; i < 8; i++) ships.push({ lane: "W", p0: i / 8 + 0.03 });
   const f0 = project(g, -5.85, 36.05), f1 = project(g, -5.55, 35.97);
   const body = `<div class="sky"></div><div class="cam"><div class="plane" style="width:${g.width}px;height:${g.height}px">
-${tilesHtml(g, "World_Imagery")}
+${tilesHtml(g, IMAGERY)}
+${seaSvg(g, await shapesSvg(g, bbox, ["Spain", "Portugal", "Morocco"], 6), "#0a2033", 0.7)}
 <svg class="ov" width="${g.width}" height="${g.height}">
 <polyline points="${laneE.map((p) => p.join(",")).join(" ")}" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-dasharray="10 12"/>
 <polyline points="${laneW.map((p) => p.join(",")).join(" ")}" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-dasharray="10 12"/>
@@ -156,8 +162,8 @@ ${tilesHtml(g, "World_Imagery")}
 ${ships.map((sh, i) => `<div class="ship" id="s${i}"></div>`).join("")}
 </div></div><div class="dof-top"></div><div class="dof-bot"></div><div class="vig"></div>
 <div id="stat"><span class="kbig">300</span><span class="ksub">ships a day</span></div>
-<div class="credit">Imagery: Esri, Maxar, Earthstar Geographics</div>`;
-  const css = `.tiles img{filter:saturate(1.05) contrast(1.08)}
+${SAT_CREDIT}`;
+  const css = `.tiles img{filter:saturate(.92) brightness(.94)}
 .ship{position:absolute;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:0 0 10px 3px rgba(255,251,235,.85)}
 #stat{position:absolute;left:0;right:0;top:70px;display:flex;justify-content:center;align-items:baseline;gap:20px;white-space:nowrap}
 .kbig{background:#f6f2e8;color:#b52b27;font-weight:900;font-size:110px;line-height:1;padding:6px 22px 10px;border-radius:3px;box-shadow:0 14px 36px rgba(0,0,0,.38)}
@@ -194,10 +200,11 @@ window.__timelines['cut3'] = tl;`;
   const f = project(g, -4, 36.5);
   const words = [["The", 0.26], ["Mediterranean", 0.58], ["loses", 1.08], ["more water", 1.34, "box"], ["to", 1.84], ["the sun", 1.96, "box"], ["than", 2.36], ["its", 2.52], ["rivers", 2.74], ["can", 2.98], ["replace.", 3.3, "dark"]];
   const wordHtml = words.map(([w, t, k], i) => `<span class="${k === "box" ? "kbox" : k === "dark" ? "kbox dark" : "kw"}" id="w${i}">${w}</span>`).join(" ");
-  const body = `<div class="cam"><div class="plane" style="width:${g.width}px;height:${g.height}px">${tilesHtml(g, "World_Imagery")}</div></div>
+  const body = `<div class="cam"><div class="plane" style="width:${g.width}px;height:${g.height}px">${tilesHtml(g, IMAGERY)}</div></div>
 <div class="wash"></div><div class="vig"></div>
 <div class="split"><div class="frame"><img id="photo" src="${PHOTO}" alt=""><div class="cap">Strait of Gibraltar from the ISS, 2015. NASA</div></div>
-<div class="copy">${wordHtml}</div></div>`;
+<div class="copy">${wordHtml}</div></div>
+${SAT_CREDIT}`;
   const css = `.tiles img{filter:grayscale(.6) brightness(.8)}
 .wash{position:absolute;inset:0;background:rgba(145,42,36,.82)}
 .split{position:absolute;inset:0;display:flex;align-items:center;padding:0 88px;gap:64px}
@@ -226,7 +233,7 @@ window.__timelines['cut4'] = tl;`;
   const d = "M" + route.map((p) => p.join(",")).join("L");
   const f0 = project(g, -4.5, 37.6), f1 = project(g, -3.4, 37.2);
   const body = `<div class="sky" style="background:linear-gradient(#59626a,#2a3036 60%,rgba(42,48,54,0))"></div><div class="cam"><div class="plane" style="width:${g.width}px;height:${g.height}px">
-${tilesHtml(g, "World_Imagery")}
+${tilesHtml(g, IMAGERY)}
 <svg class="ov" width="${g.width}" height="${g.height}">
 <defs><linearGradient id="fadeN" gradientUnits="userSpaceOnUse" x1="0" y1="${sy - 420}" x2="0" y2="${sy - 280}"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="seaMask"><rect x="${sx + 12}" y="0" width="${g.width}" height="${g.height}" fill="url(#fadeN)"/><g fill="#000">${land.replace(/class="land" data-name="\w+" /g, "")}</g></mask></defs>
 <rect id="salt" x="0" y="0" width="${g.width}" height="${g.height}" fill="#f1ece0" mask="url(#seaMask)"/>
@@ -236,7 +243,7 @@ ${tilesHtml(g, "World_Imagery")}
 </svg>
 ${pinHtml("pAtl", project(g, -10.5, 36.4), "Atlantic", "blue")}
 </div></div><div class="vig"></div>
-<div class="head">Close the gap</div><div class="credit">Imagery: Esri, Maxar, Earthstar Geographics</div>`;
+<div class="head">Close the gap</div>${SAT_CREDIT}`;
   const css = `.tiles img{filter:grayscale(.92) contrast(1.28) brightness(.74)}
 .head{position:absolute;left:0;right:0;top:64px;text-align:center;font-family:"VoxSerif",Georgia,serif;font-style:italic;font-weight:600;font-size:72px;color:#f4f1ea;white-space:nowrap}`;
   const js = CAM_JS.replace("CAM0", `{fx:${f0[0]},fy:${f0[1]},pitch:38,s:1.65}`) + `
@@ -260,13 +267,13 @@ window.__timelines['cut5'] = tl;`;
   const c = project(g, 15, 36.5);
   const f0 = project(g, 10, 38.5), f1 = project(g, 15, 37.5);
   const body = `<div class="sky" style="background:linear-gradient(#3a1714,#1e0d0b 60%,rgba(30,13,11,0))"></div><div class="cam"><div class="plane" style="width:${g.width}px;height:${g.height}px">
-${tilesHtml(g, "World_Imagery")}
+${tilesHtml(g, IMAGERY)}
 <div id="ringE" style="position:absolute;left:${c[0] - 750}px;top:${c[1] - 280}px;width:1500px;height:560px;border-radius:50%;border:6px dashed #fff"></div>
 </div></div>
 <div class="wash"></div><div class="vig"></div>
 <div class="climax"><div class="big" id="big">6 million</div><div class="sub" id="sub">years ago</div>
 <div class="tags"><span class="tag" id="t1">The Messinian salinity crisis</span><span class="tag red" id="t2">a desert of salt.</span></div></div>
-<div class="credit">Imagery: Esri, Maxar, Earthstar Geographics</div>`;
+${SAT_CREDIT}`;
   const css = `.tiles img{filter:grayscale(.5) contrast(1.15) brightness(.85)}
 .wash{position:absolute;inset:0;background:rgba(145,42,36,.62);mix-blend-mode:multiply}
 .climax{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}

@@ -5,7 +5,9 @@
 // Zero dependencies, Node 18 or newer. It only reads public map data; it never
 // writes outside the --out file you give it.
 //
-//   node kit/vox-map-kit.mjs tiles  --service World_Imagery --z 7 --bbox -14,28,12,46 [--out tiles.html]
+//   node kit/vox-map-kit.mjs tiles  [--source s2cloudless-2016] --z 7 --bbox -14,28,12,46 [--out tiles.html]
+//   node kit/vox-map-kit.mjs sea    --z 7 --bbox -14,28,12,46 [--names Spain,Morocco] [--color #0b2236] [--opacity 0.8] [--bleed 256] [--out sea.svg]
+//   node kit/vox-map-kit.mjs sources
 //   node kit/vox-map-kit.mjs shapes --z 7 --bbox -14,28,12,46 [--names Spain,Morocco] [--tol 3] [--out shapes.svg]
 //   node kit/vox-map-kit.mjs point  --z 7 --bbox -14,28,12,46 -5.60 36.01
 //
@@ -17,7 +19,29 @@ import fs from "node:fs";
 
 const TILE = 256;
 const ATLAS_URL = "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json";
-const SERVICES = new Set(["World_Imagery", "World_Shaded_Relief", "World_Physical_Map", "World_Terrain_Base"]);
+// Open tile sources (default) and optional ones the user must license first.
+// {z} {y} {x} are filled per tile. maxZoom is the deepest level the source serves.
+export const SOURCES = {
+  // Sentinel-2 cloudless 2016 by EOX, CC BY 4.0 (only the 2016 and 2017 layers are CC BY; later years are non-commercial).
+  "s2cloudless-2016": { url: "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg", maxZoom: 14,
+    credit: "Imagery: Sentinel-2 cloudless 2016 by EOX, CC BY 4.0 (contains modified Copernicus Sentinel data 2016)" },
+  "s2cloudless-2017": { url: "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2017_3857/default/g/{z}/{y}/{x}.jpg", maxZoom: 14,
+    credit: "Imagery: Sentinel-2 cloudless 2017 by EOX, CC BY 4.0 (contains modified Copernicus Sentinel data 2017)" },
+  // NASA GIBS, NASA Earthdata data use policy (no restrictions; credit NASA).
+  "aster-relief": { url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/ASTER_GDEM_Greyscale_Shaded_Relief/default/GoogleMapsCompatible_Level12/{z}/{y}/{x}.jpg", maxZoom: 12,
+    credit: "Relief: ASTER GDEM (METI and NASA) via NASA GIBS" },
+  "bluemarble-relief": { url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_ShadedRelief/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg", maxZoom: 8,
+    credit: "Relief: NASA Blue Marble via NASA GIBS" },
+  "bluemarble": { url: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_NextGeneration/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg", maxZoom: 8,
+    credit: "Imagery: NASA Blue Marble via NASA GIBS" },
+  // Optional, NOT open: Esri basemaps need an ArcGIS account and Esri's terms for commercial use. License them yourself.
+  "esri-imagery": { url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", maxZoom: 18, licensed: true,
+    credit: "Imagery: Esri, Maxar, Earthstar Geographics" },
+  "esri-relief": { url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}", maxZoom: 13, licensed: true,
+    credit: "Relief: Esri" },
+};
+export const DEFAULT_IMAGERY = "s2cloudless-2016";
+export const DEFAULT_RELIEF = "aster-relief";
 
 export function lonLatToWorld(lon, lat, z) {
   const n = 2 ** z;
@@ -41,16 +65,30 @@ export function project(g, lon, lat) {
   return [+(x - g.x0 * TILE).toFixed(1), +(y - g.y0 * TILE).toFixed(1)];
 }
 
-export function tilesHtml(g, service, cls = "tiles") {
+export function tilesHtml(g, source = DEFAULT_IMAGERY, cls = "tiles") {
   // One CSS grid of tile images, row by row. Style .tiles img {width:256px;height:256px;display:block}.
-  if (!SERVICES.has(service)) throw new Error(`Unknown service ${service}`);
+  const src = SOURCES[source];
+  if (!src) throw new Error(`Unknown source ${source}. Use one of: ${Object.keys(SOURCES).join(", ")}`);
+  if (g.z > src.maxZoom) throw new Error(`${source} stops at zoom ${src.maxZoom}`);
+  if (src.licensed) console.error(`Note: ${source} is not openly licensed. Use it only with your own license.`);
   const n = 2 ** g.z, out = [];
   for (let r = 0; r < g.rows; r++) {
     for (let c = 0; c < g.cols; c++) {
-      out.push(`<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/${service}/MapServer/tile/${g.z}/${g.y0 + r}/${(g.x0 + c) % n}">`);
+      out.push(`<img alt="" src="${src.url.replace("{z}", g.z).replace("{y}", g.y0 + r).replace("{x}", (g.x0 + c) % n)}">`);
     }
   }
   return `<div class="${cls}" style="position:absolute;left:0;top:0;display:grid;grid-template-columns:repeat(${g.cols},256px)">\n${out.join("\n")}\n</div>`;
+}
+
+export function seaSvg(g, land, color = "#0b2236", opacity = 0.8, id = "sea", bleed = 0) {
+  // A flat sea colour over the water only (land shapes cut out, edge softened). It hides the
+  // seams between deep-water and coastal mosaics in open imagery and gives the dark Vox sea.
+  // bleed: extra tiles you added left of and above the plane (in pixels), so they get sea too.
+  const x = -bleed, y = -bleed, w = g.width + bleed, h = g.height + bleed;
+  return `<svg class="ov" width="${g.width}" height="${g.height}" style="overflow:visible"><defs><filter id="${id}Blur" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="3"/></filter>` +
+    `<mask id="${id}Mask" maskUnits="userSpaceOnUse" x="${x}" y="${y}" width="${w}" height="${h}"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fff"/>` +
+    `<g fill="#000" filter="url(#${id}Blur)">${land.replace(/ class="land" data-name="[^"]*"/g, "")}</g></mask></defs>` +
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${color}" opacity="${opacity}" mask="url(#${id}Mask)"/></svg>`;
 }
 
 function decodeArcs(topo) {
@@ -121,7 +159,7 @@ export async function shapesSvg(g, bbox, names, tol = 3) {
       for (const ring of poly) {
         const pts = ringCoords(arcs, ring);
         if (!pts.some(([lo, la]) => lo > lonMin - pad && lo < lonMax + pad && la > latMin - pad && la < latMax + pad)) continue;
-        const m = 64; // keep a margin so strokes at the edge stay hidden
+        const m = 520; // keep a margin past the plane so bleed tiles and strokes stay covered
         const clipped = clipRect(pts.map(([lo, la]) => project(g, lo, la)), -m, -m, g.width + m, g.height + m);
         if (clipped.length < 3) continue;
         const px = simplify(clipped.map((p) => p.map(Math.round)), tol);
@@ -146,6 +184,10 @@ function args(argv) {
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split("/").pop())) {
   const [cmd, ...rest] = process.argv.slice(2);
   const a = args(rest);
+  if (cmd === "sources") {
+    for (const [k, v] of Object.entries(SOURCES)) console.log(`${k}${v.licensed ? " (needs your own license)" : ""}: max zoom ${v.maxZoom}. ${v.credit}`);
+    process.exit(0);
+  }
   const bbox = (a.bbox || "").split(",").map(Number);
   const z = Number(a.z || 7);
   if (bbox.length !== 4 || bbox.some(Number.isNaN)) {
@@ -156,13 +198,16 @@ if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split("/").pop()
   const write = (text) => (a.out ? fs.writeFileSync(a.out, text) : process.stdout.write(text + "\n"));
   if (cmd === "tiles") {
     console.error(JSON.stringify(g));
-    write(tilesHtml(g, a.service || "World_Imagery"));
+    write(tilesHtml(g, a.source || DEFAULT_IMAGERY));
+    console.error("On-screen credit: " + SOURCES[a.source || DEFAULT_IMAGERY].credit);
   } else if (cmd === "shapes") {
     write(await shapesSvg(g, bbox, a.names ? a.names.split(",") : null, Number(a.tol || 3)));
+  } else if (cmd === "sea") {
+    write(seaSvg(g, await shapesSvg(g, bbox, a.names ? a.names.split(",") : null, Number(a.tol || 4)), a.color || "#0b2236", Number(a.opacity || 0.8), "sea", Number(a.bleed || 0)));
   } else if (cmd === "point") {
     console.log(JSON.stringify(project(g, Number(a._[0]), Number(a._[1]))));
   } else {
-    console.error("Commands: tiles, shapes, point");
+    console.error("Commands: sources, tiles, shapes, sea, point");
     process.exit(1);
   }
 }

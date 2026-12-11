@@ -25,12 +25,12 @@ Finn Ardley ([@finnardley](https://x.com/finnardley)) turned that look into a fr
 ## Rules for every film
 
 - **Cut every 2.5 to 5.5 seconds** and change the look on each cut. Never hold one flat map for 8 seconds.
-- **Real geography only.** Satellite and relief from Esri tiles, borders from Natural Earth, places from verified coordinates. Never draw a coastline by hand.
+- **Real geography only, openly licensed.** Satellite from Sentinel-2 cloudless 2016 by EOX (CC BY 4.0), relief from NASA's ASTER GDEM shaded relief (NASA GIBS), borders from Natural Earth (public domain), places from verified coordinates. Never draw a coastline by hand.
 - **Never show the edge of the map.** Pad every map area well past what the camera sees (6 to 15 degrees on wide shots), keep the camera scale high enough that the plane fills the frame, and check the widest, most tilted moment of each cut.
 - **Every word on screen lands on the spoken word**, from real word times, never guessed. Pins, labels, country fills and boxed words start on the syllable (within about 0.05 s).
 - **No sci-fi HUD.** No fake clocks, coordinates in corners or scanning lines. Thin crisp lines, not thick neon.
 - **Calm, curious, no hype.** No exclamation marks in the script.
-- **Credit the map data on screen** in a small line ("Imagery: Esri, Maxar, Earthstar Geographics", "Relief: Esri. Borders: Natural Earth").
+- **Credit the map data on screen** in a small line. CC BY 4.0 requires it: "Imagery: Sentinel-2 cloudless 2016 by EOX, CC BY 4.0 (contains modified Copernicus Sentinel data 2016)", and "Relief: ASTER GDEM (METI and NASA) via NASA GIBS. Borders: Natural Earth". `node kit/vox-map-kit.mjs sources` prints the line for each source.
 
 ## Step 1: Ask what is missing, in one message, then wait
 
@@ -56,7 +56,8 @@ Skip what the creator already gave.
 
 The layers cannot load map libraries or build DOM at run time, so map markup is written once, as static HTML. Use the kit:
 
-- `node kit/vox-map-kit.mjs tiles --service World_Imagery --z 7 --bbox lonMin,latMin,lonMax,latMax` prints the satellite tile grid (`World_Shaded_Relief` for hillshade).
+- `node kit/vox-map-kit.mjs tiles --z 7 --bbox lonMin,latMin,lonMax,latMax` prints the satellite tile grid (default source `s2cloudless-2016`; `--source aster-relief` for hillshade).
+- `node kit/vox-map-kit.mjs sea --z 7 --bbox ... --names Spain,Portugal,Morocco` prints a flat dark sea over the water. Open imagery has visible seams between coastal and deep-water mosaics; this hides them and gives the dark Vox sea.
 - `node kit/vox-map-kit.mjs shapes --z 8 --bbox ... --names Spain,Morocco` prints country shapes from Natural Earth (world-atlas 50m), clipped and simplified, in the same pixel space.
 - `node kit/vox-map-kit.mjs point --z 7 --bbox ... <lon> <lat>` gives the exact pixel of a place, for pins, routes and the camera.
 
@@ -99,13 +100,15 @@ A calm documentary bed from `search_public_audio` at about 0.2 volume, fade in 0
 
 ## Limits
 
-- Esri tiles are loaded from Esri's public tile service while the layer renders. Esri's terms apply to that imagery; for commercial use check them, keep the on-screen credit, or swap in imagery the creator owns.
+- Default imagery is openly licensed and free for commercial videos with the on-screen credit: Sentinel-2 cloudless 2016 by EOX (CC BY 4.0; only the 2016 and 2017 layers are CC BY, later years are non-commercial unless you buy an EOX license) and NASA GIBS layers (NASA Earthdata data use policy, no restrictions). Tiles load from tiles.maps.eox.at and gibs.earthdata.nasa.gov while the layer renders.
+- Sentinel-2 cloudless is 10 m imagery: sharp to about zoom 13. NASA Blue Marble (`bluemarble`, `bluemarble-relief`) stops at zoom 8.
+- Esri World Imagery and World Shaded Relief (`esri-imagery`, `esri-relief`) are listed as optional sources only. They are not open: Esri's terms restrict exporting tiles and commercial basemap use needs an ArcGIS account. Use them only if you hold that license yourself.
 - Natural Earth 50m borders are good to city scale, not street scale.
 - Disputed borders: say whose line you show, and record the source in the brief.
 
 ## Reference
 
-Our test film: [Strait of Gibraltar, 25 s](examples/gibraltar-vox-map-reference.mp4) and its [one second contact sheet](examples/gibraltar-vox-map-contact-sheet.jpg). All six looks, a local `jean` voice, real Esri imagery and relief, Natural Earth borders, a public domain NASA photo, CC BY music. No AI image or video model.
+Our test film: [Strait of Gibraltar, 25 s](examples/gibraltar-vox-map-reference.mp4) and its [one second contact sheet](examples/gibraltar-vox-map-contact-sheet.jpg). All six looks, a local `jean` voice, Sentinel-2 cloudless 2016 imagery by EOX (CC BY 4.0), ASTER GDEM relief via NASA GIBS, Natural Earth borders, a public domain NASA photo, CC BY music. No AI image or video model.
 
 ---
 
