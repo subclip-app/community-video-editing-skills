@@ -1,0 +1,153 @@
+<!doctype html>
+<!-- Starter layer from the fern-animation-3d-documentary skill (Subclip community skills, MIT). Example content: the 1911 Mona Lisa theft. Pass your own text and timings as HyperFrames variables. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+  #cutaway { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #07080b; }
+  #gl { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
+  .vig { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 46%, rgba(4,5,8,0.72) 100%); }
+  .tag { position: absolute; left: 0; top: 0; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 22px; font-weight: 700; letter-spacing: 0.14em; padding: 9px 18px; border-radius: 3px; background: rgba(7,9,14,0.9); color: #f8fafc; border: 1.5px solid rgba(255,255,255,0.4); white-space: nowrap; opacity: 0; }
+  .amber { border-color: #facc15; color: #fef9c3; box-shadow: 0 0 22px rgba(250,204,21,0.3); }
+  .cyan { border-color: #38bdf8; color: #e0f2fe; box-shadow: 0 0 22px rgba(56,189,248,0.3); }
+  .red { border-color: #f43f5e; color: #fecdd3; box-shadow: 0 0 22px rgba(244,63,94,0.3); }
+  .note { position: absolute; top: 26px; right: 34px; font-family: Inter, "Helvetica Neue", Arial, sans-serif; font-size: 15px; color: rgba(235,238,244,0.5); letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div id="cutaway" data-composition-id="cutaway" data-start="0" data-duration="3.5" data-width="1920" data-height="1080">
+  <canvas id="gl" width="1920" height="1080"></canvas>
+  <div class="vig"></div>
+  <div class="tag amber" id="tag1">4 IRON HOOKS</div>
+  <div class="tag cyan" id="tag2">GLASS CASE</div>
+  <div class="tag red" id="tag3">GUARDED ROOM</div>
+  <div class="note">Abstract visualization</div>
+</div>
+<script type="module">
+  import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.181.2/+esm";
+  const V = window.__hfVariables || {};
+  ["tag1", "tag2", "tag3"].forEach((n) => { if (V[n]) document.getElementById(n).textContent = String(V[n]); });
+  const T1 = Number(V.t1 ?? 0.72), T2 = Number(V.t2 ?? 2.04), T3 = Number(V.t3 ?? 2.52);
+  const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+  const ease = (t) => { t = clamp(t); return 1 - Math.pow(1 - t, 3); };
+  const lerp = (a, b, t) => a + (b - a) * t;
+
+  const glCanvas = document.getElementById("gl");
+  const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, alpha: true, antialias: true });
+  renderer.setPixelRatio(1);
+  renderer.setSize(1920, 1080, false);
+  renderer.setClearColor(0x000000, 0);
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(38, 1920 / 1080, 0.1, 100);
+  const bag = [];
+  const k = (o) => { bag.push(o); return o; };
+
+  scene.add(new THREE.AmbientLight(0x8090a8, 0.44));
+  const keyLight = new THREE.SpotLight(0xfff1dc, 60, 30, 0.55, 0.6, 1.6);
+  keyLight.position.set(0.5, 9, 4);
+  keyLight.target.position.set(0, 2, -2.6);
+  keyLight.castShadow = true;
+  keyLight.shadow.mapSize.set(1024, 1024);
+  scene.add(keyLight, keyLight.target);
+
+  const concrete = k(new THREE.MeshStandardMaterial({ color: 0x3a3d42, roughness: 0.85 }));
+  const wallMat = k(new THREE.MeshStandardMaterial({ color: 0x2b2e34, roughness: 0.95 }));
+  const floor = new THREE.Mesh(k(new THREE.BoxGeometry(12, 0.3, 9)), concrete);
+  floor.position.set(0, -0.15, 0.5);
+  floor.receiveShadow = true;
+  const backWall = new THREE.Mesh(k(new THREE.BoxGeometry(12, 6, 0.3)), wallMat);
+  backWall.position.set(0, 3, -4);
+  backWall.receiveShadow = true;
+  const sideWall = new THREE.Mesh(k(new THREE.BoxGeometry(0.3, 6, 9)), wallMat);
+  sideWall.position.set(-6, 3, 0.5);
+  sideWall.receiveShadow = true;
+  scene.add(floor, backWall, sideWall);
+  const edgeMat = k(new THREE.LineBasicMaterial({ color: 0x9fb4c8, transparent: true, opacity: 0.35 }));
+  [floor, backWall, sideWall].forEach((mesh) => { mesh.add(new THREE.LineSegments(k(new THREE.EdgesGeometry(mesh.geometry)), edgeMat)); });
+
+  const art = document.createElement("canvas"); art.width = 512; art.height = 512;
+  const g = art.getContext("2d");
+  const grd = g.createRadialGradient(256, 230, 30, 256, 256, 330);
+  grd.addColorStop(0, "#8a6a3c"); grd.addColorStop(0.45, "#4a3a22"); grd.addColorStop(1, "#14110b");
+  g.fillStyle = grd; g.fillRect(0, 0, 512, 512);
+  g.fillStyle = "rgba(20,16,10,0.75)"; g.beginPath(); g.ellipse(256, 380, 150, 170, 0, 0, Math.PI * 2); g.fill();
+  g.fillStyle = "rgba(196,150,96,0.55)"; g.beginPath(); g.ellipse(256, 190, 62, 80, 0, 0, Math.PI * 2); g.fill();
+  const tex = k(new THREE.CanvasTexture(art)); tex.colorSpace = THREE.SRGBColorSpace;
+  const painting = new THREE.Group();
+  const frame = new THREE.Mesh(k(new THREE.BoxGeometry(1.9, 2.6, 0.16)), k(new THREE.MeshStandardMaterial({ color: 0x9c7a3a, metalness: 0.8, roughness: 0.35 })));
+  frame.castShadow = true;
+  const face = new THREE.Mesh(k(new THREE.PlaneGeometry(1.55, 2.25)), k(new THREE.MeshStandardMaterial({ map: tex, roughness: 0.8 })));
+  face.position.z = 0.085;
+  painting.add(frame, face);
+  painting.position.set(0, 2.6, -3.75);
+  scene.add(painting);
+
+  const hookMat = k(new THREE.MeshStandardMaterial({ color: 0x2a2a2a, metalness: 0.9, roughness: 0.4, emissive: 0xfacc15, emissiveIntensity: 0 }));
+  [[-0.8, 1.15], [0.8, 1.15], [-0.8, -1.15], [0.8, -1.15]].forEach(([x, y]) => {
+    const h = new THREE.Mesh(k(new THREE.CylinderGeometry(0.05, 0.05, 0.3, 12)), hookMat);
+    h.rotation.x = Math.PI / 2; h.position.set(x, 2.6 + y, -3.7); scene.add(h);
+  });
+
+  const glass = new THREE.Mesh(k(new THREE.BoxGeometry(2.2, 2.9, 0.5)), k(new THREE.MeshStandardMaterial({ color: 0x9fdcff, transparent: true, opacity: 0.0, roughness: 0.05, metalness: 0.1, depthWrite: false })));
+  glass.position.set(0, 2.6, -3.5);
+  const glassEdges = new THREE.LineSegments(k(new THREE.EdgesGeometry(glass.geometry)), k(new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0 })));
+  glass.add(glassEdges);
+  scene.add(glass);
+
+  const coneMat = k(new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+    uniforms: { uA: { value: 0 } },
+    vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+    fragmentShader: "uniform float uA; varying vec2 vUv; void main(){ float along = 1.0 - vUv.y; float edge = sin(vUv.x * 6.2831) * 0.5 + 0.5; float a = uA * pow(along, 1.4) * (0.35 + 0.65 * edge); gl_FragColor = vec4(1.0, 0.18, 0.28, a * 0.55); }",
+  }));
+  const cone = new THREE.Mesh(k(new THREE.ConeGeometry(2.2, 6, 48, 1, true)), coneMat);
+  const guard = new THREE.Group();
+  cone.position.y = -3; guard.add(cone);
+  guard.position.set(2.9, 5.4, -1.2);
+  scene.add(guard);
+  const redLight = new THREE.SpotLight(0xff3355, 0, 14, 0.4, 0.8, 1.2);
+  redLight.position.copy(guard.position); scene.add(redLight, redLight.target);
+  const rings = [0, 1, 2].map(() => {
+    const mat = k(new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }));
+    const r = new THREE.Mesh(k(new THREE.RingGeometry(0.96, 1, 64)), mat);
+    r.rotation.x = -Math.PI / 2; r.position.set(0, 0.02, -2.2); scene.add(r); return r;
+  });
+
+  const tagEls = [document.getElementById("tag1"), document.getElementById("tag2"), document.getElementById("tag3")];
+  const tmp = new THREE.Vector3();
+  function place(el, x, y, z, a) {
+    tmp.set(x, y, z).project(camera);
+    const px = (tmp.x * 0.5 + 0.5) * 1920, py = (-tmp.y * 0.5 + 0.5) * 1080 - 14;
+    el.style.transform = `translate(${px}px, ${py}px) translate(-50%, -100%)`;
+    el.style.opacity = String(a);
+  }
+  function renderAt(time) {
+    const p = ease(time / 3.5);
+    camera.position.set(lerp(7.5, 3.4, p), lerp(6.2, 4.1, p), lerp(9.5, 5.2, p));
+    camera.lookAt(0, 2.3, -2.6);
+    const h = clamp((time - T1) / 0.25);
+    hookMat.emissiveIntensity = h * (0.9 + 0.3 * Math.sin(time * 10));
+    const gv = clamp((time - T2) / 0.25);
+    glass.material.opacity = 0.16 * gv; glassEdges.material.opacity = 0.9 * gv;
+    const gd = clamp((time - T3) / 0.25);
+    coneMat.uniforms.uA.value = gd;
+    guard.rotation.set(0.15, 0, 0.32 + Math.sin(time * 1.8) * 0.28);
+    redLight.intensity = 30 * gd;
+    tmp.set(0, -6, 0).applyEuler(guard.rotation).add(guard.position);
+    redLight.target.position.copy(tmp);
+    rings.forEach((r, i) => { const ph = ((time * 0.8 + i / 3) % 1); r.scale.setScalar(0.4 + ph * 3.6); r.material.opacity = gv * (1 - ph) * 0.55; });
+    place(tagEls[0], 0.8, 3.95, -3.6, h);
+    place(tagEls[1], -1.6, 1.4, -3.3, gv);
+    place(tagEls[2], 2.3, 3.3, -1.0, gd);
+    renderer.render(scene, camera);
+  }
+  const onSeek = (e) => renderAt(e.detail.time);
+  window.addEventListener("hf-seek", onSeek);
+  window.addEventListener("pagehide", () => { window.removeEventListener("hf-seek", onSeek); bag.forEach((d) => d.dispose && d.dispose()); renderer.dispose(); });
+  renderAt(window.__hfThreeTime || 0);
+</script>
+</body>
+</html>

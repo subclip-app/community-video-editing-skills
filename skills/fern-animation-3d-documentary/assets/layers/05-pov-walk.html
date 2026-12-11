@@ -1,0 +1,107 @@
+<!doctype html>
+<!-- Starter layer from the fern-animation-3d-documentary skill (Subclip community skills, MIT). Example content: the 1911 Mona Lisa theft. Pass your own text and timings as HyperFrames variables. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+  #pov { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #040507; }
+  #gl { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
+  .vig { position: absolute; inset: 0; background: radial-gradient(ellipse at 52% 52%, rgba(0,0,0,0) 30%, rgba(2,3,5,0.88) 100%); }
+  .tag { position: absolute; left: 0; top: 0; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 22px; font-weight: 700; letter-spacing: 0.14em; padding: 9px 18px; border-radius: 3px; background: rgba(7,9,14,0.9); color: #f8fafc; border: 1.5px solid rgba(255,255,255,0.45); white-space: nowrap; opacity: 0; }
+  .green { border-color: #34d399; color: #d1fae5; box-shadow: 0 0 22px rgba(52,211,153,0.3); }
+  .note { position: absolute; top: 26px; right: 34px; font-family: Inter, "Helvetica Neue", Arial, sans-serif; font-size: 15px; color: rgba(235,238,244,0.5); letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div id="pov" data-composition-id="pov" data-start="0" data-duration="2.5" data-width="1920" data-height="1080">
+  <canvas id="gl" width="1920" height="1080"></canvas>
+  <div class="vig"></div>
+  <div class="tag green" id="tagNear">STORAGE CLOSET</div>
+  <div class="tag" id="tagFar">SALON CARRE</div>
+  <div class="note">Abstract visualization</div>
+</div>
+<script type="module">
+  import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.181.2/+esm";
+  const V = window.__hfVariables || {};
+  ["tagNear", "tagFar"].forEach((n) => { if (V[n]) document.getElementById(n).textContent = String(V[n]); });
+  const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const glCanvas = document.getElementById("gl");
+  const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, alpha: true, antialias: true });
+  renderer.setPixelRatio(1);
+  renderer.setSize(1920, 1080, false);
+  renderer.setClearColor(0x000000, 0);
+  const scene = new THREE.Scene();
+  scene.fog = new THREE.FogExp2(0x040507, 0.07);
+  const camera = new THREE.PerspectiveCamera(46, 1920 / 1080, 0.05, 80);
+  const bag = [];
+  const k = (o) => { bag.push(o); return o; };
+  scene.add(new THREE.AmbientLight(0x6a7890, 0.22));
+
+  const W = 3.2, H = 3.6, L = 34;
+  const wallMat = k(new THREE.MeshStandardMaterial({ color: 0x5a5a56, roughness: 0.8 }));
+  const floorMat = k(new THREE.MeshStandardMaterial({ color: 0x2a2c2e, roughness: 0.22, metalness: 0.55 }));
+  const floor = new THREE.Mesh(k(new THREE.PlaneGeometry(W, L)), floorMat);
+  floor.rotation.x = -Math.PI / 2; floor.position.set(0, 0, -L / 2 + 2); scene.add(floor);
+  const ceil = new THREE.Mesh(k(new THREE.PlaneGeometry(W, L)), wallMat);
+  ceil.rotation.x = Math.PI / 2; ceil.position.set(0, H, -L / 2 + 2); scene.add(ceil);
+  [-1, 1].forEach((s) => {
+    const w = new THREE.Mesh(k(new THREE.PlaneGeometry(L, H)), wallMat);
+    w.rotation.y = -s * Math.PI / 2; w.position.set(s * W / 2, H / 2, -L / 2 + 2); scene.add(w);
+  });
+  // pilasters and gilt picture frames every few metres
+  const pilMat = k(new THREE.MeshStandardMaterial({ color: 0x7a776e, roughness: 0.6 }));
+  const giltMat = k(new THREE.MeshStandardMaterial({ color: 0x8c6d34, metalness: 0.85, roughness: 0.35 }));
+  for (let z = -2; z > -L + 2; z -= 4) {
+    [-1, 1].forEach((s) => {
+      const p = new THREE.Mesh(k(new THREE.BoxGeometry(0.25, H, 0.4)), pilMat);
+      p.position.set(s * (W / 2 - 0.12), H / 2, z); scene.add(p);
+      const f = new THREE.Mesh(k(new THREE.BoxGeometry(0.06, 1.2, 1.6)), giltMat);
+      f.position.set(s * (W / 2 - 0.04), 1.9, z - 2); scene.add(f);
+    });
+  }
+  // closet door frame we step out of, and the far doorway
+  const doorMat = k(new THREE.MeshStandardMaterial({ color: 0x3b2a1c, roughness: 0.7 }));
+  const jambL = new THREE.Mesh(k(new THREE.BoxGeometry(0.2, 2.4, 0.2)), doorMat); jambL.position.set(-0.6, 1.2, 0.6);
+  const jambR = jambL.clone(); jambR.position.x = 0.6;
+  const head = new THREE.Mesh(k(new THREE.BoxGeometry(1.4, 0.2, 0.2)), doorMat); head.position.set(0, 2.4, 0.6);
+  const leaf = new THREE.Mesh(k(new THREE.BoxGeometry(1.0, 2.3, 0.06)), doorMat); leaf.position.set(-1.05, 1.15, 0.15); leaf.rotation.y = 1.25;
+  scene.add(jambL, jambR, head, leaf);
+  const farDoor = new THREE.Mesh(k(new THREE.PlaneGeometry(1.8, 2.8)), k(new THREE.MeshBasicMaterial({ color: 0xc9b48a })));
+  farDoor.position.set(0, 1.4, -L + 2.05); scene.add(farDoor);
+  const farGlow = new THREE.PointLight(0xffd9a0, 6, 10, 1.6); farGlow.position.set(0, 1.6, -L + 3); scene.add(farGlow);
+
+  // flashlight in the right hand
+  const torch = new THREE.SpotLight(0xf3f6ff, 40, 22, 0.42, 0.55, 1.4);
+  camera.add(torch); torch.position.set(0.35, -0.3, 0);
+  const torchTarget = new THREE.Object3D(); camera.add(torchTarget); torch.target = torchTarget;
+  scene.add(camera);
+
+  const near = document.getElementById("tagNear"), far = document.getElementById("tagFar");
+  const tmp = new THREE.Vector3();
+  function place(el, x, y, z, a) {
+    tmp.set(x, y, z).project(camera);
+    const vis = tmp.z < 1 ? a : 0;
+    const px = (tmp.x * 0.5 + 0.5) * 1920, py = (-tmp.y * 0.5 + 0.5) * 1080;
+    el.style.transform = `translate(${px}px, ${py}px) translate(-50%, -100%)`;
+    el.style.opacity = String(vis);
+  }
+  function renderAt(time) {
+    const p = clamp(time / 2.5);
+    const z = lerp(3.6, -9.5, p * p * (3 - 2 * p) * 0.6 + p * 0.4);
+    const stride = time * 2 * Math.PI * 1.7;
+    camera.position.set(Math.sin(stride / 2) * 0.03, 1.62 + Math.abs(Math.sin(stride / 2)) * 0.05, z);
+    camera.rotation.set(0, Math.sin(time * 1.3) * 0.05, Math.sin(stride / 2) * 0.012);
+    torchTarget.position.set(0.35 + Math.sin(time * 2.1) * 0.9, -0.5 + Math.sin(time * 1.4) * 0.25, -5);
+    place(near, 0, 2.62, 0.6, clamp(time / 0.15) * (1 - clamp((time - 0.75) / 0.2)));
+    place(far, 0, 3.0, -L + 2.2, clamp((time - 0.9) / 0.3));
+    renderer.render(scene, camera);
+  }
+  const onSeek = (e) => renderAt(e.detail.time);
+  window.addEventListener("hf-seek", onSeek);
+  window.addEventListener("pagehide", () => { window.removeEventListener("hf-seek", onSeek); bag.forEach((d) => d.dispose && d.dispose()); renderer.dispose(); });
+  renderAt(window.__hfThreeTime || 0);
+</script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<!-- Starter layer from the fern-animation-3d-documentary skill (Subclip community skills, MIT). Example content: the 1911 Mona Lisa theft. Pass your own text and timings as HyperFrames variables. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+  #aerial { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #05070a; font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+  #gl { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
+  .vig { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 42%, rgba(3,4,7,0.8) 100%); pointer-events: none; }
+  .ret { position: absolute; left: 960px; top: 540px; width: 0; height: 0; }
+  .ring { position: absolute; left: -60px; top: -60px; width: 120px; height: 120px; border: 2px solid #34d399; border-radius: 50%; box-shadow: 0 0 18px rgba(52,211,153,0.55); }
+  .tick { position: absolute; background: #34d399; }
+  .loc { position: absolute; left: 1010px; top: 470px; color: #e8fff5; font-size: 22px; letter-spacing: 0.14em; line-height: 1.5; text-shadow: 0 0 12px rgba(52,211,153,0.5); }
+  .loc b { display: block; color: #34d399; font-size: 28px; }
+  .note { position: absolute; top: 26px; right: 34px; font-family: Inter, "Helvetica Neue", Arial, sans-serif; font-size: 15px; color: rgba(235,238,244,0.5); letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div id="aerial" data-composition-id="aerial" data-start="0" data-duration="2.5" data-width="1920" data-height="1080">
+  <canvas id="gl" width="1920" height="1080"></canvas>
+  <div class="vig"></div>
+  <div class="ret" id="ret">
+    <div class="ring" id="ring"></div>
+    <div class="tick" style="left:-110px;top:-1px;width:36px;height:2px"></div>
+    <div class="tick" style="left:74px;top:-1px;width:36px;height:2px"></div>
+    <div class="tick" style="left:-1px;top:-110px;width:2px;height:36px"></div>
+    <div class="tick" style="left:-1px;top:74px;width:2px;height:36px"></div>
+  </div>
+  <div class="loc" id="loc"><b id="locName">MUSEE DU LOUVRE</b><span id="locCoord">48.8606 N  2.3376 E</span></div>
+  <div class="note">Abstract visualization</div>
+</div>
+<script type="module">
+  import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.181.2/+esm";
+  const V = window.__hfVariables || {};
+  if (V.placeName) document.getElementById("locName").textContent = String(V.placeName);
+  if (V.coordinates) document.getElementById("locCoord").textContent = String(V.coordinates);
+  const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+  const ease = (t) => { t = clamp(t); return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+  let seed = 9137;
+  const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+
+  const canvas = document.getElementById("gl");
+  const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+  renderer.setPixelRatio(1);
+  renderer.setSize(1920, 1080, false);
+  renderer.setClearColor(0x000000, 0);
+  const scene = new THREE.Scene();
+  scene.fog = new THREE.Fog(0x05070a, 120, 380);
+  const camera = new THREE.PerspectiveCamera(42, 1920 / 1080, 0.5, 600);
+  scene.add(new THREE.HemisphereLight(0x5a7aa8, 0x05070a, 1.1));
+  const moon = new THREE.DirectionalLight(0x9fb8e0, 0.7);
+  moon.position.set(-40, 80, 30);
+  scene.add(moon);
+
+  const disposables = [];
+  const keep = (o) => { disposables.push(o); return o; };
+  const ground = new THREE.Mesh(keep(new THREE.PlaneGeometry(600, 600)), keep(new THREE.MeshStandardMaterial({ color: 0x0b0f15, roughness: 1 })));
+  ground.rotation.x = -Math.PI / 2;
+  scene.add(ground);
+
+  const riverPts = [];
+  for (let i = -30; i <= 30; i++) { const x = i * 8; riverPts.push(new THREE.Vector3(x, 0.05, 14 + Math.sin(i * 0.18) * 16 + i * 0.4)); }
+  const riverCurve = new THREE.CatmullRomCurve3(riverPts);
+  const river = new THREE.Mesh(keep(new THREE.TubeGeometry(riverCurve, 200, 4.2, 6, false)), keep(new THREE.MeshStandardMaterial({ color: 0x0d2533, roughness: 0.25, metalness: 0.6, emissive: 0x06141d })));
+  river.scale.y = 0.02;
+  scene.add(river);
+
+  const blockGeo = keep(new THREE.BoxGeometry(1, 1, 1));
+  const blockMat = keep(new THREE.MeshStandardMaterial({ color: 0x1a222d, roughness: 0.9 }));
+  const lights = [];
+  const blocks = new THREE.InstancedMesh(blockGeo, blockMat, 1400);
+  const m = new THREE.Matrix4();
+  let n = 0;
+  for (let gx = -22; gx <= 22; gx++) {
+    for (let gz = -22; gz <= 22; gz++) {
+      const x = gx * 6 + (rnd() - 0.5), z = gz * 6 + (rnd() - 0.5);
+      const rz = riverCurve.getPointAt(clamp((x + 240) / 480)).z;
+      if (Math.abs(z - rz) < 7) continue;
+      if (Math.abs(x) < 16 && z > -14 && z < 4) continue;
+      if (n >= 1400) break;
+      const h = 0.8 + rnd() * 2.4;
+      m.compose(new THREE.Vector3(x, h / 2, z), new THREE.Quaternion(), new THREE.Vector3(4.4, h, 4.4));
+      blocks.setMatrixAt(n++, m);
+      if (rnd() < 0.55) lights.push(x + 2.6, 0.2, z + (rnd() - 0.5) * 4);
+    }
+  }
+  blocks.count = n;
+  scene.add(blocks);
+  const lightGeo = keep(new THREE.BufferGeometry());
+  lightGeo.setAttribute("position", new THREE.Float32BufferAttribute(lights, 3));
+  const lightPts = new THREE.Points(lightGeo, keep(new THREE.PointsMaterial({ color: 0xffb35c, size: 0.9, transparent: true, opacity: 0.8, blending: THREE.AdditiveBlending, depthWrite: false })));
+  scene.add(lightPts);
+
+  const target = new THREE.Group();
+  const wingMat = keep(new THREE.MeshStandardMaterial({ color: 0x223040, roughness: 0.7, emissive: 0x0a3a2a, emissiveIntensity: 0.6 }));
+  [[0, -11, 28, 4], [-12, -4, 4, 14], [12, -4, 4, 14]].forEach(([x, z, w, d]) => {
+    const b = new THREE.Mesh(keep(new THREE.BoxGeometry(w, 2.2, d)), wingMat);
+    b.position.set(x, 1.1, z);
+    target.add(b);
+  });
+  const outline = new THREE.LineSegments(keep(new THREE.EdgesGeometry(keep(new THREE.BoxGeometry(30, 2.4, 18)))), keep(new THREE.LineBasicMaterial({ color: 0x34d399, transparent: true, opacity: 0.0 })));
+  outline.position.set(0, 1.2, -5);
+  target.add(outline);
+  scene.add(target);
+
+  const ring = document.getElementById("ring"), loc = document.getElementById("loc"), ret = document.getElementById("ret");
+  function lerp(a, b, t) { return a + (b - a) * t; }
+  function renderAt(time) {
+    const p = ease(time / 2.3);
+    camera.position.set(lerp(-50, -6, p), lerp(130, 34, p), lerp(100, 40, p));
+    camera.lookAt(0, 0, -5);
+    camera.rotation.z += lerp(0.06, 0.0, p);
+    outline.material.opacity = clamp((time - 0.9) / 0.4) * (0.7 + 0.3 * Math.sin(time * 9));
+    const s = 1 + 0.12 * Math.sin(time * 7);
+    ring.style.transform = `scale(${(1.6 - 0.6 * clamp(time / 0.6)) * s})`;
+    ret.style.opacity = String(clamp(time / 0.3));
+    loc.style.opacity = String(clamp((time - 0.6) / 0.35));
+    renderer.render(scene, camera);
+  }
+  const onSeek = (e) => renderAt(e.detail.time);
+  window.addEventListener("hf-seek", onSeek);
+  window.addEventListener("pagehide", () => {
+    window.removeEventListener("hf-seek", onSeek);
+    disposables.forEach((d) => d.dispose && d.dispose());
+    blocks.dispose();
+    renderer.dispose();
+  });
+  renderAt(window.__hfThreeTime || 0);
+</script>
+</body>
+</html>
