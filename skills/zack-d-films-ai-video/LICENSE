@@ -1,0 +1,24 @@
+Source and license notice
+
+This skill is adapted for Subclip from the explainer3d-reel kit, "The Claude 3D
+explainer skill", by Deser (@Deserclaude on X,
+https://dsrx.vercel.app/r/zack-style-explainer-skill, announced at
+https://x.com/Deserclaude/status/2131088324253344150).
+
+The original kit states no license (only its bundled fonts carry their own
+licenses, and no fonts are included here). No text, prompts, scripts or code
+from it are copied here: the method was rewritten in our own words and rebuilt
+for Subclip's tools and models. One image from the kit's worked example, the
+stills sheet in examples/creator-stills-sheet.jpg, is shown as a credited
+example of the creator's own output. The credit to the creator is part of this
+skill and must stay with it.
+
+Because no license is stated, the rights to adapt and redistribute the
+creator's ideas and that image have not been granted in writing. Before relying
+on this skill, confirm permission with the creator. If the creator asks for
+changes or removal, this skill will be changed or removed.
+
+The format the kit copies was made popular by Zack D. Films and other accounts.
+This skill is not affiliated with or endorsed by them.
+
+This notice is not a license grant from the creator.
