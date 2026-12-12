@@ -194,12 +194,20 @@ export async function readInstallYourself(root) {
   const list = parseYaml(raw);
   assert(Array.isArray(list), 'install-yourself.yml must be a list');
   return Promise.all(list.map(async (item, i) => {
-    keys(item, ['slug','name','repo','category','what','why','preview','video','gallery','galleryCredit','mirror','examples','references'], `install-yourself.yml item ${i + 1}`);
+    keys(item, ['slug','name','repo','url','category','what','why','preview','video','gallery','galleryCredit','mirror','examples','references'], `install-yourself.yml item ${i + 1}`);
     assert(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug ?? ''), `install-yourself.yml item ${i + 1} needs a kebab-case slug`);
     assert(item.category === undefined || CATEGORY_LABELS[item.category], `Unknown install-yourself category: ${item.category}`);
     const gallery = item.gallery ?? []; assert(Array.isArray(gallery) && gallery.every(u => typeof u === 'string' && u.startsWith('https://')), 'install-yourself gallery must list https URLs');
     text(item.name, 'install-yourself name', 80); text(item.what, 'install-yourself what', 300); text(item.why, 'install-yourself why', 400);
-    assert(/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(item.repo), `Invalid install-yourself repo: ${item.repo}`);
+    // A source is either a GitHub repo (owner/repo) or, for originals not on GitHub (a zip on the author's page), an https url with its own preview picture and no mirror.
+    if (item.repo === undefined && item.url !== undefined) {
+      assert(typeof item.url === 'string' && /^https:\/\/[^\s"<>]+$/.test(item.url) && item.url.length <= 300 && !item.url.startsWith('https://github.com/'), `Invalid install-yourself url: ${item.url}`);
+      assert(typeof item.preview === 'string' && item.preview.startsWith('https://'), 'install-yourself items with a url need an https preview');
+      assert(item.mirror === undefined, 'install-yourself items with a url cannot have a mirror');
+    } else {
+      assert(item.url === undefined, 'install-yourself items have a repo or a url, not both');
+      assert(/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(item.repo), `Invalid install-yourself repo: ${item.repo}`);
+    }
     for (const v of [item.name, item.what, item.why]) assert(!/[—·]/u.test(v), 'install-yourself.yml contains an em dash or middle dot');
     const references = [];
     if (item.references !== undefined) {
@@ -236,15 +244,17 @@ export async function readInstallYourself(root) {
         examples.push({ path: ex.file, kind: isVideo ? 'video' : 'image', caption: ex.caption });
       }
     }
-    return { slug: item.slug, name: item.name, repo: item.repo, url: `https://github.com/${item.repo}`, category: item.category ?? 'workflow', ...(item.mirror ? { mirror: item.mirror } : {}), ...(examples.length ? { examples } : {}), ...(references.length ? { references } : {}), what: item.what, why: item.why, preview: item.preview ?? `https://opengraph.githubassets.com/1/${item.repo}`, ...(video ? { video } : {}), gallery, ...(item.galleryCredit ? { galleryCredit: item.galleryCredit } : {}) };
+    const source = item.repo === undefined ? { url: item.url } : { repo: item.repo, url: `https://github.com/${item.repo}` };
+    return { slug: item.slug, name: item.name, ...source, category: item.category ?? 'workflow', ...(item.mirror ? { mirror: item.mirror } : {}), ...(examples.length ? { examples } : {}), ...(references.length ? { references } : {}), what: item.what, why: item.why, preview: item.preview ?? `https://opengraph.githubassets.com/1/${item.repo}`, ...(video ? { video } : {}), gallery, ...(item.galleryCredit ? { galleryCredit: item.galleryCredit } : {}) };
   }));
 }
 export function installYourselfMarkdown(items) {
   const rows = items.map(i => {
     const video = i.video ? `<br><a href="${i.video.split('/').map(encodeURIComponent).join('/')}">Watch the silent preview</a>` : '';
-    return `| [<img src="${attr(i.preview)}" alt="${attr(i.repo)} on GitHub" width="240">](${i.url})${video} | **[${cell(i.name)}](${i.url})**<br>${cell(i.repo)}${i.mirror ? `<br>Backup fork: [${cell(i.mirror)}](https://github.com/${i.mirror})` : ''} | ${cell(i.what)} | ${cell(i.why)} |`;
+    const where = i.repo ?? i.url.replace(/^https:\/\//, '').replace(/\/$/, '');
+    return `| [<img src="${attr(i.preview)}" alt="${attr(i.repo ? `${i.repo} on GitHub` : `${i.name} on ${where}`)}" width="240">](${i.url})${video} | **[${cell(i.name)}](${i.url})**<br>${cell(where)}${i.mirror ? `<br>Backup fork: [${cell(i.mirror)}](https://github.com/${i.mirror})` : ''} | ${cell(i.what)} | ${cell(i.why)} |`;
   });
-  return ['# Install it yourself', '', 'These projects are not adapted or copied into this repository. Most are listed because their licenses do not grant the permissions needed; a few do not run inside Subclip, and each row says why. Installing an original does not change its license. Check its terms before using its material.', '', 'This file is generated from `install-yourself.yml` by `npm run build`.', '', '| Preview | Skill | What it does | Why it is not adapted |', '| --- | --- | --- | --- |', ...rows, '', '## How to install it yourself in Subclip', '', 'Open the **Skills** window, choose **Add skill**, and paste the original GitHub link above (click a preview to open it). The app scans it and your own agent reviews it before you confirm installation. Follow the original author\'s license and attribution terms, including any limits on commercial use.', ''].join('\n');
+  return ['# Install it yourself', '', 'These projects are not adapted or copied into this repository. Most are listed because their licenses do not grant the permissions needed; a few do not run inside Subclip, and each row says why. Installing an original does not change its license. Check its terms before using its material.', '', 'This file is generated from `install-yourself.yml` by `npm run build`.', '', '| Preview | Skill | What it does | Why it is not adapted |', '| --- | --- | --- | --- |', ...rows, '', '## How to install it yourself in Subclip', '', 'Open the **Skills** window, choose **Add skill**, and paste the original GitHub link above (click a preview to open it). The app scans it and your own agent reviews it before you confirm installation. Follow the original author\'s license and attribution terms, including any limits on commercial use.', ...(items.some(i => !i.repo) ? ['', 'Some originals are not on GitHub: they come as a zip from the author\'s own page (the link above). Download it there, unzip it into a folder that does not sync to the cloud, open that folder in Claude Code and follow its own start instructions. Subclip\'s **Add skill** also takes the zip (choose **Zip file**), but it stores a skill\'s scripts as reading material and never runs them, so a kit that renders with its own tools runs in Claude Code. Import the finished video into Subclip.'] : []), ''].join('\n');
 }
 /** options.files: also write (or, with check, verify) files.json. Off by default: a skill commit never touches it, only a release does (scripts/release.mjs). */
 export async function build(root = process.cwd(), check = false, options = {}) {

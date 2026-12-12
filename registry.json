@@ -3743,41 +3743,6 @@
       "examplesKind": "test"
     },
     {
-      "slug": "launch-video-remake",
-      "name": "Launch video remake",
-      "seoTitle": "Launch Video Remake: Recreate a Product Launch Video You Like and Make It Yours With Claude and Remotion",
-      "summary": "Remake a product launch or promo video you like: study it frame by frame, rebuild it in code, then swap in your logo, words, colours and voice.",
-      "category": "promos",
-      "tags": [
-        "launch-video",
-        "product-launch-video",
-        "promo-video",
-        "remake-video",
-        "recreate-video",
-        "motion-graphics",
-        "claude-motion-graphics",
-        "remotion-claude",
-        "hyperframes",
-        "brand-swap",
-        "beginner"
-      ],
-      "path": "skills/launch-video-remake",
-      "skills": [
-        "launch-video-remake"
-      ],
-      "cover": "skills/launch-video-remake/cover.svg",
-      "adaptedBySubclip": true,
-      "license": "Not stated",
-      "upstream": {
-        "url": "https://abdul-motion-kit.vercel.app/",
-        "author": "Abdulrahman Mousa (@armousa7)",
-        "license": "Not stated",
-        "note": "Motion Kit, announced at https://x.com/armousa7/status/2131542683378417984. Original kit is unlicensed; this is an independent adaptation, no files copied. Rewritten in our own words for Subclip tools. Permission to adapt must be confirmed with the creator."
-      },
-      "addedAt": "2026-12-12",
-      "updatedAt": "2026-12-12"
-    },
-    {
       "slug": "long-to-shorts",
       "name": "Subclip Long to Short Video",
       "seoTitle": "Subclip Long to Short Video Agent Skill: Podcast Clips With Captions and Hooks",
@@ -8627,6 +8592,68 @@
       "preview": "https://opengraph.githubassets.com/1/shisan12323/giky-api-visual-planner",
       "video": "install-yourself/giky-b2b-explainer-motion/preview.mp4",
       "gallery": []
+    },
+    {
+      "slug": "motion-kit",
+      "name": "Motion Kit",
+      "url": "https://abdul-motion-kit.vercel.app/",
+      "category": "promos",
+      "examples": [
+        {
+          "path": "install-yourself/motion-kit/examples/example.mp4",
+          "kind": "video",
+          "caption": "Our own example: We ran Motion Kit's recreate route on a watch launch video and made it a Subclip launch."
+        },
+        {
+          "path": "install-yourself/motion-kit/examples/watch-app.jpg",
+          "kind": "image",
+          "caption": "Our own example: A code-drawn watch opens the Subclip agent app, then swipes through Captions and Clips."
+        },
+        {
+          "path": "install-yourself/motion-kit/examples/watch-call.jpg",
+          "kind": "image",
+          "caption": "Our own example: The watch calls the Subclip agent, which offers to cut your video into clips."
+        },
+        {
+          "path": "install-yourself/motion-kit/examples/end-card.jpg",
+          "kind": "image",
+          "caption": "Our own example: The line types out word by word, then the Subclip end card settles."
+        }
+      ],
+      "references": [
+        {
+          "group": "Motion Kit by Abdulrahman Mousa",
+          "links": [
+            {
+              "label": "Motion Kit page (free after a follow and a share)",
+              "url": "https://abdul-motion-kit.vercel.app/"
+            },
+            {
+              "label": "His post on X: the kit and his Apple Watch launch remake",
+              "url": "https://x.com/armousa7/status/2131542683378417984"
+            },
+            {
+              "label": "Abdulrahman Mousa (@armousa7) on X",
+              "url": "https://x.com/armousa7"
+            }
+          ]
+        },
+        {
+          "group": "The format this copies",
+          "links": [
+            {
+              "label": "The original launch video post on X",
+              "url": "https://x.com/i/status/2131129663707898296"
+            }
+          ]
+        }
+      ],
+      "what": "Recreate a launch or promo video you like frame by frame, or build one from a brief, with Claude Code and Remotion. Made by Abdulrahman Mousa.",
+      "why": "Free from the author's page after you follow him and share his post, but its package is marked UNLICENSED and the page states no sharing terms, so Subclip cannot copy or adapt it. Install the original yourself: download the zip from his page, unzip it into a folder that does not sync to the cloud, open that folder in Claude Code and type start.",
+      "preview": "https://raw.githubusercontent.com/subclip-app/community-video-editing-skills/main/install-yourself/motion-kit/examples/watch-app.jpg",
+      "video": "install-yourself/motion-kit/preview.mp4",
+      "gallery": [],
+      "galleryCredit": "Example made by Subclip by running Motion Kit by Abdulrahman Mousa (@armousa7); nothing from the kit or its videos is hosted here."
     }
   ]
 }

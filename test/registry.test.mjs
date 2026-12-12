@@ -29,6 +29,25 @@ test('install-yourself videos must exist, fit the preview limit and stay under t
   await writeFile(metadata, entry + '  video: install-yourself/example/../../preview.mp4\n');
   await assert.rejects(readInstallYourself(dir), /Invalid relative path/);
 });
+test('install-yourself items can name a non-GitHub url instead of a repo', async t => {
+  const dir = await mkdtemp(resolve(tmpdir(), 'community-url-test-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const metadata = resolve(dir, 'install-yourself.yml');
+  const entry = '- slug: kit\n  name: Kit\n  url: https://example.com/kit/\n  what: Makes videos.\n  why: Unlicensed.\n';
+  await writeFile(metadata, entry);
+  await assert.rejects(readInstallYourself(dir), /need an https preview/);
+  await writeFile(metadata, entry + '  preview: https://example.com/kit.jpg\n');
+  const [item] = await readInstallYourself(dir);
+  assert.equal(item.repo, undefined);
+  assert.equal(item.url, 'https://example.com/kit/');
+  assert.equal(item.preview, 'https://example.com/kit.jpg');
+  await writeFile(metadata, entry + '  preview: https://example.com/kit.jpg\n  mirror: owner/kit\n');
+  await assert.rejects(readInstallYourself(dir), /cannot have a mirror/);
+  await writeFile(metadata, entry + '  preview: https://example.com/kit.jpg\n  repo: owner/kit\n');
+  await assert.rejects(readInstallYourself(dir), /a repo or a url, not both/);
+  await writeFile(metadata, entry.replace('https://example.com/kit/', 'http://example.com/kit/') + '  preview: https://example.com/kit.jpg\n');
+  await assert.rejects(readInstallYourself(dir), /Invalid install-yourself url/);
+});
 async function fixture(t) {
   const dir = await mkdtemp(resolve(tmpdir(),'community-skills-test-'));
   t.after(() => rm(dir,{recursive:true,force:true}));

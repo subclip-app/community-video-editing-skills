@@ -333,3 +333,30 @@
       links:
         - { label: "gbro-collage-broll: one spoken line into one approved B-roll cutaway", url: "https://www.subclip.app/agent-skills/community/gbro-collage-broll" }
         - { label: "gbro-collage-broll in this repo", url: "https://github.com/subclip-app/community-video-editing-skills/tree/main/skills/gbro-collage-broll" }
+- slug: motion-kit
+  name: Motion Kit
+  url: https://abdul-motion-kit.vercel.app/
+  preview: https://raw.githubusercontent.com/subclip-app/community-video-editing-skills/main/install-yourself/motion-kit/examples/watch-app.jpg
+  video: install-yourself/motion-kit/preview.mp4
+  category: promos
+  what: Recreate a launch or promo video you like frame by frame, or build one from a brief, with Claude Code and Remotion. Made by Abdulrahman Mousa.
+  why: "Free from the author's page after you follow him and share his post, but its package is marked UNLICENSED and the page states no sharing terms, so Subclip cannot copy or adapt it. Install the original yourself: download the zip from his page, unzip it into a folder that does not sync to the cloud, open that folder in Claude Code and type start."
+  galleryCredit: "Example made by Subclip by running Motion Kit by Abdulrahman Mousa (@armousa7); nothing from the kit or its videos is hosted here."
+  examples:
+    - file: install-yourself/motion-kit/examples/example.mp4
+      caption: "Our own example: We ran Motion Kit's recreate route on a watch launch video and made it a Subclip launch."
+    - file: install-yourself/motion-kit/examples/watch-app.jpg
+      caption: "Our own example: A code-drawn watch opens the Subclip agent app, then swipes through Captions and Clips."
+    - file: install-yourself/motion-kit/examples/watch-call.jpg
+      caption: "Our own example: The watch calls the Subclip agent, which offers to cut your video into clips."
+    - file: install-yourself/motion-kit/examples/end-card.jpg
+      caption: "Our own example: The line types out word by word, then the Subclip end card settles."
+  references:
+    - group: "Motion Kit by Abdulrahman Mousa"
+      links:
+        - { label: "Motion Kit page (free after a follow and a share)", url: "https://abdul-motion-kit.vercel.app/" }
+        - { label: "His post on X: the kit and his Apple Watch launch remake", url: "https://x.com/armousa7/status/2131542683378417984" }
+        - { label: "Abdulrahman Mousa (@armousa7) on X", url: "https://x.com/armousa7" }
+    - group: "The format this copies"
+      links:
+        - { label: "The original launch video post on X", url: "https://x.com/i/status/2131129663707898296" }
