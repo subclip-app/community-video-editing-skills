@@ -50,7 +50,7 @@ Create or reuse a vertical project (`create_project` with `canvasPreset: "vertic
 
 **B. One photo (or none) plus steps.** Make the step photos one at a time, each from the photo before it:
 
-- First photo, when there is none: a text to image prompt for a plain phone photo of the place before the job (see `references/prompts.md`). Codex CLI first; else `gpt-image-2.5-flare` in Subclip, 9:16.
+- First photo, when there is none: a text to image prompt for a plain phone photo of the place before the job (see `references/prompts.md`). Codex CLI first; else `gpt-image-2.6-flare` in Subclip, 9:16.
 - Each next photo: an image edit with the previous photo as the only `reference`, and a prompt that says keep everything the same and change only one thing, with where it is in the frame. Codex CLI first; else `seedream-5-lite` (2K, 9:16).
 - **Close-up, the crop trick.** Never ask the model for "the same room but closer": it drifts. Cut the close-up out of the wide photo first with `edit_screenshot` (`filePath` = the wide photo, `crop` = a 9:16 box in pixels, `frame.backgroundOn: false`), then run the edit on that crop. The crop is free and exact.
 - **Back to the wide shot, the paste trick.** Put the edited close-up back into the wide photo at the same box with `edit_screenshot` and an `image` annotation (`imagePath` = the close-up, `x`, `y`, `width`, `height` = the crop box). Then run the next edit on that pasted wide photo; the edit blends the seam. The wide shot now matches the close-up exactly.
@@ -80,7 +80,7 @@ Preview only risky pairs: a camera move plus a new part, a whole object arriving
 
 ## Step 5: Make the clips
 
-`generate_ai_media`, `kind: "video"`, `aspectRatio: "9:16"`, `generateAudio: false`, the start photo as `start_frame` and the end photo as `end_frame` in `sourceAssets`. The kit's pick, Wan 3, has no end frame in Subclip, so the default here is `p-video` (start + end frame, 720p, cheapest); `seedance-1-5-pro` at 480p is the step up for heavy rigid parts. Check `supportsEndFrame` in `list_ai_models` before you pick. Clips are independent, so they may run together within the approved budget. Keep each operation ID; check with `get_ai_operation`, never resubmit a slow job.
+`generate_ai_media`, `kind: "video"`, `aspectRatio: "9:16"`, `generateAudio: false`, the start photo as `start_frame` and the end photo as `end_frame` in `sourceAssets`. The kit's pick, Wan 3, has no end frame in Subclip, so the default here is `p-video` (start + end frame, 720p, cheapest); `seedance-2.5` at 480p with `aspectRatio: "adaptive"` is the step up for heavy rigid parts (it replaced Seedance 1.5 Pro, which Subclip retired). Check `supportsEndFrame` in `list_ai_models` before you pick. Clips are independent, so they may run together within the approved budget. Keep each operation ID; check with `get_ai_operation`, never resubmit a slow job.
 
 Import each finished clip with `import_ai_operation_to_timeline`. Then look at it: `get_media_context` with `includeContactSheet: true`, and `inspectAtSeconds` at the moments where things move. Redo a clip when:
 

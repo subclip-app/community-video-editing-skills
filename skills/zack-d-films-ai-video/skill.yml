@@ -15,9 +15,9 @@ allowlist:
     reason: "Model names (gpt-image-2, Seedance, Codex) describe Subclip's live list_ai_models catalog and the kit's origin; the workflow uses Subclip tools only and calls no outside provider."
 examples:
   - file: examples/garage-garden-reference.mp4
-    caption: "Our example: garage roof garden, 26 s, 8 shots. Stills: gpt-image-2. 5 clips: seedance-1-5-pro 720p. Local voice. 154 credits."
+    caption: "Our example: garage roof garden, 26 s, 8 shots. Stills: gpt-image-2. 5 clips: Seedance 1.5 Pro 720p. Local voice. 154 credits."
   - file: examples/garage-garden-stills-sheet.jpg
     caption: "Our 8 gpt-image-2 stills, no redos: hook, haul, neighbor, sagging ceiling, car on the roof, steel posts, engineer, twist."
   - file: examples/creator-stills-sheet.jpg
     caption: "The creator's 19 stills for the kit's worked example, bury a shipping container as a bunker, made with gpt-image-2."
-examplesCredit: "Our reel was made in Subclip with this skill: gpt-image-2 stills, seedance-1-5-pro clips, local voice marius, short ukulele loop by reasanka (Freesound, CC0) and Subclip whooshes. Last image by Deser (@Deserclaude), from the kit."
+examplesCredit: "Our reel was made in Subclip with this skill: gpt-image-2 stills, Seedance 1.5 Pro clips (since retired; the skill now uses seedance-2.5), local voice marius, short ukulele loop by reasanka (Freesound, CC0) and Subclip whooshes. Last image by Deser (@Deserclaude), from the kit."

@@ -37,7 +37,7 @@ Make a NEW shot with its own camera angle. [style words]. [camera: wide three-qu
 - The comparison shot shows the comparison literally (a second car parked on the roof).
 - The far-away "That's why" shot needs no references.
 
-## Clip (seedance-1-5-pro, 720p, 4 s, the still as start frame)
+## Clip (seedance-2.5, 720p, 4 s, adaptive aspect, the still as start frame)
 
 ```text
 [one or two things that move, physically: the ceiling bows lower, water drips faster, the car bounces once and settles]. [camera: slow push in / slow pull back / slow tilt up]. Keep the same 3D cartoon look, the same [people and places]. No people. No text.

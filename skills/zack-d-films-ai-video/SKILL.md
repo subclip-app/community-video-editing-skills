@@ -15,7 +15,7 @@ IDEA -> STORY -> VOICE + WORD TIMES -> CAST SHEET -> REF CROPS -> STILLS -> CLIP
 
 ## Reference
 
-Our test run made a 26 s reel, "If you plant a garden on your garage roof, you get free vegetables", in Subclip: one cast sheet and 8 stills on `gpt-image-2` (54 credits), 5 of them animated with `seedance-1-5-pro` at 720p for 4 s each (100 credits), a local voice, local captions, a CC0 ukulele bed and Subclip whooshes. [Watch it with sound](examples/garage-garden-reference.mp4), see the [stills sheet](examples/garage-garden-stills-sheet.jpg), or the [silent preview](preview.mp4) edited from it. The creator's own stills sheet from the original kit is in [examples/creator-stills-sheet.jpg](examples/creator-stills-sheet.jpg).
+Our test run made a 26 s reel, "If you plant a garden on your garage roof, you get free vegetables", in Subclip: one cast sheet and 8 stills on `gpt-image-2` (54 credits), 5 of them animated with Seedance 1.5 Pro at 720p for 4 s each (100 credits; that model is now retired, so this skill uses `seedance-2.5`), a local voice, local captions, a CC0 ukulele bed and Subclip whooshes. [Watch it with sound](examples/garage-garden-reference.mp4), see the [stills sheet](examples/garage-garden-stills-sheet.jpg), or the [silent preview](preview.mp4) edited from it. The creator's own stills sheet from the original kit is in [examples/creator-stills-sheet.jpg](examples/creator-stills-sheet.jpg).
 
 ## Before you start
 
@@ -23,7 +23,7 @@ Our test run made a 26 s reel, "If you plant a garden on your garage roof, you g
 2. Ask once if unknown: the topic (or "you pick", then offer 3 ideas from [references/story-beats.md](references/story-beats.md)), full length or a short test, and an optional app name for a call-to-action pill at the end (the originals have none).
 3. Pick the generators:
    - **Stills:** offer the creator's own Codex CLI first when it is signed in and its image tool works (no Subclip credits). Otherwise use `generate_ai_media` with `modelId: "gpt-image-2"`, the model the kit names (quality `Medium`, aspect `2:3`, 6 credits; it has no 9:16, and 2:3 fills a vertical frame with `fitMode: "cover"`).
-   - **Clips:** the kit used Seedance 1.0 Pro Fast at 720p with the still as first frame. Subclip does not list that version; the nearest is `seedance-1-5-pro` (720p, 5 credits a second, 4 s minimum, first and last frame). It kept faces, the garage and both cars steady in our test. For a shot that must land on an exact picture, add a last frame (`role: "end_frame"`).
+   - **Clips:** the kit used Seedance 1.0 Pro Fast at 720p with the still as first frame. Subclip does not list that version. Our test used Seedance 1.5 Pro, which kept faces, the garage and both cars steady; Subclip has since retired it and replaced it with `seedance-2.5` (480p or 720p, first and last frame, generated audio you can switch off). `seedance-2.5-flash` is the cheaper, faster sibling when the budget is tight. For a shot that must land on an exact picture, add a last frame (`role: "end_frame"`).
    - **Voice:** the kit used a calm, middle-aged American male cloud voice. In Subclip: `get_voice_samples`, `set_approved_voice`, then `generate_speech`, or free local speech with `generate_local_speech` (our test used local voice `marius`).
 4. Call `list_ai_models` to confirm ids and prices, `estimate_ai_generation` for one still and one clip with the exact settings, and `get_ai_credit_status`. Quote before spending: shots, stills plus about 30% redos, seconds of video, and the total. A 60 s reel with 19 shots, all animated at 4 s, is about 19 x 6 + 6 x 6 (redos) + 19 x 20 = about 530 credits; a 25 s test with 8 shots and 5 animated is about 160. Get a yes for that scope.
 
@@ -51,7 +51,7 @@ Follow [references/story-beats.md](references/story-beats.md): hook, go, the dou
 
 ## Step 5: Clips
 
-1. For each shot you animate: `generate_ai_media` with `kind: "video"`, `modelId: "seedance-1-5-pro"`, `resolution: "720p"`, `durationSeconds: 4` (its minimum; longer for shots over 4 s), `generateAudio: false`, and the still as `sourceAssets` `role: "start_frame"`. The prompt says only what moves and how the camera moves, plus "same 3D cartoon look, same people, no text".
+1. For each shot you animate: `generate_ai_media` with `kind: "video"`, `modelId: "seedance-2.5"`, `resolution: "720p"`, `aspectRatio: "adaptive"` (frame mode follows the still's shape), `durationSeconds: 4` (longer for shots over 4 s), `generateAudio: false`, and the still as `sourceAssets` `role: "start_frame"`. Frame inputs cannot be mixed with reference images, so send only the still (and an optional `end_frame`). The prompt says only what moves and how the camera moves, plus "same 3D cartoon look, same people, no text".
 2. Test two first, look at their frames, then run the rest.
 3. Swap each still for its clip in place: `import_ai_operation_to_timeline` with `replaceItemId` set to the still's item id. Then `update_media_item` with the shot's `startTime` and `endTime`, `sourceStartTime: 0`, `sourceEndTime` equal to the shot length, `muted: true` and `fitMode: "cover"`.
 4. Shots you keep as stills get the same timing with `update_media_item`.
@@ -82,7 +82,7 @@ When the creator asks: `get_export_configuration`, `list_render_queue`, then one
 - Say where everyone is in every shot ("He is alone on the deck", "Nobody is in the garage"). Unlisted people appear otherwise.
 - Edit-style wording ("change the garage to...") makes the image model copy the reference framing. Always ask for a new shot with its own camera angle.
 - Short shots still cost a 4 s clip. Merge tiny lines.
-- `seedance-1-5-pro` returns about 4.5 s at the still's shape (768x1152 from a 2:3 still). Trim with `sourceEndTime`, do not stretch it.
+- `seedance-2.5` with `aspectRatio: "adaptive"` returns the still's shape (2:3). A clip can run a little longer than asked: trim with `sourceEndTime`, do not stretch it.
 - A keyframe `x` of 140 is 140 canvas widths, not pixels, and sends the shot off screen. Use fractions.
 - Never generate words in the picture. Every word on screen is a caption or text layer.
 

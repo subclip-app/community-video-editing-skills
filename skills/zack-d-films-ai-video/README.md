@@ -23,7 +23,7 @@ The agent writes the story in the format's beats and checks the "That's why" fac
 ## Models
 
 - Stills: your Codex CLI first, else `gpt-image-2` in Subclip (the kit's own image model), 2:3, 6 credits each.
-- Clips: the kit used Seedance 1.0 Pro Fast. Subclip's nearest is `seedance-1-5-pro` at 720p, 5 credits a second with a 4 s minimum, the still as first frame.
+- Clips: the kit used Seedance 1.0 Pro Fast. Subclip does not list it; this skill uses `seedance-2.5` at 720p with the still as first frame (our test ran on Seedance 1.5 Pro, since retired and replaced by Seedance 2.5).
 - Voice: Subclip cloud speech, or free local speech (our test used local voice `marius`). The kit used an outside cloud voice.
 - Captions, whips, pushes, music and whooshes: native Subclip editing, no credits.
 
@@ -52,19 +52,19 @@ The original kit is a Claude Code skill that calls an outside image and video se
 
 ## Our test
 
-"If you plant a garden on your garage roof, you get free vegetables", 26 s, 8 shots: [watch it with sound](examples/garage-garden-reference.mp4), the [stills sheet](examples/garage-garden-stills-sheet.jpg) and the [silent preview](preview.mp4). One cast sheet and 8 stills on `gpt-image-2` (54 credits, no redos), 5 clips on `seedance-1-5-pro` 720p (100 credits), a local voice, local captions, "short ukulele loop" by reasanka (Freesound, CC0) and Subclip whooshes.
+"If you plant a garden on your garage roof, you get free vegetables", 26 s, 8 shots: [watch it with sound](examples/garage-garden-reference.mp4), the [stills sheet](examples/garage-garden-stills-sheet.jpg) and the [silent preview](preview.mp4). One cast sheet and 8 stills on `gpt-image-2` (54 credits, no redos), 5 clips on Seedance 1.5 Pro 720p (100 credits; now retired, the skill uses `seedance-2.5`), a local voice, local captions, "short ukulele loop" by reasanka (Freesound, CC0) and Subclip whooshes.
 
 <!-- examples:start -->
 
 ## Examples
 
-<p align="center"><a href="examples/garage-garden-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/zack-d-films-ai-video/garage-garden-reference.gif" alt="Our example: garage roof garden, 26 s, 8 shots. Stills: gpt-image-2. 5 clips: seedance-1-5-pro 720p. Local voice. 154 credits." width="480"></a><br><sub>Our example: garage roof garden, 26 s, 8 shots. Stills: gpt-image-2. 5 clips: seedance-1-5-pro 720p. Local voice. 154 credits. <a href="examples/garage-garden-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/garage-garden-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/zack-d-films-ai-video/garage-garden-reference.gif" alt="Our example: garage roof garden, 26 s, 8 shots. Stills: gpt-image-2. 5 clips: Seedance 1.5 Pro 720p. Local voice. 154 credits." width="480"></a><br><sub>Our example: garage roof garden, 26 s, 8 shots. Stills: gpt-image-2. 5 clips: Seedance 1.5 Pro 720p. Local voice. 154 credits. <a href="examples/garage-garden-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/garage-garden-stills-sheet.jpg" alt="Our 8 gpt-image-2 stills, no redos: hook, haul, neighbor, sagging ceiling, car on the roof, steel posts, engineer, twist." width="720"><br><sub>Our 8 gpt-image-2 stills, no redos: hook, haul, neighbor, sagging ceiling, car on the roof, steel posts, engineer, twist.</sub></p>
 
 <p align="center"><img src="examples/creator-stills-sheet.jpg" alt="The creator's 19 stills for the kit's worked example, bury a shipping container as a bunker, made with gpt-image-2." width="720"><br><sub>The creator's 19 stills for the kit's worked example, bury a shipping container as a bunker, made with gpt-image-2.</sub></p>
 
-<p align="center"><sub>Our reel was made in Subclip with this skill: gpt-image-2 stills, seedance-1-5-pro clips, local voice marius, short ukulele loop by reasanka (Freesound, CC0) and Subclip whooshes. Last image by Deser (@Deserclaude), from the kit.</sub></p>
+<p align="center"><sub>Our reel was made in Subclip with this skill: gpt-image-2 stills, Seedance 1.5 Pro clips (since retired; the skill now uses seedance-2.5), local voice marius, short ukulele loop by reasanka (Freesound, CC0) and Subclip whooshes. Last image by Deser (@Deserclaude), from the kit.</sub></p>
 
 <!-- examples:end -->
 

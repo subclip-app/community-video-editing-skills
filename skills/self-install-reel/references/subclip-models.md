@@ -12,11 +12,11 @@ The original kit ran on outside generators. Here every paid step runs through Su
 
 | Step | Kit's pick | In Subclip | Why |
 | --- | --- | --- | --- |
-| First photo (no real one) | GPT Image 2.6, medium | `gpt-image-2.5-flare`, `resolution: "medium"`, `aspectRatio: "9:16"` (4 credits) | GPT Image 2.6 is not in Subclip's catalog. 2.5 Flare is the closest GPT image model that takes 9:16 and gave a plain phone-photo look in our test. |
+| First photo (no real one) | GPT Image 2.6, medium | `gpt-image-2.6-flare`, `resolution: "medium"`, `aspectRatio: "9:16"` | The kit's own model, now in Subclip's catalog. Our test ran on `gpt-image-2.5-flare` before 2.6 arrived; it is still a fine fallback. |
 | Step edits | Seedream 5.0 Flash, 2K | `seedream-5-lite`, `resolution: "2K"`, `aspectRatio: "9:16"`, the previous photo as the only `reference` (2.98 credits) | Seedream 5.0 Flash is not in the catalog; Seedream 5 Lite is the same family and kept the room steady. `nano-banana-2` (2.5 credits) is the fallback. |
 | Clips | Wan 3.0, 480p, start + end frame | `p-video`, `resolution: "720p"`, `generateAudio: false`, `start_frame` + `end_frame` (2 credits a second) | Subclip's `wan-3` takes a start frame only (`supportsEndFrame: false`), and the whole format depends on the end frame. P-Video takes both, is the cheapest end-frame model in the catalog and renders 720p. |
-| Clips, heavy rigid parts | | `seedance-1-5-pro`, `resolution: "480p"`, start + end frame (5 credits a second) | Use it when P-Video bends a bracket or board. |
-| Clips, other end-frame models | | `p-video-2`, `ltx-2.5-fast` (about 2.55 a second), `veo-3.1-lite` (4.25), `luma-ray-2`, `pixverse-v6`, `kling-v3` (14.28) | The kit found that Kling melted rigid metal parts; avoid it for brackets. Hailuo takes no end frame. |
+| Clips, heavy rigid parts | | `seedance-2.5`, `resolution: "480p"`, `aspectRatio: "adaptive"`, start + end frame, no reference images | Use it when P-Video bends a bracket or board. It replaces Seedance 1.5 Pro, which Subclip retired. First and last frame mode needs `adaptive` (the clip follows the photos' 9:16) and cannot be mixed with reference images, videos or audio. |
+| Clips, other end-frame models | | `p-video-2`, `seedance-2.5-flash` (480p, 4 s minimum), `ltx-2.5-fast`, `veo-3.1-lite`, `pixverse-v6`, `kling-v3` | The kit found that Kling melted rigid metal parts; avoid it for brackets. Hailuo takes no end frame. |
 | Music | a free library track or a music made on the computer | `search_public_audio` (free; CC0 first) or `generate_music` | No voice: the format is music only. |
 | Crop and paste | local image scripts | `edit_screenshot` (`crop`, and an `image` annotation to paste back) | Free, exact, no model. |
 

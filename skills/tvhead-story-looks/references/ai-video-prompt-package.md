@@ -43,7 +43,7 @@ Rules that keep it consistent:
 6. Narration of about 20 to 25 English words per clip.
 
 ## Subclip route
-1. `list_ai_models` with kind video. Pick a model that makes audio with the picture when the voice should come from the clip (for example `p-video` at about 2.4 credits a second at 720p, or `seedance-1-5-pro`, `ltx-2.5-fast`, `veo-3.1-fast`; check the live catalog, the live list wins). A silent model (`p-video-2`, `wan-3`) needs a separate voice from `generate_local_speech`.
+1. `list_ai_models` with kind video. Pick a model that makes audio with the picture when the voice should come from the clip (for example `p-video` at about 2.4 credits a second at 720p, or `seedance-2.5` (spoken lines in double quotes in the prompt), `ltx-2.5-fast`, `veo-3.1-fast`; check the live catalog, the live list wins). A silent model (`p-video-2`, `wan-3`) needs a separate voice from `generate_local_speech`.
 2. `estimate_ai_generation` for one clip, then the whole package. Show the table: clip, model, seconds, credits, total plus retakes. Wait for a yes.
 3. Generate one clip first and check the character, the voice and the style before the rest. `generate_ai_media` with `confirmed: true` only after the yes.
 4. Import with `import_ai_operation_to_timeline`, trim each clip at its sentence end, crossfade the audio for a few frames at each join.

@@ -32,9 +32,9 @@ Codex CLI images come first when your Codex is signed in. In Subclip:
 
 | Step | Kit's pick | Subclip model |
 | --- | --- | --- |
-| First photo | GPT Image 2.6 | `gpt-image-2.5-flare` (2.6 is not in the catalog) |
+| First photo | GPT Image 2.6 | `gpt-image-2.6-flare` (the kit's own model) |
 | Step edits | Seedream 5.0 Flash | `seedream-5-lite` (same family) |
-| Clips | Wan 3.0 480p, start + end frame | `p-video` 720p, start + end frame. Subclip's `wan-3` takes no end frame, and the end frame is the whole trick. `seedance-1-5-pro` 480p for heavy rigid parts. |
+| Clips | Wan 3.0 480p, start + end frame | `p-video` 720p, start + end frame. Subclip's `wan-3` takes no end frame, and the end frame is the whole trick. `seedance-2.5` 480p (it replaced the retired Seedance 1.5 Pro) for heavy rigid parts. |
 | Music | a free track | `search_public_audio` (CC0) or `generate_music` |
 
 A 15 s test (4 photos, 3 clips of 5 s) is about 43 credits plus a retry; a 35 to 40 s reel with 8 photos is about 100. With your own photos the image part is free.
