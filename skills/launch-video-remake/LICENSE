@@ -1,0 +1,25 @@
+Source and license notice
+
+This skill is an independent adaptation for Subclip, inspired by Motion Kit by
+Abdulrahman Mousa (@armousa7 on X, https://x.com/armousa7; kit page
+https://abdul-motion-kit.vercel.app/ ; announced at
+https://x.com/armousa7/status/2131542683378417984).
+
+The original kit states no license for sharing or reuse, and its own package
+file marks it as unlicensed. No files, text, prompts, scripts or code from it
+are copied here: the workflow idea (recreate a video you like frame by frame,
+then make it yours; or build from a brief planned in scenes) was rewritten in
+our own words and rebuilt on Subclip's tools. The kit's media is not hosted
+here; its posts are linked only. The credit to the creator is part of this
+skill and must stay with it.
+
+Because no license is stated, the creator has not granted in writing the right
+to adapt his ideas. Before relying on this skill, confirm permission with the
+creator. If the creator asks for changes or removal, this skill will be changed
+or removed.
+
+Remotion, which this skill can use for layers, has its own license: free for
+individuals and companies of up to 3 people, a company license above that
+(https://www.remotion.dev/license).
+
+This notice is not a license grant from the creator.
