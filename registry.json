@@ -8602,22 +8602,22 @@
         {
           "path": "install-yourself/motion-kit/examples/example.mp4",
           "kind": "video",
-          "caption": "Our own example: We ran Motion Kit's recreate route on a watch launch video and made it a Subclip launch."
+          "caption": "Our own example: We ran Motion Kit's recreate route on a watch launch video and made it a launch for Nimbo, a made-up app."
         },
         {
           "path": "install-yourself/motion-kit/examples/watch-app.jpg",
           "kind": "image",
-          "caption": "Our own example: A code-drawn watch opens the Subclip agent app, then swipes through Captions and Clips."
+          "caption": "Our own example: A code-drawn smartwatch opens Nimbo, then swipes to its Reminders and Focus screens."
         },
         {
           "path": "install-yourself/motion-kit/examples/watch-call.jpg",
           "kind": "image",
-          "caption": "Our own example: The watch calls the Subclip agent, which offers to cut your video into clips."
+          "caption": "Our own example: The watch calls Nimbo's cloud mascot, which offers to plan your day."
         },
         {
           "path": "install-yourself/motion-kit/examples/end-card.jpg",
           "kind": "image",
-          "caption": "Our own example: The line types out word by word, then the Subclip end card settles."
+          "caption": "Our own example: The line 'Nimbo now lives on your wrist' types out word by word, then the Nimbo end card settles."
         }
       ],
       "references": [
@@ -8653,7 +8653,7 @@
       "preview": "https://raw.githubusercontent.com/subclip-app/community-video-editing-skills/main/install-yourself/motion-kit/examples/watch-app.jpg",
       "video": "install-yourself/motion-kit/preview.mp4",
       "gallery": [],
-      "galleryCredit": "Example made by Subclip by running Motion Kit by Abdulrahman Mousa (@armousa7); nothing from the kit or its videos is hosted here."
+      "galleryCredit": "Example made by Subclip for Nimbo, a fictional app, by running Motion Kit by Abdulrahman Mousa (@armousa7); nothing from the kit or its videos is hosted here."
     }
   ]
 }

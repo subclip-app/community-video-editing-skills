@@ -341,16 +341,16 @@
   category: promos
   what: Recreate a launch or promo video you like frame by frame, or build one from a brief, with Claude Code and Remotion. Made by Abdulrahman Mousa.
   why: "Free from the author's page after you follow him and share his post, but its package is marked UNLICENSED and the page states no sharing terms, so Subclip cannot copy or adapt it. Install the original yourself: download the zip from his page, unzip it into a folder that does not sync to the cloud, open that folder in Claude Code and type start."
-  galleryCredit: "Example made by Subclip by running Motion Kit by Abdulrahman Mousa (@armousa7); nothing from the kit or its videos is hosted here."
+  galleryCredit: "Example made by Subclip for Nimbo, a fictional app, by running Motion Kit by Abdulrahman Mousa (@armousa7); nothing from the kit or its videos is hosted here."
   examples:
     - file: install-yourself/motion-kit/examples/example.mp4
-      caption: "Our own example: We ran Motion Kit's recreate route on a watch launch video and made it a Subclip launch."
+      caption: "Our own example: We ran Motion Kit's recreate route on a watch launch video and made it a launch for Nimbo, a made-up app."
     - file: install-yourself/motion-kit/examples/watch-app.jpg
-      caption: "Our own example: A code-drawn watch opens the Subclip agent app, then swipes through Captions and Clips."
+      caption: "Our own example: A code-drawn smartwatch opens Nimbo, then swipes to its Reminders and Focus screens."
     - file: install-yourself/motion-kit/examples/watch-call.jpg
-      caption: "Our own example: The watch calls the Subclip agent, which offers to cut your video into clips."
+      caption: "Our own example: The watch calls Nimbo's cloud mascot, which offers to plan your day."
     - file: install-yourself/motion-kit/examples/end-card.jpg
-      caption: "Our own example: The line types out word by word, then the Subclip end card settles."
+      caption: "Our own example: The line 'Nimbo now lives on your wrist' types out word by word, then the Nimbo end card settles."
   references:
     - group: "Motion Kit by Abdulrahman Mousa"
       links:
