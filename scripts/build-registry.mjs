@@ -204,7 +204,7 @@ export async function readInstallYourself(root) {
   const list = parseYaml(raw);
   assert(Array.isArray(list), 'install-yourself.yml must be a list');
   return Promise.all(list.map(async (item, i) => {
-    keys(item, ['slug','name','repo','url','category','what','why','preview','video','gallery','galleryCredit','mirror','examples','references'], `install-yourself.yml item ${i + 1}`);
+    keys(item, ['slug','name','addedAt','repo','url','category','what','why','preview','video','gallery','galleryCredit','mirror','examples','references'], `install-yourself.yml item ${i + 1}`);
     assert(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug ?? ''), `install-yourself.yml item ${i + 1} needs a kebab-case slug`);
     assert(item.category === undefined || CATEGORY_LABELS[item.category], `Unknown install-yourself category: ${item.category}`);
     const gallery = item.gallery ?? []; assert(Array.isArray(gallery) && gallery.every(u => typeof u === 'string' && u.startsWith('https://')), 'install-yourself gallery must list https URLs');
@@ -255,7 +255,8 @@ export async function readInstallYourself(root) {
       }
     }
     const source = item.repo === undefined ? { url: item.url } : { repo: item.repo, url: `https://github.com/${item.repo}` };
-    return { slug: item.slug, name: item.name, ...source, category: item.category ?? 'workflow', ...(item.mirror ? { mirror: item.mirror } : {}), ...(examples.length ? { examples } : {}), ...(references.length ? { references } : {}), what: item.what, why: item.why, preview: item.preview ?? `https://opengraph.githubassets.com/1/${item.repo}`, ...(video ? { video } : {}), gallery, ...(item.galleryCredit ? { galleryCredit: item.galleryCredit } : {}) };
+    assert(item.addedAt === undefined || /^\d{4}-\d{2}-\d{2}$/.test(String(item.addedAt)), `install-yourself ${item.slug}: addedAt must be YYYY-MM-DD`);
+    return { slug: item.slug, name: item.name, ...(item.addedAt ? { addedAt: String(item.addedAt) } : {}), ...source, category: item.category ?? 'workflow', ...(item.mirror ? { mirror: item.mirror } : {}), ...(examples.length ? { examples } : {}), ...(references.length ? { references } : {}), what: item.what, why: item.why, preview: item.preview ?? `https://opengraph.githubassets.com/1/${item.repo}`, ...(video ? { video } : {}), gallery, ...(item.galleryCredit ? { galleryCredit: item.galleryCredit } : {}) };
   }));
 }
 export function installYourselfMarkdown(items) {

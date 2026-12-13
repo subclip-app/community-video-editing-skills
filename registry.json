@@ -7657,6 +7657,7 @@
     {
       "slug": "lemo-opuscar",
       "name": "Lemo OpusCar",
+      "addedAt": "2026-11-23",
       "repo": "lemomo-ai/lemo-opuscar",
       "url": "https://github.com/lemomo-ai/lemo-opuscar",
       "category": "motion",
@@ -8223,6 +8224,7 @@
     {
       "slug": "opus-video-prompts",
       "name": "Opus video prompts",
+      "addedAt": "2026-11-23",
       "repo": "joeseesun/opus-video-prompts",
       "url": "https://github.com/joeseesun/opus-video-prompts",
       "category": "workflow",
@@ -8258,6 +8260,7 @@
     {
       "slug": "onetake",
       "name": "onetake",
+      "addedAt": "2026-11-23",
       "repo": "feitangyuan/onetake",
       "url": "https://github.com/feitangyuan/onetake",
       "category": "motion",
@@ -8293,6 +8296,7 @@
     {
       "slug": "lemo-wake",
       "name": "lemo-wake",
+      "addedAt": "2026-11-23",
       "repo": "lemomo-ai/lemo-wake",
       "url": "https://github.com/lemomo-ai/lemo-wake",
       "category": "animation",
@@ -8328,6 +8332,7 @@
     {
       "slug": "kubai-icons",
       "name": "Kubai Icons",
+      "addedAt": "2026-11-27",
       "repo": "kubai087/kubai-icons",
       "url": "https://github.com/kubai087/kubai-icons",
       "category": "motion",
@@ -8407,6 +8412,7 @@
     {
       "slug": "idol",
       "name": "Idol",
+      "addedAt": "2026-11-27",
       "repo": "speridlabs/idol-sdk",
       "url": "https://github.com/speridlabs/idol-sdk",
       "category": "3d",
@@ -8467,6 +8473,7 @@
     {
       "slug": "cookbook",
       "name": "Naomi's Editing Cookbook",
+      "addedAt": "2026-12-08",
       "repo": "naomimetzger/cookbook",
       "url": "https://github.com/naomimetzger/cookbook",
       "category": "workflow",
@@ -8563,6 +8570,7 @@
     {
       "slug": "giky-b2b-explainer-motion",
       "name": "Giky B2B Explainer Motion",
+      "addedAt": "2026-12-10",
       "repo": "shisan12323/giky-api-visual-planner",
       "url": "https://github.com/shisan12323/giky-api-visual-planner",
       "category": "broll",
@@ -8644,6 +8652,7 @@
     {
       "slug": "motion-kit",
       "name": "Motion Kit",
+      "addedAt": "2026-12-12",
       "url": "https://abdul-motion-kit.vercel.app/",
       "category": "promos",
       "examples": [
@@ -8706,6 +8715,7 @@
     {
       "slug": "boris-3d",
       "name": "Boris 3D",
+      "addedAt": "2026-12-13",
       "url": "https://whothefukboris.com/",
       "category": "animation",
       "examples": [

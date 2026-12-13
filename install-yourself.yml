@@ -1,6 +1,7 @@
 # Skills whose license does not let us adapt them. build-registry.mjs writes INSTALL_YOURSELF.md and registry.json from this file.
 # gallery: only pictures whose license allows showing them (with credit).
 - slug: lemo-opuscar
+  addedAt: 2026-11-23
   name: Lemo OpusCar
   repo: lemomo-ai/lemo-opuscar
   mirror: subclip-app/lemo-opuscar
@@ -167,6 +168,7 @@
         - { label: "3D Map Explainer", url: "https://lemomo-ai.github.io/lemo-opuscar/styles/map-explainer/" }
         - { label: "Blob Simulation", url: "https://lemomo-ai.github.io/lemo-opuscar/styles/pip-simulation/" }
 - slug: opus-video-prompts
+  addedAt: 2026-11-23
   name: Opus video prompts
   repo: joeseesun/opus-video-prompts
   mirror: subclip-app/opus-video-prompts
@@ -184,6 +186,7 @@
     - file: install-yourself/opus-video-prompts/examples/gradient-field.jpg
       caption: "Our own example: Bands of colored light bend across a dark field."
 - slug: onetake
+  addedAt: 2026-11-23
   name: onetake
   repo: feitangyuan/onetake
   mirror: subclip-app/onetake
@@ -201,6 +204,7 @@
     - file: install-yourself/onetake/examples/chart-to-screen.jpg
       caption: "Our own example: The chart has opened into a freestanding garden display."
 - slug: lemo-wake
+  addedAt: 2026-11-23
   name: lemo-wake
   repo: lemomo-ai/lemo-wake
   mirror: subclip-app/lemo-wake
@@ -218,6 +222,7 @@
     - file: install-yourself/lemo-wake/examples/return-motion.jpg
       caption: "Our own example: The boat tilts as it sails back toward the opening pose."
 - slug: kubai-icons
+  addedAt: 2026-11-27
   name: Kubai Icons
   repo: kubai087/kubai-icons
   mirror: subclip-app/kubai-icons
@@ -248,6 +253,7 @@
         - { label: "kubai-icons (plain JavaScript)", url: "https://github.com/kubai087/kubai-icons/tree/main/packages/core" }
         - { label: "kubai-icons-static (SVG files)", url: "https://github.com/kubai087/kubai-icons/tree/main/packages/static" }
 - slug: idol
+  addedAt: 2026-11-27
   name: Idol
   repo: speridlabs/idol-sdk
   mirror: subclip-app/idol-sdk
@@ -272,6 +278,7 @@
         - { label: "FLUX.2 dev autoencoder (FLUX Non-Commercial License)", url: "https://huggingface.co/black-forest-labs/FLUX.2-dev" }
         - { label: "Licence: Apache-2.0", url: "https://github.com/speridlabs/idol-sdk/blob/main/LICENSE" }
 - slug: cookbook
+  addedAt: 2026-12-08
   name: Naomi's Editing Cookbook
   repo: naomimetzger/cookbook
   video: install-yourself/cookbook/preview.mp4
@@ -305,6 +312,7 @@
         - { label: "YouTube walkthrough", url: "https://www.youtube.com/watch?v=C1B2T_gu4Bo" }
         - { label: "Licence: free for your own videos, not for resale", url: "https://github.com/naomimetzger/cookbook/blob/main/LICENSE" }
 - slug: giky-b2b-explainer-motion
+  addedAt: 2026-12-10
   name: Giky B2B Explainer Motion
   repo: shisan12323/giky-api-visual-planner
   video: install-yourself/giky-b2b-explainer-motion/preview.mp4
@@ -334,6 +342,7 @@
         - { label: "gbro-collage-broll: one spoken line into one approved B-roll cutaway", url: "https://www.subclip.app/agent-skills/community/gbro-collage-broll" }
         - { label: "gbro-collage-broll in this repo", url: "https://github.com/subclip-app/community-video-editing-skills/tree/main/skills/gbro-collage-broll" }
 - slug: motion-kit
+  addedAt: 2026-12-12
   name: Motion Kit
   url: https://abdul-motion-kit.vercel.app/
   preview: https://raw.githubusercontent.com/subclip-app/community-video-editing-skills/main/install-yourself/motion-kit/examples/watch-app.jpg
@@ -361,6 +370,7 @@
       links:
         - { label: "The original launch video post on X", url: "https://x.com/i/status/2131129663707898296" }
 - slug: boris-3d
+  addedAt: 2026-12-13
   name: Boris 3D
   url: https://whothefukboris.com/
   preview: https://raw.githubusercontent.com/subclip-app/community-video-editing-skills/main/install-yourself/boris-3d/examples/airport-low-poly.jpg
