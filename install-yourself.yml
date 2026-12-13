@@ -363,12 +363,17 @@
 - slug: boris-3d
   name: Boris 3D
   url: https://whothefukboris.com/
-  preview: https://raw.githubusercontent.com/subclip-app/community-video-editing-skills/main/install-yourself/boris-3d/examples/styles.jpg
+  preview: https://raw.githubusercontent.com/subclip-app/community-video-editing-skills/main/install-yourself/boris-3d/examples/airport-low-poly.jpg
+  video: install-yourself/boris-3d/preview.mp4
   category: animation
   what: "A Claude plugin, /boris-3d, that turns one sentence into a finished animated video in 15 code-built styles, from low poly and pixel art to newspaper collage and stick figures, with voice, word-timed captions and sound, rendered on your computer. Made by Boris."
   why: "Free from the author's page after you follow him on X, but the pack states no license for his own work (only third-party notices), so Subclip cannot copy or adapt it. Install the original yourself: download boris-3d.zip from his page and add it in Claude under Plugins, Add, Upload plugin (do not unzip it), or run it in Claude Code. Needs Node 18+ and ffmpeg; Blender is optional."
-  galleryCredit: "Illustration drawn in code by Subclip; nothing from Boris 3D or its videos is hosted here."
+  galleryCredit: "Test renders made by Subclip by running Boris 3D by Boris (@whothefukboris) in Claude Code, plus our own illustration; nothing from the pack itself is hosted here."
   examples:
+    - file: install-yourself/boris-3d/examples/airport-low-poly.mp4
+      caption: "Our test: one sentence about why airports play calm music became a 13 s low poly Short, raw output with the default local voice."
+    - file: install-yourself/boris-3d/examples/lounge-pixel-art.mp4
+      caption: "Our test: a 5 s pixel art shot of a gate lounge where the music slows to 60 BPM, from a one-line prompt. Raw output."
     - file: install-yourself/boris-3d/examples/styles.jpg
       caption: "Our own illustration: fifteen code-drawn tiles, one for each kind of look Boris 3D can render."
   references:

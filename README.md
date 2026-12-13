@@ -68,7 +68,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>102 skills</b> in 13 categories</p>
+<p align="center"><b>102 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -315,94 +315,108 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://www.subclip.app/agent-skills/community/boris-3d"><img src="https://raw.githubusercontent.com/subclip-app/community-video-editing-skills/main/install-yourself/boris-3d/examples/airport-low-poly.jpg" alt="Boris 3D preview" width="100%"></a><br>
+<h4><a href="https://www.subclip.app/agent-skills/community/boris-3d">Boris 3D</a></h4>
+<sub>A Claude plugin, /boris-3d, that turns one sentence into a finished animated video in 15 code-built styles, from low poly and pixel art to newspaper collage and stick figures, with voice, word-timed captions and sound, rendered on your computer. Made by Boris.</sub><br>
+<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://whothefukboris.com/">whothefukboris.com</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/boris-3d">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="skills/tvhead-story-looks"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/tvhead-story-looks.gif" alt="TV-Head Doodle and Cartoon Stories preview" width="100%"></a><br>
 <h4><a href="skills/tvhead-story-looks">TV-Head Doodle and Cartoon Stories</a></h4>
 <sub>Turn a topic into a narrated story video in 15 looks (doodle, cartoon, stickman, game), with a director's proposal and 10 second AI-video prompts.</sub><br>
 <sub>Adapted from <a href="https://github.com/Vladic20/tvhead-studio">Vladic20/tvhead-studio</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/tvhead-story-looks">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/code-animation-styles-remotion"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/code-animation-styles-remotion.gif" alt="39 code-drawn animation styles preview" width="100%"></a><br>
 <h4><a href="skills/code-animation-styles-remotion">39 code-drawn animation styles</a></h4>
 <sub>Pick one of 39 code-drawn looks (whiteboard, papercut, pixel art, hologram and more) and retell your story in it as an editable layer, with no AI credits.</sub><br>
 <sub>Adapted from <a href="https://github.com/deenukhan/animation-styles">deenukhan/animation-styles</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/code-animation-styles-remotion">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/motion-polish"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-polish.gif" alt="Motion polish preview" width="100%"></a><br>
 <h4><a href="skills/motion-polish">Motion polish</a></h4>
 <sub>Eight skills to animate, review, simplify and name motion on video layers, text and transitions with a high craft bar.</sub><br>
 <sub>Adapted from <a href="https://github.com/emilkowalski/skills">emilkowalski/skills</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/motion-polish">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/cartoon-episodes"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/cartoon-episodes.gif" alt="Cartoon episodes preview" width="100%"></a><br>
 <h4><a href="skills/cartoon-episodes">Cartoon episodes</a></h4>
 <sub>Define a show once, then turn one-sentence scenes into consistent AI cartoon clips and cut them into an episode.</sub><br>
 <sub>Adapted from <a href="https://app.notion.com/p/Claude-Creative-Skill-Library-Vol-2-3ffb5f1fde2d81938bb9eb76ea6c60d1">app.notion.com/p/Claude-Creative-Skill-Library-Vol-2-3ffb5f1fde2d81938bb9eb76ea6c60d1</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/cartoon-episodes">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/wan-animation-styles"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/wan-animation-styles.gif" alt="Wan animation styles preview" width="100%"></a><br>
 <h4><a href="skills/wan-animation-styles">Wan animation styles</a></h4>
 <sub>Photo to style frame to animation in five looks (Expressionism, rubber hose, gothic toon, surreal cartoon, PS1) with Wan 3, plus a multi-shot scene recipe.</sub><br>
 <sub>Adapted from <a href="https://www.instagram.com/sferro21">www.instagram.com/sferro21</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/wan-animation-styles">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/paper-cut-motion"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/paper-cut-motion.gif" alt="Paper-cut motion preview" width="100%"></a><br>
 <h4><a href="skills/paper-cut-motion">Paper-cut motion</a></h4>
 <sub>Turn any image into a torn paper collage and a video where the scene assembles piece by piece, finished on the Subclip timeline.</sub><br>
 <sub>Adapted from <a href="https://app.notion.com/p/Claude-Creative-Skill-Library-Vol-2-3ffb5f1fde2d81938bb9eb76ea6c60d1">app.notion.com/p/Claude-Creative-Skill-Library-Vol-2-3ffb5f1fde2d81938bb9eb76ea6c60d1</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/paper-cut-motion">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/claude-drawing-skill"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/claude-drawing-skill.gif" alt="Claude Drawing preview" width="100%"></a><br>
 <h4><a href="skills/claude-drawing-skill">Claude Drawing</a></h4>
 <sub>Draw ink washes, paper collages and line art in code, then reveal the marks in editable Subclip motion layers.</sub><br>
 <sub>Adapted from <a href="https://github.com/cloveric/claude-drawing-skill">cloveric/claude-drawing-skill</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/claude-drawing-skill">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/cartoon-animation"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/cartoon-animation.gif" alt="Cartoon animation preview" width="100%"></a><br>
 <h4><a href="skills/cartoon-animation">Cartoon animation</a></h4>
 <sub>Hand-painted cartoon shots with boiling ink linework, acted emotions and brush-wipe transitions in motion layers.</sub><br>
 <sub>Adapted from <a href="https://github.com/JohnHeibel/ClaudeAnimationBase">JohnHeibel/ClaudeAnimationBase</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/cartoon-animation">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/svg-character-animation"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/svg-character-animation.gif" alt="SVG character animation preview" width="100%"></a><br>
 <h4><a href="skills/svg-character-animation">SVG character animation</a></h4>
 <sub>Rig and animate an SVG character in an editable Subclip motion layer with readable acting.</sub><br>
 <sub>Adapted from <a href="https://github.com/OpenMontageInc/OpenMontage">OpenMontageInc/OpenMontage</a> &nbsp;|&nbsp; AGPL-3.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/svg-character-animation">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/character-animation-qa"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/character-animation-qa.gif" alt="Character animation QA preview" width="100%"></a><br>
 <h4><a href="skills/character-animation-qa">Character animation QA</a></h4>
 <sub>Review a character animation with sampled frames, motion checks and a pass, revise or fail verdict.</sub><br>
 <sub>Adapted from <a href="https://github.com/OpenMontageInc/OpenMontage">OpenMontageInc/OpenMontage</a> &nbsp;|&nbsp; AGPL-3.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/character-animation-qa">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/bean-head-2-5d-shorts"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bean-head-2-5d-shorts.gif" alt="Bean-head 2.5D story shorts preview" width="100%"></a><br>
 <h4><a href="skills/bean-head-2-5d-shorts">Bean-head 2.5D story shorts</a></h4>
 <sub>2.5D animation story shorts: bean-head cards in an inked three.js world, one continuous camera flight, local voice and 1 to 2 word captions.</sub><br>
 <sub>Adapted from <a href="https://stickstyle.pages.dev/">stickstyle.pages.dev/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/bean-head-2-5d-shorts">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/dark-story-reels"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/dark-story-reels.gif" alt="Dark Story Reels preview" width="100%"></a><br>
 <h4><a href="skills/dark-story-reels">Dark Story Reels</a></h4>
 <sub>A 60 to 80 s creepy &quot;He did X&quot; story reel with fast greyscale sketches drawn in code, a local narrator, 1 to 3 word captions and a dark sound bed.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/dark-story-reels/">theoardley.orderly-oak.workers.dev/r/dark-story-reels/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/dark-story-reels">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/ink-true-story-shorts"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ink-true-story-shorts.gif" alt="Ink true story shorts preview" width="100%"></a><br>
 <h4><a href="skills/ink-true-story-shorts">Ink true story shorts</a></h4>
 <sub>Animated true story shorts for a faceless YouTube channel in 2D ink, built in Subclip with a moving camera, a calm narrator and yellow captions.</sub><br>
 <sub>Adapted from <a href="https://zelvastyle.pages.dev/">zelvastyle.pages.dev/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ink-true-story-shorts">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.subclip.app/agent-skills/community/lemo-wake"><img src="https://opengraph.githubassets.com/1/lemomo-ai/lemo-wake" alt="lemo-wake preview" width="100%"></a><br>
+<h4><a href="https://www.subclip.app/agent-skills/community/lemo-wake">lemo-wake</a></h4>
+<sub>One picture in, a seamless loop of about five seconds out: it takes the image apart and rebuilds it in code as a short film.</sub><br>
+<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/lemomo-ai/lemo-wake">lemomo-ai/lemo-wake</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/lemo-wake">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="skills/moment-reel"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/moment-reel.gif" alt="Moment Reel preview" width="100%"></a><br>
@@ -508,32 +522,46 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://www.its-applied-ai.com/r/styles">www.its-applied-ai.com/r/styles</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/code-motion-styles">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://www.subclip.app/agent-skills/community/lemo-opuscar"><img src="https://opengraph.githubassets.com/1/lemomo-ai/lemo-opuscar" alt="Lemo OpusCar preview" width="100%"></a><br>
+<h4><a href="https://www.subclip.app/agent-skills/community/lemo-opuscar">Lemo OpusCar</a></h4>
+<sub>A toolbox of 99 film styles made in code, each a style prompt plus a demo film.</sub><br>
+<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/lemomo-ai/lemo-opuscar">lemomo-ai/lemo-opuscar</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/lemo-opuscar">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="skills/huashu-art-motion"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/huashu-art-motion.gif" alt="Huashu art motion preview" width="100%"></a><br>
 <h4><a href="skills/huashu-art-motion">Huashu art motion</a></h4>
 <sub>Living paintings, art-history journeys and nine explainer animation grammars on an editable Subclip timeline.</sub><br>
 <sub>Adapted from <a href="https://github.com/alchaincyf/huashu-art-motion">alchaincyf/huashu-art-motion</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/huashu-art-motion">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/bang-motion"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bang-motion.gif" alt="Bang Motion preview" width="100%"></a><br>
 <h4><a href="skills/bang-motion">Bang Motion</a></h4>
 <sub>Brand-led openers, kinetic type, product demos and six explainer styles as editable Subclip motion layers.</sub><br>
 <sub>Adapted from <a href="https://github.com/bangtutorial/bang-motion">bangtutorial/bang-motion</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/bang-motion">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/motion-reel-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-reel-studio.gif" alt="Motion Reel Studio preview" width="100%"></a><br>
 <h4><a href="skills/motion-reel-studio">Motion Reel Studio</a></h4>
 <sub>Make a vertical reel in 5 code-built styles (kinetic mascot, 3D tower, film set, anime opening, phone shot) with safe zones and a -14 LUFS master.</sub><br>
 <sub>Adapted from <a href="https://github.com/Vladic20/tvhead-studio">Vladic20/tvhead-studio</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/motion-reel-studio">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/open-design-motion"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/open-design-motion.gif" alt="Open Design Motion preview" width="100%"></a><br>
 <h4><a href="skills/open-design-motion">Open Design Motion</a></h4>
 <sub>Six editable Subclip workflows for animated posters, short shots, pixel sprites, audio, explainers and 3D device showcases.</sub><br>
 <sub>Adapted from <a href="https://github.com/nexu-io/open-design">nexu-io/open-design</a> &nbsp;|&nbsp; Apache-2.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/open-design-motion">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.subclip.app/agent-skills/community/kubai-icons"><img src="https://opengraph.githubassets.com/1/kubai087/kubai-icons" alt="Kubai Icons preview" width="100%"></a><br>
+<h4><a href="https://www.subclip.app/agent-skills/community/kubai-icons">Kubai Icons</a></h4>
+<sub>An agent skill that draws icons in one consistent style, with hover motion. Three looks (layered, two-tone solid and line), 4,800+ ready icons for React, Vue and plain SVG, and a website to browse them.</sub><br>
+<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/kubai087/kubai-icons">kubai087/kubai-icons</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/kubai-icons">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="skills/mg-styles-15"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/mg-styles-15.gif" alt="15 Motion Design Styles preview" width="100%"></a><br>
@@ -558,12 +586,17 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://www.subclip.app/agent-skills/community/onetake"><img src="https://opengraph.githubassets.com/1/feitangyuan/onetake" alt="onetake preview" width="100%"></a><br>
+<h4><a href="https://www.subclip.app/agent-skills/community/onetake">onetake</a></h4>
+<sub>Product launch films and teasers where every beat grows out of the one before, as one continuous take.</sub><br>
+<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/feitangyuan/onetake">feitangyuan/onetake</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/onetake">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="skills/reanimate"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate.gif" alt="reanimate preview" width="100%"></a><br>
 <h4><a href="skills/reanimate">reanimate</a></h4>
 <sub>Recreate an animation or copy animation from a video as an editable HyperFrames layer, then prove it moves the same on side-by-side contact sheets.</sub><br>
 <sub>Adapted from <a href="https://github.com/NiazMorshed2007/reanimate">NiazMorshed2007/reanimate</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/reanimate">View on subclip.app</a></sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -634,25 +667,34 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://finnardley.com/kits">finnardley.com/kits</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/fern-animation-3d-documentary">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://www.subclip.app/agent-skills/community/idol"><img src="https://opengraph.githubassets.com/1/speridlabs/idol-sdk" alt="Idol preview" width="100%"></a><br>
+<h4><a href="https://www.subclip.app/agent-skills/community/idol">Idol</a></h4>
+<sub>Turns one picture of an object into a 3D Gaussian splat (.ply file), including the sides the picture never showed. A Python inference SDK and a local demo app, best on an NVIDIA GPU with about 8 GB of memory.</sub><br>
+<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/speridlabs/idol-sdk">speridlabs/idol-sdk</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/idol">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="skills/old-problem-short"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/old-problem-short.gif" alt="Old Problem Shorts preview" width="100%"></a><br>
 <h4><a href="skills/old-problem-short">Old Problem Shorts</a></h4>
 <sub>A 50 s Short on why an everyday thing used to fail: a glossy 3D desk model rebuilt one real fix at a time, every fact on two sources, looping back to frame 1.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/old-problem-short/">theoardley.orderly-oak.workers.dev/r/old-problem-short/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/old-problem-short">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/whatif-3d-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/whatif-3d-studio.gif" alt="What-if 3D studio preview" width="100%"></a><br>
 <h4><a href="skills/whatif-3d-studio">What-if 3D studio</a></h4>
 <sub>A 60 to 75 s Blender Short - a house and lawn over a cut-open soil block while a calm narrator builds an everyday thing, with one-word captions.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/whatif-3d-studio/">theoardley.orderly-oak.workers.dev/r/whatif-3d-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/whatif-3d-studio">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/zack-d-films-ai-video"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/zack-d-films-ai-video.gif" alt="Zack D Films style AI video preview" width="100%"></a><br>
 <h4><a href="skills/zack-d-films-ai-video">Zack D Films style AI video</a></h4>
 <sub>Zack D Films style AI video: a 3D what-happens-if story reel with cutaway shots, a laughing neighbor, a true fact and a twist, from AI stills and clips.</sub><br>
 <sub>Adapted from <a href="https://dsrx.vercel.app/r/zack-style-explainer-skill">dsrx.vercel.app/r/zack-style-explainer-skill</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/zack-d-films-ai-video">View on subclip.app</a></sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -709,53 +751,62 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://docs.google.com/document/d/1Fl1YmUx7ODrjNEjzBcFIZbW3x6wTN2uhee5SMgSFX6s/edit">docs.google.com/document/d/1Fl1YmUx7ODrjNEjzBcFIZbW3x6wTN2uhee5SMgSFX6s/edit</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ugc-ad-director">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://www.subclip.app/agent-skills/community/motion-kit"><img src="https://raw.githubusercontent.com/subclip-app/community-video-editing-skills/main/install-yourself/motion-kit/examples/watch-app.jpg" alt="Motion Kit preview" width="100%"></a><br>
+<h4><a href="https://www.subclip.app/agent-skills/community/motion-kit">Motion Kit</a></h4>
+<sub>Recreate a launch or promo video you like frame by frame, or build one from a brief, with Claude Code and Remotion. Made by Abdulrahman Mousa.</sub><br>
+<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://abdul-motion-kit.vercel.app/">abdul-motion-kit.vercel.app</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/motion-kit">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="skills/trendjack-animator"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator.gif" alt="Trending animated ads preview" width="100%"></a><br>
 <h4><a href="skills/trendjack-animator">Trending animated ads</a></h4>
 <sub>Make trending vertical animated ads (song ad, cartoon story, 3D explainer, skeleton) with audio-first timing and safe-zone captions.</sub><br>
 <sub>Adapted from <a href="https://github.com/holy-templar/drama-song-ad">holy-templar/drama-song-ad</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/trendjack-animator">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/ai-ad-formats"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-ad-formats.gif" alt="AI ad formats preview" width="100%"></a><br>
 <h4><a href="skills/ai-ad-formats">AI ad formats</a></h4>
 <sub>Five ad formats from one product photo: claymation (4 styles), paper animation (5 styles), singing ad, talking object and skeleton progression.</sub><br>
 <sub>Adapted from <a href="https://app.notion.com/p/Claude-Creative-Skill-Library-Vol-2-3ffb5f1fde2d81938bb9eb76ea6c60d1">app.notion.com/p/Claude-Creative-Skill-Library-Vol-2-3ffb5f1fde2d81938bb9eb76ea6c60d1</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ai-ad-formats">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/commercial-pipeline"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/commercial-pipeline.gif" alt="Commercial pipeline preview" width="100%"></a><br>
 <h4><a href="skills/commercial-pipeline">Commercial pipeline</a></h4>
 <sub>Plan 5 to 8 locked reference images, then assemble a 30 second multi-cut AI commercial and fix only what broke.</sub><br>
 <sub>Adapted from <a href="https://app.notion.com/p/Claude-Creative-Skill-Library-Vol-2-3ffb5f1fde2d81938bb9eb76ea6c60d1">app.notion.com/p/Claude-Creative-Skill-Library-Vol-2-3ffb5f1fde2d81938bb9eb76ea6c60d1</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/commercial-pipeline">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/ai-reaction-hooks"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-reaction-hooks.gif" alt="AI reaction hooks preview" width="100%"></a><br>
 <h4><a href="skills/ai-reaction-hooks">AI reaction hooks</a></h4>
 <sub>AI UGC reaction hooks for app ads. A made-up character, an AI face swap video on a clip you filmed, a hard cut to your app demo and a caption.</sub><br>
 <sub>Adapted from <a href="https://sauce.maubaron.com/r/reactions">sauce.maubaron.com/r/reactions</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ai-reaction-hooks">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/anatomy-reveal"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/anatomy-reveal.gif" alt="Anatomy reveal preview" width="100%"></a><br>
 <h4><a href="skills/anatomy-reveal">Anatomy reveal</a></h4>
 <sub>Exploded views and product highlight shots of any physical product, built part by part from real dimensions as one editable HyperFrames layer.</sub><br>
 <sub>Adapted from <a href="https://github.com/annnguyentt/anatomy-reveal-skill">annnguyentt/anatomy-reveal-skill</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/anatomy-reveal">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/self-install-reel"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/self-install-reel.gif" alt="Self-install reel preview" width="100%"></a><br>
 <h4><a href="skills/self-install-reel">Self-install reel</a></h4>
 <sub>Photo to video AI for trades: job photos become a reel where the job installs itself, start and end frame clips, hook box, music, 9:16.</sub><br>
 <sub>Adapted from <a href="https://dsrx.vercel.app/">dsrx.vercel.app/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/self-install-reel">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/ugc-ad-engine"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ugc-ad-engine.gif" alt="UGC ad engine preview" width="100%"></a><br>
 <h4><a href="skills/ugc-ad-engine">UGC ad engine</a></h4>
 <sub>Product and avatar in, finished vertical UGC ad out: angles, one gate, script, prompt sheet, avatar clips, captions and CTA on the timeline.</sub><br>
 <sub>Adapted from <a href="https://www.skool.com/learn-ai-with-websitelearners-5339/new-video-how-to-create-ai-ugc-ad-full-tutorial?p=5220d4a0">www.skool.com/learn-ai-with-websitelearners-5339/new-video-how-to-create-ai-ugc-ad-full-tutorial?p=5220d4a0</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ugc-ad-engine">View on subclip.app</a></sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -798,6 +849,20 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://github.com/nextwork-projects/ai-video-editor-cooked">nextwork-projects/ai-video-editor-cooked</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ai-video-editor-cooked">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://www.subclip.app/agent-skills/community/cookbook"><img src="https://opengraph.githubassets.com/1/naomimetzger/cookbook" alt="Naomi's Editing Cookbook preview" width="100%"></a><br>
+<h4><a href="https://www.subclip.app/agent-skills/community/cookbook">Naomi's Editing Cookbook</a></h4>
+<sub>11 free editing recipes by Naomi Metzger for Claude Code and Codex. Tasteful talking-head edits, one effect at a time: big words, middle captions, titles, photos behind your head, cut-outs and rows of pictures. Each recipe shows a still first and only renders on your yes.</sub><br>
+<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/naomimetzger/cookbook">naomimetzger/cookbook</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/cookbook">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.subclip.app/agent-skills/community/opus-video-prompts"><img src="https://opengraph.githubassets.com/1/joeseesun/opus-video-prompts" alt="Opus video prompts preview" width="100%"></a><br>
+<h4><a href="https://www.subclip.app/agent-skills/community/opus-video-prompts">Opus video prompts</a></h4>
+<sub>Copy-ready prompts and 54 cases of code-rendered videos.</sub><br>
+<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/joeseesun/opus-video-prompts">joeseesun/opus-video-prompts</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/opus-video-prompts">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="skills/video-breakdown-remake"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/video-breakdown-remake.gif" alt="Video breakdown and remake preview" width="100%"></a><br>
 <h4><a href="skills/video-breakdown-remake">Video breakdown and remake</a></h4>
 <sub>Video breakdown in Subclip: a shot list from any video, how each shot was made, is it AI, sound and real footage, then a plan to recreate it.</sub><br>
@@ -830,7 +895,12 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Turn one spoken line into a halftone paper-collage B-roll clip, approved at two gates before any video credits are spent.</sub><br>
 <sub>Adapted from <a href="https://github.com/pyang5166/gbro-collage-broll">pyang5166/gbro-collage-broll</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/gbro-collage-broll">View on subclip.app</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://www.subclip.app/agent-skills/community/giky-b2b-explainer-motion"><img src="https://opengraph.githubassets.com/1/shisan12323/giky-api-visual-planner" alt="Giky B2B Explainer Motion preview" width="100%"></a><br>
+<h4><a href="https://www.subclip.app/agent-skills/community/giky-b2b-explainer-motion">Giky B2B Explainer Motion</a></h4>
+<sub>Plans one short cutaway for a narrated B2B explainer video: a shot brief with one visual action that tracks the narration (no product UI), a proposed text-to-video input (Kling 4.0 as the example), in and out cues, and a priced quote to review before anything is generated.</sub><br>
+<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/shisan12323/giky-api-visual-planner">shisan12323/giky-api-visual-planner</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/giky-b2b-explainer-motion">View on subclip.app</a></sub>
+</td>
 </tr>
 </table>
 

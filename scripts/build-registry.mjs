@@ -157,12 +157,22 @@ const SITE_SKILL = 'https://www.subclip.app/agent-skills/community';
 // Same category order as the chips on subclip.app (CommunityDirectory.tsx CATEGORY_ORDER) and the desktop app.
 export const README_CATEGORY_ORDER = ['explainers', 'ui-saas', 'animation', 'templates', 'motion', '3d', 'pixel-art', 'captions', 'audio', 'promos', 'workflow', 'broll', 'clipping', 'slides'];
 /** README catalog: categories in the website's chip order; inside each, the website's default order (featured-order.json, then slug). */
-export function catalog(skills, featuredOrder = []) {
+/** External (install-yourself) items join their category in the README too, marked as installed from the author. */
+export function catalog(skills, featuredOrder = [], external = []) {
   const order = [...README_CATEGORY_ORDER, ...Object.keys(CATEGORY_LABELS).filter(c => !README_CATEGORY_ORDER.includes(c))];
   const rank = slug => { const i = featuredOrder.indexOf(slug); return i === -1 ? 999 : i; };
-  const groups = [...new Set(skills.map(s => s.category))].sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99) || a.localeCompare(b));
+  const entries = [...skills, ...external.map(x => ({ ...x, external: true }))];
+  const groups = [...new Set(entries.map(s => s.category))].sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99) || a.localeCompare(b));
   const anchor = g => (CATEGORY_LABELS[g] ?? g).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const cellHtml = s => [
+  const externalCell = x => [
+    `<td width="50%" valign="top">`,
+    `<a href="${SITE_SKILL}/${attr(x.slug)}"><img src="${attr(x.preview)}" alt="${attr(x.name)} preview" width="100%"></a><br>`,
+    `<h4><a href="${SITE_SKILL}/${attr(x.slug)}">${attr(x.name)}</a></h4>`,
+    `<sub>${attr(x.what)}</sub><br>`,
+    `<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="${attr(x.url)}">${attr(x.repo ?? x.url.replace(/^https:\/\//, '').replace(/\/$/, ''))}</a> &nbsp;|&nbsp; <a href="${SITE_SKILL}/${attr(x.slug)}">View on subclip.app</a></sub>`,
+    `</td>`,
+  ].join('\n');
+  const cellHtml = s => s.external ? externalCell(s) : [
     `<td width="50%" valign="top">`,
     `<a href="${attr(s.path)}"><img src="${s.preview ? `${README_PREVIEW_BASE}/${attr(s.slug)}.gif` : attr(s.cover)}" alt="${attr(s.name)} preview" width="100%"></a><br>`,
     `<h4><a href="${attr(s.path)}">${attr(s.name)}</a></h4>`,
@@ -171,12 +181,12 @@ export function catalog(skills, featuredOrder = []) {
     `</td>`,
   ].join('\n');
   const out = [
-    `<p align="center"><b>${skills.length} skills</b> in ${groups.length} categories</p>`,
+    `<p align="center"><b>${skills.length} skills</b>${external.length ? ` and <b>${external.length}</b> to <a href="INSTALL_YOURSELF.md">install yourself</a>` : ''} in ${groups.length} categories</p>`,
     '',
     `<p align="center">${groups.map(g => `<a href="#${anchor(g)}">${CATEGORY_LABELS[g] ?? g}</a>`).join(' &nbsp;|&nbsp; ')}</p>`,
   ];
   for (const group of groups) {
-    const items = skills.filter(s => s.category === group).sort((a, b) => rank(a.slug) - rank(b.slug) || a.slug.localeCompare(b.slug));
+    const items = entries.filter(s => s.category === group).sort((a, b) => rank(a.slug) - rank(b.slug) || a.slug.localeCompare(b.slug));
     out.push('', `### ${CATEGORY_LABELS[group] ?? group}`, '', '<table>');
     for (let i = 0; i < items.length; i += 2) {
       const row = items.slice(i, i + 2).map(cellHtml);
@@ -296,7 +306,7 @@ export async function build(root = process.cwd(), check = false, options = {}) {
   const featuredFile = resolve(root, 'featured-order.json');
   const featuredOrder = await readFile(featuredFile, 'utf8').then(text => JSON.parse(text).order ?? [], () => []);
   assert(Array.isArray(featuredOrder) && featuredOrder.every(slug => typeof slug === 'string'), 'featured-order.json needs an "order" array of skill slugs');
-  const table = catalog(skills, featuredOrder);
+  const table = catalog(skills, featuredOrder, installYourself ?? []);
   const nextReadme = readme.replace(/<!-- skills:start -->[\s\S]*?<!-- skills:end -->/, `<!-- skills:start -->\n\n${table}\n\n<!-- skills:end -->`);
   for (const [file, next] of [[resolve(root,'registry.json'),registry],...(options.files ? [[resolve(root,'files.json'),filesJson]] : []),[readmePath,nextReadme], ...readmeWrites, ...(installYourself ? [[resolve(root,'INSTALL_YOURSELF.md'),installYourselfMarkdown(installYourself)]] : [])]) {
     const current = await readFile(file,'utf8').catch(e => { if (e.code === 'ENOENT') return null; throw e; });
