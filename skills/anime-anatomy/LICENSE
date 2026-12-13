@@ -1,0 +1,17 @@
+Source and license notice
+
+Every file in this folder except README.md, skill.yml, LICENSE, SUBCLIP.md,
+the subclip/ folder and the cover, preview and example media is the original "anime anatomy" kit by Deser
+(@Deserclaude on X, https://x.com/Deserclaude), copied unchanged from his
+public page https://dsrx.vercel.app/r/anime-anatomy-skill. He has no GitHub
+repository, so that page is the upstream source.
+
+The kit states no license. The bundled font assets/fonts/BebasNeue-Regular.ttf
+carries its own SIL Open Font License, kept in assets/fonts/OFL.txt.
+
+Because no license is stated for the kit itself, the rights to redistribute it
+have not been granted in writing. The credit to the creator is part of this
+listing and must stay with it. If the creator asks for changes or removal,
+this skill will be changed or removed.
+
+This notice is not a license grant from the creator.

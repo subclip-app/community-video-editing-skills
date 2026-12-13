@@ -1,0 +1,19 @@
+slug: anime-anatomy
+name: Anime anatomy muscle videos
+seoTitle: "Anime Anatomy Videos: Anime Muscle Anatomy Explainers for Gym and Workout Reels"
+summary: "Anime anatomy videos made in code: a shirtless anime athlete, muscles lit as they are named, labels, exercise poses and word by word captions."
+category: explainers
+tags: [anime-anatomy, anime-muscle, muscle-anatomy, anime-workout, gym-explainer, shoulder-anatomy, fitness, canvas, local-voice]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: false
+license: Not stated
+upstream: { url: "https://dsrx.vercel.app/r/anime-anatomy-skill", author: "Deser (@Deserclaude)", license: Not stated, note: "Original files by Deser, copied unchanged with credit from his public page; he has no GitHub repository." }
+addedAt: 2026-12-13
+examples:
+  - file: examples/shoulders-node-render.mp4
+    caption: "Our run of his Node renderer on a Mac: shoulders example, 29 s, free, 1.5 min render, Mac voice, his own sound. No AI model."
+  - file: examples/shoulders-subclip-route.mp4
+    caption: "Our run inside Subclip, no Node: his engine in one HyperFrames layer, local voice marius, cloud render 6 credits. No AI model."
+examplesCredit: "Both videos are our test runs of Deser's examples/shoulders.json. Drawing engine and episode by Deser (@Deserclaude). Subclip route music: INTO THE UMBRA (LOOP) by MadGravityStudio (Freesound, CC BY 4.0), Subclip whooshes and riser."
+examplesKind: test

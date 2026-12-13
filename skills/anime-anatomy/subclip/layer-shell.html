@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<!-- Subclip HyperFrames layer shell for Deser's anime anatomy engine. Written by Subclip. -->
+<style>
+@font-face { font-family: "AtlasDisplay"; src: url("https://cdn.jsdelivr.net/fontsource/fonts/bebas-neue@5.2.5/latin-400-normal.woff2") format("woff2"); }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+#scene { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+#scene canvas { position: absolute; left: 0; width: 1920px; height: 1080px; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+</head>
+<body>
+<!-- Set data-duration to the episode length: last word end + 0.6 s. -->
+<div id="scene" data-composition-id="scene" data-start="0" data-duration="EPISODE_SECONDS" data-width="1920" data-height="1080"></div>
+<script>
+// 1. Paste scripts/anatomy.js here, unchanged.
+</script>
+<script>
+// 2. Paste scripts/film.js here, unchanged.
+</script>
+<script>
+// 3. Paste subclip/adapter.js PART A, the render.mjs plan code with PART B in the middle, then PART C.
+</script>
+</body>
+</html>
