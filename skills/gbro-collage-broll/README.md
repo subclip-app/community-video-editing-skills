@@ -18,7 +18,7 @@ What changed from the original: the Python scripts, Gemini API key setup, ffmpeg
 
 ## Examples
 
-<p align="center"><a href="examples/one-line-collage-broll.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/gbro-collage-broll/one-line-collage-broll.gif" alt="1. Three lines, three collages: clock, plan board and clean cut, each built from an empty field. Images: gpt-image-2. Video: Wan 3 720p." width="480"></a><br><sub>1. Three lines, three collages: clock, plan board and clean cut, each built from an empty field. Images: gpt-image-2. Video: Wan 3 720p. <a href="examples/one-line-collage-broll.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/one-line-collage-broll.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/gbro-collage-broll/one-line-collage-broll.gif?v=2" alt="1. Three lines, three collages: clock, plan board and clean cut, each built from an empty field. Images: gpt-image-2. Video: Wan 3 720p." width="480"></a><br><sub>1. Three lines, three collages: clock, plan board and clean cut, each built from an empty field. Images: gpt-image-2. Video: Wan 3 720p. <a href="examples/one-line-collage-broll.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-line-collage-broll-contact.jpg" alt="2. One frame per second: orange clock pile, teal storyboard, purple cut and paper plane. Images: gpt-image-2. Video: Wan 3 720p." width="720"><br><sub>2. One frame per second: orange clock pile, teal storyboard, purple cut and paper plane. Images: gpt-image-2. Video: Wan 3 720p.</sub></p>
 

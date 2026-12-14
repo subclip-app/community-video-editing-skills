@@ -32,7 +32,7 @@ No API keys, and the agent never installs or runs anything without your yes. Cre
 
 ## Examples
 
-<p align="center"><a href="examples/sound-design-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/earshot/sound-design-reference.gif" alt="1. Sound design: typing, click, whoosh, riser, impact and chime placed on cue in Subclip. Sounds: CC0 and Subclip library. No AI model." width="480"></a><br><sub>1. Sound design: typing, click, whoosh, riser, impact and chime placed on cue in Subclip. Sounds: CC0 and Subclip library. No AI model. <a href="examples/sound-design-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/sound-design-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/earshot/sound-design-reference.gif?v=2" alt="1. Sound design: typing, click, whoosh, riser, impact and chime placed on cue in Subclip. Sounds: CC0 and Subclip library. No AI model." width="480"></a><br><sub>1. Sound design: typing, click, whoosh, riser, impact and chime placed on cue in Subclip. Sounds: CC0 and Subclip library. No AI model. <a href="examples/sound-design-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/sound-design-reference-sheet.jpg" alt="2. Contact sheet: one frame per second of the sound design reference. No AI model." width="720"><br><sub>2. Contact sheet: one frame per second of the sound design reference. No AI model.</sub></p>
 

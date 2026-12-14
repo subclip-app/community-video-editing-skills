@@ -60,7 +60,7 @@ The reference film below was made by following the skill for Subclip itself: rea
 
 ## Examples
 
-<p align="center"><a href="examples/huashu-motion-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/huashu-motion/huashu-motion-reference.gif" alt="A 25 s launch film for Subclip: real homepage, prompt, six template cuts on the beat, a stop, a wall of tools, the logo. No AI model." width="480"></a><br><sub>A 25 s launch film for Subclip: real homepage, prompt, six template cuts on the beat, a stop, a wall of tools, the logo. No AI model. <a href="examples/huashu-motion-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/huashu-motion-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/huashu-motion/huashu-motion-reference.gif?v=2" alt="A 25 s launch film for Subclip: real homepage, prompt, six template cuts on the beat, a stop, a wall of tools, the logo. No AI model." width="480"></a><br><sub>A 25 s launch film for Subclip: real homepage, prompt, six template cuts on the beat, a stop, a wall of tools, the logo. No AI model. <a href="examples/huashu-motion-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/huashu-motion-contact-sheet.jpg" alt="The same film at one frame per second: hook, burst, stop, peak and landing on one sheet. No AI model." width="720"><br><sub>The same film at one frame per second: hook, burst, stop, peak and landing on one sheet. No AI model.</sub></p>
 

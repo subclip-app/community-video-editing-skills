@@ -47,11 +47,11 @@ We ran this skill end to end in Subclip on 2026-12-08 on a new riddle: [our-quee
 
 ## Examples
 
-<p align="center"><a href="examples/our-queens-door-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/riddle-studio/our-queens-door-reference.gif" alt="Our example: the Queen's door riddle, 20 s, a new riddle proved first, the creator's canvas renderer, a local voice. No AI model." width="480"></a><br><sub>Our example: the Queen's door riddle, 20 s, a new riddle proved first, the creator's canvas renderer, a local voice. No AI model. <a href="examples/our-queens-door-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/our-queens-door-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/riddle-studio/our-queens-door-reference.gif?v=2" alt="Our example: the Queen's door riddle, 20 s, a new riddle proved first, the creator's canvas renderer, a local voice. No AI model." height="480"></a><br><sub>Our example: the Queen's door riddle, 20 s, a new riddle proved first, the creator's canvas renderer, a local voice. No AI model. <a href="examples/our-queens-door-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/our-queens-door-contact-sheet.jpg" alt="Our example as a contact sheet, one frame per second: the doors, both clues, the board, the countdown and the reveal. No AI model." width="720"><br><sub>Our example as a contact sheet, one frame per second: the doors, both clues, the board, the countdown and the reveal. No AI model.</sub></p>
 
-<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/riddle-studio/creator-example.gif" alt="The stolen moon gem riddle, 40 s: the original skill's own test run, with a free local voice, rendered on the CPU." width="480"></a><br><sub>The stolen moon gem riddle, 40 s: the original skill's own test run, with a free local voice, rendered on the CPU. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/riddle-studio/creator-example.gif?v=2" alt="The stolen moon gem riddle, 40 s: the original skill's own test run, with a free local voice, rendered on the CPU." height="480"></a><br><sub>The stolen moon gem riddle, 40 s: the original skill's own test run, with a free local voice, rendered on the CPU. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
 
 <p align="center"><sub>Our examples were made with this adaptation in Subclip for 0 credits. The moon gem example is by Theo (@theoardley), from the Riddle Studio page, MIT.</sub></p>
 

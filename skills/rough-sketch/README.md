@@ -35,7 +35,7 @@ Every shape gets a fixed seed, so the drawing looks the same on every frame, eve
 
 ## Examples
 
-<p align="center"><a href="examples/rough-sketch-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/rough-sketch/rough-sketch-reference.gif" alt="1. Whiteboard explainer: a web request drawn on stroke by stroke, then a bar chart with the slow part circled. No AI model." width="480"></a><br><sub>1. Whiteboard explainer: a web request drawn on stroke by stroke, then a bar chart with the slow part circled. No AI model. <a href="examples/rough-sketch-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/rough-sketch-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/rough-sketch/rough-sketch-reference.gif?v=2" alt="1. Whiteboard explainer: a web request drawn on stroke by stroke, then a bar chart with the slow part circled. No AI model." width="480"></a><br><sub>1. Whiteboard explainer: a web request drawn on stroke by stroke, then a bar chart with the slow part circled. No AI model. <a href="examples/rough-sketch-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second: two HyperFrames layers drawn with Rough.js and fixed seeds. Local voice, no AI model." width="720"><br><sub>2. One frame per second: two HyperFrames layers drawn with Rough.js and fixed seeds. Local voice, no AI model.</sub></p>
 

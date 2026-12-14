@@ -38,7 +38,7 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 ## Examples
 
-<p align="center"><a href="examples/beat-cut-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/cut-to-the-beat/beat-cut-reference.gif" alt="1. Beat-cut montage: 13 shots at 120 BPM, four-beat to one-beat cuts. Code-rendered scenes, CC0 loop. No AI model." width="480"></a><br><sub>1. Beat-cut montage: 13 shots at 120 BPM, four-beat to one-beat cuts. Code-rendered scenes, CC0 loop. No AI model. <a href="examples/beat-cut-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/beat-cut-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/cut-to-the-beat/beat-cut-reference.gif?v=2" alt="1. Beat-cut montage: 13 shots at 120 BPM, four-beat to one-beat cuts. Code-rendered scenes, CC0 loop. No AI model." width="480"></a><br><sub>1. Beat-cut montage: 13 shots at 120 BPM, four-beat to one-beat cuts. Code-rendered scenes, CC0 loop. No AI model. <a href="examples/beat-cut-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second: each shot change lands on a bar line or beat. Code-rendered scenes, no AI model." width="720"><br><sub>2. One frame per second: each shot change lands on a bar line or beat. Code-rendered scenes, no AI model.</sub></p>
 

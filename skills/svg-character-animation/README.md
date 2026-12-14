@@ -30,7 +30,7 @@ Pair it with the `character-animation-qa` skill to review the result. For a fini
 
 ## Examples
 
-<p align="center"><a href="examples/bolt-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/svg-character-animation/bolt-reference.gif" alt="1. Bolt, an SVG robot rig: walk in, wave, lip-flap, pivots, hop. Voice: Pocket TTS. Music: CC0 loop. No image or video model." width="480"></a><br><sub>1. Bolt, an SVG robot rig: walk in, wave, lip-flap, pivots, hop. Voice: Pocket TTS. Music: CC0 loop. No image or video model. <a href="examples/bolt-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/bolt-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/svg-character-animation/bolt-reference.gif?v=2" alt="1. Bolt, an SVG robot rig: walk in, wave, lip-flap, pivots, hop. Voice: Pocket TTS. Music: CC0 loop. No image or video model." width="480"></a><br><sub>1. Bolt, an SVG robot rig: walk in, wave, lip-flap, pivots, hop. Voice: Pocket TTS. Music: CC0 loop. No image or video model. <a href="examples/bolt-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second: each beat is a seekable HyperFrames layer. Rendered in code, no AI model." width="720"><br><sub>2. One frame per second: each beat is a seekable HyperFrames layer. Rendered in code, no AI model.</sub></p>
 

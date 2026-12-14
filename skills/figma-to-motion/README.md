@@ -37,7 +37,7 @@ The [reference with sound](examples/figma-to-motion-reference.mp4) and its [one-
 
 ## Examples
 
-<p align="center"><a href="examples/figma-to-motion-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/figma-to-motion/figma-to-motion-reference.gif" alt="1. Three storyboard frames become one live habit card moved by two clicks. Edited by Claude Opus 5.5 over MCP, no AI model." width="480"></a><br><sub>1. Three storyboard frames become one live habit card moved by two clicks. Edited by Claude Opus 5.5 over MCP, no AI model. <a href="examples/figma-to-motion-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/figma-to-motion-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/figma-to-motion/figma-to-motion-reference.gif?v=2" alt="1. Three storyboard frames become one live habit card moved by two clicks. Edited by Claude Opus 5.5 over MCP, no AI model." width="480"></a><br><sub>1. Three storyboard frames become one live habit card moved by two clicks. Edited by Claude Opus 5.5 over MCP, no AI model. <a href="examples/figma-to-motion-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/figma-to-motion-contact.jpg" alt="2. One frame per second of the storyboard film. Edited by Claude Opus 5.5 (claude-opus-5-5), no AI generation model." width="720"><br><sub>2. One frame per second of the storyboard film. Edited by Claude Opus 5.5 (claude-opus-5-5), no AI generation model.</sub></p>
 

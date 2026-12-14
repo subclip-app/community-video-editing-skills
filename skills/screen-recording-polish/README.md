@@ -38,7 +38,7 @@ The [reference with sound](examples/screen-recording-polish-reference.mp4) and i
 
 ## Examples
 
-<p align="center"><a href="examples/screen-recording-polish-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/screen-recording-polish/screen-recording-polish-reference.gif" alt="1. excalidraw.com demo: oversized cursor, a click per beat, rail captions, one LIVE embed. Edited by Claude Opus 5.5 over MCP." width="480"></a><br><sub>1. excalidraw.com demo: oversized cursor, a click per beat, rail captions, one LIVE embed. Edited by Claude Opus 5.5 over MCP. <a href="examples/screen-recording-polish-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/screen-recording-polish-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/screen-recording-polish/screen-recording-polish-reference.gif?v=2" alt="1. excalidraw.com demo: oversized cursor, a click per beat, rail captions, one LIVE embed. Edited by Claude Opus 5.5 over MCP." width="480"></a><br><sub>1. excalidraw.com demo: oversized cursor, a click per beat, rail captions, one LIVE embed. Edited by Claude Opus 5.5 over MCP. <a href="examples/screen-recording-polish-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/screen-recording-polish-contact.jpg" alt="2. One frame per second of the demo. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: Subclip local TTS, no cloud model." width="720"><br><sub>2. One frame per second of the demo. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: Subclip local TTS, no cloud model.</sub></p>
 

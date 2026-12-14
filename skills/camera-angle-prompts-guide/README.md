@@ -28,7 +28,7 @@ Add this skill from **Skills > Community** in Subclip, or point your agent at th
 
 ## Examples
 
-<p align="center"><a href="examples/capability-camera-angles.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/camera-angle-prompts-guide/capability-camera-angles.gif" alt="Capability reference, ten camera angles in one montage with labels" width="480"></a><br><sub>Capability reference, ten camera angles in one montage with labels <a href="examples/capability-camera-angles.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/capability-camera-angles.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/camera-angle-prompts-guide/capability-camera-angles.gif?v=2" alt="Capability reference, ten camera angles in one montage with labels" width="480"></a><br><sub>Capability reference, ten camera angles in one montage with labels <a href="examples/capability-camera-angles.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/01-eye-level.jpg" alt="1. Eye level: camera at the subject's eyes, neutral and honest" width="720"><br><sub>1. Eye level: camera at the subject's eyes, neutral and honest</sub></p>
 

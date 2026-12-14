@@ -39,7 +39,7 @@ On 2026-12-10 we ran the skill end to end with our own cast: one Nano Banana cas
 
 ## Examples
 
-<p align="center"><a href="examples/ps2-sitcom-test-hot-tub.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ps2-sitcom-shorts/ps2-sitcom-test-hot-tub.gif" alt="Our test: a hot tub on floor four. Nano Banana cast and set, a 4 s Seedance 2.5 clip, 1.5x with pitch kept, yellow captions." width="480"></a><br><sub>Our test: a hot tub on floor four. Nano Banana cast and set, a 4 s Seedance 2.5 clip, 1.5x with pitch kept, yellow captions. <a href="examples/ps2-sitcom-test-hot-tub.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/ps2-sitcom-test-hot-tub.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ps2-sitcom-shorts/ps2-sitcom-test-hot-tub.gif?v=2" alt="Our test: a hot tub on floor four. Nano Banana cast and set, a 4 s Seedance 2.5 clip, 1.5x with pitch kept, yellow captions." height="480"></a><br><sub>Our test: a hot tub on floor four. Nano Banana cast and set, a 4 s Seedance 2.5 clip, 1.5x with pitch kept, yellow captions. <a href="examples/ps2-sitcom-test-hot-tub.mp4">Play with sound</a></sub></p>
 
 <p align="center"><sub>Made with this adaptation in Subclip: two Nano Banana 2.1 stills (5.72 credits), one 4 s Seedance 2.5 clip at 480p (34.96 credits) and cloud renders, edited by Claude Opus 5.5 over MCP. Our own cast, not the creator's. The creator's own episodes are on x.com/maubaron.</sub></p>
 

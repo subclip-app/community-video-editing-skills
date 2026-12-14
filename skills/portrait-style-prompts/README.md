@@ -31,7 +31,7 @@ Add this skill from **Skills > Community** in Subclip, or point your agent at th
 
 ## Examples
 
-<p align="center"><a href="examples/luthier-style-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/portrait-style-prompts/luthier-style-reference.gif" alt="1. One frame, four looks. Images: gpt-image-2. Video: Kling Avatar v2, Seedance 2 720p. Voice: Subclip local TTS." width="480"></a><br><sub>1. One frame, four looks. Images: gpt-image-2. Video: Kling Avatar v2, Seedance 2 720p. Voice: Subclip local TTS. <a href="examples/luthier-style-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/luthier-style-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/portrait-style-prompts/luthier-style-reference.gif?v=2" alt="1. One frame, four looks. Images: gpt-image-2. Video: Kling Avatar v2, Seedance 2 720p. Voice: Subclip local TTS." width="480"></a><br><sub>1. One frame, four looks. Images: gpt-image-2. Video: Kling Avatar v2, Seedance 2 720p. Voice: Subclip local TTS. <a href="examples/luthier-style-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second of the reference. Images: gpt-image-2. Video: Kling Avatar v2, Seedance 2 720p." width="720"><br><sub>2. One frame per second of the reference. Images: gpt-image-2. Video: Kling Avatar v2, Seedance 2 720p.</sub></p>
 

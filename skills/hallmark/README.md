@@ -42,7 +42,7 @@ Three anti-slop design skills sit side by side in UI and SaaS. [Impeccable](../i
 
 ## Examples
 
-<p align="center"><a href="examples/hallmark-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/hallmark/hallmark-reference.gif" alt="1. The same 26 s SaaS promo twice: nine AI slop tells labelled, then rebuilt with hallmark rules. Music CC0. No AI model." width="480"></a><br><sub>1. The same 26 s SaaS promo twice: nine AI slop tells labelled, then rebuilt with hallmark rules. Music CC0. No AI model. <a href="examples/hallmark-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/hallmark-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/hallmark/hallmark-reference.gif?v=2" alt="1. The same 26 s SaaS promo twice: nine AI slop tells labelled, then rebuilt with hallmark rules. Music CC0. No AI model." width="480"></a><br><sub>1. The same 26 s SaaS promo twice: nine AI slop tells labelled, then rebuilt with hallmark rules. Music CC0. No AI model. <a href="examples/hallmark-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/hallmark-reference-sheet.jpg" alt="2. Contact sheet: one frame per second of the reference, the frame review the agent ran. No AI model." width="720"><br><sub>2. Contact sheet: one frame per second of the reference, the frame review the agent ran. No AI model.</sub></p>
 

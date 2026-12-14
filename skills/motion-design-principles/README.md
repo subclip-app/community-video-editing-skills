@@ -50,7 +50,7 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 ## Examples
 
-<p align="center"><a href="examples/motion-principles-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-design-principles/motion-principles-reference.gif" alt="1. Six principles without and with: slow in and out, squash and stretch, anticipation, arcs, follow-through, staging. No AI model." width="480"></a><br><sub>1. Six principles without and with: slow in and out, squash and stretch, anticipation, arcs, follow-through, staging. No AI model. <a href="examples/motion-principles-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/motion-principles-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-design-principles/motion-principles-reference.gif?v=2" alt="1. Six principles without and with: slow in and out, squash and stretch, anticipation, arcs, follow-through, staging. No AI model." width="480"></a><br><sub>1. Six principles without and with: slow in and out, squash and stretch, anticipation, arcs, follow-through, staging. No AI model. <a href="examples/motion-principles-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second of the reference: three seekable HyperFrames layers. Rendered in code, no AI model." width="720"><br><sub>2. One frame per second of the reference: three seekable HyperFrames layers. Rendered in code, no AI model.</sub></p>
 

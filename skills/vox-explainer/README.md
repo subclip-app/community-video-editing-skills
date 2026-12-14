@@ -47,7 +47,7 @@ A 7-beat, 60-second film with 3 animated beats is about 100 Subclip credits (fra
 
 ## Examples
 
-<p align="center"><a href="examples/why-summer-is-hot.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-explainer/why-summer-is-hot.gif" alt="1. Why is summer hot: a 44 s Vox-style explainer, collage scenes drawn in code. Voice: local jean. Captions: Whisper Small. No AI model." width="480"></a><br><sub>1. Why is summer hot: a 44 s Vox-style explainer, collage scenes drawn in code. Voice: local jean. Captions: Whisper Small. No AI model. <a href="examples/why-summer-is-hot.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/why-summer-is-hot.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-explainer/why-summer-is-hot.gif?v=2" alt="1. Why is summer hot: a 44 s Vox-style explainer, collage scenes drawn in code. Voice: local jean. Captions: Whisper Small. No AI model." width="480"></a><br><sub>1. Why is summer hot: a 44 s Vox-style explainer, collage scenes drawn in code. Voice: local jean. Captions: Whisper Small. No AI model. <a href="examples/why-summer-is-hot.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/why-summer-is-hot-contact.jpg" alt="2. One frame per second: myth, orbit gap, 23.5 degree tilt, daylight cards and the Chicago and Sydney proof. No AI model." width="720"><br><sub>2. One frame per second: myth, orbit gap, 23.5 degree tilt, daylight cards and the Chicago and Sydney proof. No AI model.</sub></p>
 

@@ -41,7 +41,7 @@ Backup fork of the source: [subclip-app/hyperframes](https://github.com/subclip-
 
 ## Examples
 
-<p align="center"><a href="examples/pr-8965-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/pr-to-video/pr-8965-reference.gif" alt="1. Fix explainer for hyperframes PR 8965: symptom, cause, diff, proof. Edited by Claude Opus 5.5 over MCP." width="480"></a><br><sub>1. Fix explainer for hyperframes PR 8965: symptom, cause, diff, proof. Edited by Claude Opus 5.5 over MCP. <a href="examples/pr-8965-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/pr-8965-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/pr-to-video/pr-8965-reference.gif?v=2" alt="1. Fix explainer for hyperframes PR 8965: symptom, cause, diff, proof. Edited by Claude Opus 5.5 over MCP." width="480"></a><br><sub>1. Fix explainer for hyperframes PR 8965: symptom, cause, diff, proof. Edited by Claude Opus 5.5 over MCP. <a href="examples/pr-8965-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/pr-8965-contact.jpg" alt="2. One frame per second of the PR 8965 explainer. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: local Pocket TTS." width="720"><br><sub>2. One frame per second of the PR 8965 explainer. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: local Pocket TTS.</sub></p>
 

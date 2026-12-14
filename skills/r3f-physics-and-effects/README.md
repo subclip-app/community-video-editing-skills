@@ -20,7 +20,7 @@ The registry accepts one upstream, so it lists Rapier. Both MIT notices are pres
 
 ## Examples
 
-<p align="center"><a href="examples/physics-impact-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/r3f-physics-and-effects/physics-impact-reference.gif" alt="1. Physics impact: a drop, a burst of 34 spheres and a heavy hit, simulated and lit in Three.js. Sound: CC0 clips. No AI model." width="480"></a><br><sub>1. Physics impact: a drop, a burst of 34 spheres and a heavy hit, simulated and lit in Three.js. Sound: CC0 clips. No AI model. <a href="examples/physics-impact-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/physics-impact-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/r3f-physics-and-effects/physics-impact-reference.gif?v=2" alt="1. Physics impact: a drop, a burst of 34 spheres and a heavy hit, simulated and lit in Three.js. Sound: CC0 clips. No AI model." width="480"></a><br><sub>1. Physics impact: a drop, a burst of 34 spheres and a heavy hit, simulated and lit in Three.js. Sound: CC0 clips. No AI model. <a href="examples/physics-impact-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second of the impact shot: one seekable Remotion Three.js layer. No AI model." width="720"><br><sub>2. One frame per second of the impact shot: one seekable Remotion Three.js layer. No AI model.</sub></p>
 

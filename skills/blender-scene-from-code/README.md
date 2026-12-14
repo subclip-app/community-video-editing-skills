@@ -57,7 +57,7 @@ Licences and descriptions were read from each project's page on 2026-11-28.
 
 ## Examples
 
-<p align="center"><a href="examples/desk-scene-preview.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-scene-from-code/desk-scene-preview.gif" alt="1. The example scene: three shots, six seconds, built and animated by the scripts in this skill. EEVEE, no AI model." width="480"></a><br><sub>1. The example scene: three shots, six seconds, built and animated by the scripts in this skill. EEVEE, no AI model. <a href="examples/desk-scene-preview.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/desk-scene-preview.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-scene-from-code/desk-scene-preview.gif?v=2" alt="1. The example scene: three shots, six seconds, built and animated by the scripts in this skill. EEVEE, no AI model." width="480"></a><br><sub>1. The example scene: three shots, six seconds, built and animated by the scripts in this skill. EEVEE, no AI model. <a href="examples/desk-scene-preview.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/desk-scene-contact-sheet.jpg" alt="2. The stills check: six film moments on one sheet, the review the agent runs before any long render." width="720"><br><sub>2. The stills check: six film moments on one sheet, the review the agent runs before any long render.</sub></p>
 

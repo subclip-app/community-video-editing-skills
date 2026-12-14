@@ -59,3 +59,31 @@ export async function checkPreview(path) {
   boxes(0, b.length);
   if (!ftyp || !video || !Number.isFinite(duration) || duration <= 0 || duration > 25 || audio) throw Error('Preview must be a silent MP4 video no longer than 25 seconds');
 }
+
+/** Pixel size of a local JPEG, PNG or MP4 (first video track's tkhd), or null. Read from the file header, so the
+ *  README build stays the same on every machine (no ffprobe). */
+export function mediaSize(buf, ext) {
+  ext = ext.toLowerCase();
+  if (ext === '.png' && buf.toString('ascii', 12, 16) === 'IHDR') return { w: buf.readUInt32BE(16), h: buf.readUInt32BE(20) };
+  if (['.jpg', '.jpeg'].includes(ext) && buf.readUInt16BE(0) === 0xffd8) {
+    let p = 2;
+    while (p + 4 <= buf.length) {
+      if (buf[p++] !== 255) return null;
+      while (buf[p] === 255) p++;
+      const marker = buf[p++]; if (marker === 0xda || marker === 0xd9) return null;
+      const length = buf.readUInt16BE(p); if (length < 2 || p + length > buf.length) return null;
+      if ([0xc0,0xc1,0xc2,0xc3,0xc5,0xc6,0xc7,0xc9,0xca,0xcb,0xcd,0xce,0xcf].includes(marker)) return { w: buf.readUInt16BE(p + 5), h: buf.readUInt16BE(p + 3) };
+      p += length;
+    }
+    return null;
+  }
+  if (ext === '.mp4') {
+    for (let i = buf.indexOf('tkhd'); i !== -1; i = buf.indexOf('tkhd', i + 4)) {
+      const size = buf.readUInt32BE(i - 4); const end = i - 4 + size;
+      if (size < 84 || end > buf.length) continue;
+      const w = buf.readUInt32BE(end - 8) / 65536, h = buf.readUInt32BE(end - 4) / 65536;
+      if (w > 0 && h > 0) return { w, h };
+    }
+  }
+  return null;
+}

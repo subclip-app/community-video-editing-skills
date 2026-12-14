@@ -48,7 +48,7 @@ The original is a Node package that renders and checks HTML diagrams, exports SV
 
 ## Examples
 
-<p align="center"><a href="examples/archify-koa-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/archify/archify-koa-reference.gif" alt="1. How Koa handles a request, from koajs/koa source. Edited by Claude Opus 5.5 (claude-opus-5-5) over MCP. Voice: Subclip local TTS." width="480"></a><br><sub>1. How Koa handles a request, from koajs/koa source. Edited by Claude Opus 5.5 (claude-opus-5-5) over MCP. Voice: Subclip local TTS. <a href="examples/archify-koa-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/archify-koa-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/archify/archify-koa-reference.gif?v=2" alt="1. How Koa handles a request, from koajs/koa source. Edited by Claude Opus 5.5 (claude-opus-5-5) over MCP. Voice: Subclip local TTS." width="480"></a><br><sub>1. How Koa handles a request, from koajs/koa source. Edited by Claude Opus 5.5 (claude-opus-5-5) over MCP. Voice: Subclip local TTS. <a href="examples/archify-koa-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/archify-koa-contact.jpg" alt="2. One frame per second: architecture, sequence with code, respond() and the loop. Edited by Claude Opus 5.5, no AI generation model." width="720"><br><sub>2. One frame per second: architecture, sequence with code, respond() and the loop. Edited by Claude Opus 5.5, no AI generation model.</sub></p>
 

@@ -53,7 +53,7 @@ The agent asks for a mode and captions unless you already said, verifies the fac
 
 ## Examples
 
-<p align="center"><a href="examples/card-payment-2-seconds.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/video-explainer/card-payment-2-seconds.gif" alt="1. How a card payment travels in 2 seconds: 32.5 s Motion mode, three HyperFrames scenes. Voice: local jean. No AI model." width="480"></a><br><sub>1. How a card payment travels in 2 seconds: 32.5 s Motion mode, three HyperFrames scenes. Voice: local jean. No AI model. <a href="examples/card-payment-2-seconds.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/card-payment-2-seconds.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/video-explainer/card-payment-2-seconds.gif?v=2" alt="1. How a card payment travels in 2 seconds: 32.5 s Motion mode, three HyperFrames scenes. Voice: local jean. No AI model." width="480"></a><br><sub>1. How a card payment travels in 2 seconds: 32.5 s Motion mode, three HyperFrames scenes. Voice: local jean. No AI model. <a href="examples/card-payment-2-seconds.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/card-payment-2-seconds-contact.jpg" alt="2. One frame per second: card tap hook, encrypted packet, card network, three checks, YES returns, money settles at night. No AI model." width="720"><br><sub>2. One frame per second: card tap hook, encrypted packet, card network, three checks, YES returns, money settles at night. No AI model.</sub></p>
 

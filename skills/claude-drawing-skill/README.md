@@ -24,11 +24,11 @@ Try asking your agent to draw a small red kite over an ink-wash ridge in six sec
 
 ## Examples
 
-<p align="center"><a href="examples/three-drawings-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/claude-drawing-skill/three-drawings-reference.gif" alt="1. Three drawings: ink wash with a red kite, a continuous gold line, a paper collage. Drawn in code. No AI model." width="480"></a><br><sub>1. Three drawings: ink wash with a red kite, a continuous gold line, a paper collage. Drawn in code. No AI model. <a href="examples/three-drawings-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/three-drawings-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/claude-drawing-skill/three-drawings-reference.gif?v=2" alt="1. Three drawings: ink wash with a red kite, a continuous gold line, a paper collage. Drawn in code. No AI model." width="480"></a><br><sub>1. Three drawings: ink wash with a red kite, a continuous gold line, a paper collage. Drawn in code. No AI model. <a href="examples/three-drawings-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second of the three drawings: canvas and SVG marks in HyperFrames layers. No AI model." width="720"><br><sub>2. One frame per second of the three drawings: canvas and SVG marks in HyperFrames layers. No AI model.</sub></p>
 
-<p align="center"><a href="examples/moon-river.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/claude-drawing-skill/moon-river.gif" alt="An ink wash landscape takes shape in successive drawing passes" width="480"></a><br><sub>An ink wash landscape takes shape in successive drawing passes <a href="examples/moon-river.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/moon-river.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/claude-drawing-skill/moon-river.gif?v=2" alt="An ink wash landscape takes shape in successive drawing passes" width="480"></a><br><sub>An ink wash landscape takes shape in successive drawing passes <a href="examples/moon-river.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/paper-balloons.jpg" alt="Layered paper balloons float over a cutout landscape" width="720"><br><sub>Layered paper balloons float over a cutout landscape</sub></p>
 

@@ -43,17 +43,17 @@ The original installs a Python environment, the Kokoro voice and faster-whisper,
 
 ## Examples
 
-<p align="center"><a href="examples/our-paper-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/history-i-guess/our-paper-reference.gif" alt="Our example: history of paper, i guess, 24 s, from China to Mainz on a flat map, local voice, sourced facts. No AI model." width="480"></a><br><sub>Our example: history of paper, i guess, 24 s, from China to Mainz on a flat map, local voice, sourced facts. No AI model. <a href="examples/our-paper-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/our-paper-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/history-i-guess/our-paper-reference.gif?v=2" alt="Our example: history of paper, i guess, 24 s, from China to Mainz on a flat map, local voice, sourced facts. No AI model." height="480"></a><br><sub>Our example: history of paper, i guess, 24 s, from China to Mainz on a flat map, local voice, sourced facts. No AI model. <a href="examples/our-paper-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/our-paper-contact-sheet.jpg" alt="Our example as a contact sheet, one frame per second: map dives, colour cards, held words and the end card. No AI model." width="720"><br><sub>Our example as a contact sheet, one frame per second: map dives, colour cards, held words and the end card. No AI model.</sub></p>
 
-<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/history-i-guess/creator-example.gif" alt="1. History of the internet, i guess, 70 s: the creator's example made with the original skill (its voice is an outside service)." width="480"></a><br><sub>1. History of the internet, i guess, 70 s: the creator's example made with the original skill (its voice is an outside service). <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/history-i-guess/creator-example.gif?v=2" alt="1. History of the internet, i guess, 70 s: the creator's example made with the original skill (its voice is an outside service)." height="480"></a><br><sub>1. History of the internet, i guess, 70 s: the creator's example made with the original skill (its voice is an outside service). <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
 
-<p align="center"><img src="examples/creator-internet-cover.jpg" alt="2. The creator's cover for the same internet video, from the original download." width="720"><br><sub>2. The creator's cover for the same internet video, from the original download.</sub></p>
+<p align="center"><img src="examples/creator-internet-cover.jpg" alt="2. The creator's cover for the same internet video, from the original download." height="480"><br><sub>2. The creator's cover for the same internet video, from the original download.</sub></p>
 
-<p align="center"><img src="examples/creator-olympics-cover.jpg" alt="3. History of the olympics, i guess: the creator's cover for the colour-card style example." width="720"><br><sub>3. History of the olympics, i guess: the creator's cover for the colour-card style example.</sub></p>
+<p align="center"><img src="examples/creator-olympics-cover.jpg" alt="3. History of the olympics, i guess: the creator's cover for the colour-card style example." height="480"><br><sub>3. History of the olympics, i guess: the creator's cover for the colour-card style example.</sub></p>
 
-<p align="center"><img src="examples/creator-coffee-cover-7x8.jpg" alt="4. History of coffee, i guess: the creator's 7:8 cover from the original skill's test run." width="720"><br><sub>4. History of coffee, i guess: the creator's 7:8 cover from the original skill's test run.</sub></p>
+<p align="center"><img src="examples/creator-coffee-cover-7x8.jpg" alt="4. History of coffee, i guess: the creator's 7:8 cover from the original skill's test run." height="480"><br><sub>4. History of coffee, i guess: the creator's 7:8 cover from the original skill's test run.</sub></p>
 
 <p align="center"><sub>Our examples were made with this adaptation in Subclip; map land from Natural Earth, public domain. The other examples are by Theo (@theoardley), from the History, I Guess page and download, MIT. Globe imagery: NASA Earth Observatory, public domain.</sub></p>
 

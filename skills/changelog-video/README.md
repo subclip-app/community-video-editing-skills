@@ -40,7 +40,7 @@ Backup fork of the source: [subclip-app/hyperframes](https://github.com/subclip-
 
 ## Examples
 
-<p align="center"><a href="examples/changelog-1050-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/changelog-video/changelog-1050-reference.gif" alt="1. Subclip AI Editor 1.0.50 recap: Home, Skills, Exports, Fixes as UI mocks. Edited by Claude Opus 5.5 over MCP." width="480"></a><br><sub>1. Subclip AI Editor 1.0.50 recap: Home, Skills, Exports, Fixes as UI mocks. Edited by Claude Opus 5.5 over MCP. <a href="examples/changelog-1050-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/changelog-1050-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/changelog-video/changelog-1050-reference.gif?v=2" alt="1. Subclip AI Editor 1.0.50 recap: Home, Skills, Exports, Fixes as UI mocks. Edited by Claude Opus 5.5 over MCP." width="480"></a><br><sub>1. Subclip AI Editor 1.0.50 recap: Home, Skills, Exports, Fixes as UI mocks. Edited by Claude Opus 5.5 over MCP. <a href="examples/changelog-1050-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/changelog-1050-contact.jpg" alt="2. One frame per second of the 1.0.50 recap. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: local Pocket TTS." width="720"><br><sub>2. One frame per second of the 1.0.50 recap. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: local Pocket TTS.</sub></p>
 

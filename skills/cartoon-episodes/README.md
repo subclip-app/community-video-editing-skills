@@ -22,7 +22,7 @@ The original skill runs in Claude Code and hands you prompts to paste into outsi
 
 ## Examples
 
-<p align="center"><a href="examples/juniper-blooms-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/cartoon-episodes/juniper-blooms-reference.gif" alt="1. Juniper's greenhouse scene: wilt, watering, bloom, with voice. Images: gpt-image-2. Video: Seedance 2 720p." width="480"></a><br><sub>1. Juniper's greenhouse scene: wilt, watering, bloom, with voice. Images: gpt-image-2. Video: Seedance 2 720p. <a href="examples/juniper-blooms-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/juniper-blooms-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/cartoon-episodes/juniper-blooms-reference.gif?v=2" alt="1. Juniper's greenhouse scene: wilt, watering, bloom, with voice. Images: gpt-image-2. Video: Seedance 2 720p." width="480"></a><br><sub>1. Juniper's greenhouse scene: wilt, watering, bloom, with voice. Images: gpt-image-2. Video: Seedance 2 720p. <a href="examples/juniper-blooms-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/juniper-cast-sheet.jpg" alt="2. Juniper the watering can robot from three angles, with three expressions. Image: gpt-image-2." width="720"><br><sub>2. Juniper the watering can robot from three angles, with three expressions. Image: gpt-image-2.</sub></p>
 

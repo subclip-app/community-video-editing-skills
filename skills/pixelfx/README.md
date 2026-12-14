@@ -34,13 +34,13 @@ The original is a Node library with render tools, a gallery, sprite sheet export
 
 ## Examples
 
-<p align="center"><a href="examples/pixel-effects-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/pixelfx/pixel-effects-reference.gif" alt="1. Torches, a ground blast and a frost nova from the skill's engine. Code only, no AI model. Sound: CC0 and CC BY." width="480"></a><br><sub>1. Torches, a ground blast and a frost nova from the skill's engine. Code only, no AI model. Sound: CC0 and CC BY. <a href="examples/pixel-effects-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/pixel-effects-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/pixelfx/pixel-effects-reference.gif?v=2" alt="1. Torches, a ground blast and a frost nova from the skill's engine. Code only, no AI model. Sound: CC0 and CC BY." width="480"></a><br><sub>1. Torches, a ground blast and a frost nova from the skill's engine. Code only, no AI model. Sound: CC0 and CC BY. <a href="examples/pixel-effects-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second of the reference: each shot is a seekable HyperFrames canvas layer." width="720"><br><sub>2. One frame per second of the reference: each shot is a seekable HyperFrames canvas layer.</sub></p>
 
-<p align="center"><a href="examples/pixel-effects.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/pixelfx/pixel-effects.gif" alt="3. Looping pixel effects include fire, waterfalls and portals" width="480"></a><br><sub>3. Looping pixel effects include fire, waterfalls and portals <a href="examples/pixel-effects.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/pixel-effects.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/pixelfx/pixel-effects.gif?v=2" alt="3. Looping pixel effects include fire, waterfalls and portals" width="480"></a><br><sub>3. Looping pixel effects include fire, waterfalls and portals <a href="examples/pixel-effects.mp4">Play with sound</a></sub></p>
 
-<p align="center"><a href="examples/character-effects.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/pixelfx/character-effects.gif" alt="4. A pixel dummy winds up and strikes as sparks and impacts play" width="480"></a><br><sub>4. A pixel dummy winds up and strikes as sparks and impacts play <a href="examples/character-effects.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/character-effects.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/pixelfx/character-effects.gif?v=2" alt="4. A pixel dummy winds up and strikes as sparks and impacts play" width="480"></a><br><sub>4. A pixel dummy winds up and strikes as sparks and impacts play <a href="examples/character-effects.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/elemental-effects.jpg" alt="5. A close look at five effects from the original gallery grid" width="720"><br><sub>5. A close look at five effects from the original gallery grid</sub></p>
 

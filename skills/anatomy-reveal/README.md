@@ -38,7 +38,7 @@ Credit: Ann Nguyen ([@ann_nnng](https://x.com/ann_nnng)), who asks that remixes 
 
 ## Examples
 
-<p align="center"><a href="examples/anatomy-reveal-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/anatomy-reveal/anatomy-reveal-reference.gif" alt="1. A mirrorless camera in 53 parts: details, explode, sensor, battery and board highlights, hero. Music CC0. No AI model." width="480"></a><br><sub>1. A mirrorless camera in 53 parts: details, explode, sensor, battery and board highlights, hero. Music CC0. No AI model. <a href="examples/anatomy-reveal-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/anatomy-reveal-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/anatomy-reveal/anatomy-reveal-reference.gif?v=2" alt="1. A mirrorless camera in 53 parts: details, explode, sensor, battery and board highlights, hero. Music CC0. No AI model." width="480"></a><br><sub>1. A mirrorless camera in 53 parts: details, explode, sensor, battery and board highlights, hero. Music CC0. No AI model. <a href="examples/anatomy-reveal-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/anatomy-reveal-contact-sheet.jpg" alt="2. The reference at one frame per second, the frame review the agent ran. One HyperFrames layer, no AI model." width="720"><br><sub>2. The reference at one frame per second, the frame review the agent ran. One HyperFrames layer, no AI model.</sub></p>
 

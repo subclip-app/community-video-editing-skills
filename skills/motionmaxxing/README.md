@@ -47,7 +47,7 @@ Modified for Subclip: the upstream scripts (brand capture, render, `look.py`, `l
 
 ## Examples
 
-<p align="center"><a href="examples/knotwork-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motionmaxxing/knotwork-reference.gif" alt="1. Knotwork sting: loose task threads pulled taut become the knot logo. Code layers, measured eases, no AI model." width="480"></a><br><sub>1. Knotwork sting: loose task threads pulled taut become the knot logo. Code layers, measured eases, no AI model. <a href="examples/knotwork-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/knotwork-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motionmaxxing/knotwork-reference.gif?v=2" alt="1. Knotwork sting: loose task threads pulled taut become the knot logo. Code layers, measured eases, no AI model." width="480"></a><br><sub>1. Knotwork sting: loose task threads pulled taut become the knot logo. Code layers, measured eases, no AI model. <a href="examples/knotwork-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/knotwork-contact.jpg" alt="2. One frame per second of the Knotwork sting: hook, five tasks tied off, knot lockup. No AI model." width="720"><br><sub>2. One frame per second of the Knotwork sting: hook, five tasks tied off, knot lockup. No AI model.</sub></p>
 

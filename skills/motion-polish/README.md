@@ -47,7 +47,7 @@ Hover and press states, keyboard shortcut rules, `prefers-reduced-motion` code, 
 
 ## Examples
 
-<p align="center"><a href="examples/aero-one-before-after.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-polish/aero-one-before-after.gif" alt="1. Before and after: one product callout scene animated badly, then fixed by the review. Image: gpt-image-2. No video model." width="480"></a><br><sub>1. Before and after: one product callout scene animated badly, then fixed by the review. Image: gpt-image-2. No video model. <a href="examples/aero-one-before-after.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/aero-one-before-after.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-polish/aero-one-before-after.gif?v=2" alt="1. Before and after: one product callout scene animated badly, then fixed by the review. Image: gpt-image-2. No video model." width="480"></a><br><sub>1. Before and after: one product callout scene animated badly, then fixed by the review. Image: gpt-image-2. No video model. <a href="examples/aero-one-before-after.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/aero-one-after.jpg" alt="2. After, settled: callouts grown from their anchor points on the headphones. Image: gpt-image-2. Rendered in code." width="720"><br><sub>2. After, settled: callouts grown from their anchor points on the headphones. Image: gpt-image-2. Rendered in code.</sub></p>
 
@@ -55,11 +55,11 @@ Hover and press states, keyboard shortcut rules, `prefers-reduced-motion` code, 
 
 <p align="center"><img src="examples/anchored-callout.jpg" alt="4. Anchored callout: the leader stays anchored to the sea star in the diagram." width="720"><br><sub>4. Anchored callout: the leader stays anchored to the sea star in the diagram.</sub></p>
 
-<p align="center"><a href="examples/anchored-callout.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-polish/anchored-callout.gif" alt="5. Callout motion: a short ease out brings in the sea star callout, then it exits on the same path." width="480"></a><br><sub>5. Callout motion: a short ease out brings in the sea star callout, then it exits on the same path. <a href="examples/anchored-callout.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/anchored-callout.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-polish/anchored-callout.gif?v=2" alt="5. Callout motion: a short ease out brings in the sea star callout, then it exits on the same path." width="480"></a><br><sub>5. Callout motion: a short ease out brings in the sea star callout, then it exits on the same path. <a href="examples/anchored-callout.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/spring-marker.jpg" alt="6. Spring marker: the settled check marker in the tide pool guide." width="720"><br><sub>6. Spring marker: the settled check marker in the tide pool guide.</sub></p>
 
-<p align="center"><a href="examples/spring-marker.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-polish/spring-marker.gif" alt="7. Spring marker motion: the check marker lands with a small overshoot before it settles." width="480"></a><br><sub>7. Spring marker motion: the check marker lands with a small overshoot before it settles. <a href="examples/spring-marker.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/spring-marker.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-polish/spring-marker.gif?v=2" alt="7. Spring marker motion: the check marker lands with a small overshoot before it settles." width="480"></a><br><sub>7. Spring marker motion: the check marker lands with a small overshoot before it settles. <a href="examples/spring-marker.mp4">Play with sound</a></sub></p>
 
 <p align="center"><sub>Test outputs made with this skill in Subclip. Product still: gpt-image-2 through the Codex CLI. Scenes rendered in code (HyperFrames): no video model. Music: Airport Lounge by code_box, CC0.</sub></p>
 

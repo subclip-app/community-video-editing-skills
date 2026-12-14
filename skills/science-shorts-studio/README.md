@@ -47,11 +47,11 @@ The original installs a Python venv, the Kokoro voice, faster-whisper and the ca
 
 ## Examples
 
-<p align="center"><a href="examples/our-sunlight-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/science-shorts-studio/our-sunlight-reference.gif" alt="Our example: The Sunlight On Your Face Is 8 Minutes Old!, 16.5 s, sourced facts, drawn scenes, local voice and synth sound. No AI model." width="480"></a><br><sub>Our example: The Sunlight On Your Face Is 8 Minutes Old!, 16.5 s, sourced facts, drawn scenes, local voice and synth sound. No AI model. <a href="examples/our-sunlight-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/our-sunlight-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/science-shorts-studio/our-sunlight-reference.gif?v=2" alt="Our example: The Sunlight On Your Face Is 8 Minutes Old!, 16.5 s, sourced facts, drawn scenes, local voice and synth sound. No AI model." height="480"></a><br><sub>Our example: The Sunlight On Your Face Is 8 Minutes Old!, 16.5 s, sourced facts, drawn scenes, local voice and synth sound. No AI model. <a href="examples/our-sunlight-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/our-sunlight-contact-sheet.jpg" alt="Our example as a contact sheet, one frame per second: title card, light speed, Sun to Earth, 8 min 20 s, the twist. No AI model." width="720"><br><sub>Our example as a contact sheet, one frame per second: title card, light speed, Sun to Earth, 8 min 20 s, the twist. No AI model.</sub></p>
 
-<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/science-shorts-studio/creator-example.gif" alt="This Cloud Weighs 100 Elephants!, 56 s: made end to end by the original skill with the free local voice." width="480"></a><br><sub>This Cloud Weighs 100 Elephants!, 56 s: made end to end by the original skill with the free local voice. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/science-shorts-studio/creator-example.gif?v=2" alt="This Cloud Weighs 100 Elephants!, 56 s: made end to end by the original skill with the free local voice." height="480"></a><br><sub>This Cloud Weighs 100 Elephants!, 56 s: made end to end by the original skill with the free local voice. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
 
 <p align="center"><sub>Our examples were made with this adaptation in Subclip. The cloud example is by Theo (@theoardley), from the Science Shorts Studio page, MIT.</sub></p>
 

@@ -48,7 +48,7 @@ The full original, with its own command line tool and the cases it was tested on
 
 ## Examples
 
-<p align="center"><a href="examples/video-breakdown-remake-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/video-breakdown-remake/video-breakdown-remake-test.gif" alt="Our example: our own 3D myth short split into 4 labelled shots, shot 1 remade in code beside the original. No new AI generation." width="480"></a><br><sub>Our example: our own 3D myth short split into 4 labelled shots, shot 1 remade in code beside the original. No new AI generation. <a href="examples/video-breakdown-remake-test.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/video-breakdown-remake-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/video-breakdown-remake/video-breakdown-remake-test.gif?v=2" alt="Our example: our own 3D myth short split into 4 labelled shots, shot 1 remade in code beside the original. No new AI generation." width="480"></a><br><sub>Our example: our own 3D myth short split into 4 labelled shots, shot 1 remade in code beside the original. No new AI generation. <a href="examples/video-breakdown-remake-test.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/video-breakdown-remake-test-contact-sheet.jpg" alt="Our example: one frame per second of the test, original vs code remake, then each shot named by how it was made." width="720"><br><sub>Our example: one frame per second of the test, original vs code remake, then each shot named by how it was made.</sub></p>
 

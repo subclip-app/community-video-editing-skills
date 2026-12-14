@@ -44,7 +44,7 @@ This adaptation is listed as CC BY 4.0 because almost all of it is Odysseus cont
 
 ## Examples
 
-<p align="center"><a href="examples/felting-bees-honey-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/odysseus-styles/felting-bees-honey-reference.gif" alt="Our example: how bees make honey in Felting, 19 s. Stills: GPT Image 2.6 Sunburst. Video: Seedance 2 and Wan 3. Voice: local TTS." width="480"></a><br><sub>Our example: how bees make honey in Felting, 19 s. Stills: GPT Image 2.6 Sunburst. Video: Seedance 2 and Wan 3. Voice: local TTS. <a href="examples/felting-bees-honey-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/felting-bees-honey-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/odysseus-styles/felting-bees-honey-reference.gif?v=2" alt="Our example: how bees make honey in Felting, 19 s. Stills: GPT Image 2.6 Sunburst. Video: Seedance 2 and Wan 3. Voice: local TTS." width="480"></a><br><sub>Our example: how bees make honey in Felting, 19 s. Stills: GPT Image 2.6 Sunburst. Video: Seedance 2 and Wan 3. Voice: local TTS. <a href="examples/felting-bees-honey-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/felting-bees-honey-reference-sheet.jpg" alt="Our example, one frame per second: jar, blossom, comb, fanning wings, wax caps. GPT Image 2.6 Sunburst, Seedance 2, Wan 3, local TTS." width="720"><br><sub>Our example, one frame per second: jar, blossom, comb, fanning wings, wax caps. GPT Image 2.6 Sunburst, Seedance 2, Wan 3, local TTS.</sub></p>
 

@@ -20,7 +20,7 @@ The original skill runs in Claude Code and hands you prompts to paste into outsi
 
 ## Examples
 
-<p align="center"><a href="examples/lighthouse-assembly-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/paper-cut-motion/lighthouse-assembly-reference.gif" alt="1. Paper lighthouse scene assembling piece by piece, back to front. Paper foley: CC0. No AI model." width="480"></a><br><sub>1. Paper lighthouse scene assembling piece by piece, back to front. Paper foley: CC0. No AI model. <a href="examples/lighthouse-assembly-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/lighthouse-assembly-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/paper-cut-motion/lighthouse-assembly-reference.gif?v=2" alt="1. Paper lighthouse scene assembling piece by piece, back to front. Paper foley: CC0. No AI model." width="480"></a><br><sub>1. Paper lighthouse scene assembling piece by piece, back to front. Paper foley: CC0. No AI model. <a href="examples/lighthouse-assembly-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second: sky, sun, sea, cliff, lighthouse, birds. Built in code, no AI model." width="720"><br><sub>2. One frame per second: sky, sun, sea, cliff, lighthouse, birds. Built in code, no AI model.</sub></p>
 

@@ -56,7 +56,7 @@ Tested in Subclip on 2026-12-10 with local speech, local transcription, captions
 
 ## Examples
 
-<p align="center"><a href="examples/dancing-plague-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bean-head-2-5d-shorts/dancing-plague-reference.gif" alt="Our test made with this skill in Subclip: The Dancing Plague 1518, 19.3 s, local voice, one three.js world layer and captions. No AI model." width="480"></a><br><sub>Our test made with this skill in Subclip: The Dancing Plague 1518, 19.3 s, local voice, one three.js world layer and captions. No AI model. <a href="examples/dancing-plague-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/dancing-plague-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bean-head-2-5d-shorts/dancing-plague-reference.gif?v=2" alt="Our test made with this skill in Subclip: The Dancing Plague 1518, 19.3 s, local voice, one three.js world layer and captions. No AI model." height="480"></a><br><sub>Our test made with this skill in Subclip: The Dancing Plague 1518, 19.3 s, local voice, one three.js world layer and captions. No AI model. <a href="examples/dancing-plague-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/our-layer-stills-sheet.jpg" alt="Our example layer, The Dancing Plague 1518: one frame per second, drawn in code with three.js. No AI model." width="720"><br><sub>Our example layer, The Dancing Plague 1518: one frame per second, drawn in code with three.js. No AI model.</sub></p>
 

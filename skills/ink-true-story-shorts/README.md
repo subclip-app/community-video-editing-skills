@@ -41,7 +41,7 @@ We ran the skill in Subclip on the story of Violet Jessop, the nurse who served 
 
 ## Examples
 
-<p align="center"><a href="examples/violet-jessop-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ink-true-story-shorts/violet-jessop-test.gif" alt="Our example: the Violet Jessop hook and Titanic flashback, the first 10 s of our test. Nano Banana 2.1 stills, Wan 3 clips, local voice." width="480"></a><br><sub>Our example: the Violet Jessop hook and Titanic flashback, the first 10 s of our test. Nano Banana 2.1 stills, Wan 3 clips, local voice. <a href="examples/violet-jessop-test.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/violet-jessop-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ink-true-story-shorts/violet-jessop-test.gif?v=2" alt="Our example: the Violet Jessop hook and Titanic flashback, the first 10 s of our test. Nano Banana 2.1 stills, Wan 3 clips, local voice." height="480"></a><br><sub>Our example: the Violet Jessop hook and Titanic flashback, the first 10 s of our test. Nano Banana 2.1 stills, Wan 3 clips, local voice. <a href="examples/violet-jessop-test.mp4">Play with sound</a></sub></p>
 
 <p align="center"><sub>Made by us with this adaptation in Subclip: one Nano Banana 2.1 character sheet, one start frame and two painted stills, two Wan 3 clips at 480p, local voice and captions, 32.73 credits for generation. Trimmed, sound removed. No media from the original kit.</sub></p>
 

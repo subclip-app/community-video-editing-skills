@@ -51,7 +51,7 @@ The kit renders one big HTML page frame by frame with a headless browser and a v
 
 ## Examples
 
-<p align="center"><a href="examples/mona-lisa-theft-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/fern-animation-3d-documentary/mona-lisa-theft-reference.gif" alt="Our example: the 1911 Mona Lisa theft, 30 s with sound. Nine code-built cuts, local voice and captions. No AI model." width="480"></a><br><sub>Our example: the 1911 Mona Lisa theft, 30 s with sound. Nine code-built cuts, local voice and captions. No AI model. <a href="examples/mona-lisa-theft-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/mona-lisa-theft-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/fern-animation-3d-documentary/mona-lisa-theft-reference.gif?v=2" alt="Our example: the 1911 Mona Lisa theft, 30 s with sound. Nine code-built cuts, local voice and captions. No AI model." width="480"></a><br><sub>Our example: the 1911 Mona Lisa theft, 30 s with sound. Nine code-built cuts, local voice and captions. No AI model. <a href="examples/mona-lisa-theft-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/mona-lisa-theft-sheet.jpg" alt="Our example, one frame a second: aerial dive, pill, cutaway, evidence board, corridor walk, node graph, 28 MONTHS, globe, closing pill." width="720"><br><sub>Our example, one frame a second: aerial dive, pill, cutaway, evidence board, corridor walk, node graph, 28 MONTHS, globe, closing pill.</sub></p>
 

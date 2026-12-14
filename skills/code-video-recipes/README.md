@@ -20,7 +20,7 @@ The upstream collection credits each video and prompt to its creator. The catalo
 
 ## Examples
 
-<p align="center"><a href="examples/code-recipes-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/code-video-recipes/code-recipes-reference.gif" alt="1. Three code-made shots: widget line draw, exploded stack, butterfly loop. Music: CC0 loops. No AI model." width="480"></a><br><sub>1. Three code-made shots: widget line draw, exploded stack, butterfly loop. Music: CC0 loops. No AI model. <a href="examples/code-recipes-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/code-recipes-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/code-video-recipes/code-recipes-reference.gif?v=2" alt="1. Three code-made shots: widget line draw, exploded stack, butterfly loop. Music: CC0 loops. No AI model." width="480"></a><br><sub>1. Three code-made shots: widget line draw, exploded stack, butterfly loop. Music: CC0 loops. No AI model. <a href="examples/code-recipes-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second: each shot is a seekable HyperFrames layer. Rendered in code, no AI model." width="720"><br><sub>2. One frame per second: each shot is a seekable HyperFrames layer. Rendered in code, no AI model.</sub></p>
 

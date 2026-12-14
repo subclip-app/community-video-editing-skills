@@ -44,15 +44,15 @@ The original installs a Python environment, the Kokoro voice, faster-whisper, tw
 
 ## Examples
 
-<p align="center"><a href="examples/basement-stairs-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/dark-story-reels/basement-stairs-reference.gif" alt="Our example: He Counted The Basement Stairs Every Night, 21.5 s, kit sketches, local voice and captions in Subclip. No AI model." width="480"></a><br><sub>Our example: He Counted The Basement Stairs Every Night, 21.5 s, kit sketches, local voice and captions in Subclip. No AI model. <a href="examples/basement-stairs-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/basement-stairs-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/dark-story-reels/basement-stairs-reference.gif?v=2" alt="Our example: He Counted The Basement Stairs Every Night, 21.5 s, kit sketches, local voice and captions in Subclip. No AI model." height="480"></a><br><sub>Our example: He Counted The Basement Stairs Every Night, 21.5 s, kit sketches, local voice and captions in Subclip. No AI model. <a href="examples/basement-stairs-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/basement-stairs-reference-sheet.jpg" alt="Our example, one frame per second: the counting, the stairwell, the flashlight, the red eyes and the door opening from inside." width="720"><br><sub>Our example, one frame per second: the counting, the stairwell, the flashlight, the red eyes and the door opening from inside.</sub></p>
 
-<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/dark-story-reels/creator-example.gif" alt="He Practiced Smiling In The Mirror Every Morning, 63 s: the creator's example, drawn and built by the original skill." width="480"></a><br><sub>He Practiced Smiling In The Mirror Every Morning, 63 s: the creator's example, drawn and built by the original skill. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/dark-story-reels/creator-example.gif?v=2" alt="He Practiced Smiling In The Mirror Every Morning, 63 s: the creator's example, drawn and built by the original skill." height="480"></a><br><sub>He Practiced Smiling In The Mirror Every Morning, 63 s: the creator's example, drawn and built by the original skill. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/creator-contact-sheet.jpg" alt="The creator's contact sheet of the same reel: the greyscale sketches, the red accent and the goo drips." width="720"><br><sub>The creator's contact sheet of the same reel: the greyscale sketches, the red accent and the goo drips.</sub></p>
 
-<p align="center"><img src="examples/creator-cover-7x8.jpg" alt="The creator's 7:8 cover for the same reel, from the original download." width="720"><br><sub>The creator's 7:8 cover for the same reel, from the original download.</sub></p>
+<p align="center"><img src="examples/creator-cover-7x8.jpg" alt="The creator's 7:8 cover for the same reel, from the original download." height="480"><br><sub>The creator's 7:8 cover for the same reel, from the original download.</sub></p>
 
 <p align="center"><sub>Our examples were made with this adaptation in Subclip with no AI model; sounds: CC0 drone by kkenny101 and CC0 door creak by kyles (Freesound). The other examples are by Theo (@theoardley), from the Dark Story Reels page and download, MIT.</sub></p>
 

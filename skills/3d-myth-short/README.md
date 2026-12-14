@@ -24,7 +24,7 @@ A workshop globe and two patches of light show why the seasons change. The Janua
 
 ## Examples
 
-<p align="center"><a href="examples/seasons-globe.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/3d-myth-short/seasons-globe.gif" alt="1. Seasons: how tilt shapes sunlight. Images: gpt-image-2. Video: Seedance 2 720p. Voice: Supertonic F2. Captions: Whisper Small." width="480"></a><br><sub>1. Seasons: how tilt shapes sunlight. Images: gpt-image-2. Video: Seedance 2 720p. Voice: Supertonic F2. Captions: Whisper Small. <a href="examples/seasons-globe.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/seasons-globe.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/3d-myth-short/seasons-globe.gif?v=2" alt="1. Seasons: how tilt shapes sunlight. Images: gpt-image-2. Video: Seedance 2 720p. Voice: Supertonic F2. Captions: Whisper Small." width="480"></a><br><sub>1. Seasons: how tilt shapes sunlight. Images: gpt-image-2. Video: Seedance 2 720p. Voice: Supertonic F2. Captions: Whisper Small. <a href="examples/seasons-globe.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/seasons-style-key.jpg" alt="2. Style key: the Sun and painted globe on a workshop table. Images: gpt-image-2." width="720"><br><sub>2. Style key: the Sun and painted globe on a workshop table. Images: gpt-image-2.</sub></p>
 

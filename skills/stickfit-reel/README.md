@@ -46,7 +46,7 @@ The format comes from the gym app account @appforthegym (IRON, [appforthegym.com
 
 ## Examples
 
-<p align="center"><a href="examples/stickfit-light-vs-heavy-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/stickfit-reel/stickfit-light-vs-heavy-test.gif" alt="Our example: Light vs heavy, 16 s, Schoenfeld 2015 numbers. Blender via MCP, viewport recorded, HyperFrames overlay. No AI model." width="480"></a><br><sub>Our example: Light vs heavy, 16 s, Schoenfeld 2015 numbers. Blender via MCP, viewport recorded, HyperFrames overlay. No AI model. <a href="examples/stickfit-light-vs-heavy-test.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/stickfit-light-vs-heavy-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/stickfit-reel/stickfit-light-vs-heavy-test.gif?v=2" alt="Our example: Light vs heavy, 16 s, Schoenfeld 2015 numbers. Blender via MCP, viewport recorded, HyperFrames overlay. No AI model." height="480"></a><br><sub>Our example: Light vs heavy, 16 s, Schoenfeld 2015 numbers. Blender via MCP, viewport recorded, HyperFrames overlay. No AI model. <a href="examples/stickfit-light-vs-heavy-test.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/stickfit-light-vs-heavy-contact-sheet.jpg" alt="Our example: one frame per second, from the headline through weeks 1 to 8 to the verdict, chips and source. No AI model." width="720"><br><sub>Our example: one frame per second, from the headline through weeks 1 to 8 to the verdict, chips and source. No AI model.</sub></p>
 

@@ -38,7 +38,7 @@ The p5.brush look (WebGL watercolor, pigment mixing) is approximated in plain ca
 
 ## Examples
 
-<p align="center"><a href="examples/bean-and-butterfly-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/cartoon-animation/bean-and-butterfly-reference.gif" alt="1. Bean and butterfly: 14 s cartoon with takes, hops, brush wipes and irises. Code-painted layers, no AI model." width="480"></a><br><sub>1. Bean and butterfly: 14 s cartoon with takes, hops, brush wipes and irises. Code-painted layers, no AI model. <a href="examples/bean-and-butterfly-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/bean-and-butterfly-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/cartoon-animation/bean-and-butterfly-reference.gif?v=2" alt="1. Bean and butterfly: 14 s cartoon with takes, hops, brush wipes and irises. Code-painted layers, no AI model." width="480"></a><br><sub>1. Bean and butterfly: 14 s cartoon with takes, hops, brush wipes and irises. Code-painted layers, no AI model. <a href="examples/bean-and-butterfly-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second: morning meadow, chase, tumble, sunset landing. Code-painted layers, no AI model." width="720"><br><sub>2. One frame per second: morning meadow, chase, tumble, sunset landing. Code-painted layers, no AI model.</sub></p>
 

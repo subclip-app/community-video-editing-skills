@@ -54,7 +54,7 @@ The original kit ends with a terminal script that stitches clips, burns in capti
 
 ## Examples
 
-<p align="center"><a href="examples/grandma-crooked-scarf.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/3d-family-moment-shorts/grandma-crooked-scarf.gif" alt="Our example: Grandma's crooked scarf, 19 s with sound. Images: nano-banana-2.1. Video: wan-3 480p. Local voice and captions." width="480"></a><br><sub>Our example: Grandma's crooked scarf, 19 s with sound. Images: nano-banana-2.1. Video: wan-3 480p. Local voice and captions. <a href="examples/grandma-crooked-scarf.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/grandma-crooked-scarf.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/3d-family-moment-shorts/grandma-crooked-scarf.gif?v=2" alt="Our example: Grandma's crooked scarf, 19 s with sound. Images: nano-banana-2.1. Video: wan-3 480p. Local voice and captions." height="480"></a><br><sub>Our example: Grandma's crooked scarf, 19 s with sound. Images: nano-banana-2.1. Video: wan-3 480p. Local voice and captions. <a href="examples/grandma-crooked-scarf.mp4">Play with sound</a></sub></p>
 
 <p align="center"><sub>Made in Subclip with this skill: style lock and 4 key frames on nano-banana-2.1, 3 clips on wan-3 at 480p, a local TTS voice, local captions and a CC0 piano loop by blankie.rest (Freesound). 47.2 credits with the cloud render.</sub></p>
 

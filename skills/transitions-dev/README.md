@@ -40,7 +40,7 @@ The transitions.dev transitions and skills are free to use in your own projects 
 
 ## Examples
 
-<p align="center"><a href="examples/transitions-dev-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/transitions-dev/transitions-dev-reference.gif" alt="Tasknook, a made-up task app: six labelled transitions from tabs to page slide, built as HyperFrames layers. No AI model." width="480"></a><br><sub>Tasknook, a made-up task app: six labelled transitions from tabs to page slide, built as HyperFrames layers. No AI model. <a href="examples/transitions-dev-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/transitions-dev-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/transitions-dev/transitions-dev-reference.gif?v=2" alt="Tasknook, a made-up task app: six labelled transitions from tabs to page slide, built as HyperFrames layers. No AI model." width="480"></a><br><sub>Tasknook, a made-up task app: six labelled transitions from tabs to page slide, built as HyperFrames layers. No AI model. <a href="examples/transitions-dev-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/transitions-dev-contact-sheet.jpg" alt="The reference walkthrough at one frame per second. No AI model." width="720"><br><sub>The reference walkthrough at one frame per second. No AI model.</sub></p>
 

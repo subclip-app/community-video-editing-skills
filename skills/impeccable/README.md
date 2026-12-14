@@ -53,7 +53,7 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 ## Examples
 
-<p align="center"><a href="examples/impeccable-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/impeccable/impeccable-reference.gif" alt="Before and after: a generic AI landing page, a numbered critique, then the same page fixed command by command. No AI model." width="480"></a><br><sub>Before and after: a generic AI landing page, a numbered critique, then the same page fixed command by command. No AI model. <a href="examples/impeccable-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/impeccable-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/impeccable/impeccable-reference.gif?v=2" alt="Before and after: a generic AI landing page, a numbered critique, then the same page fixed command by command. No AI model." width="480"></a><br><sub>Before and after: a generic AI landing page, a numbered critique, then the same page fixed command by command. No AI model. <a href="examples/impeccable-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/impeccable-reference-sheet.jpg" alt="The same video one frame per second: before, critique, then distill, clarify, typeset, colorize, layout, animate, polish. No AI model." width="720"><br><sub>The same video one frame per second: before, critique, then distill, clarify, typeset, colorize, layout, animate, polish. No AI model.</sub></p>
 

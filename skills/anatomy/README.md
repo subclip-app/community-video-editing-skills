@@ -33,7 +33,7 @@ Tell your agent: "Use anatomy to make a 30 second explainer clip of how a token 
 
 ## Examples
 
-<p align="center"><a href="examples/token-bucket-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/anatomy/token-bucket-reference.gif" alt="1. Token bucket rig: coins pay each request and a gate blocks at zero. Code-rendered scenes, no AI model." width="480"></a><br><sub>1. Token bucket rig: coins pay each request and a gate blocks at zero. Code-rendered scenes, no AI model. <a href="examples/token-bucket-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/token-bucket-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/anatomy/token-bucket-reference.gif?v=2" alt="1. Token bucket rig: coins pay each request and a gate blocks at zero. Code-rendered scenes, no AI model." width="480"></a><br><sub>1. Token bucket rig: coins pay each request and a gate blocks at zero. Code-rendered scenes, no AI model. <a href="examples/token-bucket-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/raptor-engine-firing.webp" alt="2. Isometric rocket engine test stand during a firing, by Ryan." width="720"><br><sub>2. Isometric rocket engine test stand during a firing, by Ryan.</sub></p>
 

@@ -58,7 +58,7 @@ Modified for Subclip: every Higgsfield CLI call (presets, voices, `seed_audio`, 
 
 ## Examples
 
-<p align="center"><a href="examples/pisa-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/faceless-channel-video/pisa-reference.gif" alt="1. Why Pisa still leans, 30 s, hook to payoff. Edited by Claude Opus 5.5 (claude-opus-5-5). Voice: Pocket TTS. No image model." width="480"></a><br><sub>1. Why Pisa still leans, 30 s, hook to payoff. Edited by Claude Opus 5.5 (claude-opus-5-5). Voice: Pocket TTS. No image model. <a href="examples/pisa-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/pisa-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/faceless-channel-video/pisa-reference.gif?v=2" alt="1. Why Pisa still leans, 30 s, hook to payoff. Edited by Claude Opus 5.5 (claude-opus-5-5). Voice: Pocket TTS. No image model." width="480"></a><br><sub>1. Why Pisa still leans, 30 s, hook to payoff. Edited by Claude Opus 5.5 (claude-opus-5-5). Voice: Pocket TTS. No image model. <a href="examples/pisa-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/pisa-contact.jpg" alt="2. One frame per second: 15 sized shots, editorial collage, the lean as through-line. Claude Opus 5.5, no image model." width="720"><br><sub>2. One frame per second: 15 sized shots, editorial collage, the lean as through-line. Claude Opus 5.5, no image model.</sub></p>
 

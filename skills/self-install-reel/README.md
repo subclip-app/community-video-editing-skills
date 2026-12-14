@@ -66,7 +66,7 @@ The kit generated through outside services with an API key and stitched, drew th
 
 ## Examples
 
-<p align="center"><a href="examples/floating-shelf-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/self-install-reel/floating-shelf-test.gif" alt="Our example: a floating shelf installs itself, 14.5 s with music. Photos: gpt-image-2.5-flare, seedream-5-lite. Clips: p-video." width="480"></a><br><sub>Our example: a floating shelf installs itself, 14.5 s with music. Photos: gpt-image-2.5-flare, seedream-5-lite. Clips: p-video. <a href="examples/floating-shelf-test.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/floating-shelf-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/self-install-reel/floating-shelf-test.gif?v=2" alt="Our example: a floating shelf installs itself, 14.5 s with music. Photos: gpt-image-2.5-flare, seedream-5-lite. Clips: p-video." height="480"></a><br><sub>Our example: a floating shelf installs itself, 14.5 s with music. Photos: gpt-image-2.5-flare, seedream-5-lite. Clips: p-video. <a href="examples/floating-shelf-test.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/floating-shelf-test-sheet.jpg" alt="The same reel at one frame a second: bracket, board, decor, with the 3 s hook box at the start." width="720"><br><sub>The same reel at one frame a second: bracket, board, decor, with the 3 s hook box at the start.</sub></p>
 

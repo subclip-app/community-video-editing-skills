@@ -42,13 +42,13 @@ Subclip has no beat detection tool yet, so the beat grid is measured by hand fro
 
 ## Examples
 
-<p align="center"><a href="examples/night-shift-promo.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/music-to-video/night-shift-promo.gif" alt="1. Night Shift promo: 20 s kinetic type cut to a 120 BPM club loop, hard stop, hit, drop. Rendered in code, no video model." width="480"></a><br><sub>1. Night Shift promo: 20 s kinetic type cut to a 120 BPM club loop, hard stop, hit, drop. Rendered in code, no video model. <a href="examples/night-shift-promo.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/night-shift-promo.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/music-to-video/night-shift-promo.gif?v=2" alt="1. Night Shift promo: 20 s kinetic type cut to a 120 BPM club loop, hard stop, hit, drop. Rendered in code, no video model." width="480"></a><br><sub>1. Night Shift promo: 20 s kinetic type cut to a 120 BPM club loop, hard stop, hit, drop. Rendered in code, no video model. <a href="examples/night-shift-promo.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/night-shift-equalizer.jpg" alt="2. Equalizer frame: bars pulse on every beat under a three word line. Rendered in code, no image model." width="720"><br><sub>2. Equalizer frame: bars pulse on every beat under a three word line. Rendered in code, no image model.</sub></p>
 
 <p align="center"><img src="examples/night-shift-poster.jpg" alt="3. Poster frame: name, date and entry land on the downbeats. Rendered in code, no image model." width="720"><br><sub>3. Poster frame: name, date and entry land on the downbeats. Rendered in code, no image model.</sub></p>
 
-<p align="center"><a href="examples/percussive-cascade.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/music-to-video/percussive-cascade.gif" alt="4. Percussive cascade: each word lands on a steady onset and phrases swap on the bar line." width="480"></a><br><sub>4. Percussive cascade: each word lands on a steady onset and phrases swap on the bar line. <a href="examples/percussive-cascade.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/percussive-cascade.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/music-to-video/percussive-cascade.gif?v=2" alt="4. Percussive cascade: each word lands on a steady onset and phrases swap on the bar line." width="480"></a><br><sub>4. Percussive cascade: each word lands on a steady onset and phrases swap on the bar line. <a href="examples/percussive-cascade.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/held-pad-message.jpg" alt="5. Held pad message: a still message over a drifting field for a sparse pad." width="720"><br><sub>5. Held pad message: a still message over a drifting field for a sparse pad.</sub></p>
 

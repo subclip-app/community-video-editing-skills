@@ -30,7 +30,7 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 ## Examples
 
-<p align="center"><a href="examples/qa-review-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/character-animation-qa/qa-review-reference.gif" alt="1. QA review: a robot wave fails at 1.36 s, gets fixed, then passes. Code-rendered, no AI model. Music: CC0 loops." width="480"></a><br><sub>1. QA review: a robot wave fails at 1.36 s, gets fixed, then passes. Code-rendered, no AI model. Music: CC0 loops. <a href="examples/qa-review-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/qa-review-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/character-animation-qa/qa-review-reference.gif?v=2" alt="1. QA review: a robot wave fails at 1.36 s, gets fixed, then passes. Code-rendered, no AI model. Music: CC0 loops." width="480"></a><br><sub>1. QA review: a robot wave fails at 1.36 s, gets fixed, then passes. Code-rendered, no AI model. Music: CC0 loops. <a href="examples/qa-review-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/qa-review-contact-sheet.jpg" alt="2. One frame per second of the review: draft verdict, fix, pass verdict. Code-rendered, no AI model." width="720"><br><sub>2. One frame per second of the review: draft verdict, fix, pass verdict. Code-rendered, no AI model.</sub></p>
 

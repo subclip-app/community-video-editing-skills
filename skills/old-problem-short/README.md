@@ -43,11 +43,11 @@ The creator page says "Free to use. MIT licence." No LICENSE file came with the 
 
 ## Examples
 
-<p align="center"><a href="examples/toaster-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/old-problem-short/toaster-reference.gif" alt="Our example: Why Toasters Used to Burn, 20.4 s, a three.js desk model, local voice and captions in Subclip. No AI model." width="480"></a><br><sub>Our example: Why Toasters Used to Burn, 20.4 s, a three.js desk model, local voice and captions in Subclip. No AI model. <a href="examples/toaster-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/toaster-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/old-problem-short/toaster-reference.gif?v=2" alt="Our example: Why Toasters Used to Burn, 20.4 s, a three.js desk model, local voice and captions in Subclip. No AI model." height="480"></a><br><sub>Our example: Why Toasters Used to Burn, 20.4 s, a three.js desk model, local voice and captions in Subclip. No AI model. <a href="examples/toaster-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/toaster-reference-sheet.jpg" alt="Our example, one frame per second: burnt toast, the flip by hand, the 1921 spring pop-up, the Toastmaster and the toaster today." width="720"><br><sub>Our example, one frame per second: burnt toast, the flip by hand, the 1921 spring pop-up, the Toastmaster and the toaster today.</sub></p>
 
-<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/old-problem-short/creator-example.gif" alt="Why Elevators Used to Need a Driver, 50 s: made by the creator's exact prompt with the free voice." width="480"></a><br><sub>Why Elevators Used to Need a Driver, 50 s: made by the creator's exact prompt with the free voice. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/creator-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/old-problem-short/creator-example.gif?v=2" alt="Why Elevators Used to Need a Driver, 50 s: made by the creator's exact prompt with the free voice." height="480"></a><br><sub>Why Elevators Used to Need a Driver, 50 s: made by the creator's exact prompt with the free voice. <a href="examples/creator-example.mp4">Play with sound</a></sub></p>
 
 <p align="center"><sub>Our examples were made with this adaptation in Subclip. The last example is by Theo (@theoardley), from the Old Problem Shorts page, MIT.</sub></p>
 

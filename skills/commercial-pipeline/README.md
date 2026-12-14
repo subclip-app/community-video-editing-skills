@@ -24,7 +24,7 @@ The original skill runs in Claude Code and hands you prompts to paste into outsi
 
 ## Examples
 
-<p align="center"><a href="examples/after-hours-commercial.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/commercial-pipeline/after-hours-commercial.gif" alt="1. After Hours lamp ad: switch on, enamel detail, lit hero, packshot. Images: gpt-image-2. Video: Seedance 2 720p. Music: Lyria 3 Pro." width="480"></a><br><sub>1. After Hours lamp ad: switch on, enamel detail, lit hero, packshot. Images: gpt-image-2. Video: Seedance 2 720p. Music: Lyria 3 Pro. <a href="examples/after-hours-commercial.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/after-hours-commercial.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/commercial-pipeline/after-hours-commercial.gif?v=2" alt="1. After Hours lamp ad: switch on, enamel detail, lit hero, packshot. Images: gpt-image-2. Video: Seedance 2 720p. Music: Lyria 3 Pro." width="480"></a><br><sub>1. After Hours lamp ad: switch on, enamel detail, lit hero, packshot. Images: gpt-image-2. Video: Seedance 2 720p. Music: Lyria 3 Pro. <a href="examples/after-hours-commercial.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/after-hours-contact-sheet.jpg" alt="2. The After Hours ad one frame per second, cut by cut. Images: gpt-image-2. Video: Seedance 2 720p." width="720"><br><sub>2. The After Hours ad one frame per second, cut by cut. Images: gpt-image-2. Video: Seedance 2 720p.</sub></p>
 

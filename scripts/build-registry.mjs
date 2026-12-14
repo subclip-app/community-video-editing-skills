@@ -4,7 +4,9 @@ import { resolve, relative, basename } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parseYaml } from './yaml.mjs';
 import { walk, localFile } from './files.mjs';
-import { checkCover, checkPreview } from './media.mjs';
+import { checkCover, checkPreview, mediaSize } from './media.mjs';
+import { readFileSync, existsSync } from 'node:fs';
+import { extname } from 'node:path';
 import { readSkillFrontmatter, scanSkillFiles } from './desktop-scan.mjs';
 export const licenses = ['MIT','Apache-2.0','BSD-2-Clause','BSD-3-Clause','ISC','AGPL-3.0','GPL-3.0','MPL-2.0','CC-BY-4.0','CC0-1.0','Unlicense','Transitions.dev License'];
 export const notStated = 'Not stated';
@@ -85,6 +87,20 @@ export async function readMetadata(folder) { return validateMetadata(parseYaml(a
 function cell(s) { return s.replaceAll('&', '&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('|','&#124;').replaceAll('[','&#91;').replaceAll(']','&#93;'); }
 const CATEGORY_LABELS = { explainers: 'Explainers', slides: 'Slides', motion: 'Motion graphics', '3d': '3D', 'pixel-art': 'Pixel art', animation: 'Animation', captions: 'Captions', audio: 'Audio and music', promos: 'Promos', templates: 'Templates', workflow: 'Workflows', broll: 'B-roll', clipping: 'Clipping', 'ui-saas': 'UI and SaaS' };
 function attr(s) { return s.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;'); }
+const REPO_ROOT = resolve(import.meta.dirname, '..');
+const RAW_PREFIX = 'https://raw.githubusercontent.com/subclip-app/community-video-editing-skills/main/';
+/** True when a repo file (path from the repo root, or its raw GitHub URL) is taller than wide. */
+export function isPortrait(file) {
+  const rel = file.startsWith(RAW_PREFIX) ? file.slice(RAW_PREFIX.length) : file;
+  if (/^https?:/u.test(rel)) return false;
+  const path = resolve(REPO_ROOT, rel);
+  if (!existsSync(path)) return false;
+  const size = mediaSize(readFileSync(path), extname(path));
+  return !!size && size.h > size.w;
+}
+/** GitHub drops style attributes, so a portrait picture gets a fixed height (the width follows the aspect ratio) and a
+ *  landscape one a width. Keeps tall clips from stretching the page. */
+const sizeAttr = (portrait, width, height) => portrait ? `height="${height}"` : `width="${width}"`;
 /** The "Examples" section of a skill README, generated from skill.yml so GitHub shows the same references and examples as subclip.app. */
 export function examplesBlock(m) {
   const items = m.examples ?? [];
@@ -97,11 +113,11 @@ export function examplesBlock(m) {
   for (const item of items) {
     const src = item.file.split('/').map(encodeURIComponent).join('/');
     const caption = item.caption ? `<br><sub>${attr(item.caption)}</sub>` : '';
-    if (!/\.mp4$/i.test(item.file)) { out.push(`<p align="center"><img src="${src}" alt="${attr(item.caption ?? m.name)}" width="720">${caption}</p>`, ''); continue; }
+    if (!/\.mp4$/i.test(item.file)) { out.push(`<p align="center"><img src="${src}" alt="${attr(item.caption ?? m.name)}" ${sizeAttr(isPortrait(`skills/${m.slug}/${item.file}`), 720, 480)}>${caption}</p>`, ''); continue; }
     const name = item.file.replace(/^examples\//, '').replace(/\.mp4$/i, '');
     if (gifs < EXAMPLE_GIF_LIMIT) {
       gifs += 1;
-      out.push(`<p align="center"><a href="${src}"><img src="${README_PREVIEW_BASE}/${attr(m.slug)}/${encodeURIComponent(name)}.gif" alt="${attr(item.caption ?? m.name)}" width="480"></a><br><sub>${item.caption ? `${attr(item.caption)} ` : ''}<a href="${src}">Play with sound</a></sub></p>`, '');
+      out.push(`<p align="center"><a href="${src}"><img src="${README_PREVIEW_BASE}/${attr(m.slug)}/${encodeURIComponent(name)}.gif?v=2" alt="${attr(item.caption ?? m.name)}" ${sizeAttr(isPortrait(`skills/${m.slug}/${item.file}`), 480, 480)}></a><br><sub>${item.caption ? `${attr(item.caption)} ` : ''}<a href="${src}">Play with sound</a></sub></p>`, '');
     } else links.push(`<li><a href="${src}">${attr(item.caption ?? name)}</a></li>`);
   }
   if (links.length) out.push('<details><summary>More example videos</summary>', '', `<ul>${links.join('')}</ul>`, '', '</details>', '');
@@ -166,7 +182,7 @@ export function catalog(skills, featuredOrder = [], external = []) {
   const anchor = g => (CATEGORY_LABELS[g] ?? g).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const externalCell = x => [
     `<td width="50%" valign="top">`,
-    `<a href="${SITE_SKILL}/${attr(x.slug)}"><img src="${attr(x.preview)}" alt="${attr(x.name)} preview" width="100%"></a><br>`,
+    `<a href="${SITE_SKILL}/${attr(x.slug)}"><img src="${attr(x.preview)}" alt="${attr(x.name)} preview" ${sizeAttr(isPortrait(x.preview), '100%', 240)}></a><br>`,
     `<h4><a href="${SITE_SKILL}/${attr(x.slug)}">${attr(x.name)}</a></h4>`,
     `<sub>${attr(x.what)}</sub><br>`,
     `<sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="${attr(x.url)}">${attr(x.repo ?? x.url.replace(/^https:\/\//, '').replace(/\/$/, ''))}</a> &nbsp;|&nbsp; <a href="${SITE_SKILL}/${attr(x.slug)}">View on subclip.app</a></sub>`,
@@ -174,7 +190,7 @@ export function catalog(skills, featuredOrder = [], external = []) {
   ].join('\n');
   const cellHtml = s => s.external ? externalCell(s) : [
     `<td width="50%" valign="top">`,
-    `<a href="${attr(s.path)}"><img src="${s.preview ? `${README_PREVIEW_BASE}/${attr(s.slug)}.gif` : attr(s.cover)}" alt="${attr(s.name)} preview" width="100%"></a><br>`,
+    `<a href="${attr(s.path)}"><img src="${s.preview ? `${README_PREVIEW_BASE}/${attr(s.slug)}.gif?v=2` : attr(s.cover)}" alt="${attr(s.name)} preview" width="100%"></a><br>`,
     `<h4><a href="${attr(s.path)}">${attr(s.name)}</a></h4>`,
     `<sub>${attr(s.summary)}</sub><br>`,
     `<sub>${s.upstream ? `Adapted from <a href="${attr(s.upstream.url)}">${attr(s.upstream.repo ?? s.upstream.url.replace(/^https:\/\//, ''))}</a>` : 'Written for Subclip'} &nbsp;|&nbsp; ${attr(s.license)} &nbsp;|&nbsp; <a href="${SITE_SKILL}/${attr(s.slug)}">View on subclip.app</a></sub>`,
@@ -263,7 +279,7 @@ export function installYourselfMarkdown(items) {
   const rows = items.map(i => {
     const video = i.video ? `<br><a href="${i.video.split('/').map(encodeURIComponent).join('/')}">Watch the silent preview</a>` : '';
     const where = i.repo ?? i.url.replace(/^https:\/\//, '').replace(/\/$/, '');
-    return `| [<img src="${attr(i.preview)}" alt="${attr(i.repo ? `${i.repo} on GitHub` : `${i.name} on ${where}`)}" width="240">](${i.url})${video} | **[${cell(i.name)}](${i.url})**<br>${cell(where)}${i.mirror ? `<br>Backup fork: [${cell(i.mirror)}](https://github.com/${i.mirror})` : ''} | ${cell(i.what)} | ${cell(i.why)} |`;
+    return `| [<img src="${attr(i.preview)}" alt="${attr(i.repo ? `${i.repo} on GitHub` : `${i.name} on ${where}`)}" ${sizeAttr(isPortrait(i.preview), 240, 240)}>](${i.url})${video} | **[${cell(i.name)}](${i.url})**<br>${cell(where)}${i.mirror ? `<br>Backup fork: [${cell(i.mirror)}](https://github.com/${i.mirror})` : ''} | ${cell(i.what)} | ${cell(i.why)} |`;
   });
   return ['# Install it yourself', '', 'These projects are not adapted or copied into this repository. Most are listed because their licenses do not grant the permissions needed; a few do not run inside Subclip, and each row says why. Installing an original does not change its license. Check its terms before using its material.', '', 'This file is generated from `install-yourself.yml` by `npm run build`.', '', '| Preview | Skill | What it does | Why it is not adapted |', '| --- | --- | --- | --- |', ...rows, '', '## How to install it yourself in Subclip', '', 'Open the **Skills** window, choose **Add skill**, and paste the original GitHub link above (click a preview to open it). The app scans it and your own agent reviews it before you confirm installation. Follow the original author\'s license and attribution terms, including any limits on commercial use.', ...(items.some(i => !i.repo) ? ['', 'Some originals are not on GitHub: they come as a zip from the author\'s own page (the link above). Download it there, unzip it into a folder that does not sync to the cloud, open that folder in Claude Code and follow its own start instructions. Subclip\'s **Add skill** also takes the zip (choose **Zip file**), but it stores a skill\'s scripts as reading material and never runs them, so a kit that renders with its own tools runs in Claude Code. Import the finished video into Subclip.'] : []), ''].join('\n');
 }

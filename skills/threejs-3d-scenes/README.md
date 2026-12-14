@@ -20,7 +20,7 @@ The cover is an original illustration. The package includes the upstream MIT not
 
 ## Examples
 
-<p align="center"><a href="examples/ridge-3d-shots-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/threejs-3d-scenes/ridge-3d-shots-reference.gif" alt="1. Phone, watch and laptop shots, each a Three.js scene with a slow camera orbit. Music: CC BY loop. No AI model." width="480"></a><br><sub>1. Phone, watch and laptop shots, each a Three.js scene with a slow camera orbit. Music: CC BY loop. No AI model. <a href="examples/ridge-3d-shots-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/ridge-3d-shots-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/threejs-3d-scenes/ridge-3d-shots-reference.gif?v=2" alt="1. Phone, watch and laptop shots, each a Three.js scene with a slow camera orbit. Music: CC BY loop. No AI model." width="480"></a><br><sub>1. Phone, watch and laptop shots, each a Three.js scene with a slow camera orbit. Music: CC BY loop. No AI model. <a href="examples/ridge-3d-shots-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second: three seekable Remotion layers rendered in code. No AI model." width="720"><br><sub>2. One frame per second: three seekable Remotion layers rendered in code. No AI model.</sub></p>
 

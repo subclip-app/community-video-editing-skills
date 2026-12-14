@@ -58,7 +58,7 @@ The original kit is a Claude Code skill that calls an outside image and video se
 
 ## Examples
 
-<p align="center"><a href="examples/garage-garden-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/zack-d-films-ai-video/garage-garden-reference.gif" alt="Our example: garage roof garden, 26 s, 8 shots. Stills: gpt-image-2. 5 clips: Seedance 1.5 Pro 720p. Local voice. 154 credits." width="480"></a><br><sub>Our example: garage roof garden, 26 s, 8 shots. Stills: gpt-image-2. 5 clips: Seedance 1.5 Pro 720p. Local voice. 154 credits. <a href="examples/garage-garden-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/garage-garden-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/zack-d-films-ai-video/garage-garden-reference.gif?v=2" alt="Our example: garage roof garden, 26 s, 8 shots. Stills: gpt-image-2. 5 clips: Seedance 1.5 Pro 720p. Local voice. 154 credits." height="480"></a><br><sub>Our example: garage roof garden, 26 s, 8 shots. Stills: gpt-image-2. 5 clips: Seedance 1.5 Pro 720p. Local voice. 154 credits. <a href="examples/garage-garden-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/garage-garden-stills-sheet.jpg" alt="Our 8 gpt-image-2 stills, no redos: hook, haul, neighbor, sagging ceiling, car on the roof, steel posts, engineer, twist." width="720"><br><sub>Our 8 gpt-image-2 stills, no redos: hook, haul, neighbor, sagging ceiling, car on the roof, steel posts, engineer, twist.</sub></p>
 

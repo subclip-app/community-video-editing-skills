@@ -57,7 +57,7 @@ The agent makes a character portrait and sheet (your Codex CLI first, then a Sub
 
 ## Examples
 
-<p align="center"><a href="examples/subclip-reaction-hook-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-reaction-hooks/subclip-reaction-hook-test.gif" alt="Our example: 7 s hook, no-clip route. Portrait: nano-banana-2.1. Reaction: wan-3 480p. Caption, AI tag and demo cut in Subclip." width="480"></a><br><sub>Our example: 7 s hook, no-clip route. Portrait: nano-banana-2.1. Reaction: wan-3 480p. Caption, AI tag and demo cut in Subclip. <a href="examples/subclip-reaction-hook-test.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/subclip-reaction-hook-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-reaction-hooks/subclip-reaction-hook-test.gif?v=2" alt="Our example: 7 s hook, no-clip route. Portrait: nano-banana-2.1. Reaction: wan-3 480p. Caption, AI tag and demo cut in Subclip." height="480"></a><br><sub>Our example: 7 s hook, no-clip route. Portrait: nano-banana-2.1. Reaction: wan-3 480p. Caption, AI tag and demo cut in Subclip. <a href="examples/subclip-reaction-hook-test.mp4">Play with sound</a></sub></p>
 
 <p align="center"><sub>Made in Subclip with this skill: a fictional character on nano-banana-2.1, one wan-3 reaction at 480p, native grade, caption, AI tag and a cut to the subclip.app page. Riser by magnuswaker (CC0, Freesound), whoosh from the Subclip SFX library. 11.4 credits plus a 1 credit cloud render.</sub></p>
 

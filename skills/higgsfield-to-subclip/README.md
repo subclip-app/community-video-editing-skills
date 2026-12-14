@@ -36,7 +36,7 @@ Add this skill from **Skills > Community** in Subclip, or point your agent at th
 
 ## Examples
 
-<p align="center"><a href="examples/ceramicist-lighting-study.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/higgsfield-to-subclip/ceramicist-lighting-study.gif" alt="1. Amber relight: Studio study. Images: gpt-image-2. Video: Kling Avatar v2, Seedance 2 720p. Voice: Pocket TTS. Captions: Whisper Small." width="480"></a><br><sub>1. Amber relight: Studio study. Images: gpt-image-2. Video: Kling Avatar v2, Seedance 2 720p. Voice: Pocket TTS. Captions: Whisper Small. <a href="examples/ceramicist-lighting-study.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/ceramicist-lighting-study.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/higgsfield-to-subclip/ceramicist-lighting-study.gif?v=2" alt="1. Amber relight: Studio study. Images: gpt-image-2. Video: Kling Avatar v2, Seedance 2 720p. Voice: Pocket TTS. Captions: Whisper Small." width="480"></a><br><sub>1. Amber relight: Studio study. Images: gpt-image-2. Video: Kling Avatar v2, Seedance 2 720p. Voice: Pocket TTS. Captions: Whisper Small. <a href="examples/ceramicist-lighting-study.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/window-light.jpg" alt="2. Window light: Amber sunset and teal shadows across the pottery bench. Images: gpt-image-2." width="720"><br><sub>2. Window light: Amber sunset and teal shadows across the pottery bench. Images: gpt-image-2.</sub></p>
 

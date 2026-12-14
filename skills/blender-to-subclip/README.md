@@ -18,7 +18,7 @@ Example request: “Make a four-second studio turntable of a blue ceramic mug, l
 
 ## Examples
 
-<p align="center"><a href="examples/mug-turntable-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-to-subclip/mug-turntable-reference.gif" alt="1. Mug turntable: Blender blockout, lights, camera keys and render, then the clip titled in Subclip. No AI model." width="480"></a><br><sub>1. Mug turntable: Blender blockout, lights, camera keys and render, then the clip titled in Subclip. No AI model. <a href="examples/mug-turntable-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/mug-turntable-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-to-subclip/mug-turntable-reference.gif?v=2" alt="1. Mug turntable: Blender blockout, lights, camera keys and render, then the clip titled in Subclip. No AI model." width="480"></a><br><sub>1. Mug turntable: Blender blockout, lights, camera keys and render, then the clip titled in Subclip. No AI model. <a href="examples/mug-turntable-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/mug-turntable-contact.jpg" alt="2. One frame per second: four Blender steps and the final turntable with its title in Subclip. No AI model." width="720"><br><sub>2. One frame per second: four Blender steps and the final turntable with its title in Subclip. No AI model.</sub></p>
 

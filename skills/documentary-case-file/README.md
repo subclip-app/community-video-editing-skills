@@ -24,7 +24,7 @@ The original skill runs in Claude Code and hands you prompts to paste into outsi
 
 ## Examples
 
-<p align="center"><a href="examples/empty-gauge-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/documentary-case-file/empty-gauge-reference.gif" alt="1. The Empty Gauge: a fictional 3 chapter case file with a narrator. Images: gpt-image-2. Video: Seedance 2 720p. Voice: local TTS." width="480"></a><br><sub>1. The Empty Gauge: a fictional 3 chapter case file with a narrator. Images: gpt-image-2. Video: Seedance 2 720p. Voice: local TTS. <a href="examples/empty-gauge-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><a href="examples/empty-gauge-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/documentary-case-file/empty-gauge-reference.gif?v=2" alt="1. The Empty Gauge: a fictional 3 chapter case file with a narrator. Images: gpt-image-2. Video: Seedance 2 720p. Voice: local TTS." width="480"></a><br><sub>1. The Empty Gauge: a fictional 3 chapter case file with a narrator. Images: gpt-image-2. Video: Seedance 2 720p. Voice: local TTS. <a href="examples/empty-gauge-reference.mp4">Play with sound</a></sub></p>
 
 <p align="center"><img src="examples/empty-gauge-contact-sheet.jpg" alt="2. Contact sheet: one frame per second of the film. Images: gpt-image-2. Video: Seedance 2 720p. Voice: local TTS." width="720"><br><sub>2. Contact sheet: one frame per second of the film. Images: gpt-image-2. Video: Seedance 2 720p. Voice: local TTS.</sub></p>
 
