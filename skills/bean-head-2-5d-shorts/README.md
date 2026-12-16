@@ -48,6 +48,13 @@ Not included, on purpose: the study frame sheets, transcripts, scripts and stats
 
 The kit is not affiliated with or endorsed by the channel it studies, and neither is this adaptation. LICENSE and THIRD_PARTY_NOTICES.md are kept exactly as in the original.
 
+## The format this copies
+
+- [Ricks Clips (@RicksClips3000)](https://www.youtube.com/@RicksClips3000) on YouTube, the channel the kit studies. Caesar's newer post gives about 500M views over its last 48 Shorts, a top Short of 36M and an average of 3.3M.
+- [Caesar's newer post](https://x.com/caesarscales/status/2132908066027036967): he now makes these videos with GPT 6.3 Astra plus Blender and schedules them in batches.
+
+Links only. None of their videos are hosted here.
+
 ## Test status
 
 Tested in Subclip on 2026-12-10 with local speech, local transcription, captions and one world layer, exported in the Subclip cloud (saver tier, `lite: true`, 4 credits). In the first export one camera move passed through a roof for about 0.2 s; we fixed the template's camera keys and exported the test again. See the Reference section of SKILL.md. Not yet tested: music and sound effects, and a full 40 to 65 s film with several layers.
@@ -70,5 +77,5 @@ Tested in Subclip on 2026-12-10 with local speech, local transcription, captions
 
 ## Credits
 
-- Ricks Clips Style Kit by caesar ([@caesarscales](https://x.com/caesarscales)), MIT. Page: https://stickstyle.pages.dev/. Article post: https://x.com/caesarscales/status/2125199782557991411.
+- Ricks Clips Style Kit by caesar ([@caesarscales](https://x.com/caesarscales)), MIT. Page: https://stickstyle.pages.dev/. Article post: https://x.com/caesarscales/status/2125199782557991411. Newer post (GPT 6.3 Astra plus Blender, batch scheduling): https://x.com/caesarscales/status/2132908066027036967.
 - three.js by the three.js authors, MIT, loaded at Subclip's pinned version.

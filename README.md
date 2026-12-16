@@ -68,7 +68,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>103 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
+<p align="center"><b>106 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -583,25 +583,34 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://github.com/LottieFiles/motion-design-skill">LottieFiles/motion-design-skill</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/motion-design-principles">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="skills/motion-design-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-design-studio.gif?v=2" alt="Motion Design Studio preview" width="100%"></a><br>
+<h4><a href="skills/motion-design-studio">Motion Design Studio</a></h4>
+<sub>Code-made motion graphics for product launch videos: a 3D hero object, kinetic typography, one click and a stamp, timed sound and a frame audit.</sub><br>
+<sub>Adapted from <a href="https://damkit.pages.dev/">damkit.pages.dev/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/motion-design-studio">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="skills/motion-graphics-skills-pack"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-graphics-skills-pack.gif?v=2" alt="Motion graphics skills pack preview" width="100%"></a><br>
 <h4><a href="skills/motion-graphics-skills-pack">Motion graphics skills pack</a></h4>
 <sub>Fifteen code-built motion recipes as editable layers - Mac-style launch film, milestone reveal, 16 premium effects, loop cover, reel export and more.</sub><br>
 <sub>Adapted from <a href="https://github.com/charlie947/motion-graphics-skills">charlie947/motion-graphics-skills</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/motion-graphics-skills-pack">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://www.subclip.app/agent-skills/community/onetake"><img src="https://opengraph.githubassets.com/1/feitangyuan/onetake" alt="onetake preview" width="100%"></a><br>
 <h4><a href="https://www.subclip.app/agent-skills/community/onetake">onetake</a></h4>
 <sub>Product launch films and teasers where every beat grows out of the one before, as one continuous take.</sub><br>
 <sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/feitangyuan/onetake">feitangyuan/onetake</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/onetake">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/reanimate"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate.gif?v=2" alt="reanimate preview" width="100%"></a><br>
 <h4><a href="skills/reanimate">reanimate</a></h4>
 <sub>Recreate an animation or copy animation from a video as an editable HyperFrames layer, then prove it moves the same on side-by-side contact sheets.</sub><br>
 <sub>Adapted from <a href="https://github.com/NiazMorshed2007/reanimate">NiazMorshed2007/reanimate</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/reanimate">View on subclip.app</a></sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -642,6 +651,20 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <h4><a href="skills/3d-family-moment-shorts">3D family moment shorts</a></h4>
 <sub>An AI short film in a 3D animated-film look: one small family moment, a style-lock image, 3D animation AI clips, warm music and captions, cut in Subclip.</sub><br>
 <sub>Adapted from <a href="https://linusscales.com/">linusscales.com/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/3d-family-moment-shorts">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="skills/astra-3d-cutaway-animation"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/astra-3d-cutaway-animation.gif?v=2" alt="Astra 3D cutaway animation playbook preview" width="100%"></a><br>
+<h4><a href="skills/astra-3d-cutaway-animation">Astra 3D cutaway animation playbook</a></h4>
+<sub>3D cutaway animation made with code: cut open a street, a building or a machine layer by layer, from reference clips to a finished short. No video credits.</sub><br>
+<sub>Adapted from <a href="https://itsmarinasid.pages.dev/follow/astra-animation-playbook?post=2132543058805744101">itsmarinasid.pages.dev/follow/astra-animation-playbook?post=2132543058805744101</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/astra-3d-cutaway-animation">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/astra-3d-medical-animation"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/astra-3d-medical-animation.gif?v=2" alt="Astra 3D medical animation playbook preview" width="100%"></a><br>
+<h4><a href="skills/astra-3d-medical-animation">Astra 3D medical animation playbook</a></h4>
+<sub>3D medical animation made with code: a beating heart, organs and blood flow from licensed atlas meshes, with a sourced claim behind every caption.</sub><br>
+<sub>Adapted from <a href="https://itsmarinasid.pages.dev/r/astra-anatomy-playbook">itsmarinasid.pages.dev/r/astra-anatomy-playbook</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/astra-3d-medical-animation">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="skills/blender-explainer-shots"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-explainer-shots.gif?v=2" alt="Blender explainer shots preview" width="100%"></a><br>

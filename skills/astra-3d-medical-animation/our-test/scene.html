@@ -1,0 +1,106 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0b1118}
+canvas{display:block}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%);pointer-events:none}
+#cap{position:absolute;left:60px;right:60px;top:1450px;text-align:center;font-family:"Avenir Next","Helvetica Neue",Arial,sans-serif;font-weight:600;font-size:50px;line-height:1.22;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.8)}
+#cap.big{font-size:64px}
+#cap .a{color:#ff9b7a;font-weight:700}
+#tag{position:absolute;left:0;right:0;top:1402px;text-align:center;font-family:"Avenir Next","Helvetica Neue",Arial,sans-serif;font-weight:600;font-size:22px;letter-spacing:4px;color:rgba(255,255,255,.75)}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body><div id="vig"></div><div id="tag"></div><div id="cap"></div>
+<script type="module">
+import * as THREE from 'three';
+import { OBJLoader } from 'three/addons/loaders/OBJLoader.js';
+import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = u => u * u * u * (u * (u * 6 - 15) + 10);
+const W = 1080, H = 1920;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); renderer.setPixelRatio(1); renderer.localClippingEnabled = true;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.15; renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+{ const c = document.createElement('canvas'); c.width = 4; c.height = 512; const g = c.getContext('2d'); const gr = g.createLinearGradient(0, 0, 0, 512); gr.addColorStop(0, '#16222e'); gr.addColorStop(.5, '#0f1822'); gr.addColorStop(1, '#070b10'); g.fillStyle = gr; g.fillRect(0, 0, 4, 512); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; scene.background = t; }
+const camera = new THREE.PerspectiveCamera(30, W / H, 1, 4000);
+
+// tissue detail: a soft procedural bump map (fibres + mottling), made in code
+const bump = (() => { const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d'); g.fillStyle = '#808080'; g.fillRect(0, 0, 512, 512);
+  let s = 3; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 1400; i++) { g.strokeStyle = `rgba(${r() < .5 ? 40 : 210},${r() < .5 ? 40 : 210},${r() < .5 ? 40 : 210},.18)`; g.lineWidth = 1 + r() * 3; g.beginPath(); const x = r() * 512, y = r() * 512; g.moveTo(x, y); g.bezierCurveTo(x + 30, y + 10 * r(), x + 60, y - 10 * r(), x + 90, y + 4); g.stroke(); }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(3, 3); return t; })();
+const clipPlane = new THREE.Plane(new THREE.Vector3(0, 0, -1), 1e6);
+const P = (color, o = {}) => new THREE.MeshPhysicalMaterial({ color, roughness: .42, metalness: 0, clearcoat: .55, clearcoatRoughness: .35, sheen: .6, sheenColor: new THREE.Color(0xff8a7a), sheenRoughness: .5, bumpMap: bump, bumpScale: .6, side: THREE.DoubleSide, clippingPlanes: [clipPlane], ...o });
+const mats = {
+  ventricle: P(0xa3261d), atrium: P(0x8f2a2a), aorta: P(0xc23a2c), pulmonary: P(0x5c4a7a), vena: P(0x4a3f6e),
+  artery: P(0xd98a3a, { roughness: .35, sheenColor: new THREE.Color(0xffd08a) }), vein: P(0x3e2c48, { roughness: .35 }), cusp: P(0xe8c8a8),
+};
+const inner = new THREE.MeshStandardMaterial({ color: 0x9a3a30, roughness: .6, side: THREE.BackSide, clippingPlanes: [clipPlane] });
+
+const kinds = await (await fetch('/heart/parts.json')).json();
+const heart = new THREE.Group(); scene.add(heart);
+const loader = new OBJLoader();
+for (const [id, kind] of Object.entries(kinds)) {
+  const obj = await loader.loadAsync(`/heart/${id}.obj`);
+  obj.traverse(m => { if (!m.isMesh) return; let g = m.geometry; g.deleteAttribute('normal'); g.deleteAttribute('uv'); g = mergeVertices(g, 1e-3); g.computeVertexNormals();
+    // planar UVs for the bump texture
+    const p = g.attributes.position, uv = new Float32Array(p.count * 2); for (let i = 0; i < p.count; i++) { uv[i * 2] = p.getX(i) / 40; uv[i * 2 + 1] = p.getZ(i) / 40 + p.getY(i) / 80; } g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+    const mesh = new THREE.Mesh(g, mats[kind]); mesh.castShadow = mesh.receiveShadow = true; mesh.userData.kind = kind; heart.add(mesh);
+    if (kind === 'ventricle' || kind === 'atrium') { const back = new THREE.Mesh(g, inner); back.userData.kind = kind; heart.add(back); } });
+}
+// BodyParts3D is z-up in millimetres: make it y-up and centre it
+heart.rotation.x = -Math.PI / 2;
+const pivot = new THREE.Group(); scene.add(pivot); pivot.add(heart);
+heart.updateMatrixWorld(true);
+const bb = new THREE.Box3().setFromObject(heart); const ctr = bb.getCenter(new THREE.Vector3()); const size = bb.getSize(new THREE.Vector3());
+heart.position.sub(ctr); console.log('size', size.x.toFixed(0), size.y.toFixed(0), size.z.toFixed(0));
+window.FACE = Number(new URLSearchParams(location.search).get('face') || 0); // yaw that shows the front of the heart
+
+// light: broad warm key, cool rim, red bounce
+scene.add(new THREE.HemisphereLight(0x9fb4c8, 0x3a0d0d, .55));
+const key = new THREE.DirectionalLight(0xfff0e6, 3.0); key.position.set(-200, 260, 380); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+Object.assign(key.shadow.camera, { left: -150, right: 150, top: 150, bottom: -150, near: 10, far: 1500 }); key.shadow.bias = -.0005; scene.add(key);
+const rim = new THREE.DirectionalLight(0x9fc4ff, 2.2); rim.position.set(260, 120, -300); scene.add(rim);
+const bounce = new THREE.PointLight(0xff5a3c, 4000, 0, 1.6); bounce.position.set(0, -160, 120); scene.add(bounce);
+
+// heartbeat: rate eases up from 72 to about 130 bpm, then back down
+const bpm = t => 72 + 58 * clamp((t - 3) / 3) - 40 * clamp((t - 12) / 3);
+let phaseCache = { t: 0, ph: 0 };
+function phaseAt(t) { // integrate rate deterministically from 0
+  let ph = 0; const dt = 1 / 240; for (let x = 0; x < t; x += dt) ph += bpm(x) / 60 * dt; return ph; }
+function beat(ph) { const f = ph % 1; // quick systolic squeeze, slower refill
+  return f < .3 ? Math.sin(f / .3 * Math.PI) : 0; }
+
+const shots = [ // t, yaw, pitch, distance, look y
+  [0.0, 0.10, 0.05, 520, 10], [2.8, -0.05, 0.02, 440, 10],
+  [5.8, -0.25, 0.05, 360, 0], [6.6, 0.55, 0.12, 400, 10], [9.6, 0.75, 0.16, 370, 15],
+  [10.4, 0.0, 0.05, 460, 0], [12.6, 0.1, 0.05, 440, 0], [15.0, 0.05, 0.04, 560, 10],
+];
+function camAt(t) { let i = 0; while (i < shots.length - 2 && t > shots[i + 1][0]) i++; const a = shots[i], b = shots[i + 1]; const u = ease(clamp((t - a[0]) / (b[0] - a[0])));
+  const [yaw, pitch, dist, ly] = [1, 2, 3, 4].map(k => a[k] + (b[k] - a[k]) * u); const y0 = yaw + window.FACE;
+  const lo = ly - dist * .13; camera.position.set(Math.sin(y0) * Math.cos(pitch) * dist, Math.sin(pitch) * dist + lo, Math.cos(y0) * Math.cos(pitch) * dist); camera.lookAt(0, lo, 0); }
+const caps = [
+  [0.15, 2.9, 'Your heart during<br><span class="a">a workout</span>', 'big', ''],
+  [3.1, 5.9, 'Exercise can make your heart<br><span class="a">beat faster and harder.</span>', '', ''],
+  [6.6, 9.8, 'Coronary arteries feed<br><span class="a">the heart muscle itself.</span>', '', ''],
+  [10.4, 12.5, 'The ventricles squeeze<br>to push blood out.', '', 'CUTAWAY VIEW'],
+  [12.7, 15.0, 'After exercise, your pulse<br><span class="a">slowly comes back down.</span>', '', ''],
+];
+const capEl = document.getElementById('cap'), tagEl = document.getElementById('tag');
+window.renderAt = (t) => {
+  camAt(t);
+  const b = beat(phaseAt(t));
+  for (const m of heart.children) { const k = m.userData.kind; const s = k === 'ventricle' ? .055 : k === 'atrium' ? .03 : k === 'artery' || k === 'vein' ? .045 : .015; }
+  pivot.scale.set(1 - .045 * b, 1 - .03 * b, 1 - .045 * b); pivot.rotation.z = .02 * b;
+  // cutaway: a plane sweeps in from the front during the chamber shot
+  const cut = clamp((t - 10.0) / .9) * (1 - clamp((t - 12.4) / .6)); clipPlane.constant = cut > 0 ? 200 - cut * 200 : 1e6;
+  const c = caps.find(([a, e]) => t >= a && t < e);
+  const html = c ? c[2] : ''; if (capEl.innerHTML !== html) capEl.innerHTML = html; capEl.className = c ? c[3] : ''; tagEl.textContent = c ? c[4] : '';
+  const k = c ? Math.min(1, (t - c[0]) / .25, (c[1] - t) / .25) : 0; capEl.style.opacity = k; tagEl.style.opacity = k;
+  renderer.render(scene, camera);
+};
+window.renderAt(0); window.ready = true;
+</script></body></html>

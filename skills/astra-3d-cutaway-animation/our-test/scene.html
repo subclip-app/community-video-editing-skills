@@ -1,0 +1,263 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#9cc9ea}
+canvas{display:block}
+#cap{position:absolute;left:0;right:0;top:1150px;text-align:center;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:66px;line-height:1.12;color:#fff;
+  text-shadow:0 0 6px rgba(0,0,0,.85),0 3px 10px rgba(0,0,0,.6),2px 2px 0 #222,-2px 2px 0 #222,2px -2px 0 #222,-2px -2px 0 #222;letter-spacing:-.5px}
+#cap .y{color:#ffd23a}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head><body><div id="cap"></div>
+<script type="module">
+import * as THREE from 'three';
+// ---------- deterministic helpers ----------
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = u => u * u * u * (u * (u * 6 - 15) + 10);
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+
+const W = 1080, H = 1920;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(44, W / H, 0.1, 400);
+
+// ---------- canvas textures ----------
+function canvasTex(w, h, draw, repeat = [1, 1]) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); draw(g, w, h);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...repeat); t.anisotropy = 8; return t;
+}
+const sky = canvasTex(4, 512, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#5f9fd8'); gr.addColorStop(.6, '#a9d3f2'); gr.addColorStop(1, '#e3f1fb'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
+scene.background = sky;
+const soilTex = canvasTex(1024, 512, (g, w, h) => {
+  g.fillStyle = '#a3613a'; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 9000; i++) { const a = rnd(); g.fillStyle = a < .5 ? `rgba(70,35,15,${.08 + rnd() * .12})` : `rgba(215,150,100,${.06 + rnd() * .12})`; g.fillRect(rnd() * w, rnd() * h, 2 + rnd() * 5, 1 + rnd() * 3); }
+  for (let i = 0; i < 40; i++) { g.strokeStyle = `rgba(80,40,20,${.05 + rnd() * .08})`; g.lineWidth = 2 + rnd() * 5; g.beginPath(); let y = rnd() * h; g.moveTo(0, y); for (let x = 0; x <= w; x += 64) g.lineTo(x, y += (rnd() - .5) * 10); g.stroke(); }
+  for (let i = 0; i < 260; i++) { g.fillStyle = `rgba(${120 + rnd() * 60},${90 + rnd() * 40},${70 + rnd() * 30},.55)`; g.beginPath(); g.ellipse(rnd() * w, rnd() * h, 2 + rnd() * 7, 2 + rnd() * 5, rnd() * 3, 0, 7); g.fill(); }
+}, [8, 2]);
+const soilInner = soilTex.clone(); soilInner.needsUpdate = true; soilInner.repeat.set(2, 1);
+const asphalt = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#4b4d52'; g.fillRect(0, 0, w, h); for (let i = 0; i < 6000; i++) { g.fillStyle = `rgba(${rnd() < .5 ? 20 : 140},${rnd() < .5 ? 20 : 140},${rnd() < .5 ? 25 : 145},.12)`; g.fillRect(rnd() * w, rnd() * h, 2, 2); } }, [16, 2]);
+const concrete = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#9a9ea3'; g.fillRect(0, 0, w, h); for (let i = 0; i < 5000; i++) { g.fillStyle = `rgba(${rnd() < .5 ? 60 : 200},${rnd() < .5 ? 60 : 200},${rnd() < .5 ? 60 : 200},.08)`; g.fillRect(rnd() * w, rnd() * h, 3, 3); } g.strokeStyle = 'rgba(50,50,55,.45)'; g.lineWidth = 4; for (let x = 0; x <= w; x += 128) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); } }, [20, 2]);
+const brick = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#d9c7b4'; g.fillRect(0, 0, w, h); const bh = 32, bw = 80; for (let r = 0; r < h / bh; r++) for (let c = -1; c < w / bw + 1; c++) { const x = c * bw + (r % 2 ? bw / 2 : 0); const k = rnd(); g.fillStyle = `rgb(${165 + k * 40},${70 + k * 25},${45 + k * 15})`; g.fillRect(x + 3, r * bh + 3, bw - 6, bh - 6); } }, [6, 2]);
+const facade = (base, win) => canvasTex(256, 512, (g, w, h) => {
+  g.fillStyle = base; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 2500; i++) { g.fillStyle = `rgba(0,0,0,${rnd() * .07})`; g.fillRect(rnd() * w, rnd() * h, 3, 2); }
+  for (let r = 0; r < 7; r++) for (let c = 0; c < 3; c++) { const x = 28 + c * 76, y = 30 + r * 66; g.fillStyle = '#efe7da'; g.fillRect(x - 5, y - 5, 50, 52); g.fillStyle = win; g.fillRect(x, y, 40, 42); g.fillStyle = 'rgba(255,255,255,.25)'; g.fillRect(x, y, 40, 10); }
+});
+const facades = [facade('#b65a3c', '#3c5168'), facade('#c99d6a', '#33475e'), facade('#8f4f3d', '#2f4054'), facade('#d8cbb3', '#3f5873'), facade('#a8714e', '#304a63')];
+const waterTex = canvasTex(256, 64, (g, w, h) => { g.fillStyle = '#1f8fe0'; g.fillRect(0, 0, w, h); for (let i = 0; i < 26; i++) { g.strokeStyle = `rgba(210,245,255,${.35 + rnd() * .4})`; g.lineWidth = 2 + rnd() * 3; g.beginPath(); const y = rnd() * h; g.moveTo(0, y); for (let x = 0; x <= w; x += 16) g.lineTo(x, y + Math.sin(x / 20 + i) * 4); g.stroke(); } }, [6, 1]);
+const sewerWater = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#1d6e70'; g.fillRect(0, 0, w, h); for (let i = 0; i < 60; i++) { g.strokeStyle = `rgba(150,230,215,${.2 + rnd() * .35})`; g.lineWidth = 2 + rnd() * 2; g.beginPath(); const x = rnd() * w, y = rnd() * h; g.moveTo(x, y); g.quadraticCurveTo(x + 14, y + 10, x + 28, y); g.stroke(); } }, [1, 3]);
+
+// ---------- materials ----------
+const M = (o) => new THREE.MeshStandardMaterial(o);
+const mSoil = M({ map: soilTex, roughness: 1 });
+const mSoilIn = M({ map: soilInner, roughness: 1, side: THREE.BackSide, color: 0xd8b8a0 });
+const mRoad = M({ map: asphalt, roughness: .9 });
+const mWalk = M({ color: 0xc9c6bf, roughness: .85 });
+const mConc = M({ map: concrete, roughness: .9 });
+const mBlue = M({ color: 0x2f7fd6, roughness: .35, metalness: .25 });
+const mBlueDk = M({ color: 0x235fa6, roughness: .4, metalness: .3 });
+const mRed = M({ color: 0xd8382c, roughness: .4, metalness: .2 });
+const mWhite = M({ color: 0xffffff, roughness: .6 });
+const mBlack = M({ color: 0x1b1c1f, roughness: .6 });
+const mSteel = M({ color: 0x8d9299, roughness: .35, metalness: .8 });
+const mYellow = M({ color: 0xffc21a, roughness: .35, metalness: .1 });
+const mGlass = M({ color: 0x1d2836, roughness: .1, metalness: .6 });
+const mGreen = M({ color: 0x4f8f3a, roughness: .9 });
+const mTrunk = M({ color: 0x5b3b25, roughness: 1 });
+const add = (geo, mat, x = 0, y = 0, z = 0, parent = scene) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = true; m.receiveShadow = true; parent.add(m); return m; };
+const box = (w, h, d, mat, x, y, z, p) => add(new THREE.BoxGeometry(w, h, d), mat, x, y, z, p);
+const cyl = (r, l, mat, x, y, z, axis = 'y', p, seg = 32) => { const m = add(new THREE.CylinderGeometry(r, r, l, seg), mat, x, y, z, p); if (axis === 'x') m.rotation.z = Math.PI / 2; if (axis === 'z') m.rotation.x = Math.PI / 2; return m; };
+
+// ---------- the cut-open ground block ----------
+const XL = -40, XR = 40, DEPTH = 12, BOTTOM = -22;
+const face = new THREE.Shape(); face.moveTo(XL, BOTTOM); face.lineTo(XR, BOTTOM); face.lineTo(XR, -0.32); face.lineTo(XL, -0.32); face.closePath();
+const rectHole = (x0, y0, x1, y1) => { const p = new THREE.Path(); p.moveTo(x0, y0); p.lineTo(x0, y1); p.lineTo(x1, y1); p.lineTo(x1, y0); p.closePath(); face.holes.push(p); };
+// water main and cable trench
+const WM = { x0: -7, x1: 3.2, y0: -2.75, y1: -0.6 }; rectHole(WM.x0, WM.y0, WM.x1, WM.y1);
+const CB = { x0: -4, x1: 3.9, y0: -4.35, y1: -3.15 }; rectHole(CB.x0, CB.y0, CB.x1, CB.y1);
+// storm drain: shaft + round sewer
+const DR = { cx: 5.3, cy: -6.6, r: 1.4, hw: .5 };
+{ const p = new THREE.Path(); const yi = DR.cy + Math.sqrt(DR.r * DR.r - DR.hw * DR.hw); const a0 = Math.atan2(yi - DR.cy, -DR.hw), a1 = Math.atan2(yi - DR.cy, DR.hw) + Math.PI * 2;
+  p.moveTo(DR.cx - DR.hw, -0.45); p.lineTo(DR.cx - DR.hw, yi); p.absarc(DR.cx, DR.cy, DR.r, a0, a1, false); p.lineTo(DR.cx + DR.hw, -0.45); p.closePath(); face.holes.push(p); }
+// subway tunnel cut lengthwise
+const TU = { cy: -11, r: 2.3 }; rectHole(XL + .5, TU.cy - TU.r, XR - .5, TU.cy + TU.r);
+const faceGeo = new THREE.ShapeGeometry(face, 24);
+{ // planar UVs in world units
+  const pos = faceGeo.attributes.position, uv = faceGeo.attributes.uv; for (let i = 0; i < pos.count; i++) uv.setXY(i, pos.getX(i) / 10, pos.getY(i) / 7);
+}
+soilTex.repeat.set(1, 1);
+const frontFace = add(faceGeo, mSoil); frontFace.castShadow = false;
+// thin crust lines (asphalt/base course) along the top of the cut
+box(XR - XL, .14, .05, M({ color: 0x3a3b40, roughness: .9 }), 0, -0.07, 0.02);
+box(XR - XL, .2, .05, M({ color: 0x8a8478, roughness: 1 }), 0, -0.24, 0.02);
+// block body (sides/bottom) so the wide shot reads as a slab
+{ const sm = M({ map: soilTex, roughness: 1, color: 0x8a5232 }); const hide = new THREE.MeshBasicMaterial({ visible: false });
+  const body = new THREE.Mesh(new THREE.BoxGeometry(XR - XL, -BOTTOM, DEPTH), [sm, sm, hide, sm, hide, sm]); body.position.set(0, BOTTOM / 2 - 0.01, -DEPTH / 2 - 0.02); scene.add(body); }
+
+// recess = open box seen from the front (inner faces only)
+function recess(x0, x1, y0, y1, depth, mat = mSoilIn) { const g = new THREE.BoxGeometry(x1 - x0, y1 - y0, depth); const m = new THREE.Mesh(g, mat); m.position.set((x0 + x1) / 2, (y0 + y1) / 2, -depth / 2 + .005); m.receiveShadow = true; scene.add(m); return m; }
+recess(WM.x0, WM.x1, WM.y0, WM.y1, 2.2);
+recess(CB.x0, CB.x1, CB.y0, CB.y1, 1.6);
+{ const yi = DR.cy + Math.sqrt(DR.r * DR.r - DR.hw * DR.hw) - .05; const cm = M({ map: concrete, roughness: .9, side: THREE.BackSide, color: 0xb0b0b0 }); const hide = new THREE.MeshBasicMaterial({ visible: false });
+  const g = new THREE.Mesh(new THREE.BoxGeometry(DR.hw * 2, -0.45 - yi, 1.8), [cm, cm, cm, hide, cm, cm]); g.position.set(DR.cx, (yi - 0.45) / 2, -0.9 + .005); g.receiveShadow = true; scene.add(g); }
+
+// ---------- street level ----------
+box(XR - XL, .3, 7.4, mRoad, 0, -0.15, -3.7).castShadow = false;
+box(XR - XL, .42, 3.2, mWalk, 0, -0.09, -9.0);
+box(XR - XL, .42, 3.6, mWalk, 0, -0.09, -DEPTH - 1.5);
+// lane markings + crosswalk
+for (let x = XL; x < XR; x += 3) box(1.6, .02, .12, mWhite, x, 0.01, -3.7).castShadow = false;
+for (let i = 0; i < 9; i++) box(.45, .02, 2.6, mWhite, -9 + i * .8, 0.012, -3.7).castShadow = false;
+// drain grate on the road above the shaft
+box(1.15, .04, 1.4, mBlack, DR.cx, 0.02, -0.85);
+for (let i = 0; i < 5; i++) box(1.0, .05, .06, mSteel, DR.cx, 0.04, -1.4 + i * .28);
+// background city beyond the block
+box(400, .1, 200, M({ color: 0x8d8a83, roughness: 1 }), 0, -0.3, -112).castShadow = false;
+let bx = XL;
+while (bx < XR) { const w = 4 + rnd() * 3, h = 6 + rnd() * 9; const f = facades[Math.floor(rnd() * facades.length)].clone(); f.needsUpdate = true; f.repeat.set(w / 4.5, h / 9);
+  const mat = M({ map: f, roughness: .85 }); const b = box(w - .2, h, 5, mat, bx + w / 2, h / 2, -DEPTH - 5.5); b.castShadow = true;
+  box(w - .1, .35, 5.2, M({ color: 0x6b5b4d }), bx + w / 2, h + .17, -DEPTH - 5.5);
+  if (rnd() < .6) { const aw = box(w * .7, .12, 1.1, M({ color: [0x2f6d4f, 0xb33a32, 0x2d4f7a][Math.floor(rnd() * 3)], roughness: .7 }), bx + w / 2, 2.7, -DEPTH - 2.5); aw.rotation.x = .35; }
+  bx += w; }
+// trees, lamps, hydrant
+function tree(x, z) { cyl(.14, 2.4, mTrunk, x, 1.2, z); for (let i = 0; i < 4; i++) add(new THREE.SphereGeometry(.9 + rnd() * .4, 18, 14), mGreen, x + (rnd() - .5) * 1.1, 2.7 + rnd() * .9, z + (rnd() - .5) * 1.1); }
+for (let x = XL + 3; x < XR; x += 7.5) tree(x + rnd(), -9.2);
+function lamp(x, z) { cyl(.07, 4.2, mBlack, x, 2.1, z); box(.9, .08, .1, mBlack, x + .4, 4.15, z); box(.35, .12, .25, M({ color: 0xfff3c8, emissive: 0xfff0b0, emissiveIntensity: .6 }), x + .8, 4.08, z); }
+for (let x = XL + 6.5; x < XR; x += 9) lamp(x, -7.8);
+cyl(.18, .6, mRed, -3, .3, -8.2); add(new THREE.SphereGeometry(.18, 16, 10), mRed, -3, .62, -8.2);
+
+// vehicles
+function car(color, sign) { const g = new THREE.Group(); const body = M({ color, roughness: .3, metalness: .3 });
+  box(2.4, .55, 1.05, body, 0, .5, 0, g); box(1.3, .5, .95, body, -.1, 1.0, 0, g); box(1.22, .38, .98, mGlass, -.1, 1.02, 0, g); box(.62, .38, 1.0, mGlass, .45, 1.0, 0, g).visible = false;
+  for (const [x, z] of [[-.78, .5], [.78, .5], [-.78, -.5], [.78, -.5]]) cyl(.24, .16, mBlack, x, .26, z, 'z', g, 20);
+  box(.06, .12, .8, M({ color: 0xfff6d0, emissive: 0xfff0b0, emissiveIntensity: 1 }), 1.21, .58, 0, g);
+  if (sign) { box(.5, .18, .18, mWhite, -.1, 1.33, 0, g); box(2.42, .06, 1.07, mBlack, 0, .45, 0, g); }
+  scene.add(g); return g; }
+const taxi = car(0xffc61a, true); taxi.position.set(-3, 0, -2.0); taxi.rotation.y = Math.PI;
+const car2 = car(0xb8312a, false); car2.position.set(14, 0, -5.4); car2.rotation.y = Math.PI;
+const car3 = car(0x2f5f9a, false); car3.position.set(-26, 0, -2.0);
+
+// ---------- water main ----------
+const WY = -1.85, WZ = -0.85;
+const pipeA = cyl(.5, 3.4, mBlue, WM.x0 + 1.7, WY, WZ, 'x');
+const pipeB = cyl(.5, 3.0, mBlue, WM.x1 - 1.5, WY, WZ, 'x');
+// cut-open middle section: back half shell + flowing water
+const shell = new THREE.Mesh(new THREE.CylinderGeometry(.5, .5, 3.6, 40, 1, true, Math.PI/2, Math.PI), M({ color: 0x2f7fd6, roughness: .35, metalness: .25, side: THREE.DoubleSide }));
+shell.rotation.z = Math.PI / 2; shell.position.set(-1.6, WY, WZ); scene.add(shell);
+const water = new THREE.Mesh(new THREE.CylinderGeometry(.45, .45, 3.6, 40, 1, true, Math.PI/2 + .04, Math.PI - .08), M({ map: waterTex, roughness: .15, metalness: .1, emissive: 0x0a3d6b, emissiveIntensity: .4, side: THREE.DoubleSide }));
+water.rotation.z = Math.PI / 2; water.position.set(-1.6, WY, WZ - .02); scene.add(water);
+for (const x of [-3.4, .2, WM.x0 + .2, WM.x1 - .2]) cyl(.62, .16, mBlueDk, x, WY, WZ, 'x');
+for (const x of [-3.4, .2]) for (let k = 0; k < 8; k++) { const a = k / 8 * Math.PI * 2; cyl(.04, .2, mSteel, x, WY + Math.sin(a) * .56, WZ + Math.cos(a) * .56, 'x', scene, 8); }
+// valve with red wheel
+cyl(.12, .7, mBlueDk, -0.45, WY + .6, WZ); const wheel = add(new THREE.TorusGeometry(.32, .05, 10, 30), mRed, -0.45, WY + .97, WZ); wheel.rotation.x = Math.PI / 2;
+for (let k = 0; k < 3; k++) { const s = box(.62, .04, .04, mRed, -0.45, WY + .97, WZ); s.rotation.y = k * Math.PI / 3; }
+// gauge
+cyl(.06, .4, mSteel, -2.75, WY + .62, WZ); const gauge = cyl(.24, .08, mWhite, -2.75, WY + .98, WZ + .05, 'z'); const rim = add(new THREE.TorusGeometry(.24, .035, 8, 30), mSteel, -2.75, WY + .98, WZ + .1);
+const needle = box(.02, .18, .02, mRed, -2.75, WY + .98, WZ + .11); needle.geometry.translate(0, .1, 0);
+
+// ---------- power cables ----------
+const CY = -3.75, CZ = -.6;
+const cableMats = [M({ color: 0xd8382c, roughness: .45 }), M({ color: 0xf2b711, roughness: .45 }), M({ color: 0x23242a, roughness: .5 })];
+cableMats.forEach((m, i) => cyl(.15, CB.x1 - CB.x0 - .2, m, (CB.x0 + CB.x1) / 2, CY + .32 - i * .32, CZ, 'x', scene, 24));
+for (let x = CB.x0 + .8; x < CB.x1; x += 1.3) { box(.12, 1.05, .1, mSteel, x, CY, CZ - .25); }
+// cable ends with copper cores
+for (let i = 0; i < 3; i++) { cyl(.09, .06, M({ color: 0xc97a3b, metalness: .9, roughness: .3 }), CB.x1 - .08, CY + .32 - i * .32, CZ, 'x'); }
+
+// ---------- storm drain ----------
+const sewer = new THREE.Mesh(new THREE.CylinderGeometry(DR.r, DR.r, 6, 48, 1, true), M({ map: brick, roughness: .9, side: THREE.BackSide }));
+brick.repeat.set(5, 3); sewer.rotation.x = Math.PI / 2; sewer.position.set(DR.cx, DR.cy, -3); sewer.receiveShadow = true; scene.add(sewer);
+add(new THREE.CircleGeometry(DR.r, 48), M({ color: 0x1b1410 }), DR.cx, DR.cy, -5.9);
+const sewerFlow = add(new THREE.PlaneGeometry(DR.r * 1.7, 6), M({ map: sewerWater, roughness: .1, metalness: .2, emissive: 0x0b3a3a, emissiveIntensity: .35 }), DR.cx, DR.cy - .75, -3); sewerFlow.rotation.x = -Math.PI / 2; sewerFlow.castShadow = false;
+// ladder in the shaft
+for (let y = -1; y > DR.cy + 1.1; y -= .42) box(.7, .05, .05, mSteel, DR.cx, y, -1.45);
+box(.05, 5.2, .05, mSteel, DR.cx - .35, -3.4, -1.45); box(.05, 5.2, .05, mSteel, DR.cx + .35, -3.4, -1.45);
+// rain water falling down the shaft
+const drips = []; for (let i = 0; i < 14; i++) { const d = box(.03, .35, .03, M({ color: 0x9fd8ff, emissive: 0x4fa8e0, emissiveIntensity: .5, transparent: true, opacity: .8 }), DR.cx + (rnd() - .5) * .6, 0, -.6 - rnd() * .9); d.castShadow = false; d.userData.o = rnd(); drips.push(d); }
+// paper boat
+const boat = new THREE.Group();
+{ const pm = M({ color: 0xf4e9c8, roughness: .8, side: THREE.DoubleSide }); const hull = new THREE.Mesh(new THREE.CylinderGeometry(.34, .18, .16, 4, 1), pm); hull.rotation.y = Math.PI / 4; hull.scale.set(1, 1, .45); boat.add(hull);
+  const sail = new THREE.Mesh(new THREE.ConeGeometry(.2, .36, 4), pm); sail.position.y = .25; sail.scale.set(1, 1, .3); boat.add(sail); }
+boat.position.set(DR.cx, DR.cy - .62, -4); boat.rotation.y = Math.PI / 2; scene.add(boat);
+
+// ---------- subway tunnel ----------
+const tube = new THREE.Mesh(new THREE.CylinderGeometry(TU.r, TU.r, XR - XL - 1, 64, 1, true, Math.PI/2, Math.PI), M({ map: concrete.clone(), roughness: .9, side: THREE.BackSide, color: 0x83878d }));
+tube.material.map.repeat.set(3, 26); tube.material.map.needsUpdate = true;
+tube.rotation.z = Math.PI / 2; tube.rotation.y = 0; tube.position.set(0, TU.cy, 0); tube.receiveShadow = true; scene.add(tube);
+// the half tube must open toward the camera: rotate around x so the shell is behind z=0
+tube.position.set(0, TU.cy, -.01);
+const bed = box(XR - XL - 1, .5, 2.2, mConc, 0, TU.cy - TU.r + .45, -1.2);
+for (const z of [-.75, -1.65]) box(XR - XL - 1, .08, .1, mSteel, 0, TU.cy - TU.r + .74, z);
+for (let x = XL + 1; x < XR - 1; x += .7) box(.18, .06, 1.6, M({ color: 0x4a3f36 }), x, TU.cy - TU.r + .7, -1.2).castShadow = false;
+for (let x = XL + 2; x < XR - 1; x += 4) { box(1.2, .08, .2, M({ color: 0xffffff, emissive: 0xfff3d6, emissiveIntensity: 2.2 }), x, TU.cy + TU.r * .82, -1.3).castShadow = false; }
+const tunnelLight = new THREE.PointLight(0xfff0d8, 12, 10, 1.8); tunnelLight.position.set(0, TU.cy + 1.2, -.8); scene.add(tunnelLight);
+// train
+const train = new THREE.Group();
+const mTrain = M({ color: 0xe9eef2, roughness: .35, metalness: .4 });
+const mStripe = M({ color: 0x1f6fb8, roughness: .4 });
+const mWin = M({ color: 0x28323d, emissive: 0xffe2a8, emissiveIntensity: .45, roughness: .2 });
+for (let c = 0; c < 3; c++) { const x0 = -c * 7.3; const g = new THREE.Group(); g.position.x = x0; train.add(g);
+  box(7, 1.9, 1.7, mTrain, 0, 0, 0, g); box(7.02, .28, 1.72, mStripe, 0, -.45, 0, g); box(6.6, .1, 1.5, M({ color: 0x8c949c, metalness: .6 }), 0, 1.0, 0, g);
+  for (let k = 0; k < 6; k++) box(.75, .55, 1.74, mWin, -2.9 + k * 1.15, .3, 0, g);
+  for (const x of [-2.4, 2.4]) for (const z of [-.6, .6]) cyl(.25, .14, mBlack, x, -1.0, z, 'z', g, 18); }
+box(.06, .5, 1.3, mGlass, 3.52, .3, 0, train);
+const head = M({ color: 0xffffff, emissive: 0xfff6d0, emissiveIntensity: 3 }); for (const z of [-.5, .5]) box(.05, .14, .22, head, 3.53, -.5, z, train);
+box(.05, .2, .7, M({ color: 0x111111, emissive: 0xffa531, emissiveIntensity: 1.2 }), 3.53, .75, 0, train);
+train.position.set(30, TU.cy - TU.r + 1.98, -1.2); train.rotation.y = Math.PI; scene.add(train);
+
+// ---------- light ----------
+scene.add(new THREE.HemisphereLight(0xcfe8ff, 0x7a5236, 1.25));
+const sun = new THREE.DirectionalLight(0xfff1dc, 2.6); sun.position.set(10, 22, 18); sun.castShadow = true;
+sun.shadow.mapSize.set(4096, 4096); Object.assign(sun.shadow.camera, { left: -26, right: 26, top: 26, bottom: -26, near: 1, far: 80 }); sun.shadow.bias = -0.0004; sun.shadow.normalBias = .02;
+scene.add(sun); scene.add(sun.target); sun.target.position.set(0, -5, -2);
+const fill = new THREE.DirectionalLight(0xffe7cf, .7); fill.position.set(-8, -4, 20); scene.add(fill);
+scene.fog = new THREE.Fog(0xcfe6f6, 60, 160);
+
+// ---------- camera path ----------
+const keys = [
+  [0.0, V(-16.5, 2.0, -1.6), V(-4, 0.6, -4.2)],
+  [1.7, V(-15.0, 1.7, -0.6), V(-4, 0.2, -4.0)],
+  [2.8, V(-1.6, -1.1, 10.2), V(-1.7, -1.7, -1)],
+  [4.0, V(-1.3, -1.2, 9.8), V(-1.3, -1.75, -1)],
+  [5.0, V(-0.1, -3.4, 7.4), V(-0.1, -3.85, -1)],
+  [6.0, V(0.3, -3.4, 7.0), V(0.3, -3.85, -1)],
+  [7.0, V(5.3, -4.6, 6.2), V(5.3, -5.4, -1.5)],
+  [8.4, V(5.3, -5.2, 5.0), V(5.3, -6.2, -2.5)],
+  [9.4, V(-6.5, -10.5, 3.4), V(3.0, -11.0, -1.6)],
+  [11.2, V(-5.8, -10.4, 3.2), V(3.5, -11.0, -1.6)],
+  [13.6, V(0.8, -5.6, 26.0), V(0.8, -6.4, -2)],
+  [15.0, V(0.8, -5.6, 26.0), V(0.8, -6.4, -2)],
+];
+function camAt(t) {
+  let i = 0; while (i < keys.length - 2 && t > keys[i + 1][0]) i++;
+  const [ta, pa, la] = keys[i], [tb, pb, lb] = keys[i + 1]; const u = ease(clamp((t - ta) / (tb - ta)));
+  camera.position.lerpVectors(pa, pb, u); camera.lookAt(new THREE.Vector3().lerpVectors(la, lb, u));
+}
+const caps = [
+  [0.2, 2.3, 'What\'s under<br><span class="y">this street?</span>'],
+  [2.7, 4.6, 'Water main'],
+  [4.9, 6.6, 'Power cables'],
+  [7.1, 9.0, 'Storm drain'],
+  [9.5, 11.4, 'Subway tunnel'],
+];
+const capEl = document.getElementById('cap');
+window.renderAt = (t) => {
+  camAt(t);
+  taxi.position.x = -6.5 - t * 2.2; car2.position.x = 14 - t * 2.2; car3.position.x = -26 + t * 1.6;
+  waterTex.offset.x = -t * .9; sewerWater.offset.y = t * .35;
+  needle.rotation.z = -0.9 + Math.sin(t * 3.1) * .25; wheel.rotation.z = t * .6;
+  for (const d of drips) { const k = (t * 1.3 + d.userData.o) % 1; d.position.y = -0.5 - k * 4.6; }
+  boat.position.z = -4.6 + clamp((t - 6.6) / 4) * 3.6; boat.position.y = DR.cy - .6 + Math.sin(t * 2.4) * .03; boat.rotation.z = Math.sin(t * 1.7) * .08;
+  train.position.x = 26 - Math.max(0, t - 8.6) * 7.0;
+  const c = caps.find(([a, b]) => t >= a && t < b); const html = c ? c[2] : '';
+  if (capEl.innerHTML !== html) capEl.innerHTML = html;
+  const k = c ? Math.min(1, (t - c[0]) / .18, (c[1] - t) / .18) : 0; capEl.style.opacity = k; capEl.style.transform = `scale(${.92 + .08 * k})`;
+  renderer.render(scene, camera);
+};
+window.renderAt(0); window.ready = true;
+</script></body></html>

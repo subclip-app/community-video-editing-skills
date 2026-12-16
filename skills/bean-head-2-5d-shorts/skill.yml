@@ -8,7 +8,7 @@ cover: cover.jpg
 preview: preview.mp4
 adaptedBySubclip: true
 license: MIT
-upstream: { url: "https://stickstyle.pages.dev/", author: caesarscales, license: MIT, note: "Ricks Clips Style Kit (ricksclips-style-kit.zip) by caesar, @caesarscales, MIT. Creator post: https://x.com/caesarscales/status/2125199782557991411" }
+upstream: { url: "https://stickstyle.pages.dev/", author: caesarscales, license: MIT, note: "Ricks Clips Style Kit (ricksclips-style-kit.zip) by caesar, @caesarscales, MIT. Creator post: https://x.com/caesarscales/status/2125199782557991411. Newer post (GPT 6.3 Astra plus Blender, batch scheduling): https://x.com/caesarscales/status/2132908066027036967" }
 addedAt: 2026-12-10
 examples:
   - file: examples/dancing-plague-reference.mp4

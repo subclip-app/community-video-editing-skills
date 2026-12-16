@@ -55,6 +55,7 @@ addedAt: 2026-11-23
 | `license` | Required license identifier from the allowed list below. |
 | `upstream` | Required: `null` for original Subclip skills, otherwise `repo`, `author`, `license` and optional `url` matching the GitHub repo. For a non-GitHub source with no stated license, omit `repo` and give `url` (https), `author`, `license: Not stated` and an optional `note`. Then the skill's own `license` is also `Not stated`. |
 | `addedAt` | Required real date in `YYYY-MM-DD` form. Keep it stable after adding the skill. |
+| `verbatim` | Optional list of folders (for example `playbook/`) that hold a credited creator's files copied unchanged. Their own punctuation is kept there; every file you write outside them still follows the no em dash and no middle dot rule. |
 | `allowlist` | Optional list of scanner exceptions, each with `code`, optional exact relative `file`, and a specific `reason`. Reviewers check every exception. |
 
 The builder derives `path`, the pack's `skills` names, full cover/preview paths and upstream URL. Do not put those derived fields in `skill.yml`. The small YAML reader supports block maps and lists, single-line strings, booleans, null, numbers and flow lists/maps. It rejects tags, anchors, aliases, multiline scalars and duplicate keys. Quote strings containing YAML punctuation.

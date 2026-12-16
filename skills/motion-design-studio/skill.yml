@@ -1,0 +1,24 @@
+slug: motion-design-studio
+name: Motion Design Studio
+seoTitle: "Motion Design Studio: Product Launch Video and Kinetic Typography Made in Code"
+summary: "Code-made motion graphics for product launch videos: a 3D hero object, kinetic typography, one click and a stamp, timed sound and a frame audit."
+category: motion
+tags: [motion-design, motion-graphics, product-launch-video, kinetic-typography, 3d-product-animation, product-animation, python, skia]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: false
+license: Not stated
+upstream: { url: "https://damkit.pages.dev/", author: "Dam (@DamianoNotes)", license: Not stated, note: "Original files copied unchanged from his public page. Demo post: https://x.com/DamianoNotes/status/2132060145362305428. Shared by Maidaboi: https://x.com/Maidaboii/status/2132892642849477072" }
+addedAt: 2026-12-16
+examples:
+  - file: examples/clipjar-wide-test.mp4
+    caption: "Our run of his renderer with our own config: Clipjar, 10 s, 60 fps, 1920 x 1080, his contact sounds. No AI model."
+  - file: examples/clipjar-tall-test.mp4
+    caption: "The same config in his tall layout, 1080 x 1920, same event times. No AI model."
+  - file: examples/clipjar-wide-test-sheet.jpg
+    caption: "Our wide test, one frame per second: card fan, checkout, click, receipt, stamp, logo. No AI model."
+examplesCredit: "Our test runs of Motion Design Studio by Dam (@DamianoNotes) with our own config examples/clipjar.json. Renderer, 3D object and sounds by Dam."
+examplesKind: test
+allowlist:
+  - code: external-provider
+    reason: The only match is the file name agents/openai.yaml, the creator's unchanged agent card for the Codex skills list, as named in our README. The kit renders offline and calls no outside AI service.

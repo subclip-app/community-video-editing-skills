@@ -1,0 +1,23 @@
+slug: astra-3d-cutaway-animation
+name: Astra 3D cutaway animation playbook
+seoTitle: "3D Cutaway Animation: Code-Made Cross Section Videos for Faceless YouTube Channels"
+summary: "3D cutaway animation made with code: cut open a street, a building or a machine layer by layer, from reference clips to a finished short. No video credits."
+category: 3d
+tags: [3d-cutaway-animation, cross-section-animation, 3d-animation, faceless-youtube-channel, how-things-work, threejs-animation, code-animation, astra]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: false
+license: MIT
+upstream: { url: "https://itsmarinasid.pages.dev/follow/astra-animation-playbook?post=2132543058805744101", author: "Marina Sidorenko (@itsmarinasid)", license: MIT, note: "Astra Animation Playbook v1.0, copied unchanged into playbook/. Creator post with her Under the Street demo: https://x.com/itsmarinasid/status/2132543058805744101" }
+addedAt: 2026-12-16
+examples:
+  - file: examples/under-the-street-test.mp4
+    caption: "Our run of the playbook: What's under this street, 14.5 s, three.js, sound made in code, two review rounds. No AI model."
+  - file: examples/under-the-street-test-sheet.jpg
+    caption: "Our test, one frame per second: street hook, water main, cables, storm drain, subway, wide view. No AI model."
+examplesCredit: "Our test runs of the Astra Animation Playbook by Marina Sidorenko (@itsmarinasid), MIT. Scene and sound made by Subclip in three.js."
+examplesKind: test
+verbatim: [playbook/]
+allowlist:
+  - code: external-provider
+    reason: Kling and Veo appear only in the creator's unchanged historical prompt, which tells the agent not to use them. The playbook renders every frame with code and calls no outside service.

@@ -1318,6 +1318,103 @@
       "examplesKind": "test"
     },
     {
+      "slug": "astra-3d-cutaway-animation",
+      "name": "Astra 3D cutaway animation playbook",
+      "seoTitle": "3D Cutaway Animation: Code-Made Cross Section Videos for Faceless YouTube Channels",
+      "summary": "3D cutaway animation made with code: cut open a street, a building or a machine layer by layer, from reference clips to a finished short. No video credits.",
+      "category": "3d",
+      "tags": [
+        "3d-cutaway-animation",
+        "cross-section-animation",
+        "3d-animation",
+        "faceless-youtube-channel",
+        "how-things-work",
+        "threejs-animation",
+        "code-animation",
+        "astra"
+      ],
+      "path": "skills/astra-3d-cutaway-animation",
+      "skills": [
+        "animation-builder",
+        "astra-3d-cutaway-animation"
+      ],
+      "cover": "skills/astra-3d-cutaway-animation/cover.jpg",
+      "preview": "skills/astra-3d-cutaway-animation/preview.mp4",
+      "adaptedBySubclip": false,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://itsmarinasid.pages.dev/follow/astra-animation-playbook?post=2132543058805744101",
+        "author": "Marina Sidorenko (@itsmarinasid)",
+        "license": "MIT",
+        "note": "Astra Animation Playbook v1.0, copied unchanged into playbook/. Creator post with her Under the Street demo: https://x.com/itsmarinasid/status/2132543058805744101"
+      },
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "examples": [
+        {
+          "path": "skills/astra-3d-cutaway-animation/examples/under-the-street-test.mp4",
+          "kind": "video",
+          "caption": "Our run of the playbook: What's under this street, 14.5 s, three.js, sound made in code, two review rounds. No AI model."
+        },
+        {
+          "path": "skills/astra-3d-cutaway-animation/examples/under-the-street-test-sheet.jpg",
+          "kind": "image",
+          "caption": "Our test, one frame per second: street hook, water main, cables, storm drain, subway, wide view. No AI model."
+        }
+      ],
+      "examplesCredit": "Our test runs of the Astra Animation Playbook by Marina Sidorenko (@itsmarinasid), MIT. Scene and sound made by Subclip in three.js.",
+      "examplesKind": "test"
+    },
+    {
+      "slug": "astra-3d-medical-animation",
+      "name": "Astra 3D medical animation playbook",
+      "seoTitle": "3D Medical Animation: Beating Heart and Anatomy Animation Made with Code",
+      "summary": "3D medical animation made with code: a beating heart, organs and blood flow from licensed atlas meshes, with a sourced claim behind every caption.",
+      "category": "3d",
+      "tags": [
+        "3d-medical-animation",
+        "medical-animation",
+        "anatomy-animation",
+        "heart-animation",
+        "beating-heart-animation",
+        "blood-flow-animation",
+        "bodyparts3d",
+        "faceless-youtube-channel",
+        "astra"
+      ],
+      "path": "skills/astra-3d-medical-animation",
+      "skills": [
+        "anatomy-animation-builder",
+        "astra-3d-medical-animation"
+      ],
+      "cover": "skills/astra-3d-medical-animation/cover.jpg",
+      "preview": "skills/astra-3d-medical-animation/preview.mp4",
+      "adaptedBySubclip": false,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://itsmarinasid.pages.dev/r/astra-anatomy-playbook",
+        "author": "Marina Sidorenko (@itsmarinasid)",
+        "license": "MIT",
+        "note": "Astra Anatomy Playbook v1.0, copied unchanged into playbook/. Creator post with her heart film: https://x.com/itsmarinasid/status/2132822820396683770"
+      },
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "examples": [
+        {
+          "path": "skills/astra-3d-medical-animation/examples/heart-workout-test.mp4",
+          "kind": "video",
+          "caption": "Our run of the playbook: Your heart during a workout, 15 s, BodyParts3D heart in three.js, heartbeat made in code. No AI model."
+        },
+        {
+          "path": "skills/astra-3d-medical-animation/examples/heart-workout-test-sheet.jpg",
+          "kind": "image",
+          "caption": "Our test, one frame per second: hook, faster beat, coronary arteries, cutaway, pulse coming down. No AI model."
+        }
+      ],
+      "examplesCredit": "Our test runs of the Astra Anatomy Playbook by Marina Sidorenko (@itsmarinasid), MIT. Anatomy: BodyParts3D, The Database Center for Life Science, CC BY 4.0, modified.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "bang-motion",
       "name": "Bang Motion",
       "seoTitle": "Bang Motion: Code-Driven Motion Graphics for Video (bangtutorial/bang-motion)",
@@ -1433,7 +1530,7 @@
         "url": "https://stickstyle.pages.dev/",
         "author": "caesarscales",
         "license": "MIT",
-        "note": "Ricks Clips Style Kit (ricksclips-style-kit.zip) by caesar, @caesarscales, MIT. Creator post: https://x.com/caesarscales/status/2125199782557991411"
+        "note": "Ricks Clips Style Kit (ricksclips-style-kit.zip) by caesar, @caesarscales, MIT. Creator post: https://x.com/caesarscales/status/2125199782557991411. Newer post (GPT 6.3 Astra plus Blender, batch scheduling): https://x.com/caesarscales/status/2132908066027036967"
       },
       "addedAt": "2026-12-10",
       "updatedAt": "2026-12-10",
@@ -4071,6 +4168,58 @@
         }
       ],
       "examplesCredit": "Test outputs made with this skill in Subclip. Scenes rendered in code (HyperFrames: HTML and GSAP): no image or video model. Music: Airport Lounge by code_box on Freesound (CC0).",
+      "examplesKind": "test"
+    },
+    {
+      "slug": "motion-design-studio",
+      "name": "Motion Design Studio",
+      "seoTitle": "Motion Design Studio: Product Launch Video and Kinetic Typography Made in Code",
+      "summary": "Code-made motion graphics for product launch videos: a 3D hero object, kinetic typography, one click and a stamp, timed sound and a frame audit.",
+      "category": "motion",
+      "tags": [
+        "motion-design",
+        "motion-graphics",
+        "product-launch-video",
+        "kinetic-typography",
+        "3d-product-animation",
+        "product-animation",
+        "python",
+        "skia"
+      ],
+      "path": "skills/motion-design-studio",
+      "skills": [
+        "motion-design-studio"
+      ],
+      "cover": "skills/motion-design-studio/cover.jpg",
+      "preview": "skills/motion-design-studio/preview.mp4",
+      "adaptedBySubclip": false,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://damkit.pages.dev/",
+        "author": "Dam (@DamianoNotes)",
+        "license": "Not stated",
+        "note": "Original files copied unchanged from his public page. Demo post: https://x.com/DamianoNotes/status/2132060145362305428. Shared by Maidaboi: https://x.com/Maidaboii/status/2132892642849477072"
+      },
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "examples": [
+        {
+          "path": "skills/motion-design-studio/examples/clipjar-wide-test.mp4",
+          "kind": "video",
+          "caption": "Our run of his renderer with our own config: Clipjar, 10 s, 60 fps, 1920 x 1080, his contact sounds. No AI model."
+        },
+        {
+          "path": "skills/motion-design-studio/examples/clipjar-tall-test.mp4",
+          "kind": "video",
+          "caption": "The same config in his tall layout, 1080 x 1920, same event times. No AI model."
+        },
+        {
+          "path": "skills/motion-design-studio/examples/clipjar-wide-test-sheet.jpg",
+          "kind": "image",
+          "caption": "Our wide test, one frame per second: card fan, checkout, click, receipt, stamp, logo. No AI model."
+        }
+      ],
+      "examplesCredit": "Our test runs of Motion Design Studio by Dam (@DamianoNotes) with our own config examples/clipjar.json. Renderer, 3D object and sounds by Dam.",
       "examplesKind": "test"
     },
     {

@@ -1,0 +1,20 @@
+slug: astra-3d-medical-animation
+name: Astra 3D medical animation playbook
+seoTitle: "3D Medical Animation: Beating Heart and Anatomy Animation Made with Code"
+summary: "3D medical animation made with code: a beating heart, organs and blood flow from licensed atlas meshes, with a sourced claim behind every caption."
+category: 3d
+tags: [3d-medical-animation, medical-animation, anatomy-animation, heart-animation, beating-heart-animation, blood-flow-animation, bodyparts3d, faceless-youtube-channel, astra]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: false
+license: MIT
+upstream: { url: "https://itsmarinasid.pages.dev/r/astra-anatomy-playbook", author: "Marina Sidorenko (@itsmarinasid)", license: MIT, note: "Astra Anatomy Playbook v1.0, copied unchanged into playbook/. Creator post with her heart film: https://x.com/itsmarinasid/status/2132822820396683770" }
+addedAt: 2026-12-16
+examples:
+  - file: examples/heart-workout-test.mp4
+    caption: "Our run of the playbook: Your heart during a workout, 15 s, BodyParts3D heart in three.js, heartbeat made in code. No AI model."
+  - file: examples/heart-workout-test-sheet.jpg
+    caption: "Our test, one frame per second: hook, faster beat, coronary arteries, cutaway, pulse coming down. No AI model."
+examplesCredit: "Our test runs of the Astra Anatomy Playbook by Marina Sidorenko (@itsmarinasid), MIT. Anatomy: BodyParts3D, The Database Center for Life Science, CC BY 4.0, modified."
+examplesKind: test
+verbatim: [playbook/]
