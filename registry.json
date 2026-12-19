@@ -1338,6 +1338,69 @@
       "examplesKind": "test"
     },
     {
+      "slug": "animated-explainer-video-styles",
+      "name": "Animated explainer video styles (Branch Education, Kurzgesagt, Vox in code)",
+      "seoTitle": "Animated Explainer Video in 132 YouTube Styles: Branch Education 3D, Kurzgesagt and Vox in Code",
+      "summary": "Animated explainer videos in 132 YouTube channel styles, Branch Education 3D to Kurzgesagt and Vox, drawn in Three.js code, voiced and captioned in Subclip.",
+      "category": "3d",
+      "tags": [
+        "animated-explainer-video",
+        "explainer-video",
+        "3d-explainer-video",
+        "branch-education",
+        "kurzgesagt-style",
+        "vox-style-video",
+        "code-animation",
+        "threejs-animation",
+        "educational-animation",
+        "faceless-youtube-channel"
+      ],
+      "path": "skills/animated-explainer-video-styles",
+      "skills": [
+        "animated-explainer-video-styles",
+        "explainer-video"
+      ],
+      "cover": "skills/animated-explainer-video-styles/cover.jpg",
+      "preview": "skills/animated-explainer-video-styles/preview.mp4",
+      "adaptedBySubclip": false,
+      "license": "MIT",
+      "upstream": {
+        "repo": "doorlessai/explainer-video",
+        "url": "https://github.com/doorlessai/explainer-video",
+        "author": "Crazy Mei (@CrazyKaomei) and doorlessai, shared by Avery (@AveryRunsAI)",
+        "license": "MIT",
+        "commit": "47369c4ae24036b039a5edf14ee260b03a516355",
+        "syncedAt": "2026-12-20",
+        "note": "Method, engine source and style catalogue text copied unchanged into explainer-video/; only 4 of 132 style demos fit the installer, the rest and docs/ (about 200 MB) stay upstream. Post: https://x.com/AveryRunsAI/status/2133965509108301944"
+      },
+      "addedAt": "2026-12-20",
+      "updatedAt": "2026-12-20",
+      "examples": [
+        {
+          "path": "skills/animated-explainer-video-styles/examples/jet-engine-explainer-test.mp4",
+          "kind": "video",
+          "caption": "Our run of the skill: why a jet engine costs 35 million dollars, Branch Education style, 20 s, three.js, local voice. No AI video model."
+        },
+        {
+          "path": "skills/animated-explainer-video-styles/examples/jet-engine-explainer-test-sheet.jpg",
+          "kind": "image",
+          "caption": "Our test, one frame per second: hook, cash pile, cutaway with labels, hot turbine, single crystal blade, pull back. No AI model."
+        },
+        {
+          "path": "skills/animated-explainer-video-styles/examples/avery-branch-education-style-post-example.mp4",
+          "kind": "video",
+          "caption": "The video in Avery's post about the skill (22K views): the most expensive machine, Branch Education style, with captions."
+        },
+        {
+          "path": "skills/animated-explainer-video-styles/examples/side-by-side.jpg",
+          "kind": "image",
+          "caption": "The video from Avery's post on top, our test below: hook object, price over cash, cutaway, labels and bubble, closing wide."
+        }
+      ],
+      "examplesCredit": "Our test, hero and cover were made by Subclip with the explainer-video runtime (three.js, MIT) and a local voice. The video from Avery's post is by Avery (@AveryRunsAI) and doorlessai, shared with credit.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "anime-anatomy",
       "name": "Anime anatomy muscle videos",
       "seoTitle": "Anime Anatomy Videos: Anime Muscle Anatomy Explainers for Gym and Workout Reels",

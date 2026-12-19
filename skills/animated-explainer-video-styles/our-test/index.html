@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Why a jet engine costs 35 million dollars</title>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<script type="module">
+// Subclip test of doorlessai/explainer-video: Branch Education style 3D explainer, vertical first.
+// Built on the explainer-video runtime (stage.js, physical-world.js, motion.js). Every frame depends only on t.
+import * as T from 'three';
+import { ExplainerStage } from '/core/runtime/stage.js';
+import { createPhysicalWorld, PhysicalMaterials } from '/core/runtime/physical-world.js';
+import { TAU, clamp, lerp, createRng, noise2D, smoothstep as ease } from '/core/runtime/motion.js';
+
+// Shot windows (seconds), set from the voice's word times.
+const S = window.SHOTS || [[0,3.6],[3.6,7.1],[7.1,13.1],[13.1,16.4],[16.4,20.5]];
+const DUR = S[S.length-1][1];
+const st = new ExplainerStage({
+  id:'jet-engine-35m', title:'Why a jet engine costs 35 million dollars', duration:DUR, fps:30,
+  events:[]
+});
+const {scene, camera, renderer, sun, hemi, rim} = createPhysicalWorld('gallery-daylight',
+  {floor:false, fov:30, fogDensity:0, exposure:1.0, shadowSpan:8});
+renderer.localClippingEnabled = true;
+renderer.setClearColor(0x000000, 0);
+scene.background = null;
+const V=(x,y,z)=>new T.Vector3(x,y,z), PI=Math.PI;
+camera.near=.2; camera.far=200;
+sun.position.set(-5,11,8); sun.intensity=2.3; sun.color.set('#fff7ee');
+rim.position.set(4,5,-8); rim.intensity=1.5; rim.color.set('#cfe4ff');
+hemi.color.set('#e9f1ff'); hemi.groundColor.set('#33507a'); hemi.intensity=.75;
+
+function surface(w,h,paint){const c=document.createElement('canvas');c.width=w;c.height=h;paint(c.getContext('2d'),w,h);
+  const tex=new T.CanvasTexture(c);tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=8;return tex;}
+// Studio reflections: long soft light cards, so metal reads as metal.
+const studio=surface(1024,512,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#dfe8f4');gr.addColorStop(.5,'#8ea3c0');gr.addColorStop(1,'#1d3150');
+  g.fillStyle=gr;g.fillRect(0,0,w,h);for(const [x,y,a,b] of [[60,60,260,70],[420,40,300,60],[780,80,180,90],[0,230,1024,24]]){g.fillStyle='#ffffff';g.fillRect(x,y,a,b);}});
+studio.mapping=T.EquirectangularReflectionMapping; scene.environment=studio; scene.environmentIntensity=.9;
+
+const pbr=(color,metalness=.1,roughness=.45,extra={})=>new T.MeshStandardMaterial({color,metalness,roughness,...extra});
+// The cutaway plane: everything with nearside material loses its z>cut half.
+const cutPlane=new T.Plane(new T.Vector3(0,0,-1), 50);
+const clip={clippingPlanes:[cutPlane], side:T.DoubleSide};
+const shell=pbr('#e9edf1',.55,.3,clip), shellIn=pbr('#9aa5b1',.7,.35,clip);
+const cutFace=pbr('#d94f3d',.2,.5,{side:T.BackSide,clippingPlanes:[cutPlane]});
+const titanium=PhysicalMaterials.brushedMetal('#b8bec6',.85,.28);
+const steel=pbr('#8fa3b8',.85,.3), darkSteel=pbr('#3b4450',.8,.35);
+const bronze=pbr('#c9864f',.8,.3);
+const hotBlade=pbr('#d06a2c',.6,.35,{emissive:new T.Color('#ff5a12'),emissiveIntensity:0});
+const fire=pbr('#ffb347',.1,.5,{emissive:new T.Color('#ff7a1a'),emissiveIntensity:2.2,transparent:true,opacity:.95});
+const spinnerM=pbr('#20262e',.7,.25);
+const add=(p,o,x=0,y=0,z=0)=>{p.add(o);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;return o;};
+
+// ---------- Floor: Avery's reference look, dark blue mirror floor with a fine grid ----------
+const gridTex=surface(1024,1024,(g,w,h)=>{g.fillStyle='#1a2f52';g.fillRect(0,0,w,h);g.strokeStyle='rgba(150,190,240,.32)';g.lineWidth=2;
+  for(let i=0;i<=16;i++){const p=i*w/16;g.beginPath();g.moveTo(p,0);g.lineTo(p,h);g.stroke();g.beginPath();g.moveTo(0,p);g.lineTo(w,p);g.stroke();}});
+gridTex.wrapS=gridTex.wrapT=T.RepeatWrapping; gridTex.repeat.set(10,10);
+const fade=surface(512,512,(g,w,h)=>{const r=g.createRadialGradient(w/2,h/2,0,w/2,h/2,w/2);r.addColorStop(0,'#fff');r.addColorStop(.35,'#fff');r.addColorStop(1,'#000');g.fillStyle=r;g.fillRect(0,0,w,h);});
+fade.colorSpace=T.NoColorSpace;
+const floorM=new T.MeshStandardMaterial({map:gridTex,alphaMap:fade,metalness:.35,roughness:.42,transparent:true,depthWrite:true});
+const floor=add(scene,new T.Mesh(new T.CircleGeometry(40,96),floorM),0,0,0); floor.rotation.x=-PI/2; floor.castShadow=false;
+
+// ---------- The engine (axis along x, front at -x) ----------
+const engine=new T.Group(); scene.add(engine);
+const R=1.35, Y0=2.0; // nacelle radius, axis height
+engine.position.set(0,Y0,0);
+function lathe(points,m,seg=96){const g=new T.LatheGeometry(points.map(([r,x])=>new T.Vector2(r,x)),seg);const o=new T.Mesh(g,m);o.rotation.z=-PI/2;return o;}
+// Nacelle: thin shell from inlet lip to fan exit (outer and inner skins)
+const nacOut=lathe([[R*1.02,-3.05],[R*1.08,-2.9],[R*1.1,-2.4],[R*1.08,-.6],[R*.98,.6]],shell);
+const nacIn=lathe([[R*.96,.6],[R*.98,-.6],[R*.98,-2.4],[R*1.0,-2.95],[R*1.02,-3.05]],shellIn);
+const nacCut=lathe([[R*1.08,-2.9],[R*1.1,-2.4],[R*1.08,-.6],[R*.98,.6]],cutFace);
+[nacOut,nacIn,nacCut].forEach(o=>add(engine,o));
+// Core cowl (inner engine casing) to the exhaust
+const core=lathe([[.82,-1.75],[.86,-1.2],[.78,.4],[.7,1.6],[.6,2.5],[.52,2.95]],shell);
+const coreCut=lathe([[.84,-1.7],[.85,-1.2],[.77,.4],[.69,1.6],[.59,2.5],[.51,2.95]],cutFace);
+add(engine,core); add(engine,coreCut);
+const nozzle=lathe([[.5,2.95],[.42,3.35]],pbr('#4a525d',.8,.35,clip)); add(engine,nozzle);
+// Exhaust cone and spinner
+const cone=lathe([[.001,3.55],[.18,3.25],[.28,2.8],[.3,2.4]],darkSteel); add(engine,cone);
+const spinner=lathe([[.001,-3.0],[.18,-2.92],[.34,-2.7],[.44,-2.45],[.46,-2.3]],spinnerM); add(engine,spinner);
+// Shaft
+const shaft=new T.Mesh(new T.CylinderGeometry(.08,.08,5.4,24),steel); shaft.rotation.z=PI/2; add(engine,shaft,.2,0,0);
+
+// Rotor helper: a disc of N blades in the y-z plane at axial x.
+const rotors=[];
+function rotor(x,inner,outer,n,chord,m,twist=.55,speed=1){
+  const g=new T.Group(); g.position.x=x; engine.add(g);
+  const hub=new T.Mesh(new T.CylinderGeometry(inner,inner,chord*1.1,40),darkSteel); hub.rotation.z=PI/2; g.add(hub);
+  const bladeGeo=new T.BoxGeometry(chord,outer-inner,.025); bladeGeo.translate(0,(outer+inner)/2,0);
+  const inst=new T.InstancedMesh(bladeGeo,m,n); const o=new T.Object3D();
+  for(let i=0;i<n;i++){o.rotation.set(i/n*TAU,0,0);o.rotateY(twist);o.updateMatrix();inst.setMatrixAt(i,o.matrix);}
+  inst.castShadow=true; g.add(inst); rotors.push({g,speed}); return g;
+}
+// Fan: 22 wide blades
+const fan=rotor(-2.4,.46,R*.95,22,.42,titanium,.75,1.0);
+// Low pressure compressor (3), high pressure compressor (9 stages, shrinking)
+for(let i=0;i<3;i++) rotor(-1.55+i*.22,.42,.78,36,.11,steel,.5,1.0);
+const hpc=[]; for(let i=0;i<9;i++) hpc.push(rotor(-.75+i*.15,.36,.66-i*.025,44,.08,steel,.45,2.2));
+// Combustor ring
+const burner=new T.Mesh(new T.TorusGeometry(.5,.11,20,64),fire); burner.rotation.y=PI/2; add(engine,burner,.85,0,0);
+const flames=new T.Group(); engine.add(flames); flames.position.x=1.02;
+for(let i=0;i<18;i++){const f=new T.Mesh(new T.ConeGeometry(.05,.28,10),fire);const a=i/18*TAU;f.position.set(0,Math.cos(a)*.5,Math.sin(a)*.5);f.rotation.z=-PI/2;flames.add(f);}
+// Turbine: 2 HP + 4 LP stages, bronze, glow later
+const turb=[]; for(let i=0;i<6;i++) turb.push(rotor(1.35+i*.19,.3,.5+i*.03,52,.1,i<2?hotBlade:bronze,-.5,i<2?2.2:1.0));
+// Pedestal like Avery's plinth
+const plinth=add(scene,new T.Mesh(new T.BoxGeometry(7.4,.5,3.2),pbr('#e8e4da',.05,.6)),0,.25,0);
+const standM=pbr('#cfd5dc',.5,.4);
+for(const x of [-1.6,1.4]) add(scene,new T.Mesh(new T.BoxGeometry(.25,Y0-R*.9,.4),standM),x,.5+(Y0-R*.9-.5)/2+.0,0);
+
+// ---------- One turbine blade, shown only inside the magnifier ----------
+const BLADE=V(60,2,0); const bladeG=new T.Group(); bladeG.position.copy(BLADE); scene.add(bladeG); bladeG.visible=false;
+{ const sh=new T.Shape(); sh.moveTo(-.5,0); sh.bezierCurveTo(-.2,.22,.3,.2,.5,.02); sh.bezierCurveTo(.25,.09,-.2,.08,-.5,0);
+  const crystal=pbr('#e0b878',.95,.18,{emissive:new T.Color('#3a1c00'),emissiveIntensity:.4});
+  const foil=new T.Mesh(new T.ExtrudeGeometry(sh,{depth:1.6,bevelEnabled:true,bevelSize:.015,bevelThickness:.015,steps:24}),crystal);
+  const pos=foil.geometry.attributes.position; for(let i=0;i<pos.count;i++){const z=pos.getZ(i),x=pos.getX(i),y=pos.getY(i),a=z*.35;pos.setXY(i,x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a));}
+  foil.geometry.computeVertexNormals(); foil.rotation.x=-PI/2; bladeG.add(foil);
+  const plat=new T.Mesh(new T.BoxGeometry(1.25,.08,.6),crystal); bladeG.add(plat);
+  for(let k=0;k<4;k++){const fir=new T.Mesh(new T.BoxGeometry(.5-k*.08,.12,.62),crystal);fir.position.y=-.12-k*.13;bladeG.add(fir);}
+  const holeM=pbr('#2a1608',.2,.6); for(let k=0;k<9;k++){const h=new T.Mesh(new T.CylinderGeometry(.018,.018,.05,10),holeM);h.position.set(-.45,.2+k*.15,.02);h.rotation.z=PI/2;bladeG.add(h);}
+  const bl=new T.PointLight(0xffe2b0,6,6); bl.position.set(1.5,1.5,2); bladeG.add(bl); }
+// ---------- Cash: stacks of banknote bricks ----------
+const brickGeo=new T.BoxGeometry(.5,.1,.24);
+const noteTex=surface(256,128,(g,w,h)=>{g.fillStyle='#cdd2bd';g.fillRect(0,0,w,h);g.fillStyle='#9aa785';for(let i=0;i<10;i++)g.fillRect(0,i*13,w,2);g.fillStyle='#c4a35a';g.fillRect(w*.42,0,w*.16,h);});
+const noteM=new T.MeshStandardMaterial({map:noteTex,roughness:.75,metalness:0});
+const COLS=12, ROWS=8, LAYERS=62, MAXB=COLS*ROWS*LAYERS;
+const cash=new T.InstancedMesh(brickGeo,noteM,MAXB); cash.castShadow=true; cash.receiveShadow=true; scene.add(cash);
+const cashOrder=[]; {const rng=createRng(7);
+  for(let l=0;l<LAYERS;l++)for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++){
+    const x=(c-(COLS-1)/2)*.52, z=(r-(ROWS-1)/2)*.26; const d=Math.hypot(x/3.1,z/1.05);
+    if(d>1.02) continue; // oval pile like the reference
+    cashOrder.push({x:x+(rng()-.5)*.03,y:.05+l*.102,z:z+(rng()-.5)*.02,ry:(rng()-.5)*.08,k:l+d*2.2+rng()*.6});}
+  cashOrder.sort((a,b)=>a.k-b.k);}
+const CASHX=0, CASHZ=4.4;
+function setCash(n){const o=new T.Object3D();let i=0;for(;i<Math.min(n,cashOrder.length);i++){const b=cashOrder[i];o.position.set(CASHX+b.x,b.y,CASHZ+b.z);o.rotation.set(0,b.ry,0);o.updateMatrix();cash.setMatrixAt(i,o.matrix);}cash.count=i;cash.instanceMatrix.needsUpdate=true;}
+
+// ---------- Camera helper (from the branch-hardware-3d demo) ----------
+function frame(target,az,el,span,cx=.5,cy=.5){
+  const dist=span/(2*Math.tan(camera.fov*PI/360)*Math.min(1,st.W/st.H));
+  camera.position.set(Math.sin(az)*Math.cos(el),Math.sin(el),Math.cos(az)*Math.cos(el)).multiplyScalar(dist).add(target);
+  camera.lookAt(target); camera.setViewOffset(st.W,st.H,(.5-cx)*st.W,(.5-cy)*st.H,st.W,st.H); camera.updateMatrixWorld();
+}
+const P=()=>st.isPortrait;
+const W2=(x,y,z)=>engine.localToWorld(V(x,y,z));
+
+// ---------- 2D overlays ----------
+const mint='#b7ffd9', cyan='#36d6ff';
+function bg(ctx,W,H,warm){const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#c9d2dd');g.addColorStop(.45,'#6f89ad');g.addColorStop(1,'#132746');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);}
+function price(text,anchor,alpha){ if(alpha<.01) return; const ndc=anchor.clone().project(camera); const x=(1+ndc.x)*st.W/2, y=(1-ndc.y)*st.H/2;
+  st.drawText(text,x,y,{size:P()?96:84,weight:600,family:'"Avenir Next", "Trebuchet MS", sans-serif',color:mint,align:'center',baseline:'middle',alpha,
+    strokeColor:'#0c2a3a',strokeWidth:5,shadowBlur:26,shadowColor:'rgba(80,255,190,.6)',role:'title'});}
+function label(text,anchor,side,yFrac,alpha,color=cyan){
+  if(alpha<.01) return; const {ctx,safe,W,H}=st; const ndc=anchor.clone().project(camera); const ax=(1+ndc.x)*W/2, ay=(1-ndc.y)*H/2;
+  const left=side<0, x=left?safe.left+30:safe.right-30, ly=safe.y+yFrac*safe.h, size=P()?72:58;
+  ctx.save(); ctx.globalAlpha=alpha;
+  const {width}=st.drawText(text,x,ly,{size,weight:600,family:'"Avenir Next", Verdana, sans-serif',color,align:left?'left':'right',baseline:'middle',
+    strokeColor:'#0d1626',strokeWidth:6,shadowBlur:14,shadowColor:'#0090d0',role:'component'});
+  const base=ly+(ay<ly?-1:1)*size*.62, start=x-side*0, elbow=left?x+width+8:x-width-8;
+  ctx.lineCap='round';ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(left?x:x,base);ctx.lineTo(elbow,base);ctx.lineTo(ax,ay);
+  ctx.lineWidth=7;ctx.strokeStyle='#0d1626cc';ctx.stroke();ctx.lineWidth=4;ctx.strokeStyle=color;ctx.stroke();
+  ctx.beginPath();ctx.arc(ax,ay,7,0,TAU);ctx.fillStyle=color;ctx.fill();ctx.restore();
+}
+// Circular magnifier: a second camera drawn into a ring, like the reference's callout bubbles.
+const cam2=new T.PerspectiveCamera(26,1,.05,50);
+function bubble(target,from,cx,cy,r,alpha,ring='#ff7a3c'){
+  if(alpha<.01) return; const {ctx}=st; const s=Math.round(r*2);
+  renderer.setSize(s,s,false); cam2.aspect=1; cam2.position.copy(from); cam2.lookAt(target); cam2.updateProjectionMatrix();
+  renderer.render(scene,cam2);
+  ctx.save(); ctx.globalAlpha=alpha; ctx.beginPath(); ctx.arc(cx,cy,r*ease(0,1,alpha),0,TAU); ctx.closePath();
+  ctx.fillStyle='#0f1d33'; ctx.fill(); ctx.clip(); ctx.drawImage(renderer.domElement,cx-r,cy-r,s,s); ctx.restore();
+  ctx.save(); ctx.globalAlpha=alpha; ctx.beginPath(); ctx.arc(cx,cy,r*ease(0,1,alpha),0,TAU); ctx.lineWidth=12; ctx.strokeStyle='#ffffff'; ctx.stroke();
+  ctx.lineWidth=6; ctx.strokeStyle=ring; ctx.stroke(); ctx.restore();
+}
+
+// ---------- Shots ----------
+function win(i,t){const [a,b]=S[i];return {s:t-a,d:b-a,u:clamp((t-a)/(b-a),0,1)};}
+let cutAmt=0, glow=0;
+function shot(t){
+  const i=S.findIndex(([a,b])=>t>=a&&t<b); const k=i<0?S.length-1:i; const {s,d,u}=win(k,t);
+  engine.rotation.set(0,0,0); cutAmt=0; glow=0; setCash(0);
+  const tgt=V(0,Y0,0);
+  if(k===0){ // Hook: crane from the fan face out to a three-quarter view on the plinth
+    const e=ease(0,1,u); frame(lerp(0,1,e)>0?V(lerp(-2.4,-.3,e),Y0,0):tgt, lerp(-1.25,-.62,e), lerp(.05,.2,e), lerp(3.2,8.6,e), .5, P()?.5:.5);
+  } else if(k===1){ // Cash pile grows in front, camera rises to show it towering
+    const e=ease(0,1,u); const n=Math.floor(cashOrder.length*ease(.05,.85,u)); setCash(n);
+    frame(V(0,lerp(2.4,3.4,e),2.2), lerp(-.38,-.22,e), lerp(.18,.26,e), lerp(10.5,12.8,e), .5, P()?.47:.5);
+  } else if(k===2){ // Cutaway: the near half of the casing goes, then each part is named
+    cutAmt=ease(.02,.22,u); const e=ease(0,1,u);
+    frame(V(lerp(-.4,.2,e),Y0,0), lerp(.62,.42,e), lerp(.22,.16,e), lerp(8.4,7.4,e), .5, .5);
+  } else if(k===3){ // Push into the hot turbine
+    cutAmt=1; glow=ease(0,.6,u); const e=ease(0,1,u);
+    frame(V(lerp(.6,1.55,e),Y0,0), lerp(.42,.75,e), lerp(.16,.1,e), lerp(6.5,2.8,e), .5, P()?.6:.5);
+  } else { // A single crystal blade, then the whole engine again
+    cutAmt=1-ease(.55,.8,u); glow=1-ease(.4,.7,u); const e=ease(.48,.84,u);
+    frame(V(lerp(1.55,-.2,e),Y0,0), lerp(.75,-.6,e), lerp(.1,.2,e), lerp(2.8,9.2,e), .5, P()?lerp(.6,.55,e):.5);
+  }
+  return {k,s,d,u};
+}
+
+st.start((t,st)=>{
+  const {W,H,ctx}=st; camera.fov=30; camera.aspect=W/H; camera.updateProjectionMatrix();
+  const {k,s,d,u}=shot(t);
+  // spin: rotors turn with time, slow enough to read
+  for(const r of rotors) r.g.rotation.x=t*r.speed*1.3;
+  cutPlane.constant=lerp(50,0.0,cutAmt);
+  const flick=.75+.25*Math.sin(t*23)*Math.sin(t*7.1); fire.emissiveIntensity=(k>=2?2.4:0)*flick; burner.visible=flames.visible=k>=2;
+  flames.children.forEach((f,i)=>f.scale.set(1,1+.35*Math.sin(t*17+i),1));
+  hotBlade.emissiveIntensity=glow*2.2; bronze.emissive=new T.Color('#ff4a0a'); bronze.emissiveIntensity=glow*.9;
+  // render
+  renderer.setSize(W,H,false);
+  bg(ctx,W,H); renderer.render(scene,camera); ctx.drawImage(renderer.domElement,0,0,W,H);
+  // labels and numbers
+  if(k===1){ const m=Math.round(lerp(1,35,ease(.08,.85,u))); price(`$${m} Million`,V(CASHX,1.0+6.0*ease(.05,.85,u),CASHZ),ease(.02,.12,u)); }
+  if(k===2){
+    const at=[.17,.36,.64,.87]; const a=n=>ease(at[n],at[n]+.07,u);
+    label('Fan',W2(-2.4,.9,0),-1,.16,a(0));
+    label('Compressor',W2(-.2,.55,0),1,.27,a(1));
+    label('Combustor',W2(.85,.55,0),-1,.6,a(2));
+    label('Turbine',W2(1.7,.5,0),1,.68,a(3));
+  }
+  if(k===3){ label('1,500 °C',W2(1.45,.4,0),-1,.2,ease(.15,.35,u),'#ffc58a'); }
+  if(k===4){
+    const a=ease(.02,.12,u)*(1-ease(.42,.52,u));
+    if(a>.01){ const r=(P()?300:250); bladeG.visible=true; bladeG.rotation.y=.6+u*1.2; bubble(V(BLADE.x,BLADE.y+.6,BLADE.z),V(BLADE.x+2.2,BLADE.y+1.4,BLADE.z+4.0),W/2,P()?H*.3:H*.33,r,a,'#ffb35c'); bladeG.visible=false;
+      st.drawText('Single crystal blade',W/2,(P()?H*.3:H*.33)-r-60,{size:P()?58:50,weight:600,family:'"Avenir Next", Verdana, sans-serif',color:'#ffd2a8',align:'center',baseline:'middle',alpha:a,strokeColor:'#0d1626',strokeWidth:7,role:'component'});}
+    price('$35 Million',W2(0,2.3,0),ease(.82,.94,u));
+  }
+  // soft vignette
+  const vg=ctx.createRadialGradient(W*.5,H*.45,H*.15,W*.5,H*.5,Math.hypot(W,H)*.55); vg.addColorStop(0,'rgba(8,16,32,0)'); vg.addColorStop(1,'rgba(8,16,32,.32)');
+  ctx.fillStyle=vg; ctx.fillRect(0,0,W,H);
+});
+</script>
+</body>
+</html>

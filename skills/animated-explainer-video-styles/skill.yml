@@ -1,0 +1,29 @@
+slug: animated-explainer-video-styles
+name: Animated explainer video styles (Branch Education, Kurzgesagt, Vox in code)
+seoTitle: "Animated Explainer Video in 132 YouTube Styles: Branch Education 3D, Kurzgesagt and Vox in Code"
+summary: "Animated explainer videos in 132 YouTube channel styles, Branch Education 3D to Kurzgesagt and Vox, drawn in Three.js code, voiced and captioned in Subclip."
+category: 3d
+tags: [animated-explainer-video, explainer-video, 3d-explainer-video, branch-education, kurzgesagt-style, vox-style-video, code-animation, threejs-animation, educational-animation, faceless-youtube-channel]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: false
+license: MIT
+upstream: { repo: doorlessai/explainer-video, author: "Crazy Mei (@CrazyKaomei) and doorlessai, shared by Avery (@AveryRunsAI)", license: MIT, commit: "47369c4ae24036b039a5edf14ee260b03a516355", syncedAt: "2026-12-20", note: "Method, engine source and style catalogue text copied unchanged into explainer-video/; only 4 of 132 style demos fit the installer, the rest and docs/ (about 200 MB) stay upstream. Post: https://x.com/AveryRunsAI/status/2133965509108301944" }
+addedAt: 2026-12-20
+verbatim: [explainer-video/]
+examples:
+  - file: examples/jet-engine-explainer-test.mp4
+    caption: "Our run of the skill: why a jet engine costs 35 million dollars, Branch Education style, 20 s, three.js, local voice. No AI video model."
+  - file: examples/jet-engine-explainer-test-sheet.jpg
+    caption: "Our test, one frame per second: hook, cash pile, cutaway with labels, hot turbine, single crystal blade, pull back. No AI model."
+  - file: examples/avery-branch-education-style-post-example.mp4
+    caption: "The video in Avery's post about the skill (22K views): the most expensive machine, Branch Education style, with captions."
+  - file: examples/side-by-side.jpg
+    caption: "The video from Avery's post on top, our test below: hook object, price over cash, cutaway, labels and bubble, closing wide."
+examplesCredit: "Our test, hero and cover were made by Subclip with the explainer-video runtime (three.js, MIT) and a local voice. The video from Avery's post is by Avery (@AveryRunsAI) and doorlessai, shared with credit."
+examplesKind: test
+allowlist:
+  - code: external-provider
+    reason: "OpenSpeaker, ElevenLabs, MiniMax, Fish Audio, Renoise, OpenAI, Gemini, Kling, Udio and edge-tts appear in the author's unchanged files as optional partners or examples. The skill renders locally in code; Subclip voices replace the partners."
+  - code: api-key
+    reason: "Only the author's optional explainer-video/core/audio/openspeaker-tts.mjs reads a provider key, for a paid voice. Our SKILL.md and SUBCLIP.md use Subclip's local voice and never ask for a key."
