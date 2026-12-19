@@ -68,7 +68,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>107 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
+<p align="center"><b>108 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -820,26 +820,31 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="skills/ai-ugc-video-kit"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-ugc-video-kit.gif?v=2" alt="AI UGC video kit (free) preview" width="100%"></a><br>
+<h4><a href="skills/ai-ugc-video-kit">AI UGC video kit (free)</a></h4>
+<sub>AI UGC videos and ads on free credits: an AI creator holds your product in a 24 s selfie ad, hook, close-up, call to action, B-roll. 50+ prompts, 30 hooks.</sub><br>
+<sub>Adapted from <a href="https://heatfreesauce1.pages.dev">heatfreesauce1.pages.dev</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ai-ugc-video-kit">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="skills/anatomy-reveal"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/anatomy-reveal.gif?v=2" alt="Anatomy reveal preview" width="100%"></a><br>
 <h4><a href="skills/anatomy-reveal">Anatomy reveal</a></h4>
 <sub>Exploded views and product highlight shots of any physical product, built part by part from real dimensions as one editable HyperFrames layer.</sub><br>
 <sub>Adapted from <a href="https://github.com/annnguyentt/anatomy-reveal-skill">annnguyentt/anatomy-reveal-skill</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/anatomy-reveal">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/self-install-reel"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/self-install-reel.gif?v=2" alt="Self-install reel preview" width="100%"></a><br>
 <h4><a href="skills/self-install-reel">Self-install reel</a></h4>
 <sub>Photo to video AI for trades: job photos become a reel where the job installs itself, start and end frame clips, hook box, music, 9:16.</sub><br>
 <sub>Adapted from <a href="https://dsrx.vercel.app/">dsrx.vercel.app/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/self-install-reel">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/ugc-ad-engine"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ugc-ad-engine.gif?v=2" alt="UGC ad engine preview" width="100%"></a><br>
 <h4><a href="skills/ugc-ad-engine">UGC ad engine</a></h4>
 <sub>Product and avatar in, finished vertical UGC ad out: angles, one gate, script, prompt sheet, avatar clips, captions and CTA on the timeline.</sub><br>
 <sub>Adapted from <a href="https://www.skool.com/learn-ai-with-websitelearners-5339/new-video-how-to-create-ai-ugc-ad-full-tutorial?p=5220d4a0">www.skool.com/learn-ai-with-websitelearners-5339/new-video-how-to-create-ai-ugc-ad-full-tutorial?p=5220d4a0</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ugc-ad-engine">View on subclip.app</a></sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 

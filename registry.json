@@ -1065,6 +1065,80 @@
       "examplesKind": "original"
     },
     {
+      "slug": "ai-ugc-video-kit",
+      "name": "AI UGC video kit (free)",
+      "seoTitle": "AI UGC Video Kit: Free AI UGC Ads With Veo 3.1, Prompts for 8 Niches and 30 Hooks",
+      "summary": "AI UGC videos and ads on free credits: an AI creator holds your product in a 24 s selfie ad, hook, close-up, call to action, B-roll. 50+ prompts, 30 hooks.",
+      "category": "promos",
+      "tags": [
+        "ai-ugc",
+        "ai-ugc-ads",
+        "ai-ugc-video",
+        "ai-ugc-video-generator",
+        "ugc-ads",
+        "ugc-script",
+        "veo-3-1",
+        "character-sheet",
+        "product-sheet",
+        "vertical"
+      ],
+      "path": "skills/ai-ugc-video-kit",
+      "skills": [
+        "ai-ugc-video-kit"
+      ],
+      "cover": "skills/ai-ugc-video-kit/cover.jpg",
+      "preview": "skills/ai-ugc-video-kit/preview.mp4",
+      "adaptedBySubclip": false,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://heatfreesauce1.pages.dev",
+        "author": "HEAT (@Heatscales)",
+        "license": "Permission with credit",
+        "note": "Three free kits copied unchanged into kit/ (each page ends with: 2026 HEAT, FREE TO SHARE): heatugckit2-0.pages.dev, heatfreekit.pages.dev with its PDF and images, heatfreesauce1.pages.dev. Post: https://x.com/Heatscales/status/2129078536250024196"
+      },
+      "addedAt": "2026-12-20",
+      "updatedAt": "2026-12-20",
+      "examples": [
+        {
+          "path": "skills/ai-ugc-video-kit/examples/dewla-ugc-test.mp4",
+          "kind": "video",
+          "caption": "Our run of the niche kit, beauty prompts: original DEWLA bottle and presenter. Images Nano Banana 2.1, clips Kling 3.0 Omni, local voice."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/dewla-ugc-test-sheet.jpg",
+          "kind": "image",
+          "caption": "Our test, one frame per second: hook selfie, label close-up, shelf B-roll, call to action, with word captions."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/dewla-character-sheet.jpg",
+          "kind": "image",
+          "caption": "Step 1 of our test: character consistency sheet (front, side, back) of an original presenter. Image: Nano Banana 2.1."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/dewla-product-sheet.jpg",
+          "kind": "image",
+          "caption": "Step 1 of our test: four-angle product sheet of the original DEWLA dropper bottle. Image: Nano Banana 2.1."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/heat-kit-2-0-post-example.mp4",
+          "kind": "video",
+          "caption": "Creator example from HEAT's Free AI UGC Kit 2.0 post (2.0M views): a selfie skincare ad with product close-ups."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/heat-niche-kit-post-example.mp4",
+          "kind": "video",
+          "caption": "Creator example from HEAT's pick your niche kit post: a hair serum UGC ad, dropper close-ups and a label shot."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/tajudeen-flow-veo-kit-example.mp4",
+          "kind": "video",
+          "caption": "Creator example from @Tajudeen's post sharing the Flow + Veo kit (70K views): a talking selfie in a parked car."
+        }
+      ],
+      "examplesCredit": "Our test, sheets, hero and cover were made by Subclip with the kit's prompts (Nano Banana 2.1, Kling 3.0 Omni, Kling Lip Sync, local voice). Creator videos by HEAT (@Heatscales) and @Tajudeen, from their X posts.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "ai-video-editor-cooked",
       "name": "Cooked edit method",
       "seoTitle": "Cooked Edit Method: AI Video Editor Workflow (ai-video-editor-cooked)",

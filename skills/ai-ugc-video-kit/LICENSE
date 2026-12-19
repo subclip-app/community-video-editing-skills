@@ -1,0 +1,36 @@
+The files in kit/ are HEAT's (@Heatscales, https://x.com/Heatscales) free AI UGC kits, copied unchanged from
+https://heatugckit2-0.pages.dev/, https://heatfreekit.pages.dev/ and https://heatfreesauce1.pages.dev,
+together with the PDF guide and the images those pages offer. Every page ends with the notice
+"© 2026 HEAT / FREE TO SHARE". They are shared here under that notice, with credit to HEAT and links to
+the original pages. HEAT keeps all rights in them. The MIT grant below does not cover kit/.
+Contact the maintainers to request changes or removal at any time.
+
+The AutoDS YouTube tutorial the Flow + Veo kit is based on (https://www.youtube.com/watch?v=TNk-M_77vSE)
+is linked only and is not hosted here. The creator videos in examples/ belong to their creators
+(HEAT and @Tajudeen on X) and are shown as credited examples of the format, linked to their posts.
+
+Everything else in this folder (SKILL.md, SUBCLIP.md, README.md, skill.yml, our test video, contact
+sheet, hero and cover) was written or made by the Subclip community skills authors, who offer their own
+work under the MIT terms below.
+
+MIT License
+
+Copyright (c) 2026 Subclip community skills authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

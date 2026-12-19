@@ -1,0 +1,33 @@
+slug: ai-ugc-video-kit
+name: AI UGC video kit (free)
+seoTitle: "AI UGC Video Kit: Free AI UGC Ads With Veo 3.1, Prompts for 8 Niches and 30 Hooks"
+summary: "AI UGC videos and ads on free credits: an AI creator holds your product in a 24 s selfie ad, hook, close-up, call to action, B-roll. 50+ prompts, 30 hooks."
+category: promos
+tags: [ai-ugc, ai-ugc-ads, ai-ugc-video, ai-ugc-video-generator, ugc-ads, ugc-script, veo-3-1, character-sheet, product-sheet, vertical]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: false
+license: MIT
+upstream: { url: "https://heatfreesauce1.pages.dev", author: "HEAT (@Heatscales)", license: Permission with credit, note: "Three free kits copied unchanged into kit/ (each page ends with: 2026 HEAT, FREE TO SHARE): heatugckit2-0.pages.dev, heatfreekit.pages.dev with its PDF and images, heatfreesauce1.pages.dev. Post: https://x.com/Heatscales/status/2129078536250024196" }
+addedAt: 2026-12-20
+verbatim: [kit/]
+examples:
+  - file: examples/dewla-ugc-test.mp4
+    caption: "Our run of the niche kit, beauty prompts: original DEWLA bottle and presenter. Images Nano Banana 2.1, clips Kling 3.0 Omni, local voice."
+  - file: examples/dewla-ugc-test-sheet.jpg
+    caption: "Our test, one frame per second: hook selfie, label close-up, shelf B-roll, call to action, with word captions."
+  - file: examples/dewla-character-sheet.jpg
+    caption: "Step 1 of our test: character consistency sheet (front, side, back) of an original presenter. Image: Nano Banana 2.1."
+  - file: examples/dewla-product-sheet.jpg
+    caption: "Step 1 of our test: four-angle product sheet of the original DEWLA dropper bottle. Image: Nano Banana 2.1."
+  - file: examples/heat-kit-2-0-post-example.mp4
+    caption: "Creator example from HEAT's Free AI UGC Kit 2.0 post (2.0M views): a selfie skincare ad with product close-ups."
+  - file: examples/heat-niche-kit-post-example.mp4
+    caption: "Creator example from HEAT's pick your niche kit post: a hair serum UGC ad, dropper close-ups and a label shot."
+  - file: examples/tajudeen-flow-veo-kit-example.mp4
+    caption: "Creator example from @Tajudeen's post sharing the Flow + Veo kit (70K views): a talking selfie in a parked car."
+examplesCredit: "Our test, sheets, hero and cover were made by Subclip with the kit's prompts (Nano Banana 2.1, Kling 3.0 Omni, Kling Lip Sync, local voice). Creator videos by HEAT (@Heatscales) and @Tajudeen, from their X posts."
+examplesKind: test
+allowlist:
+  - code: external-provider
+    reason: "Gemini, Veo, Kling, ElevenLabs, Leonardo, Dreamina and similar names appear in HEAT's unchanged kit text and as model names in Subclip's own list_ai_models catalog. The skill calls no outside service and asks for no keys."
