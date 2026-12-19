@@ -25,9 +25,10 @@ These are HEAT's three free AI UGC kits, copied unchanged into [kit/](kit/), wit
 - [HEAT's Free AI UGC Kit 2.0 post](https://x.com/Heatscales/status/2129078536250024196): 2.0M views, 28K bookmarks.
 - [HEAT's pick your niche kit post](https://x.com/Heatscales/status/2134233644680036516): 8 niches, 50+ prompts and 30 hooks.
 - [@Tajudeen's post sharing the Flow + Veo kit](https://x.com/Tajudeen/status/2134163417581715523): 70K views.
+- [Sam's free workflow post](https://x.com/sammgrowth/status/2133962278869627011) and [his A to Z workflow post](https://x.com/sammgrowth/status/2133564603309432908) by Sam ([@sammgrowth](https://x.com/sammgrowth)): 69K and 78K views, each with the character sheet behind the video. His free kit, [The AI UGC Kit](https://sam-ugc-kit.pages.dev), is an 8 chapter guide with 18 prompts and a PDF playbook, unlocked by following him on X; it is linked here, not copied.
 - [AutoDS's YouTube tutorial](https://www.youtube.com/watch?v=TNk-M_77vSE) behind the Flow + Veo kit, and [DarkUGC](https://darkugc.com/), the viral UGC library the niche kit points to.
 
-Links only. Their videos are not hosted here, except three short credited creator clips in examples/.
+Links only. Their videos are not hosted here, except five short credited creator clips and Sam's two character sheets in examples/.
 
 ## How it differs from nearby skills
 
@@ -39,7 +40,7 @@ Links only. Their videos are not hosted here, except three short credited creato
 
 - `kit/`: HEAT's three kits as markdown, unchanged, his PDF guide and the 6 images from his pages (GOODS and CAIA product sheets, a character consistency sheet, three framing examples).
 - `SKILL.md`, `SUBCLIP.md`, `README.md`, `skill.yml`: ours. SKILL.md only points to his files.
-- `examples/`: our test video, its contact sheet and its two sheets, plus three credited creator clips.
+- `examples/`: our test video, its contact sheet and its two sheets, plus five credited creator clips and Sam's two character sheets.
 
 <!-- examples:start -->
 
@@ -59,10 +60,18 @@ Links only. Their videos are not hosted here, except three short credited creato
 
 <p align="center"><a href="examples/tajudeen-flow-veo-kit-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-ugc-video-kit/tajudeen-flow-veo-kit-example.gif?v=2" alt="Creator example from @Tajudeen's post sharing the Flow + Veo kit (70K views): a talking selfie in a parked car." height="480"></a><br><sub>Creator example from @Tajudeen's post sharing the Flow + Veo kit (70K views): a talking selfie in a parked car. <a href="examples/tajudeen-flow-veo-kit-example.mp4">Play with sound</a></sub></p>
 
-<p align="center"><sub>Our test, sheets, hero and cover were made by Subclip with the kit's prompts (Nano Banana 2.1, Kling 3.0 Omni, Kling Lip Sync, local voice). Creator videos by HEAT (@Heatscales) and @Tajudeen, from their X posts.</sub></p>
+<p align="center"><a href="examples/sam-free-workflow-post-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-ugc-video-kit/sam-free-workflow-post-example.gif?v=2" alt="Creator example from Sam's free workflow post (69K views): an AI creator talks to her selfie camera, then says she is AI." height="480"></a><br><sub>Creator example from Sam's free workflow post (69K views): an AI creator talks to her selfie camera, then says she is AI. <a href="examples/sam-free-workflow-post-example.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/sam-free-workflow-character-sheet.jpg" alt="Sam's character sheet for that creator: full body front, side and back, then face front, profile and three-quarter." width="720"><br><sub>Sam's character sheet for that creator: full body front, side and back, then face front, profile and three-quarter.</sub></p>
+
+<p align="center"><a href="examples/sam-a-to-z-workflow-post-example.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-ugc-video-kit/sam-a-to-z-workflow-post-example.gif?v=2" alt="Creator example from Sam's A to Z workflow post (78K views): a story selfie in a sunny kitchen with a reveal that she is AI." height="480"></a><br><sub>Creator example from Sam's A to Z workflow post (78K views): a story selfie in a sunny kitchen with a reveal that she is AI. <a href="examples/sam-a-to-z-workflow-post-example.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/sam-a-to-z-workflow-character-sheet.jpg" alt="Sam's character sheet for the kitchen creator: the same six views on a plain backdrop, reused so every clip keeps her face." width="720"><br><sub>Sam's character sheet for the kitchen creator: the same six views on a plain backdrop, reused so every clip keeps her face.</sub></p>
+
+<p align="center"><sub>Our test, sheets, hero and cover were made by Subclip with the kit's prompts (Nano Banana 2.1, Kling 3.0 Omni, Kling Lip Sync, local voice). Creator videos by HEAT (@Heatscales) and @Tajudeen; creator videos and character sheets by Sam (@sammgrowth), from their X posts.</sub></p>
 
 <!-- examples:end -->
 
 ## Credits
 
-The kits, the PDF and the kit images are by HEAT ([@Heatscales](https://x.com/Heatscales)), shared under his notice "© 2026 HEAT, FREE TO SHARE". The Flow + Veo kit is based on [AutoDS's tutorial](https://www.youtube.com/watch?v=TNk-M_77vSE). Creator clips in examples/ are by HEAT and [@Tajudeen](https://x.com/Tajudeen). Our test, hero and cover were made by Subclip; see [LICENSE](LICENSE).
+The kits, the PDF and the kit images are by HEAT ([@Heatscales](https://x.com/Heatscales)), shared under his notice "© 2026 HEAT, FREE TO SHARE". The Flow + Veo kit is based on [AutoDS's tutorial](https://www.youtube.com/watch?v=TNk-M_77vSE). Creator clips in examples/ are by HEAT, [@Tajudeen](https://x.com/Tajudeen) and Sam ([@sammgrowth](https://x.com/sammgrowth)); the two character sheets in examples/ are Sam's. Our test, hero and cover were made by Subclip; see [LICENSE](LICENSE).

@@ -38,7 +38,8 @@ The hero video on the skill page was edited in Subclip from this test and render
 - [HEAT's Free AI UGC Kit 2.0 post](https://x.com/Heatscales/status/2129078536250024196): 2.0M views and 28K bookmarks; it links the kit and its walkthrough video.
 - [HEAT's pick your niche kit post](https://x.com/Heatscales/status/2134233644680036516): "8 niches, 50+ prompts and 30 hooks", 18K views.
 - [@Tajudeen's post sharing the Flow + Veo kit](https://x.com/Tajudeen/status/2134163417581715523): 70K views.
+- Sam's ([@sammgrowth](https://x.com/sammgrowth)) [free workflow post](https://x.com/sammgrowth/status/2133962278869627011) (69K views) and [A to Z workflow post](https://x.com/sammgrowth/status/2133564603309432908) (78K views), each with its character sheet, and his free [AI UGC Kit](https://sam-ugc-kit.pages.dev) (unlocked by following him on X).
 - [AutoDS's YouTube tutorial](https://www.youtube.com/watch?v=TNk-M_77vSE) that the Flow + Veo kit and its PDF are based on.
 - [DarkUGC](https://darkugc.com/), the library of viral UGC videos the niche kit points to for format ideas.
 
-Links only. Their videos are not hosted here, except the three short creator clips in examples/, shown with credit as examples of the format.
+Links only. Their videos are not hosted here, except the five short creator clips and Sam's two character sheets in examples/, shown with credit as examples of the format.

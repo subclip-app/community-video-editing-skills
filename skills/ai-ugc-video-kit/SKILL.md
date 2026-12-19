@@ -22,6 +22,10 @@ This skill is HEAT's three free AI UGC kits, kept unchanged in [kit/](kit/). Fol
 
 Read [SUBCLIP.md](SUBCLIP.md). In short: images with the creator's own Codex CLI first, otherwise `generate_ai_media` with a Gemini image model (Nano Banana); clips with Veo 3.1 from `list_ai_models` (Kling for talking people when Veo is missing or fails, never p-video); voice with local speech for tests and `kling-lip-sync` for silent talking clips; assembly on a 9:16 timeline with the B-roll on an upper track and the default captions. Quote credits with `estimate_ai_generation` before every paid step.
 
+## Keeping the same face (Sam's method)
+
+Sam's ([@sammgrowth](https://x.com/sammgrowth)) examples in `examples/sam-*` add two habits the kits only touch on. Build the character sheet as six views of one person on one plain backdrop: full body front, side and back on the top row, face front, profile and three-quarter on the bottom row, in plain fitted clothes so the body and face are easy to match. Then reuse that one sheet as the reference for every starting image and every later video, so the same creator can post again and again. His videos are one talking selfie split into two clips (a hook or question, then the answer or reveal) made from two starting images with the same face and light, and the same voice in both. His full guide is at [sam-ugc-kit.pages.dev](https://sam-ugc-kit.pages.dev) (free after following him on X); it is linked, not copied.
+
 ## Our test
 
 `examples/dewla-ugc-test.mp4`: our own 15 s run of the niche kit's beauty prompts with an original product (DEWLA dew drops) and an original presenter. SUBCLIP.md has the models, credits and how close it came to the creator videos.

@@ -1133,9 +1133,29 @@
           "path": "skills/ai-ugc-video-kit/examples/tajudeen-flow-veo-kit-example.mp4",
           "kind": "video",
           "caption": "Creator example from @Tajudeen's post sharing the Flow + Veo kit (70K views): a talking selfie in a parked car."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/sam-free-workflow-post-example.mp4",
+          "kind": "video",
+          "caption": "Creator example from Sam's free workflow post (69K views): an AI creator talks to her selfie camera, then says she is AI."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/sam-free-workflow-character-sheet.jpg",
+          "kind": "image",
+          "caption": "Sam's character sheet for that creator: full body front, side and back, then face front, profile and three-quarter."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/sam-a-to-z-workflow-post-example.mp4",
+          "kind": "video",
+          "caption": "Creator example from Sam's A to Z workflow post (78K views): a story selfie in a sunny kitchen with a reveal that she is AI."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/sam-a-to-z-workflow-character-sheet.jpg",
+          "kind": "image",
+          "caption": "Sam's character sheet for the kitchen creator: the same six views on a plain backdrop, reused so every clip keeps her face."
         }
       ],
-      "examplesCredit": "Our test, sheets, hero and cover were made by Subclip with the kit's prompts (Nano Banana 2.1, Kling 3.0 Omni, Kling Lip Sync, local voice). Creator videos by HEAT (@Heatscales) and @Tajudeen, from their X posts.",
+      "examplesCredit": "Our test, sheets, hero and cover were made by Subclip with the kit's prompts (Nano Banana 2.1, Kling 3.0 Omni, Kling Lip Sync, local voice). Creator videos by HEAT (@Heatscales) and @Tajudeen; creator videos and character sheets by Sam (@sammgrowth), from their X posts.",
       "examplesKind": "test"
     },
     {
