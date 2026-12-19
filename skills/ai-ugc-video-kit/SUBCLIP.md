@@ -33,13 +33,31 @@ How close it came to the creator videos: the same shot types (a selfie hook with
 
 The hero video on the skill page was edited in Subclip from this test and rendered in the Subclip cloud (saver tier).
 
+## One-take option: Muse Video 2
+
+For a single continuous selfie ad with sound (4 to 30 s, 720p), Muse Video 2 replaces steps 4 and 5: no separate voice and no lip sync.
+
+1. Make the character sheet (six views of one person on a plain backdrop: full body front, side and back, then face front, profile and three-quarter, in casual everyday clothes) and a clean product photo, as in step 3.
+2. `estimate_ai_generation` with `muse-video-2`, 720p, the duration and both images, and get a yes.
+3. `generate_ai_media` with kind `video`, model `muse-video-2`, aspect ratio `9:16`, the sheet as the first `reference` sourceAsset and the product as the second, and a prompt that names them @image_1 and @image_2. Subclip sends reference images to Muse Video 2's reference-to-video mode. Do not mix a `start_frame` with references in one request.
+4. Check the face against the sheet and the label against the product with `view_frame`, then import, caption and export as in steps 6 to 8.
+
+Our run, [examples/subclip-muse-video-2-character-sheet-test.mp4](examples/subclip-muse-video-2-character-sheet-test.mp4) (8 s, 720 x 1280, with sound, one take, kept as generated): the sheet [examples/subclip-muse-video-2-character-sheet.jpg](examples/subclip-muse-video-2-character-sheet.jpg) and an original amber "Glow Drops" serum bottle were made with Nano Banana 2 (Codex CLI image generation was not available on this machine). The prompt:
+
+```
+Who: the woman from @image_1, same face, dark wavy hair, cream knit sweater and small gold hoop earrings. Where: her small sunny kitchen in the morning, a kettle and a green plant on the counter behind her. Camera: handheld vertical selfie on a phone front camera at arm's length, slight hand shake, natural phone exposure. Action: she lifts the amber dropper bottle from @image_2 next to her cheek with the label facing the camera, squeezes the dropper, puts two drops on her fingertips, pats them onto her cheek and smiles. She says, relaxed and chatty: "Okay, quick one before work. Two drops of these, that's it. My skin has honestly never looked this awake." Sound: real kitchen room tone, her voice close to the phone mic, no music.
+```
+
+She kept the sheet's face, hair, sweater and earrings, the label stayed readable, and the lines were spoken in sync in one take. muku's two 30 s ads in examples/ show the same model from text alone.
+
 ## The format this copies
 
 - [HEAT's Free AI UGC Kit 2.0 post](https://x.com/Heatscales/status/2129078536250024196): 2.0M views and 28K bookmarks; it links the kit and its walkthrough video.
 - [HEAT's pick your niche kit post](https://x.com/Heatscales/status/2134233644680036516): "8 niches, 50+ prompts and 30 hooks", 18K views.
 - [@Tajudeen's post sharing the Flow + Veo kit](https://x.com/Tajudeen/status/2134163417581715523): 70K views.
 - Sam's ([@sammgrowth](https://x.com/sammgrowth)) [free workflow post](https://x.com/sammgrowth/status/2133962278869627011) (69K views) and [A to Z workflow post](https://x.com/sammgrowth/status/2133564603309432908) (78K views), each with its character sheet, and his free [AI UGC Kit](https://sam-ugc-kit.pages.dev) (unlocked by following him on X).
+- muku's ([@mukuarchives](https://x.com/mukuarchives)) [Muse Video 2 UGC post](https://x.com/mukuarchives/status/2133423510684930343) (189K views) and [his guide with both prompts](https://x.com/mukuarchives/status/2133591803198833096): one-take 30 s hair oil ads with sound.
 - [AutoDS's YouTube tutorial](https://www.youtube.com/watch?v=TNk-M_77vSE) that the Flow + Veo kit and its PDF are based on.
 - [DarkUGC](https://darkugc.com/), the library of viral UGC videos the niche kit points to for format ideas.
 
-Links only. Their videos are not hosted here, except the five short creator clips and Sam's two character sheets in examples/, shown with credit as examples of the format.
+Links only. Their videos are not hosted here, except the seven short creator clips and Sam's two character sheets in examples/, shown with credit as examples of the format.

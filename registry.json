@@ -1078,6 +1078,7 @@
         "ugc-ads",
         "ugc-script",
         "veo-3-1",
+        "muse-video-2",
         "character-sheet",
         "product-sheet",
         "vertical"
@@ -1120,6 +1121,16 @@
           "caption": "Step 1 of our test: four-angle product sheet of the original DEWLA dropper bottle. Image: Nano Banana 2.1."
         },
         {
+          "path": "skills/ai-ugc-video-kit/examples/subclip-muse-video-2-character-sheet-test.mp4",
+          "kind": "video",
+          "caption": "Our Muse Video 2 run: one 8 s take with sound, the character sheet as @image_1 and a serum bottle as @image_2, 720p, 9:16."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/subclip-muse-video-2-character-sheet.jpg",
+          "kind": "image",
+          "caption": "Its character sheet (Nano Banana 2): one fictional woman, full body front, side and back, then face front, profile and three-quarter."
+        },
+        {
           "path": "skills/ai-ugc-video-kit/examples/heat-kit-2-0-post-example.mp4",
           "kind": "video",
           "caption": "Creator example from HEAT's Free AI UGC Kit 2.0 post (2.0M views): a selfie skincare ad with product close-ups."
@@ -1153,9 +1164,19 @@
           "path": "skills/ai-ugc-video-kit/examples/sam-a-to-z-workflow-character-sheet.jpg",
           "kind": "image",
           "caption": "Sam's character sheet for the kitchen creator: the same six views on a plain backdrop, reused so every clip keeps her face."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/muku-muse-hair-oil-india.mp4",
+          "kind": "video",
+          "caption": "Creator example from muku's Muse Video 2 post (189K views): a 30 s hair oil selfie ad from one text prompt, no character sheet."
+        },
+        {
+          "path": "skills/ai-ugc-video-kit/examples/muku-muse-hair-oil-variation.mp4",
+          "kind": "video",
+          "caption": "Creator example from muku's guide: the same script with a new room, creator and rice water, one 30 s Muse Video 2 take."
         }
       ],
-      "examplesCredit": "Our test, sheets, hero and cover were made by Subclip with the kit's prompts (Nano Banana 2.1, Kling 3.0 Omni, Kling Lip Sync, local voice). Creator videos by HEAT (@Heatscales) and @Tajudeen; creator videos and character sheets by Sam (@sammgrowth), from their X posts.",
+      "examplesCredit": "Our tests, sheets, hero and cover were made by Subclip (Nano Banana 2.1 and 2, Kling 3.0 Omni, Kling Lip Sync, local voice, Muse Video 2). Creator videos by HEAT (@Heatscales), @Tajudeen and muku (@mukuarchives); videos and character sheets by Sam (@sammgrowth), from their X posts.",
       "examplesKind": "test"
     },
     {

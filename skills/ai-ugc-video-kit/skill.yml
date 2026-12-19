@@ -3,7 +3,7 @@ name: AI UGC video kit (free)
 seoTitle: "AI UGC Video Kit: Free AI UGC Ads With Veo 3.1, Prompts for 8 Niches and 30 Hooks"
 summary: "AI UGC videos and ads on free credits: an AI creator holds your product in a 24 s selfie ad, hook, close-up, call to action, B-roll. 50+ prompts, 30 hooks."
 category: promos
-tags: [ai-ugc, ai-ugc-ads, ai-ugc-video, ai-ugc-video-generator, ugc-ads, ugc-script, veo-3-1, character-sheet, product-sheet, vertical]
+tags: [ai-ugc, ai-ugc-ads, ai-ugc-video, ai-ugc-video-generator, ugc-ads, ugc-script, veo-3-1, muse-video-2, character-sheet, product-sheet, vertical]
 cover: cover.jpg
 preview: preview.mp4
 adaptedBySubclip: false
@@ -20,6 +20,10 @@ examples:
     caption: "Step 1 of our test: character consistency sheet (front, side, back) of an original presenter. Image: Nano Banana 2.1."
   - file: examples/dewla-product-sheet.jpg
     caption: "Step 1 of our test: four-angle product sheet of the original DEWLA dropper bottle. Image: Nano Banana 2.1."
+  - file: examples/subclip-muse-video-2-character-sheet-test.mp4
+    caption: "Our Muse Video 2 run: one 8 s take with sound, the character sheet as @image_1 and a serum bottle as @image_2, 720p, 9:16."
+  - file: examples/subclip-muse-video-2-character-sheet.jpg
+    caption: "Its character sheet (Nano Banana 2): one fictional woman, full body front, side and back, then face front, profile and three-quarter."
   - file: examples/heat-kit-2-0-post-example.mp4
     caption: "Creator example from HEAT's Free AI UGC Kit 2.0 post (2.0M views): a selfie skincare ad with product close-ups."
   - file: examples/heat-niche-kit-post-example.mp4
@@ -34,7 +38,11 @@ examples:
     caption: "Creator example from Sam's A to Z workflow post (78K views): a story selfie in a sunny kitchen with a reveal that she is AI."
   - file: examples/sam-a-to-z-workflow-character-sheet.jpg
     caption: "Sam's character sheet for the kitchen creator: the same six views on a plain backdrop, reused so every clip keeps her face."
-examplesCredit: "Our test, sheets, hero and cover were made by Subclip with the kit's prompts (Nano Banana 2.1, Kling 3.0 Omni, Kling Lip Sync, local voice). Creator videos by HEAT (@Heatscales) and @Tajudeen; creator videos and character sheets by Sam (@sammgrowth), from their X posts."
+  - file: examples/muku-muse-hair-oil-india.mp4
+    caption: "Creator example from muku's Muse Video 2 post (189K views): a 30 s hair oil selfie ad from one text prompt, no character sheet."
+  - file: examples/muku-muse-hair-oil-variation.mp4
+    caption: "Creator example from muku's guide: the same script with a new room, creator and rice water, one 30 s Muse Video 2 take."
+examplesCredit: "Our tests, sheets, hero and cover were made by Subclip (Nano Banana 2.1 and 2, Kling 3.0 Omni, Kling Lip Sync, local voice, Muse Video 2). Creator videos by HEAT (@Heatscales), @Tajudeen and muku (@mukuarchives); videos and character sheets by Sam (@sammgrowth), from their X posts."
 examplesKind: test
 allowlist:
   - code: external-provider
