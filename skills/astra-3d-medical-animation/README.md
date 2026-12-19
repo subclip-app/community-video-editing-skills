@@ -35,6 +35,7 @@ Links only. None of their videos are hosted here.
 - [anime-anatomy](../anime-anatomy/README.md): muscles on a drawn anime athlete for gym reels, narrated, in 2D canvas. This playbook is realistic 3D organs from a medical atlas, with a sourced claim table.
 - [threejs-3d-scenes](../threejs-3d-scenes/README.md) and the blender skills ([blender-scene-from-code](../blender-scene-from-code/README.md), [blender-explainer-shots](../blender-explainer-shots/README.md)): tools for building 3D shots. This kit adds the medical method: sources, licensed meshes, accuracy review and credits.
 - [astra-3d-cutaway-animation](../astra-3d-cutaway-animation/README.md): Marina's sister playbook for 3D cutaways.
+- [astra-3d-architectural-cutaway](../astra-3d-architectural-cutaway/README.md): Marina's cruise ship playbook, a cinematic cutaway where a section slides open and the camera travels through the rooms inside.
 
 ## Files
 

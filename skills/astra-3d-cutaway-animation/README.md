@@ -35,6 +35,7 @@ Links only. None of their videos are hosted here.
 - [zack-d-films-ai-video](../zack-d-films-ai-video/README.md) and [fern-animation-3d-documentary](../fern-animation-3d-documentary/README.md): also show cutaway shots, but from AI stills and clips, or inside a documentary format.
 - [threejs-3d-scenes](../threejs-3d-scenes/README.md) and the blender skills ([blender-scene-from-code](../blender-scene-from-code/README.md), [blender-procedural-shot](../blender-procedural-shot/README.md)): tools for building 3D shots. This kit is a method on top: reference analysis, a motion test, review rounds with gates and an honest record of what was tested.
 - [astra-3d-medical-animation](../astra-3d-medical-animation/README.md): Marina's sister playbook for 3D medical animation.
+- [astra-3d-architectural-cutaway](../astra-3d-architectural-cutaway/README.md): Marina's cruise ship playbook. A facade slides open on a large building or vehicle and the camera flies through the rooms inside, instead of peeling layers from a side view.
 
 ## Files
 

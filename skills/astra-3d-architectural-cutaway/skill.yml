@@ -1,0 +1,24 @@
+slug: astra-3d-architectural-cutaway
+name: Astra cinematic 3D cutaway playbook
+seoTitle: "Cruise Ship Animation: Inside a Cruise Ship 3D Cutaway Made with Code"
+summary: "Cruise ship animation made with code: a 3D cutaway where the hull slides open and the camera flies from the pool deck to the engine room. No video credits."
+category: 3d
+tags: [cruise-ship-animation, inside-a-cruise-ship, 3d-cutaway-animation, architectural-animation, cutaway-view, ship-cross-section, building-cross-section, faceless-youtube-channel, threejs-animation, astra]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: false
+license: MIT
+upstream: { url: "https://itsmarinasid.pages.dev/r/cruise-ship-playbook", author: "Marina Sidorenko (@itsmarinasid)", license: MIT, note: "Cinematic 3D Cutaways, Cruise Ship playbook v1.0, copied unchanged into playbook/ except the 41 MB editable model source/scene/Voyage.glb, which is left out (too large to install) and is rebuilt byte for byte by her own export.sh or found in her original zip on her page. Creator post with her demo film: https://x.com/itsmarinasid/status/2134054515670184331" }
+addedAt: 2026-12-20
+examples:
+  - file: examples/cruise-ship-test.mp4
+    caption: "Our run of the playbook: What's inside a cruise ship, 24 s, three.js, sound made in code, captions in Subclip. No AI model."
+  - file: examples/cruise-ship-test-sheet.jpg
+    caption: "Our test, one frame per second: bow hook, facade slides open, pool, atrium, dining, suites, galley, engine room, closing. No AI model."
+  - file: examples/marina-whats-inside-a-cruise-ship.mp4
+    caption: "Marina Sidorenko's own film from this playbook, What's Inside a Cruise Ship?, Metal renderer from her source/ folder. No AI video model."
+  - file: examples/side-by-side.jpg
+    caption: "Same moments, her film on top and our test below: hook, open section, atrium, dining room, engine room, ending. No AI model."
+examplesCredit: "Our test run of the Cinematic 3D Cutaways playbook by Marina Sidorenko (@itsmarinasid), MIT, made by Subclip in three.js, and her own demo film, shared with credit from her post."
+examplesKind: test
+verbatim: [playbook/]

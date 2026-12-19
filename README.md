@@ -68,7 +68,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>106 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
+<p align="center"><b>107 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -653,76 +653,81 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://linusscales.com/">linusscales.com/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/3d-family-moment-shorts">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="skills/astra-3d-architectural-cutaway"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/astra-3d-architectural-cutaway.gif?v=2" alt="Astra cinematic 3D cutaway playbook preview" width="100%"></a><br>
+<h4><a href="skills/astra-3d-architectural-cutaway">Astra cinematic 3D cutaway playbook</a></h4>
+<sub>Cruise ship animation made with code: a 3D cutaway where the hull slides open and the camera flies from the pool deck to the engine room. No video credits.</sub><br>
+<sub>Adapted from <a href="https://itsmarinasid.pages.dev/r/cruise-ship-playbook">itsmarinasid.pages.dev/r/cruise-ship-playbook</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/astra-3d-architectural-cutaway">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="skills/astra-3d-cutaway-animation"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/astra-3d-cutaway-animation.gif?v=2" alt="Astra 3D cutaway animation playbook preview" width="100%"></a><br>
 <h4><a href="skills/astra-3d-cutaway-animation">Astra 3D cutaway animation playbook</a></h4>
 <sub>3D cutaway animation made with code: cut open a street, a building or a machine layer by layer, from reference clips to a finished short. No video credits.</sub><br>
 <sub>Adapted from <a href="https://itsmarinasid.pages.dev/follow/astra-animation-playbook?post=2132543058805744101">itsmarinasid.pages.dev/follow/astra-animation-playbook?post=2132543058805744101</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/astra-3d-cutaway-animation">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/astra-3d-medical-animation"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/astra-3d-medical-animation.gif?v=2" alt="Astra 3D medical animation playbook preview" width="100%"></a><br>
 <h4><a href="skills/astra-3d-medical-animation">Astra 3D medical animation playbook</a></h4>
 <sub>3D medical animation made with code: a beating heart, organs and blood flow from licensed atlas meshes, with a sourced claim behind every caption.</sub><br>
 <sub>Adapted from <a href="https://itsmarinasid.pages.dev/r/astra-anatomy-playbook">itsmarinasid.pages.dev/r/astra-anatomy-playbook</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/astra-3d-medical-animation">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/blender-explainer-shots"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-explainer-shots.gif?v=2" alt="Blender explainer shots preview" width="100%"></a><br>
 <h4><a href="skills/blender-explainer-shots">Blender explainer shots</a></h4>
 <sub>Blender animation shots for 3D explainer videos (x-rays, labels, maps, charts, UI widgets) built via the Blender MCP, recorded from the viewport into Subclip.</sub><br>
 <sub>Adapted from <a href="https://www.fuckscales.com/">www.fuckscales.com/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/blender-explainer-shots">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/blender-procedural-shot"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-procedural-shot.gif?v=2" alt="Procedural Blender shots from code preview" width="100%"></a><br>
 <h4><a href="skills/blender-procedural-shot">Procedural Blender shots from code</a></h4>
 <sub>Build any one-shot 3D sequence in Blender from Python in stages, check contacts with numbers, render a motion-check cut, then sound from motion data.</sub><br>
 <sub>Written for Subclip &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/blender-procedural-shot">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/blender-scene-from-code"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/blender-scene-from-code.gif?v=2" alt="Blender scene from code preview" width="100%"></a><br>
 <h4><a href="skills/blender-scene-from-code">Blender scene from code</a></h4>
 <sub>Build and animate a Blender scene from Python scripts, check it on stills, then render a clip or export a .glb for Subclip's 3D layer.</sub><br>
 <sub>Adapted from <a href="https://v2.video/riley/the-edge-claude-fable-5-2">v2.video/riley/the-edge-claude-fable-5-2</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/blender-scene-from-code">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/fern-animation-3d-documentary"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/fern-animation-3d-documentary.gif?v=2" alt="Fern animation 3D documentary preview" width="100%"></a><br>
 <h4><a href="skills/fern-animation-3d-documentary">Fern animation 3D documentary</a></h4>
 <sub>Fern animation style 3D documentary shorts in code: night aerial dive, glowing pills, 3D cutaway, evidence board, POV walk, node graph and a big number.</sub><br>
 <sub>Adapted from <a href="https://finnardley.com/kits">finnardley.com/kits</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/fern-animation-3d-documentary">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://www.subclip.app/agent-skills/community/idol"><img src="https://opengraph.githubassets.com/1/speridlabs/idol-sdk" alt="Idol preview" width="100%"></a><br>
 <h4><a href="https://www.subclip.app/agent-skills/community/idol">Idol</a></h4>
 <sub>Turns one picture of an object into a 3D Gaussian splat (.ply file), including the sides the picture never showed. A Python inference SDK and a local demo app, best on an NVIDIA GPU with about 8 GB of memory.</sub><br>
 <sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/speridlabs/idol-sdk">speridlabs/idol-sdk</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/idol">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/old-problem-short"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/old-problem-short.gif?v=2" alt="Old Problem Shorts preview" width="100%"></a><br>
 <h4><a href="skills/old-problem-short">Old Problem Shorts</a></h4>
 <sub>A 50 s Short on why an everyday thing used to fail: a glossy 3D desk model rebuilt one real fix at a time, every fact on two sources, looping back to frame 1.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/old-problem-short/">theoardley.orderly-oak.workers.dev/r/old-problem-short/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/old-problem-short">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/whatif-3d-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/whatif-3d-studio.gif?v=2" alt="What-if 3D studio preview" width="100%"></a><br>
 <h4><a href="skills/whatif-3d-studio">What-if 3D studio</a></h4>
 <sub>A 60 to 75 s Blender Short - a house and lawn over a cut-open soil block while a calm narrator builds an everyday thing, with one-word captions.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/whatif-3d-studio/">theoardley.orderly-oak.workers.dev/r/whatif-3d-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/whatif-3d-studio">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/zack-d-films-ai-video"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/zack-d-films-ai-video.gif?v=2" alt="Zack D Films style AI video preview" width="100%"></a><br>
 <h4><a href="skills/zack-d-films-ai-video">Zack D Films style AI video</a></h4>
 <sub>Zack D Films style AI video: a 3D what-happens-if story reel with cutaway shots, a laughing neighbor, a true fact and a twist, from AI stills and clips.</sub><br>
 <sub>Adapted from <a href="https://dsrx.vercel.app/r/zack-style-explainer-skill">dsrx.vercel.app/r/zack-style-explainer-skill</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/zack-d-films-ai-video">View on subclip.app</a></sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
