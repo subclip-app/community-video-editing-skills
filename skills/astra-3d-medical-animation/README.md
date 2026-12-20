@@ -36,6 +36,7 @@ Links only. None of their videos are hosted here.
 - [threejs-3d-scenes](../threejs-3d-scenes/README.md) and the blender skills ([blender-scene-from-code](../blender-scene-from-code/README.md), [blender-explainer-shots](../blender-explainer-shots/README.md)): tools for building 3D shots. This kit adds the medical method: sources, licensed meshes, accuracy review and credits.
 - [astra-3d-cutaway-animation](../astra-3d-cutaway-animation/README.md): Marina's sister playbook for 3D cutaways.
 - [astra-3d-architectural-cutaway](../astra-3d-architectural-cutaway/README.md): Marina's cruise ship playbook, a cinematic cutaway where a section slides open and the camera travels through the rooms inside.
+- [astra-3d-mechanical-exploded-view](../astra-3d-mechanical-exploded-view/README.md): Marina's mechanical watch playbook. A working mechanism comes apart in an exploded view, the camera flies between the layers to the gears, escapement and hairspring, and everything reassembles.
 
 ## Files
 

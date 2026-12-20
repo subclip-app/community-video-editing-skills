@@ -1,0 +1,436 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0a1220}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// How a mechanical watch works: our test of the Mechanical Watch, Exploded View playbook.
+// An original watch built procedurally in millimetres: Y is the dial normal, +X points to 3 o'clock, +Z to 6 o'clock.
+// One clock drives every moving part through real tooth counts. Every frame is a pure function of time: window.renderAt(t).
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = u => { u = clamp(u); return u * u * u * (u * (u * 6 - 15) + 10); };
+const W = 1080, H = 1920, TAU = Math.PI * 2;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); renderer.setPixelRatio(window.devicePixelRatio);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(28, W / H, 0.5, 2000);
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.02).texture;
+scene.environmentIntensity = 0.75;
+
+// ---------------- textures ----------------
+function canvasTex(w, h, draw, rep = [1, 1], color = true) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); draw(g, w, h);
+  const t = new THREE.CanvasTexture(c); if (color) t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...rep); t.anisotropy = 16; return t;
+}
+// studio backdrop: a deep navy falloff, lighter behind the subject
+scene.background = canvasTex(256, 456, (g, w, h) => {
+  const r = g.createRadialGradient(w * .5, h * .42, 10, w * .5, h * .45, h * .75);
+  r.addColorStop(0, '#1d2c45'); r.addColorStop(.45, '#0f1828'); r.addColorStop(1, '#04070c');
+  g.fillStyle = r; g.fillRect(0, 0, w, h);
+});
+// main plate: a dark woven finish, like carbon under a clear coat
+const weave = canvasTex(256, 256, (g, w, h) => {
+  g.fillStyle = '#1b1d21'; g.fillRect(0, 0, w, h);
+  const s = 16;
+  for (let y = 0; y < h; y += s) for (let x = 0; x < w; x += s) {
+    const odd = ((x + y) / s) % 2;
+    const gr = odd ? g.createLinearGradient(x, y, x + s, y) : g.createLinearGradient(x, y, x, y + s);
+    gr.addColorStop(0, '#2c3036'); gr.addColorStop(.5, '#4a4f57'); gr.addColorStop(1, '#22252a');
+    g.fillStyle = gr; g.fillRect(x + 1, y + 1, s - 2, s - 2);
+  }
+}, [.06, .06]);
+const brushed = canvasTex(256, 256, (g, w, h) => {
+  g.fillStyle = '#8a8a8a'; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${rnd() > .5 ? 255 : 0},${rnd() > .5 ? 255 : 0},${rnd() > .5 ? 255 : 0},0)`; const y = rnd() * h; g.fillStyle = `rgba(${150 + rnd() * 105 | 0},${150 + rnd() * 105 | 0},${150 + rnd() * 105 | 0},.25)`; g.fillRect(0, y, w, .6); }
+}, [3, 3], false);
+const sunburst = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#0e2560'; g.fillRect(0, 0, w, h);
+  for (let a = 0; a < 720; a++) { const ang = a / 720 * TAU; g.strokeStyle = `rgba(${a % 2 ? 90 : 10},${a % 2 ? 140 : 30},${a % 2 ? 230 : 90},.18)`; g.lineWidth = 2; g.beginPath(); g.moveTo(w / 2, h / 2); g.lineTo(w / 2 + Math.cos(ang) * w, h / 2 + Math.sin(ang) * w); g.stroke(); }
+});
+sunburst.repeat.set(1 / 34, 1 / 34); sunburst.offset.set(.5, .5); sunburst.wrapS = sunburst.wrapT = THREE.ClampToEdgeWrapping;
+const leather = canvasTex(256, 256, (g, w, h) => {
+  g.fillStyle = '#121a2e'; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 2600; i++) { g.fillStyle = `rgba(${rnd() > .5 ? 50 : 8},${rnd() > .5 ? 64 : 14},${rnd() > .5 ? 100 : 30},.35)`; g.fillRect(rnd() * w, rnd() * h, 1.5, 1.5); }
+}, [.08, .08]);
+
+// ---------------- materials ----------------
+const M = {
+  gold: new THREE.MeshPhysicalMaterial({ color: '#e0ad4f', metalness: 1, roughness: .26, clearcoat: .3, clearcoatRoughness: .2 }),
+  brass: new THREE.MeshPhysicalMaterial({ color: '#d8b25e', metalness: 1, roughness: .34 }),
+  steel: new THREE.MeshPhysicalMaterial({ color: '#d7dbe0', metalness: 1, roughness: .17 }),
+  steelB: new THREE.MeshPhysicalMaterial({ color: '#c3c8ce', metalness: 1, roughness: .32, roughnessMap: brushed }),
+  steelD: new THREE.MeshPhysicalMaterial({ color: '#7d848c', metalness: 1, roughness: .38 }),
+  blue: new THREE.MeshPhysicalMaterial({ color: '#2f58c8', metalness: .9, roughness: .26, clearcoat: .6 }),
+  ruby: new THREE.MeshPhysicalMaterial({ color: '#d8102e', metalness: 0, roughness: .08, clearcoat: 1, emissive: '#5a0010', emissiveIntensity: .35, sheen: .4 }),
+  plate: new THREE.MeshPhysicalMaterial({ map: weave, color: '#555b63', metalness: .35, roughness: .55, clearcoat: .35, clearcoatRoughness: .4 }),
+  dial: new THREE.MeshPhysicalMaterial({ map: sunburst, metalness: .55, roughness: .32, clearcoat: .7 }),
+  index: new THREE.MeshPhysicalMaterial({ color: '#f0c46a', metalness: 1, roughness: .2 }),
+  red: new THREE.MeshPhysicalMaterial({ color: '#e0242e', metalness: .3, roughness: .3, clearcoat: .8 }),
+  strap: new THREE.MeshPhysicalMaterial({ map: leather, color: '#c8d0e0', metalness: 0, roughness: .72, sheen: .15, sheenColor: '#3a5078' }),
+  stitch: new THREE.MeshStandardMaterial({ color: '#d9b77a', roughness: .8 }),
+  glass: new THREE.MeshPhysicalMaterial({ color: '#dbe8ff', metalness: 0, roughness: .03, transparent: true, opacity: .1, depthWrite: false, specularIntensity: 1, clearcoat: 1, envMapIntensity: 2.2 }),
+};
+
+
+// ---------------- geometry helpers ----------------
+const Y = new THREE.Vector3(0, 1, 0);
+function extrudeY(shape, depth, bevel = .04) {
+  const g = new THREE.ExtrudeGeometry(shape, { depth, bevelEnabled: bevel > 0, bevelSize: bevel, bevelThickness: bevel, bevelSegments: 2, curveSegments: 48 });
+  g.rotateX(-Math.PI / 2); // shape XY to plane XZ (shape +Y becomes -Z), extrude toward +Y
+  return g;
+}
+function mesh(geo, mat, parent, cast = true) { const m = new THREE.Mesh(geo, mat); m.castShadow = cast; m.receiveShadow = true; parent && parent.add(m); return m; }
+// a gear outline: z teeth on pitch radius r, module m; tooth 0 centred on +X. kind: 'wheel' or 'pinion' or 'escape'
+function gearShape(z, m, kind = 'wheel') {
+  const r = m * z / 2, ra = r + (kind === 'pinion' ? 1.05 : 1.0) * m, rf = r - 1.25 * m;
+  const s = new THREE.Shape(); const pts = [];
+  for (let i = 0; i < z; i++) {
+    const a0 = i * TAU / z, half = TAU / z / 2;
+    if (kind === 'escape') {
+      // club-like ratchet tooth, leaning forward
+      pts.push([rf, a0 - half * .95], [rf, a0 - half * .2], [ra + m * .6, a0 + half * .35], [ra + m * .55, a0 + half * .62], [rf + m * .5, a0 + half * .7]);
+      continue;
+    }
+    const tw = kind === 'pinion' ? .44 : .5; // tooth width at the pitch circle as a share of the pitch
+    const ap = half * tw * 2, at = ap * .55, ar = ap * 1.25;
+    pts.push([rf, a0 - half * .98], [rf, a0 - ar * .55], [r, a0 - ap * .5], [ra * .985, a0 - at * .5], [ra, a0 - at * .2], [ra, a0 + at * .2], [ra * .985, a0 + at * .5], [r, a0 + ap * .5], [rf, a0 + ar * .55]);
+  }
+  pts.forEach(([rr, a], k) => { const x = rr * Math.cos(a), y = -rr * Math.sin(a); k ? s.lineTo(x, y) : s.moveTo(x, y); });
+  s.closePath();
+  return { shape: s, r, ra, rf };
+}
+// spoked wheel: crossings cut out between rim and hub
+function wheelShape(z, m, spokes = 5, hubR = .9) {
+  const { shape, r, rf } = gearShape(z, m);
+  const rimIn = rf - Math.max(.45, m * 2.2);
+  if (rimIn > hubR + .5) {
+    const span = TAU / spokes, arm = Math.min(.35, .12 * rimIn) ;
+    for (let k = 0; k < spokes; k++) {
+      const h = new THREE.Path(); const a0 = k * span, steps = 24;
+      const aIn0 = a0 + arm / (hubR + .2), aIn1 = a0 + span - arm / (hubR + .2);
+      const aOut0 = a0 + arm / rimIn, aOut1 = a0 + span - arm / rimIn;
+      for (let i = 0; i <= steps; i++) { const a = aOut0 + (aOut1 - aOut0) * i / steps; const x = rimIn * Math.cos(a), y = -rimIn * Math.sin(a); i ? h.lineTo(x, y) : h.moveTo(x, y); }
+      for (let i = steps; i >= 0; i--) { const a = aIn0 + (aIn1 - aIn0) * i / steps; h.lineTo((hubR + .2) * Math.cos(a), -(hubR + .2) * Math.sin(a)); }
+      h.closePath(); shape.holes.push(h);
+    }
+  }
+  return { shape, r };
+}
+function circle(r, holeR = 0, n = 64) {
+  const s = new THREE.Shape(); s.absarc(0, 0, r, 0, TAU, false);
+  if (holeR) { const h = new THREE.Path(); h.absarc(0, 0, holeR, 0, TAU, true); s.holes.push(h); }
+  return s;
+}
+// a rounded bar through a list of points (a bridge), width w
+function barShape(points, w) {
+  const s = new THREE.Shape(); const L = [], R = [];
+  for (let i = 0; i < points.length; i++) {
+    const p = points[i], q = points[Math.min(i + 1, points.length - 1)], o = points[Math.max(i - 1, 0)];
+    const dx = q[0] - o[0], dy = q[1] - o[1], l = Math.hypot(dx, dy) || 1; const nx = -dy / l * w / 2, ny = dx / l * w / 2;
+    L.push([p[0] + nx, p[1] + ny]); R.push([p[0] - nx, p[1] - ny]);
+  }
+  const end = (p, from, to) => { for (let k = 1; k < 12; k++) { const a = from + (to - from) * k / 12; s.lineTo(p[0] + Math.cos(a) * w / 2, p[1] + Math.sin(a) * w / 2); } };
+  s.moveTo(...L[0]); for (let i = 1; i < L.length; i++) s.lineTo(...L[i]);
+  const pl = points[points.length - 1], pp = points[points.length - 2]; const al = Math.atan2(pl[1] - pp[1], pl[0] - pp[0]);
+  end(pl, al + Math.PI / 2, al - Math.PI / 2);
+  for (let i = R.length - 1; i >= 0; i--) s.lineTo(...R[i]);
+  const p0 = points[0], p1 = points[1]; const a0 = Math.atan2(p0[1] - p1[1], p0[0] - p1[0]);
+  end(p0, a0 + Math.PI / 2, a0 - Math.PI / 2);
+  s.closePath(); return s;
+}
+// shape coords: (x, -z) because extrudeY maps shape +Y to -Z
+const P = (x, z) => [x, -z];
+function jewel(parent, x, y, z, r = .32) {
+  const g = new THREE.Group(); g.position.set(x, y, z); parent.add(g);
+  mesh(new THREE.CylinderGeometry(r * 1.9, r * 2.05, .12, 40), M.gold, g).position.y = .06;
+  mesh(new THREE.CylinderGeometry(r, r * 1.1, .16, 32), M.ruby, g).position.y = .14;
+  mesh(new THREE.SphereGeometry(r * .35, 16, 8), M.steel, g).position.y = .23;
+  return g;
+}
+function screw(parent, x, y, z, r = .55, mat = M.blue) {
+  const g = new THREE.Group(); g.position.set(x, y, z); parent.add(g);
+  const head = mesh(new THREE.CylinderGeometry(r, r * 1.05, r * .55, 36), mat, g); head.position.y = r * .27;
+  const dome = mesh(new THREE.SphereGeometry(r, 36, 12, 0, TAU, 0, Math.PI * .22), mat, g); dome.position.y = r * .55 - r * .76;
+  const slot = mesh(new THREE.BoxGeometry(r * 2.1, r * .3, r * .22), M.steelD, g, false); slot.position.y = r * .62;
+  const thread = mesh(new THREE.CylinderGeometry(r * .42, r * .42, 2.2, 16), M.steelD, g); thread.position.y = -1.1;
+  for (let k = 0; k < 7; k++) { const t = mesh(new THREE.TorusGeometry(r * .44, .045, 6, 24), M.steelD, g, false); t.rotation.x = Math.PI / 2; t.position.y = -.25 - k * .28; }
+  return g;
+}
+
+// ---------------- the watch ----------------
+const watch = new THREE.Group(); scene.add(watch);
+const parts = {}; // name -> { obj, home: Vector3 }
+function part(name, obj) { watch.add(obj); parts[name] = { obj, home: obj.position.clone(), rot: obj.rotation.clone() }; return obj; }
+
+// main plate
+const plate = new THREE.Group();
+mesh(extrudeY(circle(16.2), 1.0, .08), M.plate, plate).position.y = -1.0;
+mesh(new THREE.CylinderGeometry(16.25, 16.25, .3, 96, 1, true), M.gold, plate).position.y = -.05;
+part('plate', plate);
+
+// gear train: one clock, real ratios
+// barrel 60 -> centre pinion 10; centre 64 -> third pinion 8; third 60 -> fourth pinion 8; fourth 60 -> escape pinion 7; escape 15 teeth
+const A = {}; // arbors
+function arbor(name, x, z, wheel, pinion, layerY, pinLayer) {
+  const g = new THREE.Group(); g.position.set(x, 0, z);
+  const spin = new THREE.Group(); g.add(spin);
+  if (wheel) { const ws = wheel.kind === 'escape' ? gearShape(wheel.z, wheel.m, 'escape') : wheelShape(wheel.z, wheel.m, wheel.spokes ?? 5, wheel.hub ?? .9);
+    const wm = mesh(extrudeY(ws.shape, wheel.t ?? .3, .03), wheel.mat ?? M.gold, spin); wm.position.y = layerY;
+    if (wheel.kind !== 'escape') { const hub = mesh(new THREE.CylinderGeometry(wheel.hub ?? .9, wheel.hub ?? .9, (wheel.t ?? .3) + .2, 40), M.steel, spin); hub.position.y = layerY + (wheel.t ?? .3) / 2; } }
+  if (wheel && wheel.kind !== 'escape' && name !== 'barrel') { const top = layerY + (wheel.t ?? .3) + .14;
+    mesh(new THREE.CylinderGeometry(.62, .62, .1, 32), M.blue, spin).position.y = top; mesh(new THREE.CylinderGeometry(.38, .42, .2, 32), M.ruby, spin).position.y = top + .1; }
+  if (pinion) { const ps = gearShape(pinion.z, pinion.m, 'pinion'); const pm = mesh(extrudeY(ps.shape, pinion.h, .02), M.steel, spin); pm.position.y = pinLayer; }
+  const staff = mesh(new THREE.CylinderGeometry(.16, .16, 3.4, 16), M.steel, spin); staff.position.y = 1.5;
+  part(name, g); A[name] = { g, spin, wheel, pinion }; return A[name];
+}
+const POS = {
+  barrel: [-4.5, -5.36], centre: [0, 0], third: [5.76, 0], fourth: [7.97, 3.83], escape: [5.15, 6.2], fork: [2.95, 8.25], balance: [-.9, 10.3],
+};
+arbor('barrel', ...POS.barrel, { z: 60, m: .2, t: .7, spokes: 0, hub: 5.2, mat: M.gold }, null, .1);
+// barrel drum detail
+{ const b = A.barrel.spin; mesh(new THREE.CylinderGeometry(5.3, 5.3, .9, 72), M.brass, b).position.y = .55; const lid = mesh(new THREE.CylinderGeometry(5.0, 5.0, .12, 72), M.steelB, b); lid.position.y = 1.05;
+  for (let k = 0; k < 3; k++) { const s = mesh(new THREE.BoxGeometry(4.2, .06, .5), M.steelD, b, false); s.position.y = 1.13; s.rotation.y = k * Math.PI / 3; } }
+arbor('centre', ...POS.centre, { z: 64, m: .16, t: .28, spokes: 5, hub: .8 }, { z: 10, m: .2, h: .75 }, 1.55, .1);
+arbor('third', ...POS.third, { z: 60, m: .13, t: .26, spokes: 4, hub: .6 }, { z: 8, m: .16, h: .5 }, .55, 1.48);
+arbor('fourth', ...POS.fourth, { z: 60, m: .11, t: .26, spokes: 4, hub: .55 }, { z: 8, m: .13, h: .5 }, 1.55, .45);
+arbor('escape', ...POS.escape, { z: 15, m: .24, t: .26, kind: 'escape', mat: M.steel }, { z: 7, m: .11, h: .42 }, .58, 1.48);
+// pallet fork: a steel lever with two ruby stones, pivoting between escape wheel and balance
+const fork = new THREE.Group(); fork.position.set(...[POS.fork[0], 0, POS.fork[1]]);
+const forkSpin = new THREE.Group(); fork.add(forkSpin);
+{ const toEsc = Math.atan2(-(POS.escape[1] - POS.fork[1]), POS.escape[0] - POS.fork[0]); // shape angle
+  const toBal = Math.atan2(-(POS.balance[1] - POS.fork[1]), POS.balance[0] - POS.fork[0]);
+  const pl = (a, d) => [Math.cos(a) * d, Math.sin(a) * d];
+  const arms = barShape([pl(toEsc + 1.0, 2.1), pl(toEsc + .5, 1.0), [0, 0], pl(toEsc - .5, 1.0), pl(toEsc - 1.0, 2.1)], .42);
+  mesh(extrudeY(arms, .22, .03), M.steel, forkSpin).position.y = .62;
+  const lever = barShape([[0, 0], pl(toBal, 3.0)], .34); mesh(extrudeY(lever, .2, .03), M.steel, forkSpin).position.y = .64;
+  for (const s of [1, -1]) { const st = mesh(new THREE.BoxGeometry(.32, .3, .7), M.ruby, forkSpin); const a = toEsc + s * 1.0; st.position.set(Math.cos(a) * 2.1, .72, -Math.sin(a) * 2.1); st.rotation.y = a; }
+  const hornA = toBal; const horn = mesh(new THREE.BoxGeometry(.55, .26, .7), M.steel, forkSpin); horn.position.set(Math.cos(hornA) * 3.05, .73, -Math.sin(hornA) * 3.05); horn.rotation.y = hornA;
+  mesh(new THREE.CylinderGeometry(.14, .14, 2.6, 12), M.steel, forkSpin).position.y = 1.2;
+}
+part('fork', fork);
+// balance: gold rim, three arms, timing screws, steel staff, roller with a ruby pin, blue hairspring
+const balance = new THREE.Group(); balance.position.set(POS.balance[0], 0, POS.balance[1]);
+const balSpin = new THREE.Group(); balance.add(balSpin);
+{ const rim = circle(4.6, 4.05); mesh(extrudeY(rim, .42, .05), M.gold, balSpin).position.y = 1.05;
+  for (let k = 0; k < 3; k++) { const a = k * TAU / 3 + .3; const arm = barShape([[0, 0], [Math.cos(a) * 4.2, Math.sin(a) * 4.2]], .45); mesh(extrudeY(arm, .2, .03), M.gold, balSpin).position.y = 1.12; }
+  for (let k = 0; k < 12; k++) { const a = k * TAU / 12 + .13; const s = mesh(new THREE.CylinderGeometry(.22, .22, .5, 16), M.gold, balSpin); s.rotation.z = Math.PI / 2; s.rotation.y = -a; s.position.set(Math.cos(a) * 4.8, 1.26, -Math.sin(a) * 4.8); }
+  mesh(new THREE.CylinderGeometry(.18, .18, 3.6, 16), M.steel, balSpin).position.y = 1.4;
+  mesh(new THREE.CylinderGeometry(.7, .7, .18, 32), M.steel, balSpin).position.y = .72;
+  const pin = mesh(new THREE.CylinderGeometry(.11, .11, .35, 12), M.ruby, balSpin); pin.position.set(.58, .62, 0); pin.userData.pin = true;
+  mesh(new THREE.CylinderGeometry(.55, .55, .3, 24), M.gold, balSpin).position.y = 2.35; // collet
+}
+// hairspring: a flat blue ribbon, rebuilt every frame from the balance angle (outer end fixed at the stud)
+const HS = { turns: 9, r0: .8, r1: 3.6, n: 900, h: .1, w: .05, y: 2.2 };
+const hsGeo = new THREE.BufferGeometry(); hsGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(HS.n * 4 * 3), 3));
+{ const idx = []; for (let i = 0; i < HS.n - 1; i++) { const a = i * 4, b = a + 4; // 0 inner-bottom, 1 outer-bottom, 2 outer-top, 3 inner-top
+    for (const [u, v] of [[3, 2], [1, 2], [0, 3], [0, 1]]) idx.push(a + u, b + u, a + v, a + v, b + u, b + v); } hsGeo.setIndex(idx); }
+const hairspring = mesh(hsGeo, M.blue, balance, false); hairspring.material = M.blue.clone(); hairspring.material.color.set('#86a9de'); hairspring.material.roughness = .22; hairspring.material.side = THREE.DoubleSide;
+function updateHairspring(theta) {
+  const p = hsGeo.attributes.position.array;
+  for (let i = 0; i < HS.n; i++) {
+    const s = i / (HS.n - 1); const phi = s * HS.turns * TAU;
+    const twist = theta * (1 - s); // the collet turns with the balance; the stud end stays fixed
+    const r = HS.r0 + (HS.r1 - HS.r0) * s - .06 * theta * (1 - s) * Math.sin(s * Math.PI); // breathing
+    const a = phi + twist, c = Math.cos(a), si = -Math.sin(a), r0 = r - HS.w / 2, r1 = r + HS.w / 2;
+    p.set([c * r0, HS.y, si * r0, c * r1, HS.y, si * r1, c * r1, HS.y + HS.h, si * r1, c * r0, HS.y + HS.h, si * r0], i * 12);
+  }
+  hsGeo.attributes.position.needsUpdate = true; hsGeo.computeVertexNormals();
+}
+part('balance', balance);
+
+// bridges: skeletonised steel bars with jewels and blued screws
+function bridge(name, pts, w, y, jewels, screws) {
+  const g = new THREE.Group();
+  mesh(extrudeY(barShape(pts.map(p => P(...p)), w), .45, .08), M.steelB, g).position.y = y;
+  for (const [x, z] of jewels) jewel(g, x, y + .45, z);
+  part(name, g);
+  const sc = screws.map(([x, z], k) => { const s = screw(watch, x, y + .5, z, .55); parts[`${name}Screw${k}`] = { obj: s, home: s.position.clone(), rot: s.rotation.clone() }; return s; });
+  return g;
+}
+bridge('barrelBridge', [[-12.8, -9.6], POS.barrel, POS.centre], 2.2, 2.25, [POS.barrel, POS.centre], [[-12.8, -9.6], [-2.4, -2.8]]);
+bridge('trainBridge', [[13.6, -5.2], POS.third, POS.fourth, POS.escape], 1.9, 2.25, [POS.third, POS.fourth, POS.escape], [[13.6, -5.2], [9.6, 5.6]]);
+bridge('cock', [[-12.2, 9.4], [-6.0, 10.6], POS.balance], 2.4, 3.0, [POS.balance], [[-12.2, 9.4]]);
+{ const fb = new THREE.Group(); mesh(extrudeY(barShape([P(5.2, 12.4), P(...POS.fork)], 1.3), .35, .06), M.steelB, fb).position.y = 2.25; jewel(fb, POS.fork[0], 2.6, POS.fork[1], .26); part('forkBridge', fb);
+  const s = screw(watch, 5.2, 2.65, 12.4, .45); parts.forkBridgeScrew = { obj: s, home: s.position.clone(), rot: s.rotation.clone() }; }
+// keyless works hint: crown wheel and ratchet on the barrel bridge (gold, turning with the barrel)
+// case, bezel, crystal, crown and strap
+const caseG = new THREE.Group();
+{ const prof = [[0, -4.4], [14.5, -4.4], [17.6, -4.1], [19.6, -3.0], [20.4, -1.2], [20.6, 1.5], [20.2, 3.2], [19.4, 3.9], [16.6, 3.9], [16.6, -2.2], [0, -2.2]].map(([r, y]) => new THREE.Vector2(r, y));
+  mesh(new THREE.LatheGeometry(prof, 160), M.steel, caseG);
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) { const lug = mesh(new THREE.BoxGeometry(2.4, 3.2, 7.5, 2, 2, 2), M.steel, caseG); lug.position.set(sx * 8.2, .2, sz * 21.2); lug.rotation.x = sz * .18; }
+  for (const sz of [-1, 1]) { const bar = mesh(new THREE.CylinderGeometry(.5, .5, 16.4, 16), M.steelD, caseG); bar.rotation.z = Math.PI / 2; bar.position.set(0, -.4, sz * 23.6); }
+  // caseback glass ring
+  mesh(new THREE.CylinderGeometry(14.4, 14.4, .3, 96), M.steelD, caseG).position.y = -4.3;
+}
+{ const ring = mesh(new THREE.TorusGeometry(20.45, .22, 12, 160), M.gold, caseG); ring.rotation.x = Math.PI / 2; ring.position.y = 2.2; }
+part('case', caseG);
+const strap = new THREE.Group();
+for (const sz of [-1, 1]) {
+  const geo = new THREE.BoxGeometry(15.2, 2.0, 70, 1, 1, 80); const p = geo.attributes.position; const R = 24;
+  for (let i = 0; i < p.count; i++) { const x = p.getX(i), yy = p.getY(i), z = p.getZ(i) + 35; // z: 0..46 along the strap
+    const a = Math.min(z, 34) / R, rr = R - yy, ex = Math.max(0, z - 34); p.setXYZ(i, x * (1 - .12 * clamp(z / 46)), -(R - rr * Math.cos(a)) - .4 - ex * Math.sin(a), sz * (23.6 + rr * Math.sin(a) + ex * Math.cos(a))); }
+  geo.computeVertexNormals(); mesh(geo, M.strap, strap);
+  for (const sx of [-1, 1]) for (let k = 0; k < 26; k++) { const z = 1 + k * 1.25, a = z / R, rr = R - 1.02, xx = sx * 6.4 * (1 - .12 * z / 46);
+    const st = mesh(new THREE.BoxGeometry(.16, .1, .75), M.stitch, strap, false); st.position.set(xx, -(R - rr * Math.cos(a)) - .4, sz * (23.6 + rr * Math.sin(a))); st.rotation.x = -sz * a; }
+}
+part('strap', strap);
+const crown = new THREE.Group(); crown.position.set(20.4, .2, 0);
+{ const c = mesh(new THREE.CylinderGeometry(2.4, 2.4, 2.6, 48), M.steel, crown); c.rotation.z = Math.PI / 2; c.position.x = 2.2;
+  for (let k = 0; k < 24; k++) { const r = mesh(new THREE.BoxGeometry(2.4, .28, .28), M.steelD, crown, false); const a = k * TAU / 24; r.position.set(2.2, Math.cos(a) * 2.42, Math.sin(a) * 2.42); r.rotation.x = a; }
+  const cap = mesh(new THREE.CylinderGeometry(1.2, 1.2, .2, 32), M.blue, crown); cap.rotation.z = Math.PI / 2; cap.position.x = 3.55;
+  const stem = mesh(new THREE.CylinderGeometry(.35, .35, 6, 12), M.steel, crown); stem.rotation.z = Math.PI / 2; stem.position.x = -1.5; }
+part('crown', crown);
+const bezel = new THREE.Group(); bezel.position.y = 3.9;
+mesh(new THREE.LatheGeometry([[17.0, 0], [19.6, 0], [19.9, .35], [19.3, 1.3], [17.8, 1.5], [17.0, 1.3]].map(([r, y]) => new THREE.Vector2(r, y)), 160), M.steel, bezel);
+part('bezel', bezel);
+const crystal = new THREE.Group(); crystal.position.y = 5.2;
+mesh(new THREE.CylinderGeometry(17.6, 17.6, .7, 128), M.glass, crystal, false);
+part('crystal', crystal);
+// open dial: a blue sunburst ring with applied gold indices and a minute track
+const dial = new THREE.Group(); dial.position.y = 3.35;
+mesh(extrudeY(circle(16.5, 10.8), .22, .03), M.dial, dial);
+mesh(extrudeY(circle(11.1, 10.75), .32, .02), M.gold, dial);
+for (let k = 0; k < 12; k++) { const a = k * TAU / 12; const big = k % 3 === 0; const ix = mesh(new THREE.BoxGeometry(big ? 2.6 : 1.8, .3, big ? .9 : .55), M.index, dial); ix.position.set(Math.cos(a) * 13.9, .35, Math.sin(a) * 13.9); ix.rotation.y = -a; }
+for (let k = 0; k < 60; k++) if (k % 5) { const a = k * TAU / 60; const tk = mesh(new THREE.BoxGeometry(.6, .26, .14), M.index, dial, false); tk.position.set(Math.cos(a) * 15.9, .26, Math.sin(a) * 15.9); tk.rotation.y = -a; }
+part('dial', dial);
+// hands on the centre arbor
+function hand(len, wid, tail, mat, y, name) {
+  const g = new THREE.Group(); g.position.y = y;
+  const s = new THREE.Shape(); s.moveTo(-tail, 0); s.lineTo(0, wid * .6); s.lineTo(len * .85, wid * .4); s.lineTo(len, 0); s.lineTo(len * .85, -wid * .4); s.lineTo(0, -wid * .6); s.closePath();
+  const hm = mesh(extrudeY(s, .12, .03), mat, g); mesh(new THREE.CylinderGeometry(wid * .7, wid * .7, .22, 24), mat, g).position.y = .05;
+  part(name, g); return g;
+}
+const hHour = hand(9.5, 1.5, 1.5, M.index, 3.75, 'hHour');
+const hMin = hand(14.0, 1.15, 2.0, M.index, 3.98, 'hMin');
+const hSec = hand(15.2, .5, 4.0, M.red, 4.2, 'hSec');
+{ const cw = mesh(new THREE.CylinderGeometry(.75, .75, .16, 24), M.red, hSec); cw.position.set(-3.4, .06, 0); mesh(new THREE.CylinderGeometry(.35, .35, .3, 16), M.steel, hSec).position.y = .2; }
+
+// ---------------- lights ----------------
+const key = new THREE.DirectionalLight('#fff3e2', 2.6); key.position.set(-30, 60, 40); key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048); Object.assign(key.shadow.camera, { left: -40, right: 40, top: 40, bottom: -40, near: 1, far: 200 }); key.shadow.bias = -.0004; key.shadow.normalBias = .02;
+scene.add(key);
+const rim = new THREE.DirectionalLight('#9cc4ff', 1.6); rim.position.set(40, 20, -50); scene.add(rim);
+const fill = new THREE.DirectionalLight('#ffffff', .55); fill.position.set(20, -10, 60); scene.add(fill);
+scene.add(new THREE.HemisphereLight('#41598a', '#05070b', .35));
+
+// ---------------- motion: one clock ----------------
+// balance 1.5 Hz, +-200 deg. The train stops at an extreme of the swing while the watch is apart (2.0 to 6.4 s).
+const F = 1.5, AMP = 200 * Math.PI / 180;
+const PAUSE0 = 2.0, PAUSE1 = 6.4;
+const driveTime = t => t < PAUSE0 ? t : t < PAUSE1 ? PAUSE0 : t - (PAUSE1 - PAUSE0);
+function movement(tau) {
+  const theta = AMP * Math.cos(TAU * F * tau);
+  const p = 2 * F * tau - .5; const n = Math.floor(p), f = p - n; const drop = ease(clamp((f - .02) / .14));
+  const esc = -(Math.PI / 15) * (n + 1 + drop);                 // escape wheel: half a tooth per beat
+  const fourth = -esc * 7 / 60, third = -fourth * 8 / 60, centre = -third * 8 / 64, barrel = -centre * 10 / 60;
+  const forkA = .16 * Math.tanh(-theta / .35);                  // fork follows the roller pin, banks either side
+  return { theta, esc, fourth, third, centre, barrel, forkA, beat: n };
+}
+// mesh phases: tooth of the driver toward the follower, a gap of the follower toward the driver
+function meshPhase(driver, zD, follower, zF, driverAngle) {
+  const [x1, z1] = POS[driver], [x2, z2] = POS[follower]; const phi = Math.atan2(-(z2 - z1), x2 - x1);
+  return phi + Math.PI - Math.PI / zF - (driverAngle - phi) * zD / zF;
+}
+
+// ---------------- choreography ----------------
+// lift (mm along Y), plus a sideways offset for the crown and a drop for the case; [start, end] of the separation, [start, end] of the seating
+const LAY = {
+  crystal: { up: 44, t: [.55, 2.2], back: [12.2, 13.6] },
+  bezel: { up: 37, t: [.75, 2.4], back: [12.0, 13.5] },
+  hSec: { up: 31, t: [1.0, 2.6], back: [11.8, 13.3] },
+  hMin: { up: 28.5, t: [1.05, 2.65], back: [11.75, 13.25] },
+  hHour: { up: 26, t: [1.1, 2.7], back: [11.7, 13.2] },
+  dial: { up: 21, t: [1.2, 2.9], back: [11.6, 13.1] },
+  barrelBridgeScrew0: { up: 16.5, t: [1.4, 3.0], back: [11.3, 12.8], turns: 3 }, barrelBridgeScrew1: { up: 16.5, t: [1.45, 3.05], back: [11.3, 12.8], turns: 3 },
+  trainBridgeScrew0: { up: 16.5, t: [1.5, 3.1], back: [11.35, 12.85], turns: 3 }, trainBridgeScrew1: { up: 16.5, t: [1.55, 3.15], back: [11.35, 12.85], turns: 3 },
+  cockScrew0: { up: 17.5, t: [1.5, 3.1], back: [11.4, 12.9], turns: 3 }, forkBridgeScrew: { up: 16.5, t: [1.6, 3.2], back: [11.4, 12.9], turns: 3 },
+  barrelBridge: { up: 11, t: [1.75, 3.4], back: [11.2, 12.7] }, trainBridge: { up: 11, t: [1.8, 3.45], back: [11.2, 12.7] }, cock: { up: 12, t: [1.85, 3.5], back: [11.25, 12.75] }, forkBridge: { up: 11, t: [1.9, 3.5], back: [11.25, 12.75] },
+  centre: { up: 6.0, t: [2.0, 3.6], back: [5.2, 6.3] }, barrel: { up: 5.0, t: [2.05, 3.65], back: [5.25, 6.35] }, third: { up: 6.5, t: [2.1, 3.7], back: [5.3, 6.35] }, fourth: { up: 7.0, t: [2.15, 3.75], back: [5.3, 6.4] }, escape: { up: 7.5, t: [2.2, 3.8], back: [5.35, 6.4] }, fork: { up: 8.0, t: [2.25, 3.85], back: [5.35, 6.4] }, balance: { up: 8.5, t: [2.3, 3.9], back: [5.4, 6.4] },
+  case: { up: -13, t: [1.0, 2.8], back: [12.1, 13.6] }, strap: { up: -13, t: [1.0, 2.8], back: [12.1, 13.6] }, crown: { up: -13, side: 9, t: [1.0, 2.8], back: [12.1, 13.6] },
+  plate: { up: -3, t: [1.6, 3.2], back: [11.9, 13.4] },
+};
+function sep(L, t) { return ease((t - L.t[0]) / (L.t[1] - L.t[0])) * (1 - ease((t - L.back[0]) / (L.back[1] - L.back[0]))); }
+
+// ---------------- camera: time-keyed path ----------------
+// [t, position, target, fov]
+const sph = (az, el, d, tg) => { az *= Math.PI / 180; el *= Math.PI / 180; return [tg[0] + d * Math.cos(el) * Math.sin(az), tg[1] + d * Math.sin(el), tg[2] + d * Math.cos(el) * Math.cos(az)]; };
+const OPEN = [sph(-22, 42, 222, [0, -4, 7]), [0, -4, 7], 24];
+const KEYS = [
+  [0.0, ...OPEN],
+  [1.2, sph(-19, 38, 182, [0, 1, 5]), [0, 1, 5], 24],
+  [2.6, sph(-12, 24, 232, [0, 13, 1]), [0, 13, 1], 25],
+  [3.9, sph(-6, 22, 190, [0, 12, 2]), [0, 12, 2], 25],
+  [5.0, [-8, 19, 30], [0, 4, 6], 34],
+  [6.1, [-9, 9.5, 22], [1, 2.5, 6], 36],
+  [7.3, [-7.5, 5.0, 3.5], [2.5, 1.2, 1.0], 38],
+  [8.6, [2.0, 4.5, 4.5], [7.5, 1.0, 1.5], 38],
+  [9.7, [10.5, 5.2, 10.5], [4.2, .8, 7.0], 38],
+  [10.8, [2.5, 14.5, 21.5], [-.9, 2.0, 10.3], 36],
+  [12.1, sph(-16, 34, 120, [0, 3, 4]), [0, 3, 4], 26],
+  [13.6, ...OPEN],
+  [14.0, ...OPEN],
+];
+function hermite(t, get) {
+  let i = 0; while (i < KEYS.length - 2 && t > KEYS[i + 1][0]) i++;
+  const k0 = KEYS[Math.max(i - 1, 0)], k1 = KEYS[i], k2 = KEYS[i + 1], k3 = KEYS[Math.min(i + 2, KEYS.length - 1)];
+  const dt = k2[0] - k1[0], u = clamp((t - k1[0]) / dt);
+  const v0 = get(k0), v1 = get(k1), v2 = get(k2), v3 = get(k3);
+  return v1.map((_, j) => {
+    const m1 = (v2[j] - v0[j]) / Math.max(k2[0] - k0[0], 1e-3) * dt, m2 = (v3[j] - v1[j]) / Math.max(k3[0] - k1[0], 1e-3) * dt;
+    const u2 = u * u, u3 = u2 * u;
+    return (2 * u3 - 3 * u2 + 1) * v1[j] + (u3 - 2 * u2 + u) * m1 + (-2 * u3 + 3 * u2) * v2[j] + (u3 - u2) * m2;
+  });
+}
+
+// ---------------- render one moment ----------------
+window.renderAt = function (t) {
+  const tau = driveTime(t); const mv = movement(tau);
+  // separation offsets
+  for (const [name, p] of Object.entries(parts)) {
+    const L = LAY[name]; p.obj.position.copy(p.home); p.obj.rotation.copy(p.rot);
+    if (!L) continue; const e = sep(L, t);
+    p.obj.position.y += L.up * e; if (L.side) p.obj.position.x += L.side * e;
+    if (L.turns) p.obj.rotation.y = -L.turns * TAU * e;
+  }
+  // the train turns only while it is assembled; parts that are apart hold their phase
+  A.barrel.spin.rotation.y = mv.barrel;
+  A.centre.spin.rotation.y = meshPhase('barrel', 60, 'centre', 10, mv.barrel);
+  // centre arbor angle drives the third through the centre wheel (64) and third pinion (8)
+  const cA = A.centre.spin.rotation.y;
+  A.third.spin.rotation.y = meshPhase('centre', 64, 'third', 8, cA);
+  A.fourth.spin.rotation.y = meshPhase('third', 60, 'fourth', 8, A.third.spin.rotation.y);
+  A.escape.spin.rotation.y = meshPhase('fourth', 60, 'escape', 7, A.fourth.spin.rotation.y);
+  // escape stepping and fork follow the balance directly
+  A.escape.spin.rotation.y += 0; // stepping is already carried down the train from the barrel phase
+  forkSpin.rotation.y = mv.forkA;
+  balSpin.rotation.y = mv.theta;
+  updateHairspring(mv.theta);
+  // hands: ten past ten, the seconds hand steps with the beats
+  const secs = 36 + tau * 1.0; hSec.rotation.y = -(Math.floor(secs * 6) / 6) / 60 * TAU + Math.PI / 2;
+  hMin.rotation.y = -(9.6 / 60) * TAU + Math.PI / 2 - tau * TAU / 3600; hHour.rotation.y = -(10.16 / 12) * TAU + Math.PI / 2;
+  // camera
+  const pos = hermite(t, k => k[1]), tgt = hermite(t, k => k[2]), fov = hermite(t, k => [k[3]])[0];
+  camera.position.set(...pos); camera.lookAt(...tgt); camera.fov = fov; camera.updateProjectionMatrix();
+  renderer.render(scene, camera);
+};
+// the barrel drives the whole train: derive the barrel angle from the escape stepping so every wheel steps with the beats
+{ const base = movement; window.__movement = base; }
+// camera clearance: the closest distance from the lens to any part's bounding box at time t (mm)
+const _b = new THREE.Box3();
+window.clearance = function (t) {
+  window.renderAt(t); let best = 1e9, who = '';
+  watch.traverse(o => { if (!o.isMesh || o.material === M.glass) return; _b.setFromObject(o); const d = _b.distanceToPoint(camera.position); if (d < best) { best = d; who = o.parent?.parent?.name || o.geometry.type; } });
+  return [best, who];
+};
+window.renderAt(0); window.ready = true;
+</script>
+</body></html>

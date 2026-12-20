@@ -1604,6 +1604,67 @@
       "examplesKind": "test"
     },
     {
+      "slug": "astra-3d-mechanical-exploded-view",
+      "name": "Astra mechanical watch exploded view playbook",
+      "seoTitle": "How a Mechanical Watch Works: 3D Exploded View Animation Made with Code",
+      "summary": "How a mechanical watch works, as a 3D exploded view animation made with code: the watch comes apart, the camera flies to the gears, then it reassembles.",
+      "category": "3d",
+      "tags": [
+        "exploded-view",
+        "exploded-view-animation",
+        "how-a-mechanical-watch-works",
+        "mechanical-watch",
+        "inside-a-watch",
+        "watch-animation",
+        "gear-animation",
+        "mechanical-animation",
+        "3d-product-animation",
+        "threejs-animation",
+        "astra"
+      ],
+      "path": "skills/astra-3d-mechanical-exploded-view",
+      "skills": [
+        "astra-3d-mechanical-exploded-view",
+        "mechanical-animation-builder"
+      ],
+      "cover": "skills/astra-3d-mechanical-exploded-view/cover.jpg",
+      "preview": "skills/astra-3d-mechanical-exploded-view/preview.mp4",
+      "adaptedBySubclip": false,
+      "license": "MIT",
+      "upstream": {
+        "url": "https://itsmarinasid.pages.dev/r/mechanical-watch-playbook",
+        "author": "Marina Sidorenko (@itsmarinasid)",
+        "license": "MIT",
+        "note": "Mechanical Watch, Exploded View v1.0, copied unchanged into playbook/ except two files too large to install: the 19.7 MB model v2/movement_v2.glb (her v2/export.py rebuilds it byte for byte) and the 1.6 MB Skeleton Watch model by vinish.dev, CC BY 4.0 (in her original zip). Her post with her film: https://x.com/itsmarinasid/status/2134442008374550762"
+      },
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "examples": [
+        {
+          "path": "skills/astra-3d-mechanical-exploded-view/examples/mechanical-watch-test.mp4",
+          "kind": "video",
+          "caption": "Our run of the playbook: how a mechanical watch works, 14 s exploded view, three.js, sound made in code, labels in Subclip. No AI model."
+        },
+        {
+          "path": "skills/astra-3d-mechanical-exploded-view/examples/mechanical-watch-test-sheet.jpg",
+          "kind": "image",
+          "caption": "Our test, one frame per second: closed watch, crystal lifts, exploded stack, gear train, escapement, hairspring, reassembly. No AI model."
+        },
+        {
+          "path": "skills/astra-3d-mechanical-exploded-view/examples/marina-inside-the-watch.mp4",
+          "kind": "video",
+          "caption": "Marina Sidorenko's post: her kit's film by GPT-6.3 Astra (right) beside a Claude Fable 5.2 run of the same prompts. No AI video model."
+        },
+        {
+          "path": "skills/astra-3d-mechanical-exploded-view/examples/side-by-side.jpg",
+          "kind": "image",
+          "caption": "Same moments, her film on top and our test below: hook, exploded stack, balance, gear train, escapement, hairspring, ending. No AI model."
+        }
+      ],
+      "examplesCredit": "Our test run of the Mechanical Watch, Exploded View playbook by Marina Sidorenko (@itsmarinasid), MIT, made by Subclip in three.js, and her own post video, shared with credit.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "astra-3d-medical-animation",
       "name": "Astra 3D medical animation playbook",
       "seoTitle": "3D Medical Animation: Beating Heart and Anatomy Animation Made with Code",

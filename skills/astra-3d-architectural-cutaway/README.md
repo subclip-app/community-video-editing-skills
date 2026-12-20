@@ -36,6 +36,7 @@ Links only. None of the channel's videos are hosted here.
 - [threejs-3d-scenes](../threejs-3d-scenes/README.md) and the blender skills ([blender-scene-from-code](../blender-scene-from-code/README.md), [blender-procedural-shot](../blender-procedural-shot/README.md)): tools for building 3D shots. This kit is a method on top: concepts, a level grid, section choreography, review gates and an honest record of what was tested.
 - [zack-d-films-ai-video](../zack-d-films-ai-video/README.md) and [fern-animation-3d-documentary](../fern-animation-3d-documentary/README.md): cutaway shots made from AI stills and clips. This playbook draws every frame with code.
 - [astra-3d-medical-animation](../astra-3d-medical-animation/README.md): Marina's playbook for 3D medical animation.
+- [astra-3d-mechanical-exploded-view](../astra-3d-mechanical-exploded-view/README.md): Marina's mechanical watch playbook. A working mechanism comes apart in an exploded view, the camera flies between the layers to the gears, escapement and hairspring, and everything reassembles.
 
 ## Files
 
