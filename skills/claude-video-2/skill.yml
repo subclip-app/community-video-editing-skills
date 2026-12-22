@@ -1,0 +1,12 @@
+slug: claude-video-2
+name: Claude Video 2.0 motion graphics
+seoTitle: "Claude Video 2.0: Make Motion Graphics Videos with Claude Code in 21 Styles"
+summary: "Pick one of 21 looks, answer a few questions, approve the stills and get a motion graphics video made in code with Claude Code."
+category: motion
+tags: [claude-video, motion-graphics, animated-explainer, product-video, claude-code, video-styles]
+cover: cover.svg
+adaptedBySubclip: false
+license: MIT
+upstream: { repo: ItsssssJack/claude-video-2, author: "Jack Roberts", license: MIT, commit: "18891e4996abb7ccc0085f2d43cef2fd7eff1dc8", syncedAt: 2026-12-23 }
+addedAt: 2026-12-23
+verbatim: [claude-video/]

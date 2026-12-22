@@ -1,0 +1,12 @@
+slug: ai-filmmaking-skills
+name: AI filmmaking skills
+seoTitle: "AI Filmmaking Skills for Claude: Script, Characters, Shot List, Acting and Final Cut"
+summary: "Eight AI filmmaking skills by Debayo that take an AI short film from one idea to a final cut, with locked characters and a shot list."
+category: workflow
+tags: [ai-filmmaking, ai-short-film, ai-movie-maker, ai-film-maker, shot-list, character-consistency, ai-acting, ai-video-prompts, seedance, claude-skills]
+cover: cover.svg
+adaptedBySubclip: false
+license: Not stated
+upstream: { url: "https://claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7", author: "Debayo (@debayo_xx)", license: Not stated, note: "Eight skills from his free AI film skills hub, copied unchanged into debayo/. His post: https://x.com/debayo_xx/status/2135299326226124868" }
+addedAt: 2026-12-23
+verbatim: [debayo/]

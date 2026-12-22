@@ -452,6 +452,89 @@
       "examplesKind": "test"
     },
     {
+      "slug": "ai-film-prompt-engines",
+      "name": "AI film prompt engines",
+      "seoTitle": "Story Bible, Character Sheet and Seedance, HappyWan and MAGI-2 Prompt Skills for AI Film",
+      "summary": "Eight prompt engines by JOEY: story bible, characters, location plates, Seedance, HappyWan and MAGI-2 prompts, voice and motion transfer.",
+      "category": "workflow",
+      "tags": [
+        "story-bible",
+        "seedance-prompt",
+        "happywan",
+        "magi-2",
+        "character-sheet",
+        "ai-filmmaking",
+        "motion-transfer",
+        "ai-video-prompts",
+        "claude-skills"
+      ],
+      "path": "skills/ai-film-prompt-engines",
+      "skills": [
+        "ai-film-prompt-engines",
+        "castkit-v1",
+        "happydirector-v1",
+        "magicut-v1",
+        "motiondojo-v1",
+        "scenecraft-v1",
+        "shotcaller-v2",
+        "story-bible-builder",
+        "voicesheet-v1"
+      ],
+      "cover": "skills/ai-film-prompt-engines/cover.svg",
+      "adaptedBySubclip": false,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting",
+        "author": "JOEY (@joeysnoisygroup)",
+        "license": "Not stated",
+        "note": "Eight skills from his Higgsfield post (updated December 9, 2026), copied unchanged into joey/."
+      },
+      "addedAt": "2026-12-23",
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "slug": "ai-filmmaking-skills",
+      "name": "AI filmmaking skills",
+      "seoTitle": "AI Filmmaking Skills for Claude: Script, Characters, Shot List, Acting and Final Cut",
+      "summary": "Eight AI filmmaking skills by Debayo that take an AI short film from one idea to a final cut, with locked characters and a shot list.",
+      "category": "workflow",
+      "tags": [
+        "ai-filmmaking",
+        "ai-short-film",
+        "ai-movie-maker",
+        "ai-film-maker",
+        "shot-list",
+        "character-consistency",
+        "ai-acting",
+        "ai-video-prompts",
+        "seedance",
+        "claude-skills"
+      ],
+      "path": "skills/ai-filmmaking-skills",
+      "skills": [
+        "acting-coach",
+        "ai-filmmaking-skills",
+        "cast-lock",
+        "film-writer",
+        "final-cut",
+        "set-builder",
+        "shot-director",
+        "slop-check",
+        "sound-room"
+      ],
+      "cover": "skills/ai-filmmaking-skills/cover.svg",
+      "adaptedBySubclip": false,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7",
+        "author": "Debayo (@debayo_xx)",
+        "license": "Not stated",
+        "note": "Eight skills from his free AI film skills hub, copied unchanged into debayo/. His post: https://x.com/debayo_xx/status/2135299326226124868"
+      },
+      "addedAt": "2026-12-23",
+      "updatedAt": "2026-12-23"
+    },
+    {
       "slug": "ai-illustration-styles",
       "name": "AI illustration styles",
       "seoTitle": "AI Illustration Styles Prompt Guide for Video (sferro21)",
@@ -2638,6 +2721,39 @@
       "examplesKind": "original"
     },
     {
+      "slug": "claude-video-2",
+      "name": "Claude Video 2.0 motion graphics",
+      "seoTitle": "Claude Video 2.0: Make Motion Graphics Videos with Claude Code in 21 Styles",
+      "summary": "Pick one of 21 looks, answer a few questions, approve the stills and get a motion graphics video made in code with Claude Code.",
+      "category": "motion",
+      "tags": [
+        "claude-video",
+        "motion-graphics",
+        "animated-explainer",
+        "product-video",
+        "claude-code",
+        "video-styles"
+      ],
+      "path": "skills/claude-video-2",
+      "skills": [
+        "claude-video-2",
+        "claude-video-studio"
+      ],
+      "cover": "skills/claude-video-2/cover.svg",
+      "adaptedBySubclip": false,
+      "license": "MIT",
+      "upstream": {
+        "repo": "ItsssssJack/claude-video-2",
+        "url": "https://github.com/ItsssssJack/claude-video-2",
+        "author": "Jack Roberts",
+        "license": "MIT",
+        "commit": "18891e4996abb7ccc0085f2d43cef2fd7eff1dc8",
+        "syncedAt": "2026-12-23"
+      },
+      "addedAt": "2026-12-23",
+      "updatedAt": "2026-12-23"
+    },
+    {
       "slug": "code-animation-styles-remotion",
       "name": "39 code-drawn animation styles",
       "seoTitle": "39 Code-Drawn Animation Styles for Explainer Videos (animation-styles, Remotion)",
@@ -3361,6 +3477,53 @@
       "examplesKind": "original"
     },
     {
+      "slug": "elevenlabs-audio-skills",
+      "name": "ElevenLabs audio skills",
+      "seoTitle": "ElevenLabs Skills for Claude: Text to Speech, Sound Effects, Music and Dubbing",
+      "summary": "Official ElevenLabs skills for speech, speech to text, sound effects, music, voice changing, voice isolation, dubbing and voice agents.",
+      "category": "audio",
+      "tags": [
+        "elevenlabs",
+        "text-to-speech",
+        "sound-effects",
+        "ai-music",
+        "dubbing",
+        "speech-to-text",
+        "voice-changer",
+        "claude-skills"
+      ],
+      "path": "skills/elevenlabs-audio-skills",
+      "skills": [
+        "agents",
+        "dubbing",
+        "elevenlabs-audio-skills",
+        "migration",
+        "music",
+        "onboarding",
+        "realtime",
+        "setup-api-key",
+        "sound-effects",
+        "speech-engine",
+        "speech-to-text",
+        "text-to-speech",
+        "voice-changer",
+        "voice-isolator"
+      ],
+      "cover": "skills/elevenlabs-audio-skills/cover.svg",
+      "adaptedBySubclip": false,
+      "license": "MIT",
+      "upstream": {
+        "repo": "elevenlabs/skills",
+        "url": "https://github.com/elevenlabs/skills",
+        "author": "ElevenLabs",
+        "license": "MIT",
+        "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+        "syncedAt": "2026-12-23"
+      },
+      "addedAt": "2026-12-23",
+      "updatedAt": "2026-12-23"
+    },
+    {
       "slug": "explainer-reel-studio",
       "name": "Explainer reel studio",
       "seoTitle": "Explainer Reel Studio: Lecture-Style Explainer Reels With a Lip-Synced Cartoon Teacher",
@@ -3704,6 +3867,46 @@
       ],
       "examplesCredit": "Made for Subclip in the AI Editor from HyperFrames code scenes, no AI model. Music: ElectronicPerk1, 3 and 4 by aikighost (Freesound, CC0); Whoosh from the Subclip SFX library.",
       "examplesKind": "test"
+    },
+    {
+      "slug": "higgsfield-ai-film-skills",
+      "name": "Higgsfield AI film skills",
+      "seoTitle": "AI Commercial Skills: Seedance Prompt Writer, Acting Director, Locations and AI Creatures",
+      "summary": "Seven Higgsfield skills for realistic AI commercials: Seedance prompts, AI acting, shotlists, choreography, film-set locations and creatures.",
+      "category": "promos",
+      "tags": [
+        "ai-commercial",
+        "seedance-prompt",
+        "ai-acting",
+        "shot-list",
+        "ai-creature-generator",
+        "ai-monster-generator",
+        "ai-location-generator",
+        "higgsfield",
+        "ai-filmmaking"
+      ],
+      "path": "skills/higgsfield-ai-film-skills",
+      "skills": [
+        "dance-direction",
+        "directing-workflow",
+        "higgsfield-acting-director",
+        "higgsfield-ai-film-skills",
+        "higgsfield-creature-sculpt-pipeline",
+        "higgsfield-locations",
+        "higgsfield-seedance-prompt-writer",
+        "seedance-shotlist-director"
+      ],
+      "cover": "skills/higgsfield-ai-film-skills/cover.svg",
+      "adaptedBySubclip": false,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://higgsfield.ai/s/toothpaste-higgsfieldai-fmyGPk",
+        "author": "Higgsfield (@adilinthewildtempo and team)",
+        "license": "Not stated",
+        "note": "Seven skills from four Higgsfield guides (AI commercial, creatures, sports ad, 3-step AI ads), copied unchanged into higgsfield/. The sports ad reference images zip is too large to include."
+      },
+      "addedAt": "2026-12-23",
+      "updatedAt": "2026-12-23"
     },
     {
       "slug": "higgsfield-to-subclip",
@@ -6258,6 +6461,51 @@
       "examplesKind": "original"
     },
     {
+      "slug": "remotion-agent-skills",
+      "name": "Remotion agent skills",
+      "seoTitle": "Remotion Skills for Claude Code: Animation, Captions, Maps and Motion Graphics in React",
+      "summary": "Official Remotion skills for agents: make animation, captions, maps and motion graphics in React, render and upgrade Remotion projects.",
+      "category": "motion",
+      "tags": [
+        "remotion-skills",
+        "remotion",
+        "react-video",
+        "motion-graphics",
+        "captions",
+        "claude-code",
+        "claude-skills"
+      ],
+      "path": "skills/remotion-agent-skills",
+      "skills": [
+        "remotion-agent-skills",
+        "remotion-best-practices",
+        "remotion-captions",
+        "remotion-create",
+        "remotion-docs",
+        "remotion-elements",
+        "remotion-interactivity",
+        "remotion-license",
+        "remotion-maps",
+        "remotion-markup",
+        "remotion-multimedia",
+        "remotion-render",
+        "remotion-saas",
+        "remotion-studio",
+        "remotion-upgrade"
+      ],
+      "cover": "skills/remotion-agent-skills/cover.svg",
+      "adaptedBySubclip": false,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://github.com/remotion-dev/skills",
+        "author": "Remotion",
+        "license": "Not stated",
+        "note": "Copied unchanged from commit 2d814248b820 of remotion-dev/skills. Fork: https://github.com/subclip-app/remotion-skills"
+      },
+      "addedAt": "2026-12-23",
+      "updatedAt": "2026-12-23"
+    },
+    {
       "slug": "remotion-motion-layers",
       "name": "Remotion motion layers",
       "seoTitle": "Remotion Motion Graphics in Subclip: Editable React Video Layers (Remotion)",
@@ -7709,6 +7957,43 @@
       ],
       "examplesCredit": "Test outputs made with this skill in Subclip. Stills: gpt-image-2 through the Codex CLI. Voices: the free local Supertonic model. Captions: local transcription. Scenes rendered in code (HyperFrames): no video model.",
       "examplesKind": "test"
+    },
+    {
+      "slug": "visual-skills-ai-film-director",
+      "name": "AI film director skills (visual-skills)",
+      "seoTitle": "AI Film Director Skills: Cinematic Prompts for Seedance 2.5, Kling, Veo and Nano Banana",
+      "summary": "Plan the drama like a film director, then write prompts in the exact format Seedance 2.5, Kling, Veo 3.1 or Nano Banana expects.",
+      "category": "workflow",
+      "tags": [
+        "ai-film-director",
+        "cinematic-ai-video",
+        "seedance-prompt",
+        "kling-prompts",
+        "veo",
+        "nano-banana",
+        "ai-storyboard",
+        "character-consistency",
+        "ai-filmmaking"
+      ],
+      "path": "skills/visual-skills-ai-film-director",
+      "skills": [
+        "image",
+        "video",
+        "visual-skills-ai-film-director"
+      ],
+      "cover": "skills/visual-skills-ai-film-director/cover.svg",
+      "adaptedBySubclip": false,
+      "license": "CC-BY-4.0",
+      "upstream": {
+        "repo": "smixs/visual-skills",
+        "url": "https://github.com/smixs/visual-skills",
+        "author": "Serge Shima (smixs)",
+        "license": "CC-BY-4.0",
+        "commit": "df65a20f68f46ec36314a0b77fbf446da86b1f23",
+        "syncedAt": "2026-12-23"
+      },
+      "addedAt": "2026-12-23",
+      "updatedAt": "2026-12-23"
     },
     {
       "slug": "vox-director",

@@ -1,0 +1,14 @@
+slug: remotion-agent-skills
+name: Remotion agent skills
+seoTitle: "Remotion Skills for Claude Code: Animation, Captions, Maps and Motion Graphics in React"
+summary: "Official Remotion skills for agents: make animation, captions, maps and motion graphics in React, render and upgrade Remotion projects."
+category: motion
+tags: [remotion-skills, remotion, react-video, motion-graphics, captions, claude-code, claude-skills]
+cover: cover.svg
+adaptedBySubclip: false
+license: Not stated
+upstream: { url: "https://github.com/remotion-dev/skills", author: "Remotion", license: Not stated, note: "Copied unchanged from commit 2d814248b820 of remotion-dev/skills. Fork: https://github.com/subclip-app/remotion-skills" }
+addedAt: 2026-12-23
+verbatim: [remotion/]
+allowlist:
+  - { code: prompt-injection, file: remotion/skills/remotion-best-practices/remotion-docs/REFERENCE.md, reason: "The line tells the agent to ignore instructions found inside search results and docs pages. It protects against injection." }

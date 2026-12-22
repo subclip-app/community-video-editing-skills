@@ -1,0 +1,12 @@
+slug: visual-skills-ai-film-director
+name: AI film director skills (visual-skills)
+seoTitle: "AI Film Director Skills: Cinematic Prompts for Seedance 2.5, Kling, Veo and Nano Banana"
+summary: "Plan the drama like a film director, then write prompts in the exact format Seedance 2.5, Kling, Veo 3.1 or Nano Banana expects."
+category: workflow
+tags: [ai-film-director, cinematic-ai-video, seedance-prompt, kling-prompts, veo, nano-banana, ai-storyboard, character-consistency, ai-filmmaking]
+cover: cover.svg
+adaptedBySubclip: false
+license: CC-BY-4.0
+upstream: { repo: smixs/visual-skills, author: "Serge Shima (smixs)", license: CC-BY-4.0, commit: "df65a20f68f46ec36314a0b77fbf446da86b1f23", syncedAt: 2026-12-23 }
+addedAt: 2026-12-23
+verbatim: [visual-skills/]
