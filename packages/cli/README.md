@@ -1,7 +1,7 @@
 # @subclip/community-skills
 
-Install community video editing skills for Claude Code, Codex, Cursor and other agents with one command.
-No need to open each skill page and install it by hand.
+The best video editing skills for AI agents, in the largest community library: 120 skills for Claude Code, Codex, Cursor and other agents, installed with one command.
+Captions, motion graphics, AI video prompts, Blender and 3D, anime styles, explainers, shorts and more. No need to open each skill page and install it by hand.
 
 Browse every skill with previews: [subclip.app/agent-skills/community](https://www.subclip.app/agent-skills/community).
 Source: [subclip-app/community-video-editing-skills](https://github.com/subclip-app/community-video-editing-skills).
