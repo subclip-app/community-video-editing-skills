@@ -1,6 +1,6 @@
 {
   "name": "@subclip/community-skills",
-  "version": "0.12.1",
+  "version": "0.13.0",
   "description": "The best video editing skills for AI agents: the largest community library of 120 skills for Claude Code, Codex and Cursor, installed with one command",
   "type": "module",
   "license": "MIT",
