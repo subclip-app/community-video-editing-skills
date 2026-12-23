@@ -4,9 +4,16 @@ seoTitle: "AI Commercial Skills: Seedance Prompt Writer, Acting Director, Locati
 summary: "Seven Higgsfield skills for realistic AI commercials: Seedance prompts, AI acting, shotlists, choreography, film-set locations and creatures."
 category: promos
 tags: [ai-commercial, seedance-prompt, ai-acting, shot-list, ai-creature-generator, ai-monster-generator, ai-location-generator, higgsfield, ai-filmmaking]
-cover: cover.svg
+cover: cover.jpg
+preview: preview.mp4
 adaptedBySubclip: false
 license: Not stated
 upstream: { url: "https://higgsfield.ai/s/toothpaste-higgsfieldai-fmyGPk", author: "Higgsfield (@adilinthewildtempo and team)", license: Not stated, note: "Seven skills from four Higgsfield guides (AI commercial, creatures, sports ad, 3-step AI ads), copied unchanged into higgsfield/. The sports ad reference images zip is too large to include." }
 addedAt: 2026-12-23
 verbatim: [higgsfield/]
+examples:
+  - file: examples/thermos-dawn-pier-test.mp4
+    caption: "Test output: the Seedance Prompt Writer drafts a thermos ad prompt, then one 5 s shot with sound from Seedance 2.6 Flash, 720p."
+  - file: examples/thermos-dawn-pier-test-sheet.jpg
+    caption: "Our test, one frame per second: the prompt typing in block by block, then the pour, the steam and the smile."
+examplesCredit: "Our test, hero and cover were made by Subclip: prompt written with Higgsfield's Seedance Prompt Writer, shot by Seedance 2.6 Flash. Typing sound: grcekh on Freesound, CC0."

@@ -19,6 +19,11 @@ Seven directing skills from Higgsfield guides, copied unchanged in [higgsfield/]
 
 Open the skill that fits the job and follow it exactly. Ask the creator for anything it needs before you spend credits.
 
+## Reference
+
+- `examples/thermos-dawn-pier-test.mp4`: our own run. The Seedance Prompt Writer turned a fresh brief (a thermos ad, an old fisherman on a misty pier at dawn) into one prompt, shown typing in, then the 5 s shot with sound it made in Seedance 2.6 Flash, 720p. Full prompt: [our-test/thermos-dawn-pier-prompt.md](our-test/thermos-dawn-pier-prompt.md).
+- `examples/thermos-dawn-pier-test-sheet.jpg`: our test, one frame per second.
+
 ## In Subclip
 
 Read [SUBCLIP.md](SUBCLIP.md). The skills mention Higgsfield tools such as Cinema Studio and its MCP. In Subclip, generate with the same models (Seedance 2.5, Kling, Nano Banana, GPT Image) through `generate_ai_media` instead, and skip any step that asks to connect Higgsfield.

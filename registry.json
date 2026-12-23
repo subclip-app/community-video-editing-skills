@@ -4069,7 +4069,8 @@
         "higgsfield-seedance-prompt-writer",
         "seedance-shotlist-director"
       ],
-      "cover": "skills/higgsfield-ai-film-skills/cover.svg",
+      "cover": "skills/higgsfield-ai-film-skills/cover.jpg",
+      "preview": "skills/higgsfield-ai-film-skills/preview.mp4",
       "adaptedBySubclip": false,
       "license": "Not stated",
       "upstream": {
@@ -4079,7 +4080,21 @@
         "note": "Seven skills from four Higgsfield guides (AI commercial, creatures, sports ad, 3-step AI ads), copied unchanged into higgsfield/. The sports ad reference images zip is too large to include."
       },
       "addedAt": "2026-12-23",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-23",
+      "examples": [
+        {
+          "path": "skills/higgsfield-ai-film-skills/examples/thermos-dawn-pier-test.mp4",
+          "kind": "video",
+          "caption": "Test output: the Seedance Prompt Writer drafts a thermos ad prompt, then one 5 s shot with sound from Seedance 2.6 Flash, 720p."
+        },
+        {
+          "path": "skills/higgsfield-ai-film-skills/examples/thermos-dawn-pier-test-sheet.jpg",
+          "kind": "image",
+          "caption": "Our test, one frame per second: the prompt typing in block by block, then the pour, the steam and the smile."
+        }
+      ],
+      "examplesCredit": "Our test, hero and cover were made by Subclip: prompt written with Higgsfield's Seedance Prompt Writer, shot by Seedance 2.6 Flash. Typing sound: grcekh on Freesound, CC0.",
+      "examplesKind": "original"
     },
     {
       "slug": "higgsfield-to-subclip",

@@ -885,7 +885,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/higgsfield-ai-film-skills"><img src="skills/higgsfield-ai-film-skills/cover.svg" alt="Higgsfield AI film skills preview" width="100%"></a><br>
+<a href="skills/higgsfield-ai-film-skills"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/higgsfield-ai-film-skills.gif?v=2" alt="Higgsfield AI film skills preview" width="100%"></a><br>
 <h4><a href="skills/higgsfield-ai-film-skills">Higgsfield AI film skills</a></h4>
 <sub>Seven Higgsfield skills for realistic AI commercials: Seedance prompts, AI acting, shotlists, choreography, film-set locations and creatures.</sub><br>
 <sub>Adapted from <a href="https://higgsfield.ai/s/toothpaste-higgsfieldai-fmyGPk">higgsfield.ai/s/toothpaste-higgsfieldai-fmyGPk</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/higgsfield-ai-film-skills">View on subclip.app</a></sub>
