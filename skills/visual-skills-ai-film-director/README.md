@@ -29,5 +29,18 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 - `SKILL.md`: picks the right skill for the job and explains how to run it in Subclip.
 - `SUBCLIP.md`: written by Subclip, the steps to generate, cut and export with the models the skills name.
 - `visual-skills/`: the original repository files, unchanged.
+- `our-test/`: the direction and full prompt from our test run, written with the video skill.
 
 No API keys are needed inside Subclip, and the agent quotes credits before any generation.
+
+<!-- examples:start -->
+
+## Examples
+
+<p align="center"><a href="examples/night-market-last-order-test.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/visual-skills-ai-film-director/night-market-last-order-test.gif?v=2" alt="Test output: the video skill plans five anchors and a 3-shot timeline, then Seedance 2.6 Flash makes the 5 s clip with sound, 720p." width="480"></a><br><sub>Test output: the video skill plans five anchors and a 3-shot timeline, then Seedance 2.6 Flash makes the 5 s clip with sound, 720p. <a href="examples/night-market-last-order-test.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/night-market-last-order-test-sheet.jpg" alt="Our test, one frame per second: the direction typing in, then the wok, the flame burst on his visor and the hand-off." width="720"><br><sub>Our test, one frame per second: the direction typing in, then the wok, the flame burst on his visor and the hand-off.</sub></p>
+
+<p align="center"><sub>Our test, hero and cover were made by Subclip: direction and prompt written with Serge Shima's Visual Skills Video, clip by Seedance 2.6 Flash. Typing sound: grcekh on Freesound, CC0.</sub></p>
+
+<!-- examples:end -->

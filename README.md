@@ -989,7 +989,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://github.com/JuneYaooo/rea-video">JuneYaooo/rea-video</a> &nbsp;|&nbsp; Apache-2.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/video-breakdown-remake">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="skills/visual-skills-ai-film-director"><img src="skills/visual-skills-ai-film-director/cover.svg" alt="AI film director skills (visual-skills) preview" width="100%"></a><br>
+<a href="skills/visual-skills-ai-film-director"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/visual-skills-ai-film-director.gif?v=2" alt="AI film director skills (visual-skills) preview" width="100%"></a><br>
 <h4><a href="skills/visual-skills-ai-film-director">AI film director skills (visual-skills)</a></h4>
 <sub>Plan the drama like a film director, then write prompts in the exact format Seedance 2.5, Kling, Veo 3.1 or Nano Banana expects.</sub><br>
 <sub>Adapted from <a href="https://github.com/smixs/visual-skills">smixs/visual-skills</a> &nbsp;|&nbsp; CC-BY-4.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/visual-skills-ai-film-director">View on subclip.app</a></sub>

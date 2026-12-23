@@ -14,6 +14,11 @@ Two skills that make AI video look directed: the video skill plans the drama fir
 
 Open the skill that fits the job and follow it exactly. Ask the creator for anything it needs before you spend credits.
 
+## Reference
+
+- `examples/night-market-last-order-test.mp4`: our own run. The Visual Skills Video skill directed a fresh brief (the last order at a rainy night market): five anchors, scene formula, a 3-shot Seedance timeline, the non-progressive test and peak-end, shown typing in, then the 5 s clip with sound it made in Seedance 2.6 Flash, 720p. Full direction and prompt: [our-test/night-market-last-order-prompt.md](our-test/night-market-last-order-prompt.md).
+- `examples/night-market-last-order-test-sheet.jpg`: our test, one frame per second.
+
 ## In Subclip
 
 Read [SUBCLIP.md](SUBCLIP.md).

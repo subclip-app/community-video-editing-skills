@@ -8355,7 +8355,8 @@
         "video",
         "visual-skills-ai-film-director"
       ],
-      "cover": "skills/visual-skills-ai-film-director/cover.svg",
+      "cover": "skills/visual-skills-ai-film-director/cover.jpg",
+      "preview": "skills/visual-skills-ai-film-director/preview.mp4",
       "adaptedBySubclip": false,
       "license": "CC-BY-4.0",
       "upstream": {
@@ -8367,7 +8368,21 @@
         "syncedAt": "2026-12-23"
       },
       "addedAt": "2026-12-23",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-23",
+      "examples": [
+        {
+          "path": "skills/visual-skills-ai-film-director/examples/night-market-last-order-test.mp4",
+          "kind": "video",
+          "caption": "Test output: the video skill plans five anchors and a 3-shot timeline, then Seedance 2.6 Flash makes the 5 s clip with sound, 720p."
+        },
+        {
+          "path": "skills/visual-skills-ai-film-director/examples/night-market-last-order-test-sheet.jpg",
+          "kind": "image",
+          "caption": "Our test, one frame per second: the direction typing in, then the wok, the flame burst on his visor and the hand-off."
+        }
+      ],
+      "examplesCredit": "Our test, hero and cover were made by Subclip: direction and prompt written with Serge Shima's Visual Skills Video, clip by Seedance 2.6 Flash. Typing sound: grcekh on Freesound, CC0.",
+      "examplesKind": "original"
     },
     {
       "slug": "vox-director",
