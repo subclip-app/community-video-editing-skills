@@ -31,4 +31,8 @@ Starter routes from the original hub:
 - AI commercial: Film Writer, Set Builder, Shot Director, Slop Check, Final Cut.
 - Fix my clips: Slop Check, Final Cut, Sound Room.
 
+## Reference
+
+Our own test run on a new idea (an old clockmaker listens to the last clock he will fix): Film Writer's spine and film sheet, Shot Director's locks, shot table and prompt, and Acting Coach's performance block are in [TEST-RUN.md](TEST-RUN.md); the edited result with the prompt on screen and the 5 s Seedance 2.6 Flash shot is [examples/test-shot-director-last-tick.mp4](examples/test-shot-director-last-tick.mp4). Use it as a model of the output, not as a story to copy.
+
 Original skills: [AI film skills hub](https://claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7) by Debayo ([@debayo_xx](https://x.com/debayo_xx)), license not stated, copied unchanged with credit.

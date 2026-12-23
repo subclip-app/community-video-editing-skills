@@ -32,10 +32,27 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 - "Use Shot Director. Turn this scene into six shots for Seedance 2.5."
 - "Use Slop Check on these clips. Be harsh."
 
+## Our test run
+
+We ran Film Writer, Shot Director and Acting Coach on a new idea, an old clockmaker listening to the last clock he will fix, and sent the shot prompt unchanged to Seedance 2.6 Flash in Subclip. Every step is in [TEST-RUN.md](TEST-RUN.md); the result is [examples/test-shot-director-last-tick.mp4](examples/test-shot-director-last-tick.mp4).
+
 ## What is inside
 
 - `SKILL.md`: picks the right skill for the job and explains how to run it in Subclip.
 - `SUBCLIP.md`: written by Subclip, the steps to generate, cut and export with the models the skills name.
+- `TEST-RUN.md`: written by Subclip, our test run with the spine, locks, shot table and prompt.
 - `debayo/`: the eight skills, unchanged.
 
 No API keys are needed inside Subclip, and the agent quotes credits before any generation.
+
+<!-- examples:start -->
+
+## Examples
+
+<p align="center"><a href="examples/test-shot-director-last-tick.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-filmmaking-skills/test-shot-director-last-tick.gif?v=2" alt="Test output: a new idea through Film Writer, Shot Director and Acting Coach, the prompt on screen, then the Seedance 2.6 Flash shot." width="480"></a><br><sub>Test output: a new idea through Film Writer, Shot Director and Acting Coach, the prompt on screen, then the Seedance 2.6 Flash shot. <a href="examples/test-shot-director-last-tick.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/test-shot-director-contact-sheet.jpg" alt="Test output: one frame a second, from the spine and shot prompt to the clock at his ear. Model: Seedance 2.6 Flash." width="720"><br><sub>Test output: one frame a second, from the spine and shot prompt to the clock at his ear. Model: Seedance 2.6 Flash.</sub></p>
+
+<p align="center"><sub>Our own test of Debayo's Film Writer, Shot Director and Acting Coach on a new idea: one 720p shot from Seedance 2.6 Flash, edited in Subclip with a Subclip typing sound.</sub></p>
+
+<!-- examples:end -->

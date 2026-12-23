@@ -537,7 +537,8 @@
         "slop-check",
         "sound-room"
       ],
-      "cover": "skills/ai-filmmaking-skills/cover.svg",
+      "cover": "skills/ai-filmmaking-skills/cover.jpg",
+      "preview": "skills/ai-filmmaking-skills/preview.mp4",
       "adaptedBySubclip": false,
       "license": "Not stated",
       "upstream": {
@@ -547,7 +548,21 @@
         "note": "Eight skills from his free AI film skills hub, copied unchanged into debayo/. His post: https://x.com/debayo_xx/status/2135299326226124868"
       },
       "addedAt": "2026-12-23",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-23",
+      "examples": [
+        {
+          "path": "skills/ai-filmmaking-skills/examples/test-shot-director-last-tick.mp4",
+          "kind": "video",
+          "caption": "Test output: a new idea through Film Writer, Shot Director and Acting Coach, the prompt on screen, then the Seedance 2.6 Flash shot."
+        },
+        {
+          "path": "skills/ai-filmmaking-skills/examples/test-shot-director-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Test output: one frame a second, from the spine and shot prompt to the clock at his ear. Model: Seedance 2.6 Flash."
+        }
+      ],
+      "examplesCredit": "Our own test of Debayo's Film Writer, Shot Director and Acting Coach on a new idea: one 720p shot from Seedance 2.6 Flash, edited in Subclip with a Subclip typing sound.",
+      "examplesKind": "original"
     },
     {
       "slug": "ai-illustration-styles",

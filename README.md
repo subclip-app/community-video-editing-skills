@@ -955,7 +955,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/ai-filmmaking-skills"><img src="skills/ai-filmmaking-skills/cover.svg" alt="AI filmmaking skills preview" width="100%"></a><br>
+<a href="skills/ai-filmmaking-skills"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-filmmaking-skills.gif?v=2" alt="AI filmmaking skills preview" width="100%"></a><br>
 <h4><a href="skills/ai-filmmaking-skills">AI filmmaking skills</a></h4>
 <sub>Eight AI filmmaking skills by Debayo that take an AI short film from one idea to a final cut, with locked characters and a shot list.</sub><br>
 <sub>Adapted from <a href="https://claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7">claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ai-filmmaking-skills">View on subclip.app</a></sub>
