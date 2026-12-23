@@ -24,4 +24,8 @@ Open the skill that fits the job and follow it exactly. Ask the creator for anyt
 
 Read [SUBCLIP.md](SUBCLIP.md). Subclip runs Seedance 2.5, HappyWan and MAGI-2 directly, so the prompts these engines write can be generated in the same project. Motiondojo writes for Higgsfield Genjutsu, which Subclip does not offer: use its prompts with a video model that takes a motion reference video, and say so.
 
+## Reference
+
+Our own test run of Shotcaller v2 on a new story (a street cook tossing noodles through a flame in the rain): the story, pre-prompt check and full prompt are in [TEST-RUN.md](TEST-RUN.md); the edited result with the prompt on screen and the 5 s Seedance 2.6 Flash shot is [examples/test-shotcaller-rain-wok.mp4](examples/test-shotcaller-rain-wok.mp4). Use it as a model of the output, not as a story to copy.
+
 Original skills: [All My Claude Skills for Better Prompting](https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting) by JOEY ([@joeysnoisygroup](https://higgsfield.ai/@joeysnoisygroup)), license not stated, copied unchanged with credit.

@@ -32,10 +32,27 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 - "Use Happydirector. A car chase through a red sandstorm ends at a cliff."
 - "Use Castkit. Build a character sheet for the lead from this photo."
 
+## Our test run
+
+We ran Shotcaller v2 on a new story, a street cook tossing noodles through a flame in the rain, and sent its prompt unchanged to Seedance 2.6 Flash in Subclip. The story, pre-prompt check and full prompt are in [TEST-RUN.md](TEST-RUN.md); the result is [examples/test-shotcaller-rain-wok.mp4](examples/test-shotcaller-rain-wok.mp4).
+
 ## What is inside
 
 - `SKILL.md`: picks the right skill for the job and explains how to run it in Subclip.
 - `SUBCLIP.md`: written by Subclip, the steps to generate, cut and export with the models the skills name.
+- `TEST-RUN.md`: written by Subclip, our Shotcaller v2 test run with the full prompt.
 - `joey/`: the eight skills, unchanged. Motiondojo came as a single SKILL.md file and sits in its own folder.
 
 No API keys are needed inside Subclip, and the agent quotes credits before any generation.
+
+<!-- examples:start -->
+
+## Examples
+
+<p align="center"><a href="examples/test-shotcaller-rain-wok.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-film-prompt-engines/test-shotcaller-rain-wok.gif?v=2" alt="Test output: a fresh story run through Shotcaller v2, its prompt on screen, then the 5 s shot from Seedance 2.6 Flash with its own sound." width="480"></a><br><sub>Test output: a fresh story run through Shotcaller v2, its prompt on screen, then the 5 s shot from Seedance 2.6 Flash with its own sound. <a href="examples/test-shotcaller-rain-wok.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/test-shotcaller-contact-sheet.jpg" alt="Test output: one frame a second, from the story and pre-prompt check to the flame toss. Model: Seedance 2.6 Flash." width="720"><br><sub>Test output: one frame a second, from the story and pre-prompt check to the flame toss. Model: Seedance 2.6 Flash.</sub></p>
+
+<p align="center"><sub>Our own test of JOEY's Shotcaller v2 on a new story: prompt written by the skill, one 720p shot from Seedance 2.6 Flash, edited in Subclip with a Subclip typing sound.</sub></p>
+
+<!-- examples:end -->

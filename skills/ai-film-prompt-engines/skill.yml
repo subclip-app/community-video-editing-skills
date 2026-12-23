@@ -4,9 +4,16 @@ seoTitle: "Story Bible, Character Sheet and Seedance, HappyWan and MAGI-2 Prompt
 summary: "Eight prompt engines by JOEY: story bible, characters, location plates, Seedance, HappyWan and MAGI-2 prompts, voice and motion transfer."
 category: workflow
 tags: [story-bible, seedance-prompt, happywan, magi-2, character-sheet, ai-filmmaking, motion-transfer, ai-video-prompts, claude-skills]
-cover: cover.svg
+cover: cover.jpg
+preview: preview.mp4
 adaptedBySubclip: false
 license: Not stated
 upstream: { url: "https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting", author: "JOEY (@joeysnoisygroup)", license: Not stated, note: "Eight skills from his Higgsfield post (updated December 9, 2026), copied unchanged into joey/." }
 addedAt: 2026-12-23
 verbatim: [joey/]
+examples:
+  - file: examples/test-shotcaller-rain-wok.mp4
+    caption: "Test output: a fresh story run through Shotcaller v2, its prompt on screen, then the 5 s shot from Seedance 2.6 Flash with its own sound."
+  - file: examples/test-shotcaller-contact-sheet.jpg
+    caption: "Test output: one frame a second, from the story and pre-prompt check to the flame toss. Model: Seedance 2.6 Flash."
+examplesCredit: "Our own test of JOEY's Shotcaller v2 on a new story: prompt written by the skill, one 720p shot from Seedance 2.6 Flash, edited in Subclip with a Subclip typing sound."

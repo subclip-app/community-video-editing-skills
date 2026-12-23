@@ -480,7 +480,8 @@
         "story-bible-builder",
         "voicesheet-v1"
       ],
-      "cover": "skills/ai-film-prompt-engines/cover.svg",
+      "cover": "skills/ai-film-prompt-engines/cover.jpg",
+      "preview": "skills/ai-film-prompt-engines/preview.mp4",
       "adaptedBySubclip": false,
       "license": "Not stated",
       "upstream": {
@@ -490,7 +491,21 @@
         "note": "Eight skills from his Higgsfield post (updated December 9, 2026), copied unchanged into joey/."
       },
       "addedAt": "2026-12-23",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-23",
+      "examples": [
+        {
+          "path": "skills/ai-film-prompt-engines/examples/test-shotcaller-rain-wok.mp4",
+          "kind": "video",
+          "caption": "Test output: a fresh story run through Shotcaller v2, its prompt on screen, then the 5 s shot from Seedance 2.6 Flash with its own sound."
+        },
+        {
+          "path": "skills/ai-film-prompt-engines/examples/test-shotcaller-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Test output: one frame a second, from the story and pre-prompt check to the flame toss. Model: Seedance 2.6 Flash."
+        }
+      ],
+      "examplesCredit": "Our own test of JOEY's Shotcaller v2 on a new story: prompt written by the skill, one 720p shot from Seedance 2.6 Flash, edited in Subclip with a Subclip typing sound.",
+      "examplesKind": "original"
     },
     {
       "slug": "ai-filmmaking-skills",

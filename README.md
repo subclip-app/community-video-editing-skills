@@ -947,7 +947,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://github.com/nextwork-projects/ai-video-editor-cooked">nextwork-projects/ai-video-editor-cooked</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ai-video-editor-cooked">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="skills/ai-film-prompt-engines"><img src="skills/ai-film-prompt-engines/cover.svg" alt="AI film prompt engines preview" width="100%"></a><br>
+<a href="skills/ai-film-prompt-engines"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ai-film-prompt-engines.gif?v=2" alt="AI film prompt engines preview" width="100%"></a><br>
 <h4><a href="skills/ai-film-prompt-engines">AI film prompt engines</a></h4>
 <sub>Eight prompt engines by JOEY: story bible, characters, location plates, Seedance, HappyWan and MAGI-2 prompts, voice and motion transfer.</sub><br>
 <sub>Adapted from <a href="https://higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting">higgsfield.ai/@joeysnoisygroup/blogs/all-my-claude-skills-for-better-prompting</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ai-film-prompt-engines">View on subclip.app</a></sub>
