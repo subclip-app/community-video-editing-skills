@@ -1,0 +1,39 @@
+slug: blender-ai-scene-builder
+name: Blender AI scene builder
+seoTitle: "Blender AI Scene Builder: Claude and Codex Skill for Editable Blender Scenes, Camera Push-Ins and Vortex Animation"
+summary: "Brandon Lerry's Blender AI skill: an agent builds an editable 3D room in stages, from blockout and props to lighting, a push-in and a tornado vortex."
+category: 3d
+tags: [blender, blender-ai, claude-blender, blender-skill, blender-ai-assistant, 3d-bedroom, blender-camera-animation, vortex-animation, tripo, viewport-recording]
+cover: cover.svg
+preview: preview.mp4
+adaptedBySubclip: false
+license: Not stated
+upstream: { url: "https://brandonlerry.beehiiv.com/products/free-blender-bedroom-scene-prompts", author: "Brandon Lerry (@lunchbqx)", license: Not stated, note: "AI Scene Builder skill, master prompt and stage prompts from his free kit, shown in https://www.youtube.com/watch?v=ZhdPQUFc2Ts. Copied unchanged into lerry/." }
+addedAt: 2026-12-24
+verbatim: [lerry/]
+examples:
+  - file: examples/lerry-reference-bedroom.jpg
+    caption: "From the creator's kit: the finished bedroom render his skill uses as its visual target."
+  - file: examples/lerry-prop-soccer-ball.jpg
+    caption: "From the creator's kit: a worn soccer ball prop image, made to turn into a 3D model with Tripo."
+  - file: examples/lerry-prop-nightstand.jpg
+    caption: "From the creator's kit: a nightstand prop image for image to 3D."
+  - file: examples/lerry-prop-mouse.jpg
+    caption: "From the creator's kit: a beige computer mouse prop image for image to 3D."
+  - file: examples/lerry-prop-baseball-trophy.jpg
+    caption: "From the creator's kit: a baseball trophy prop image for image to 3D."
+  - file: examples/test-blockout.jpg
+    caption: "Test output: the blockout from his create_blockout.py helper, run unchanged on Blender 5.3."
+  - file: examples/test-furnished.jpg
+    caption: "Test output: the bedroom furnished and lit with his guides, one Cycles preview still, generic posters."
+  - file: examples/test-pushin.mp4
+    caption: "Test output: slow doorway push-in with a glance toward the desk and TV, captured from the Blender viewport."
+  - file: examples/test-vortex.mp4
+    caption: "Test output: the vortex on his 10 s timing: form, orbit, freeze, release, settle. Keyed motion, not physics."
+  - file: examples/test-steps.mp4
+    caption: "Test output: the four stages in order, blockout to vortex, edited in Subclip."
+examplesCredit: "Images named lerry- are from Brandon Lerry's free Blender bedroom kit. Our own test outputs made with his skill in Blender 5.3: viewport captures at 1280x720 and 24 fps, no rendered animation frames, edited in Subclip; silent."
+examplesKind: test
+allowlist:
+  - code: external-provider
+    reason: The word openai comes from the creator's unchanged agents/openai.yaml, Codex app metadata for his skill. The skill calls no outside AI service; Tripo is optional and only with the creator's own account.

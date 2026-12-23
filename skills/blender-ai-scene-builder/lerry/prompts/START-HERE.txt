@@ -1,0 +1,12 @@
+AI SCENE BUILDER — QUICK START
+
+1. Open AI-Scene-Builder-Master-Prompt.txt and copy the whole prompt into a new conversation with your AI assistant.
+2. Choose "Build a nostalgic bedroom scene" or "Build my own scene."
+3. For the bedroom example, attach Bedroom-Reference.png in that same conversation. The prompt also includes a written brief, so the image is optional.
+4. Start with a blockout and one preview still. Add animation or effects after the room looks right.
+
+Use an assistant with a working Blender connection, or one that can write Blender scripts you run yourself. A prompt alone does not install tools or give a text-only assistant control of your computer. Have Blender installed; the assistant should check your version and available tools before starting. Tripo and Unreal are optional and require their own setup if you choose them.
+
+AI-Scene-Builder.html is the readable edition with a Copy Prompt button. Keep it beside Bedroom-Reference.png when opening it locally.
+
+This small download contains the prompt and reference image. The editable Blender and Unreal projects are separate downloads in the shared folder. Results will vary with your choices, tools, and revisions.

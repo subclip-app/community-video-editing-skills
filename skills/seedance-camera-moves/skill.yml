@@ -1,0 +1,42 @@
+slug: seedance-camera-moves
+name: Seedance camera moves
+seoTitle: "6 Camera Moves for AI Video: Tilt, Pan, Dolly Shot, Tracking Shot, Orbit and Pull Back Seedance Prompts"
+summary: "Andy Han's six camera moves for AI video with the exact Seedance prompts: tilt, pan, dolly in, tracking, orbit and pull back, blocked in Blender first."
+category: workflow
+tags: [camera-movements, camera-moves, seedance-prompts, dolly-shot, tracking-shot, pan-shot, tilt-shot, orbit-shot, pull-back, blender-blocking, ai-filmmaking]
+cover: cover.svg
+adaptedBySubclip: false
+license: Not stated
+upstream: { url: "https://www.instagram.com/reels/DhPe7qlxyEE/", author: "Andy Han (@andyhan.ai)", license: Not stated, note: "Free guide 6 Camera Moves (PDF) shared with the reel. Copied unchanged into andyhan/, the PDF and its extracted text." }
+addedAt: 2026-12-24
+verbatim: [andyhan/]
+examples:
+  - file: examples/andyhan-1-tilt-blender-blocking.mp4
+    caption: "From the creator's reel: tilt, blocked in Blender. The camera stays put and tilts from the boots up to the face."
+  - file: examples/andyhan-1-tilt-seedance.mp4
+    caption: "From the creator's reel: tilt shot from Prompt 1 by Andy Han, Seedance 2.6 on Higgsfield. Work boots, a gift envelope, then his face."
+  - file: examples/andyhan-2-pan-blender-blocking.mp4
+    caption: "From the creator's reel: pan, blocked in Blender. The camera turns from her to the empty chair."
+  - file: examples/andyhan-2-pan-seedance.mp4
+    caption: "From the creator's reel: pan shot from Prompt 2 by Andy Han, Seedance 2.6 on Higgsfield. Breakfast, then a firefighter's jacket."
+  - file: examples/andyhan-3-dolly-in-blender-blocking.mp4
+    caption: "From the creator's reel: dolly in, blocked in Blender. The camera travels down the long table."
+  - file: examples/andyhan-3-dolly-in-seedance.mp4
+    caption: "From the creator's reel: dolly shot from Prompt 3 by Andy Han, Seedance 2.6 on Higgsfield. A loud dinner ends on one face in tears."
+  - file: examples/andyhan-4-tracking-blender-blocking.mp4
+    caption: "From the creator's reel: tracking, blocked in Blender. The camera runs beside him down the corridor."
+  - file: examples/andyhan-4-tracking-seedance.mp4
+    caption: "From the creator's reel: tracking shot from Prompt 4 by Andy Han, Seedance 2.6 on Higgsfield. A graduate races a hospital bed."
+  - file: examples/andyhan-5-orbit-blender-blocking.mp4
+    caption: "From the creator's reel: orbit, blocked in Blender. A half circle from behind her to the front."
+  - file: examples/andyhan-5-orbit-seedance.mp4
+    caption: "From the creator's reel: orbit shot from Prompt 5 by Andy Han, Seedance 2.6 on Higgsfield. The circle reveals the life vest she holds."
+  - file: examples/andyhan-6-pull-back-blender-blocking.mp4
+    caption: "From the creator's reel: pull back, blocked in Blender. The camera backs straight down the aisle."
+  - file: examples/andyhan-6-pull-back-seedance.mp4
+    caption: "From the creator's reel: pull back from Prompt 6 by Andy Han, Seedance 2.6 on Higgsfield. The groom smiles, then the dropped bouquet."
+examplesCredit: "Cut from Andy Han's reel https://www.instagram.com/reels/DhPe7qlxyEE/ (guide: https://drive.google.com/file/d/1z_PjeAduHK21Q503Z-6EsJ0wnfk6d8z0/view). Made by him with Seedance 2.6 on Higgsfield; the platform badge is covered by our Community Skills card."
+examplesKind: original
+allowlist:
+  - code: external-provider
+    reason: Higgsfield, Seedance and Seedream name the creator's original tools in his unchanged guide. SUBCLIP.md runs the shots with Subclip's own list_ai_models catalog and calls no outside provider.

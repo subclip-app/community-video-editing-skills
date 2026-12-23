@@ -1,0 +1,13 @@
+License: not stated
+
+The guide in the andyhan/ folder ("6 Camera Moves", PDF and its extracted text) was written
+by Andy Han (https://www.instagram.com/andyhan.ai/) and shared for free with his reel
+https://www.instagram.com/reels/DhPe7qlxyEE/
+
+The creator did not attach a license. The guide is copied here unchanged, with credit and
+a link to the original, so creators can find it in one place. The example clips in
+examples/ whose names start with andyhan- are cut from his reel. All rights stay with the
+creator. If you are the creator and want them changed or removed, open an issue at
+https://github.com/subclip-app/community-video-editing-skills/issues and we will act on it.
+
+The files Subclip wrote around them (SKILL.md, SUBCLIP.md, README.md, cover.svg) are MIT.

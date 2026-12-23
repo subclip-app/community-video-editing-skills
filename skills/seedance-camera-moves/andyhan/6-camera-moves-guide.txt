@@ -1,0 +1,359 @@
+6 CAMERA
+MOVES
+Six moves, six little stories, and the exact prompts behind every
+shot in the reel. Copy them as they are, or keep the camera part
+and swap in your own scene.
+1. tilt
+ 2. pan
+ 3. dolly in
+4. tracking
+ 5. orbit
+ 6. pull back
+HOW TO USE IT
+The one thing to remember: a camera term is only a name tag. Tell the model where the camera starts, how it
+travels, when it arrives and what it finds there. That's what the CAMERA section of each prompt does.
+Try it: Unlimited Seedance 2.6 for new users, up to 21 days. The link is in the same message as this guide.
+Every person and scene here is AI-generated. Your results will vary from take to take.
+free guide · made with Seedance 2.6
+Make your character first. Generate a portrait with a prompt from pages 8 and 9. I used
+Seedream 5.5 on Higgsfield.
+1
+Open Seedance 2.6 on Higgsfield and add that portrait as an image reference. It becomes
+@image1 in the prompt.
+2
+Paste the whole video prompt for the move you want, headings included.3
+Match my settings: 5 seconds, 16:9, 720p. Then hit Generate.4
+6 Camera Moves 1 / 9
+
+MOVE 1
+TILT
+The camera stays in one spot and only its angle changes, up or down. Start on a detail that raises a
+question, then tilt to the face that answers it.
+starts here
+ ends here
+ the camera's path
+Reference: Portrait 1, page 8 (@image1)
+SCENE CONTEXT
+Midday, the carpeted hallway outside a modern Korean wedding hall. The man from @image1 raised his little sister alone and
+came straight from a construction site to her wedding. Ashamed of his clothes, he stands outside the half-open double doors and
+watches from there.
+ACTIVE REFERENCES
+@image1: the brother, 28, faded brown work jacket, dark t-shirt. Face, hair and jacket 100% match the reference.
+FIRST FRAME / BLOCKING
+Close on his dusty, cement-stained work boots on clean pale carpet. Well-dressed guests pass behind him, soft and out of focus.
+The door gap with warm light is at frame right.
+FORMAT MODE
+One continuous shot, the camera does not cut on its own.
+OPTICS
+29° FOV, shallow focus.
+CAMERA
+From a fixed spot in front of him, one unhurried tilt up: boots, then his scraped hands creasing a white gift envelope, then his face.
+It arrives on a medium close-up of his face at 3s and stays there to the end. Faint operator sway.
+ACTION
+He is already mid-emotion, looking through the door gap off to camera-right. Applause rises inside. Both of his hands stay low,
+holding the envelope against his stomach to the last frame, thumbs smoothing the crease. He takes half a step toward the door,
+then stops himself.
+PERFORMANCE
+A proud smile he cannot hold back while tears run down both cheeks. His chin trembles and he presses his lips together, nods once
+to himself. Dust on his cheek, reddened eyes, real skin texture.
+LIGHTING
+Soft daylight from hallway windows, warm light from the hall spilling through the door gap onto one side of his face.
+AUDIO
+Muffled piano and applause behind the doors, his uneven breath.
+STYLE
+Naturalistic contemporary drama film still in motion, true-to-life color, real lived-in location, photoreal, 16:9.
+POSITIVE LOCKS
+His full face stays clear and unobstructed for the final two seconds. Same man, jacket and envelope throughout. White flower
+arrangements decorate the hall. Walls, doors and envelope are plain and unmarked.
+PROMPT 1 · TILT copy all of it
+6 Camera Moves 2 / 9
+
+MOVE 2
+PAN
+The camera stays in one spot and turns sideways, left or right. Keep the reveal out of frame until the
+second half of the turn.
+starts here
+ ends here
+ the camera's path
+Reference: Portrait 2, page 8 (@image1)
+SCENE CONTEXT
+Early morning in a small, sunlit newlyweds' apartment kitchen in Korea. The woman from @image1 has breakfast and teases her
+late husband, a firefighter, as if he were still sitting across from her.
+ACTIVE REFERENCES
+@image1: the wife, 27, cream knit cardigan over a white t-shirt. Face, hair and cardigan 100% match the reference.
+FIRST FRAME / BLOCKING
+Medium close-up of her at frame left, elbow on the table, already laughing mid-sentence and looking to camera-right at someone
+outside the frame. Toast, eggs, fruit and a small plant crowd the table. Only she and the breakfast are in frame.
+FORMAT MODE
+One continuous shot, the camera does not cut on its own.
+OPTICS
+47° FOV.
+CAMERA
+From a fixed spot beside the table, the camera follows her hand as she slides a steaming coffee mug across, panning right along
+the table. It arrives on the opposite chair at 3.3s and stays there. Faint operator sway.
+ACTION
+The pan reveals an empty wooden chair with a worn, soot-marked firefighter's jacket hung over its back, one sleeve resting on the
+table's edge, an untouched plate in front of it. Her hand lets go of the steaming mug, reaches the sleeve, softly straightens it, and
+stays holding the cuff the way she would hold his hand.
+PERFORMANCE
+Playful, in-love laughter at first. Off camera, the laugh thins into a small shaky breath. Her fingers tighten on the cuff.
+LIGHTING
+Clear soft morning sun through a sheer curtain, gentle glow on her cheek, dust in the light over the empty chair.
+AUDIO
+Kettle settling, birds outside, her laugh trailing into silence.
+STYLE
+Naturalistic contemporary drama film still in motion, true-to-life color, real lived-in location, photoreal, 16:9.
+POSITIVE LOCKS
+The jacket first enters frame during the second half of the pan. The opposite chair is empty of people from start to finish. Steam
+rises from the mug. Jacket, mug and packaging are plain and unmarked.
+PROMPT 2 · PAN copy all of it
+6 Camera Moves 3 / 9
+
+MOVE 3
+DOLLY IN
+The whole camera travels forward, toward the subject. Fill the start with noise and people, and finish
+on the one person who isn't part of it.
+starts here
+ ends here
+ the camera's path
+Reference: Portrait 3, page 8 (@image1)
+SCENE CONTEXT
+Night, a loud, packed Korean barbecue restaurant. Coworkers are toasting the promotion of the woman from @image1. With a
+phone at her ear, she is hearing that her mother has just died. She is trying to hide it. Nobody has noticed.
+ACTIVE REFERENCES
+@image1: the office worker, 26, pale blue-grey office shirt, black hair in a low ponytail with loose strands. Face, hair and shirt
+100% match the reference.
+FIRST FRAME / BLOCKING
+Wide shot down a long table through raised glasses and grill smoke. Eight young coworkers in office clothes line both sides,
+laughing, pouring drinks, reaching across each other. She sits at the far end, centered, the only still person, eyes already brimming
+with tears.
+FORMAT MODE
+One continuous shot, the camera does not cut on its own.
+OPTICS
+47° FOV. Framing tightens only because the camera travels forward.
+CAMERA
+A slow, steady push forward down the length of the table at seated eye level, passing between blurred arms and clinking glasses,
+ending in a tight close-up of her face at 4s, then holding. Faint operator sway.
+ACTION
+0.0s to 2.0s: a coworker cheers and shakes her shoulder; she forces a small smile and nods, phone pressed hard to her ear.
+2.0s to 4.0s: the smile fails. Her lips press together and pull downward, her brows draw up in the middle, tears spill down both
+cheeks.
+4.0s to 5.0s: she lowers her eyes, her mouth opens on a silent sob, and she covers it with the back of her free hand. The party
+carries on around her.
+PERFORMANCE
+Devastation held in by force: wet red-rimmed eyes, trembling chin, tight throat, broken shallow breaths, tear tracks catching the
+light. Real skin texture, blotchy flushed cheeks.
+LIGHTING
+Ordinary bright restaurant ceiling light, warm glow from the grills, drifting smoke.
+AUDIO
+Cheering and sizzling meat growing muffled as the camera nears her, until her shaking breath is the clearest sound.
+STYLE
+Naturalistic contemporary drama film still in motion, true-to-life color, real lived-in location, photoreal, 16:9.
+POSITIVE LOCKS
+Her tears are clearly visible in the close-up. Coworkers stay in motion and cheerful throughout. Glasses and pitchers are plain
+clear glass. The wall behind her is bare and unmarked.
+PROMPT 3 · DOLLY IN copy all of it
+6 Camera Moves 4 / 9
+
+MOVE 4
+TRACKING
+The camera travels alongside someone at their speed. Keep the background rushing past the whole
+time. That's what sells the speed.
+starts here
+ ends here
+ the camera's path
+Reference: Portraits 4A and 4B, page 9 (4A is @image1, 4B is @image2)
+SCENE CONTEXT
+Daytime, a long, bright, busy Korean hospital corridor. The man from @image1 has run straight from their university graduation to
+reach his girlfriend, the woman from @image2, as nurses rush her bed to surgery. They were meant to graduate together today.
+ACTIVE REFERENCES
+@image1: the graduate, 25, black graduation gown, white shirt, dark tie, black square graduation cap. Face and hair 100% match
+the reference.
+@image2: his girlfriend, 25, black chin-length bob, pale green patient shirt, lying on the moving bed under a white blanket. Face
+and hair 100% match the reference.
+FIRST FRAME / BLOCKING
+Side view, full-body wide shot. He is already sprinting left to right, legs and shoes in frame, gown streaming behind him. Doorways,
+windows and startled visitors rush past behind him.
+FORMAT MODE
+One continuous shot, the camera does not cut on its own.
+OPTICS
+63° FOV.
+CAMERA
+The camera runs parallel to him at the same speed, about 12 km/h, at waist height, with a light handheld bounce, always moving
+left to right to the last frame. By 2s he catches up with the moving bed and it enters from frame right. The camera eases closer to
+hold both of their faces in one medium shot.
+ACTION
+He reaches the bed, grabs her hand and keeps running beside it. Two nurses in plain scrubs push the bed. Still running, he pulls off
+his cap and sets it on her head. She laughs and starts to cry at once, and grips his hand with both of hers. He keeps his face low,
+close to hers.
+PERFORMANCE
+He is gasping for breath, eyes full of tears, fighting to give her a brave grin while his chin shakes. Her frightened face breaks open
+into a tearful laugh.
+PHYSICS
+Shoes strike the floor with weight, the gown billows, bed wheels rattle, the cap's tassel swings.
+LIGHTING
+Bright daylight from side windows sweeping across them in regular bands, ordinary white ceiling light.
+AUDIO
+Hard running footsteps, rattling wheels, his breath, her small tearful laugh.
+STYLE
+Naturalistic contemporary drama film still in motion, true-to-life color, real lived-in location, photoreal, natural motion blur, 16:9.
+POSITIVE LOCKS
+The corridor keeps rushing past behind them from first frame to last. Both faces stay visible in the final two seconds. One cap only:
+on him first, then on her. Walls, scrubs and doors are plain and unmarked.
+PROMPT 4 · TRACKING copy all of it
+6 Camera Moves 5 / 9
+
+MOVE 5
+ORBIT
+The camera circles around the subject. Start behind them and hide something in front, so the circle has
+something to reveal.
+starts here
+ ends here
+ the camera's path
+Reference: Portrait 5, page 9 (@image1)
+SCENE CONTEXT
+Grey stormy morning at the end of a concrete fishing pier in Korea. The woman from @image1 screams in fury at the sea that took
+the man she loved. Only his life vest came back.
+ACTIVE REFERENCES
+@image1: the woman on the pier, 28, long windblown black hair, navy jacket over a grey sweater. Face, hair and jacket 100%
+match the reference.
+FIRST FRAME / BLOCKING
+Medium shot from directly behind her, centered. She faces the rough sea, shoulders heaving, hair whipping sideways, already mid-
+scream. Her back and coat fully hide what she holds against her chest. Coiled ropes and stacked nets sit at the edges of the pier.
+FORMAT MODE
+One continuous shot, the camera does not cut on its own.
+OPTICS
+47° FOV.
+CAMERA
+One smooth half circle around her at chest height, about 2 meters away, from directly behind her to directly in front of her. It
+arrives at 4s and holds. Slight handheld breath.
+ACTION
+She screams at the waves. As the camera comes around her side it reveals a faded, torn orange life vest crushed against her chest
+in both arms. Her scream runs out of air, her knees soften, and she lowers her face into the vest.
+PERFORMANCE
+Fury first: bared teeth, tendons in her neck, wet furious eyes. Then the anger drains and her whole face crumples.
+PHYSICS
+Wind at 40 km/h drives hair and jacket in one direction, waves burst against the pier and throw spray across her, wet concrete
+reflects the sky.
+LIGHTING
+Flat overcast daylight, soft and even, her face clearly readable, wet skin catching pale light.
+AUDIO
+Crashing waves, hard wind, her raw voice cracking.
+STYLE
+Naturalistic contemporary drama film still in motion, true-to-life color, real lived-in location, photoreal, 16:9.
+POSITIVE LOCKS
+She stands well back from the pier's edge, at the center of the circle. Face, long loose hair and clothes stay consistent from every
+angle. Life vest is plain and unmarked.
+PROMPT 5 · ORBIT copy all of it
+6 Camera Moves 6 / 9
+
+MOVE 6
+PULL BACK
+The whole camera travels backward, away from the subject. Start on a happy face, then let the wider
+view show what they don't know yet.
+starts here
+ ends here
+ the camera's path
+Reference: Portrait 6, page 9 (@image1)
+SCENE CONTEXT
+Late afternoon, an outdoor wedding in the courtyard of an old Korean hanok house. The groom from @image1 waits at the flower
+arch for his bride. The guests have just realized she has run away. He is the last to understand.
+ACTIVE REFERENCES
+@image1: the groom, 28, black tuxedo, white shirt, black bow tie, small white flower on the lapel. Face, hair and suit 100% match
+the reference.
+FIRST FRAME / BLOCKING
+Close-up of the groom from the front, centered, beaming straight down the aisle toward the camera, eyes shining, white flowers
+softly blurred behind him.
+FORMAT MODE
+One continuous shot, the camera does not cut on its own.
+OPTICS
+47° FOV, constant. The framing widens only because the camera travels backward.
+CAMERA
+A dolly moving straight backward down the center of the aisle, always facing him, at a constant low height of about 1 meter. It
+holds close for the first 0.8 seconds, then slides back smoothly for about 10 meters. It eases to a complete stop at 4.3s and stays
+still.
+ACTION
+He is already smiling and straightens his bow tie. As the camera moves back, rows of seated guests enter from both sides of
+frame: some look down at their laps, one woman covers her mouth, an older man turns his face away. The groom's smile falters as
+he looks along the rows. When the camera stops, a white bridal bouquet lies dropped on the stone aisle in the near foreground,
+with one white high-heeled shoe beside it. He sees it and goes completely still, small and alone at the far end.
+PERFORMANCE
+Pure nervous joy in the close-up: a grin he cannot control, a shaky happy breath. Then confusion, a glance left and right, and the
+smile sinking while he tries to keep it up.
+PHYSICS
+A light breeze moves flower petals along the stone and stirs the bouquet's ribbon.
+LIGHTING
+Low warm sun from camera-left through the courtyard trees, soft shade over the guests, his face clearly readable.
+AUDIO
+A string quartet playing softly, stumbling, then stopping; wind; a chair creaking.
+STYLE
+Naturalistic contemporary drama film still in motion, true-to-life color, real lived-in location, photoreal, 16:9.
+POSITIVE LOCKS
+The groom stays standing at the arch, centered, from first frame to last. The aisle between him and the camera is empty except
+for the bouquet and shoe. The camera travels in one straight uninterrupted line. Guests stay seated. Everything is plain and
+unmarked.
+PROMPT 6 · PULL BACK copy all of it
+6 Camera Moves 7 / 9
+
+PORTRAITS
+MAKE YOUR CHARACTERS
+Generate one of these first and use it as the reference for its move. Change the face, clothes and place to
+make the character your own, and update the same details in the video prompt.
+Casting photo of an original, unknown Korean man from Busan, 28, very handsome in a rugged way,
+both parents Korean, unmistakably Korean features. Monolid eyes, straight natural eyebrows, firm jaw,
+lightly tanned skin, faint stubble, short natural black hair with a messy textured fringe in a current
+Korean cut. Dusty faded brown work jacket over a dark t-shirt. Head and shoulders, facing the camera,
+quiet closed-mouth expression. Soft window light, plain warm grey background, realistic skin with pores,
+true-to-life color, 85mm photograph. A fresh face who resembles no famous person.
+PORTRAIT 1 · THE BROTHER
+Casting photo of an original, unknown Korean woman from Daegu, 27, very pretty in a warm girl-next-
+door way, both parents Korean, unmistakably Korean features. Soft rounded face, single-lidded smiling
+eyes, small dimples, straight soft eyebrows, natural black-brown hair past the shoulders with see-
+through bangs. Cream knit cardigan over a white t-shirt. Head and shoulders, facing the camera, gentle
+closed-mouth smile, light natural Korean makeup. Soft window light, plain warm grey background,
+realistic skin with pores, true-to-life color, 85mm photograph. A fresh face who resembles no famous
+person.
+PORTRAIT 2 · THE WIFE
+Casting photo of an original, unknown Korean woman from Seoul, 26, elegant and very beautiful, both
+parents Korean, unmistakably Korean features. Slim oval face, long inner-fold eyes, straight soft
+eyebrows, neat nose, clear skin, black hair in a low ponytail with a few loose strands framing her face.
+Pale blue office shirt. Head and shoulders, facing the camera, calm closed-mouth expression, light
+natural Korean makeup. Soft window light, plain warm grey background, realistic skin with pores, true-
+to-life color, 85mm photograph. A fresh face who resembles no famous person.
+PORTRAIT 3 · THE OFFICE WORKER
+6 Camera Moves 8 / 9
+
+PORTRAITS
+MAKE YOUR CHARACTERS
+Casting photo of an original, unknown Korean man from Daejeon, 25, very handsome in a soft boyish
+way, both parents Korean, unmistakably Korean features. Gentle monolid eyes, straight thick eyebrows,
+soft jawline, clear fair skin, a small mole on his jaw, fluffy natural black hair with a parted fringe in a
+current Korean cut. Black graduation gown over a white collared shirt buttoned to the top and a dark
+tie. Head and shoulders, facing the camera, warm closed-mouth expression. Soft window light, plain
+warm grey background, realistic skin with pores, true-to-life color, 85mm photograph. A fresh face who
+resembles no famous person.
+PORTRAIT 4A · THE GRADUATE
+Casting photo of an original, unknown Korean woman from Jeonju, 25, very pretty in a delicate way,
+both parents Korean, unmistakably Korean features. Small soft face, round inner-fold eyes, straight light
+eyebrows, small nose, fair skin, natural black chin-length bob. Pale green patterned Korean hospital
+patient shirt with a modest collar. Head and shoulders, facing the camera, faint closed-mouth smile,
+bare natural face. Soft window light, plain warm grey background, realistic skin with pores, true-to-life
+color, 85mm photograph. A fresh face who resembles no famous person.
+PORTRAIT 4B · HIS GIRLFRIEND
+Casting photo of an original, unknown Korean woman from a Gangwon fishing town, 28, strikingly
+beautiful with a strong presence, both parents Korean, unmistakably Korean features. Defined
+cheekbones, long monolid eyes, straight dark eyebrows, full lips, lightly sun-touched skin, long natural
+black hair slightly windblown. Navy rain jacket over a grey wool sweater. Head and shoulders, facing
+the camera, intense closed-mouth expression, bare natural face. Soft window light, plain warm grey
+background, realistic skin with pores, true-to-life color, 85mm photograph. A fresh face who resembles
+no famous person.
+PORTRAIT 5 · THE WOMAN ON THE PIER
+Casting photo of an original, unknown Korean man from Suwon, 28, very handsome in a warm, sincere
+way, both parents Korean, unmistakably Korean features. Soft inner-fold eyes, straight natural
+eyebrows, gentle smile lines, defined but soft jaw, a small mole beneath his right eye, clear skin, natural
+black hair neatly styled with a side part in a current Korean cut. Black tuxedo, white shirt, black bow
+tie, a small white flower on the lapel. Head and shoulders, facing the camera, hopeful closed-mouth
+smile. Soft window light, plain warm grey background, realistic skin with pores, true-to-life color, 85mm
+photograph. A fresh face who resembles no famous person.
+PORTRAIT 6 · THE GROOM
+6 Camera Moves 9 / 9

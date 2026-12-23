@@ -1,0 +1,15 @@
+License: not stated
+
+The files in the lerry/ folder were written by Brandon Lerry (https://www.lunchbox3d.com/,
+YouTube: https://www.youtube.com/watch?v=ZhdPQUFc2Ts) and shared for free at
+https://brandonlerry.beehiiv.com/products/free-blender-bedroom-scene-prompts
+
+The creator did not attach a license. They are copied here unchanged, with credit
+and a link to the original, so creators can install them from one place. All rights
+stay with the creator. The images in examples/ whose names start with lerry- are his
+too. If you are the creator and want them changed or removed, open an issue at
+https://github.com/subclip-app/community-video-editing-skills/issues
+and we will act on it.
+
+The files Subclip wrote around them (SKILL.md, SUBCLIP.md, README.md, cover.svg) and
+our own test outputs in examples/ (names starting with test-) are MIT.
