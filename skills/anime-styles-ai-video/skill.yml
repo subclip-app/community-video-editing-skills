@@ -1,0 +1,36 @@
+slug: anime-styles-ai-video
+name: Anime styles for AI video
+seoTitle: "Anime Styles for AI Video: 8 Anime Art Styles With Full Prompts (90s Retro, Shoujo, Sakuga, Chibi)"
+summary: "Andy Han's 8 anime art styles for AI video with full prompts: 90s retro cel, shoujo, sakuga, chibi, anime opening and more. Describe the drawing."
+category: animation
+tags: [anime-styles, anime-art-styles, ai-anime, chibi-style, shoujo-style, sakuga, retro-anime, 90s-anime-style, anime-opening, ai-anime-video]
+cover: cover.svg
+adaptedBySubclip: false
+license: Not stated
+upstream: { url: "https://www.instagram.com/p/DhND1kpkWpT/", author: "Andy Han (@andyhan.ai)", license: Not stated, note: "Free guide AI Anime Styles (PDF) shared with the post. Copied unchanged into andyhan/, the PDF and its extracted text." }
+addedAt: 2026-12-24
+verbatim: [andyhan/]
+examples:
+  - file: examples/andyhan-anime-0-cover.mp4
+    caption: "From the creator's post: the cover, all eight anime styles side by side."
+  - file: examples/andyhan-anime-1-90s-retro-cel.mp4
+    caption: "From the creator's post: 90s Retro Cel, a fight on a moving train in the worn VHS look."
+  - file: examples/andyhan-anime-2-shoujo.mp4
+    caption: "From the creator's post: Shoujo, a letter on a spring platform, big eyes and pastel light."
+  - file: examples/andyhan-anime-3-dark-sakuga.mp4
+    caption: "From the creator's post: Dark Sakuga, a flash-step sword duel in the rain with one accent color."
+  - file: examples/andyhan-anime-4-hatched-pose-opera.mp4
+    caption: "From the creator's post: Hatched Pose Opera, a duel in an opera house, every frame a pose."
+  - file: examples/andyhan-anime-5-hand-drawn-anime-film.mp4
+    caption: "From the creator's post: Hand-Drawn Anime Film, a small traveler finds a hill that breathes."
+  - file: examples/andyhan-anime-6-dry-ink-print.mp4
+    caption: "From the creator's post: Dry Ink Print, an old boxer against a giant, brush on paper."
+  - file: examples/andyhan-anime-7-chibi.mp4
+    caption: "From the creator's post: Chibi, a tiny chef beats a noodle monster with one slurp."
+  - file: examples/andyhan-anime-8-duotone-opening.mp4
+    caption: "From the creator's post: Duotone Opening, a rooftop fight cut like an anime opening."
+examplesCredit: "Clips cut from Andy Han's post https://www.instagram.com/p/DhND1kpkWpT/ (prompts: https://drive.google.com/file/d/1GaBZwk35rHr1fR_U1phVyxPu2F_2iXv_/view). Made by him in Higgsfield Anime Studio."
+examplesKind: original
+allowlist:
+  - code: external-provider
+    reason: Higgsfield and Seedance name the creator's original tool in his unchanged guide and the model to look for in Subclip's live list_ai_models catalog. SUBCLIP.md uses Subclip tools only.

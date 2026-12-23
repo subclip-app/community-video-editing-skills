@@ -1,0 +1,435 @@
+Anime Styles
+the 8 full prompts
+@andyhan.ai
+AI
+
+Higgsfield Anime Studio How to use
+How to use these
+1
+Open Anime Studio
+Pick the style, genre, color and frame rate listed on the page.
+2
+Add your character
+Upload a picture of them. It becomes @image1 in the prompt.
+3
+Paste the prompt
+Swap in your own character’s name and outfit, then generate.
+Good to know
+Results vary. The same prompt gives a different clip each time. Try
+a few takes and keep the best one.
+Keep the shot times. They set the pace. To make a shorter clip,
+remove whole shots and update the times.
+Want your own story? Keep the LOOK section and rewrite the
+rest. The short style prompt on each page works on its own too.
+
+Higgsfield Anime Studio 1/8
+1. 90s Retro Cel
+Genre
+Fight
+Color
+Nostalgia
+Frame rate
+12 fps
+Length
+16 s
+Full prompt
+SOUND. No music. Freight train thunder, wind, heavy case impacts, metal
+tearing, ringing steel.
+REFERENCES. @image1 Mika, the drifting musician. The ﬂat roofs of a
+speeding freight train crossing a long iron bridge at dusk, huge orange sun, old
+city far below.
+16-second 1990s anime ﬁght. A drifter is ambushed on a moving train and ﬁghts
+with her guitar case. It ends mid-action.
+CHARACTERS. Mika (@image1): plum-brown layered hair, beige trench coat,
+black turtleneck, jeans, armored black guitar case used as shield and hammer.
+The Hunter: tall lean man, slicked silver hair, long dark-green coat, round black
+glasses, one brass mechanical arm with a folding blade. Only these two.
+EDITING. Exactly 9 shots at these times, hard cuts on impact, relentless pace,
+no slow motion except where written. Mika on the left facing right, the Hunter on
+the right facing left. Train runs left to right.
+LOOK. Hand-painted 1990s cel on ﬁlm: tapered ink, one hard shadow tone,
+dusty orange and rose, light grain, gate weave. Painted speed lines, smear
+drawings, white impact frames, sparks and debris whipping past the camera.
+SHOTS.
+1 (0-2.5s) WIDE side. Mika walks along the train roof, coat snapping. The
+Hunter drops from a signal gantry and lands in a crouch, denting the steel.
+2 (2.5-4s) LOW TRACKING. He dashes at her, brass arm unfolding its blade,
+sparks trailing off the roof.
+3 (4-5.5s) CLOSE. She swings the case off her shoulder and blocks. Blade
+hits case, white impact frame, sparks burst.
+4 (5.5-7s) MEDIUM side. Fast exchange: he slashes twice, she ducks, spins,
+and hammers the case into his ribs.
+5 (7-8.5s) WIDE. He skids back along the roof, claws the steel to stop, tears
+off a roof panel and hurls it.
+6 (8.5-10s) FRONT TRACKING. She sprints at the camera, slides under the
+spinning panel, coat brushing it.
+7 (10-12s) LOW ANGLE. She kicks off the edge and leaps, silhouetted across
+the giant sun, case raised overhead in both hands, held one beat.
+8 (12-14s) OVERHEAD. She smashes down. He catches it on the brass arm,
+the whole roof caves in beneath them and both drop into the car in splinters.
+9 (14-16s) CLOSE low inside the wrecked car. Through dust and slats of
+orange light both lunge at each other, ﬁst and case about to meet. Cut off mid-
+swing.
+TALK. No dialogue, lettering or captions. No blood.
+Style prompt
+hand-painted 1990s cel, tapered ink lines, one hard shadow
+tone, dusty muted colors, soft ﬁlm grain
+
+Higgsfield Anime Studio 2/8
+2. Shoujo
+Genre
+Romance
+Color
+Spring Bloom
+Frame rate
+12 fps
+Length
+13 s
+Full prompt
+SOUND. No music. Train wheels passing, wind, one soft heartbeat, then birds
+and quiet.
+REFERENCES. @image1 Hana, the young woman with the letter. A small
+country train platform in spring, a single track in the middle, cherry trees along
+both sides, soft morning light.
+13-second romantic anime scene. She came to give someone a letter and
+thinks she is too late, until the train clears.
+CHARACTERS. Hana (@image1): adult, waist-length wavy chestnut hair, coral
+ribbon bow, violet eyes, cream cardigan, periwinkle skirt, holding a sealed ivory
+letter with a red wax seal. Ren: an adult man in his twenties, short black hair,
+long grey coat, small travel bag, gentle face.
+EDITING. Keep exactly 4 shots at these times. No extra cuts. The opening wide
+shot is the longest and must play in full. Hana stands on the near platform, Ren
+appears on the far platform, facing each other across the track.
+LOOK. Delicate ﬁne linework, very large luminous eyes with layered highlights,
+hair in many ﬂowing strands, airy pastel watercolor, soft white glow, round light
+sparkles, petals crossing the frame.
+SHOTS.
+1 (0-5s) WIDE side view, one unbroken shot. Hana stands alone on the quiet
+platform holding the letter, petals drifting. Then a pale train rushes in and
+streams past in front of her, throwing petals, hair and skirt into the air. She
+stays still, small against it.
+2 (5-7.5s) CLOSE on her hands tightening around the letter, then up to her
+lowered eyes, train light ﬂickering over her face.
+3 (7.5-10.5s) WIDE over her shoulder. The last carriage slides out of frame.
+Behind it, across the track, Ren is standing there, out of breath, looking
+straight at her. Petals settle between them.
+4 (10.5-13s) EXTREME CLOSE on Hana's face. Her violet eyes widen and ﬁll
+with shimmering highlights, cheeks blush, and she breaks into a trembling
+smile. Flowers of soft light bloom behind her.
+TALK. No dialogue or captions.
+Style prompt
+delicate ﬁne linework, large luminous eyes, ﬂowing hair strands,
+airy pastel watercolor, soft glow, drifting petals
+
+Higgsfield Anime Studio 3/8
+3. Dark Sakuga
+Genre
+Fight
+Color
+Thunderstorm
+Frame rate
+24 fps
+Length
+16 s
+Full prompt
+SOUND. No music. Heavy rain, whip-cracks of air on each dash, ringing steel,
+trees and stone exploding, thunder.
+REFERENCES. @image1 Kuro, the hooded swordsman. A wide ﬂooded
+clearing in a dead black forest at night, ruined stone pillars standing in shallow
+water, driving rain.
+16-second anime duel at impossible speed. Two swordsmen ﬂash-step across a
+ﬂooded ruin, destroying it. It ends mid-clash.
+CHARACTERS. Kuro (@image1): tattered black hooded cloak, bandaged
+forearms, crimson-wrapped sword, glowing crimson eyes, crimson slash trails.
+The Pale Knight: tall ﬁgure in cracked white armor and a smooth white mask
+with one vertical slit, long white hair, huge pale greatsword, icy cyan slash trails.
+Only these two.
+EDITING. Exactly 10 shots at these times, hard cuts on impact, constant
+dashing. Kuro on the left facing right, the Knight on the right facing left.
+LOOK. Razor-thin ink, hard ﬂat blue-black cel shadows, white rim light. Cold
+near-monochrome, only crimson for Kuro and cyan for the Knight. Smears,
+afterimages, bent perspective, debris and water blasting past the camera, stark
+two-tone impact frames.
+SHOTS.
+1 (0-2s) WIDE. They face each other across the ﬂooded ruin in the rain. Both
+vanish, water erupting where they stood.
+2 (2-3.5s) SIDE. They collide in the center, blades locking. A shock ring blows
+the water outward.
+3 (3.5-5s) FAST TRACKING. Side by side they ﬂash-step across the clearing
+trading cuts, crimson and cyan arcs crossing.
+4 (5-6.5s) LOW. The Knight swings the greatsword, three stone pillars split in
+a row. Kuro slides under it on the water.
+5 (6.5-8s) CLOSE. Kuro's crimson eyes ﬂare under the hood, leaving two red
+light streaks as he dashes.
+6 (8-9.5s) UPWARD ANGLE. Kuro runs up a toppling pillar and kicks off into
+the sky.
+7 (9.5-11s) AERIAL. Five rapid clashes in mid-air among ﬂoating rubble and
+raindrops, one spark burst each.
+8 (11-12.5s) OVERHEAD. The Knight slams Kuro down. He hits the water, a
+crater of spray and stone rises around him.
+9 (12.5-14s) DEAD STILL CLOSE. Rain hangs frozen. Kuro crouches, hand
+on the hilt, one breath.
+10 (14-16s) SIDE WIDE. Both launch at each other, crimson and cyan trails
+tearing the ﬂood in two. Cut off the instant the blades are about to touch.
+TALK. No dialogue or captions. No blood.
+Style prompt
+razor-thin ink, hard blue-black cel shadows, white rim light, near-
+monochrome with one accent color, smear frames
+
+Higgsfield Anime Studio 4/8
+4. Hatched Pose Opera
+Genre
+Fight
+Color
+Mystery
+Frame rate
+12 fps
+Length
+16 s
+Full prompt
+SOUND. No music. Ringing rapier steel, heels on marble, cloth snapping,
+shattering glass, a deep rumble under each pose.
+REFERENCES. @image1 Valerio, the ﬂamboyant duelist. A colossal empty
+opera house at night: marble staircase, tall columns, giant crystal chandelier,
+arched window, red rose petals.
+16-second theatrical anime duel. Two ﬂamboyant rivals wreck an opera house,
+striking impossible poses between attacks. It ends mid-action.
+CHARACTERS. Valerio (@image1): violet wide-brimmed hat with a huge
+golden feather, curled moustache, mustard-gold jacket with black slashes,
+crimson half-cape, cream trousers, violet heeled boots, white gloves. He holds
+exactly one long thin rapier with a needle-narrow blade. The Contessa: tall
+muscular woman, sculpted silver-white hair in a high crest, teal military coat with
+sharp shoulders, black trousers, long gloves, wielding two razor-edged steel
+fans. Only these two.
+EDITING. Exactly 9 shots at these times, hard cuts on impact. Valerio on the left
+facing right, the Contessa on the right facing left.
+LOOK. Thick bold contours, dense parallel hatching carving muscle and
+cheekbones, sculptural twisted anatomy, extreme low angles, saturated blocks.
+The entire color scheme ﬂips on each big hit: violet and gold, teal and magenta,
+crimson and black.
+SHOTS.
+1 (0-2.5s) LOW WIDE. Valerio at the foot of the stairs, back arched, hand
+framing his face. The Contessa at the top snaps both fans open. Petals swirl.
+2 (2.5-4s) FAST SIDE. She slides down the bannister and strikes. He parries,
+colors ﬂip to teal and magenta.
+3 (4-6s) MEDIUM. Blistering exchange: his rapier thrusts many times as a
+cone of afterimages, her fans deﬂect each one in sparks.
+4 (6-7.5s) LOW ANGLE. She throws a fan. It curves and slices three marble
+columns, which topple toward him.
+5 (7.5-9s) TRACKING. He sprints along a falling column, cape streaming, and
+leaps.
+6 (9-10.5s) CLOSE, held pose in mid-air: twisted body, one blue eye blazing
+under the hat, colors ﬂip to violet and gold.
+7 (10.5-12.5s) WIDE. He cuts the chandelier chain. It crashes, crystal bursting
+across the hall. She vaults through the ﬂying shards.
+8 (12.5-14s) EXTREME CLOSE. Rapier tip stops against the edge of a fan,
+both faces inches apart, grinning.
+9 (14-16s) LOW WIDE. They spring apart and lunge again at full extension,
+colors ﬂip to crimson and black. Cut off mid-lunge.
+TALK. No dialogue, no sound-effect lettering, no captions. No blood.
+Style prompt
+thick bold contours, dense parallel hatching, sculptural anatomy,
+extreme low angles, saturated color-block ﬂips
+
+Higgsfield Anime Studio 5/8
+5. Hand-Drawn Anime Film
+Genre
+Family
+Color
+High Summer
+Frame rate
+24 fps
+Length
+13 s
+Full prompt
+SOUND. No music. Summer insects, wind through tall grass, boots, a tin cup
+clinking, then one enormous slow breath.
+REFERENCES. @image1 Taro, the little traveler. A high green ridge under
+huge white summer clouds, a wide valley beyond it with a rounded grassy hill in
+the middle, small trees and ﬂowers growing on that hill.
+13-second hand-drawn ﬁlm scene. A small traveler climbs a ridge and discovers
+the hill in the valley is a giant sleeping creature.
+CHARACTERS. Taro (@image1): messy chestnut hair, yellow shirt, olive
+shorts, huge brown backpack with orange blanket roll and tin cup. The Sleeper:
+a gentle mountain-sized round furry creature, moss-green, curled up asleep,
+grass, ﬂowers and small trees growing on its back. Original design, simple
+closed eyes, wide calm face, small rounded ears like stones.
+EDITING. Keep exactly 4 shots at these times. No extra cuts. The opening climb
+is the longest shot and must play in full. Taro climbs from left to right and looks
+right into the valley.
+LOOK. Soft even pencil-brown lines, simple rounded shapes, lush painted
+gouache landscape, warm sunlight, cloud shadows sliding over the grass.
+Careful natural movement, hair and grass moving with the same wind.
+SHOTS.
+1 (0-5s) WIDE side view, one unbroken shot, full body. Taro climbs the steep
+grassy slope from lower left to the ridge top at upper right, step after step
+through waving tall grass, leaning forward under the bouncing backpack, tin
+cup swinging, clouds towering above.
+2 (5-7s) MEDIUM front. He reaches the top, wipes his forehead, looks up and
+freezes. The wind drops. His mouth slowly opens.
+3 (7-10.5s) VERY WIDE from behind him, tiny at the lower left. The whole
+green hill in the valley slowly rises and falls. It is breathing. Birds lift off its
+back. A great sleepy eye opens a little, then closes again.
+4 (10.5-13s) CLOSE on Taro. A huge warm breath of wind blows his hair and
+shirt back and ﬁlls the air with dandelion ﬂuff. He bursts into a wide, delighted
+laugh.
+TALK. No words or captions, only one small gasp and the laugh.
+Style prompt
+soft pencil-brown lines, simple rounded shapes, lush gouache
+backgrounds, warm sunlight, gentle natural movement
+
+Higgsfield Anime Studio 6/8
+6. Dry Ink Print
+Genre
+Fight
+Color
+Rage
+Frame rate
+12 fps
+Length
+16 s
+Full prompt
+SOUND. No music. Boots on canvas, whooshing gloves, thudding body blows,
+ropes twanging, wood cracking.
+REFERENCES. @image1 Goro, the old boxer. A bare boxing ring drawn on
+empty off-white paper, three ropes, one hanging lamp.
+16-second ink-print anime boxing ﬁght. A small old boxer takes on a giant at
+brutal speed. It ends mid-punch.
+CHARACTERS. Goro (@image1): wiry old man, cropped white hair, broken
+nose, bare scarred chest, knee-length black boxing trunks with bare shins, white
+wrapped ﬁsts, black boots. No gloves, no jacket. The Champion: a gigantic
+heavyweight, one solid black brush silhouette with white eyes and brick-red
+gloves, twice Goro's size. Only these two.
+EDITING. Exactly 9 shots at these times, hard cuts on impact, relentless. Goro
+on the left facing right, the Champion on the right facing left.
+LOOK. Rough dry-brush sumi strokes, broken bristle texture, big solid blacks,
+bare paper, brick red the only color, misregistered print grain. Lines boil.
+Punches become single huge brush strokes. Ink splatter ﬂies past the camera,
+stark black-and-white impact frames. No gradients, no blood.
+SHOTS.
+1 (0-2s) WIDE proﬁle. The Champion looms over stooped Goro. Goro raises
+his wrapped ﬁsts.
+2 (2-4s) MEDIUM. The Champion throws three giant hooks. Goro weaves
+under each, a clear band of bare paper between glove and head, three red
+strokes left hanging in the air.
+3 (4-5.5s) LOW CLOSE. Goro's boots pivot and dart forward, ink spraying off
+the canvas.
+4 (5.5-7.5s) PROFILE. Goro unloads a ﬂurry into the giant's body, many ﬁsts
+at once as overlapping brush strokes, the black silhouette denting and
+splashing.
+5 (7.5-9s) WIDE. The Champion roars and pounds both gloves down. Goro
+leaps aside, the ring ﬂoor explodes into planks of ink.
+6 (9-10.5s) SIDE. Goro is thrown into the ropes. They stretch far back like a
+slingshot.
+7 (10.5-12s) FRONT TRACKING. He launches off the ropes straight at the
+camera, white hair ﬂat, eyes blazing.
+8 (12-14s) PROFILE. Goro's ﬁst and the giant red glove collide. The picture
+ﬂips to white on black and a shock ring of ink tears the ropes away.
+9 (14-16s) LOW ANGLE. Both wind up again, Goro rising off the ground with
+an uppercut, the Champion's glove dropping toward him. Cut off just before
+they land.
+TALK. No dialogue, calligraphy, lettering or captions.
+Style prompt
+rough dry-brush ink, broken bristle texture, solid blacks, bare
+paper, brick red as the only color, boiling lines
+
+Higgsfield Anime Studio 7/8
+7. Chibi
+Genre
+Family
+Color
+Joy
+Frame rate
+12 fps
+Length
+11 s
+Full prompt
+SOUND. No music. Bubbling broth, a cartoon rumble, springy boings, one big
+slurp, a happy sigh.
+REFERENCES. @image1 Momo, the tiny ramen chef. A cozy bright ramen
+kitchen, wooden counter, one giant red pot on the stove in the center, shelves of
+bowls behind.
+11-second super-deformed anime comedy. A tiny chef faces a noodle monster
+and wins with one slurp.
+CHARACTERS. Momo (@image1): huge puffy white chef hat, brown hair, big
+brown eyes, white jacket, red neckerchief, red clogs. Holds a pair of long
+wooden chopsticks in the right hand, no bowl until the end. The Noodle Monster:
+a goofy round tangle of yellow noodles with two boiled-egg eyes, a green-onion
+crown and noodle arms.
+EDITING. Keep exactly 4 shots at these times. No extra cuts. Momo on the left,
+the pot and monster on the right.
+LOOK. Two-and-a-half-head chibi proportions, thick clean dark-brown outlines,
+ﬂat candy colors, big squash and stretch, simple symbols such as sweat drops,
+star eyes and shock lines.
+SHOTS.
+1 (0-3s) WIDE. The giant pot shakes and swells. The lid shoots off and the
+Noodle Monster springs out, stretching up to the ceiling and wobbling its arms
+over tiny Momo.
+2 (3-5s) CLOSE on Momo. Sweat drop, trembling hat. Then the eyebrows
+slam down, the eyes ignite with little ﬂames and Momo snaps the chopsticks
+together.
+3 (5-8s) MEDIUM. Momo leaps, catches one noodle end with the chopsticks
+and slurps. The whole monster unravels, spinning like a yarn ball, its egg eyes
+going round and round as it is sucked in.
+4 (8-11s) WIDE. Momo sits on the counter perfectly round like a ball, cheeks
+stuffed, holding a red bowl. The last noodle ﬂips up and slaps the hat down
+over one eye. Momo gives a thumbs up and sighs with sparkling star eyes.
+TALK. No dialogue, no lettering, no captions.
+Style prompt
+super-deformed proportions, thick clean outlines, ﬂat candy
+colors, big squash and stretch, simple reaction symbols
+
+Higgsfield Anime Studio 8/8
+8. Duotone Opening
+Genre
+Fight
+Color
+Rage
+Frame rate
+24 fps
+Length
+16 s
+Full prompt
+SOUND. A driving instrumental with drums and distorted bass, no vocals. Kicks
+and impacts land on the beat.
+REFERENCES. @image1 Rei, the runner with headphones. A graphic city of
+ﬂat shapes: rooftops, iron bridge girders, a train, one giant sun disc.
+16-second anime ﬁght cut like an opening sequence. A runner ﬁghts a masked
+rival across the rooftops. It ends mid-kick.
+CHARACTERS. Rei (@image1): chin-length asymmetrical navy hair, white
+over-ear headphones, navy cropped track jacket with vermilion sleeve stripe,
+long white scarf, navy track pants, white high-tops. She ﬁghts with kicks. The
+Masked Rival: tall man in a vermilion suit, blank white mask, navy gloves,
+swinging a long chain with a hook. Only these two.
+EDITING. Exactly 11 shots at these times, hard cuts on the beat. Rei moves left
+to right, the Rival faces her from the right.
+LOOK. Strict duotone: midnight navy, vermilion red, paper white, at most one
+lighter red. Flat vector-sharp silhouettes, bold negative space, no gradients.
+Each cut swaps which color is the background. Fluid full animation, scarf as one
+graphic ribbon, impacts as ﬂat geometric bursts.
+SHOTS.
+1 (0-1.5s) CLOSE, red background. She taps her headphones. Her eye
+opens.
+2 (1.5-3s) WIDE, white. The Rival lands on the far edge of the roof, chain
+uncoiling. She breaks into a sprint.
+3 (3-4.5s) SIDE, navy. The chain whips across the frame. She slides under it
+on one knee.
+4 (4.5-6s) MEDIUM, red. She springs up into three fast kicks, he blocks each
+with a forearm, a burst on every hit.
+5 (6-7s) CLOSE, white. The chain wraps her ankle.
+6 (7-8.5s) WIDE, navy. He swings her through a water tower, which explodes
+into ﬂat shards.
+7 (8.5-10s) LOW, red. She twists in the air, plants both feet on a girder and
+launches back at him.
+8 (10-11.5s) SIDE, white. They fall together onto the roof of a speeding train,
+still trading blows.
+9 (11.5-13s) FRONT TRACKING, navy. Both sprint toward the camera along
+the train, striking at each other, windows ﬂashing.
+10 (13-14.5s) SILHOUETTES against the giant red sun, she leaps over his
+chain, held one beat.
+11 (14.5-16s) EXTREME LOW, red. Her white sneaker spins straight at the
+lens and his mask. Cut off just before impact.
+TALK. No dialogue, lettering, title or captions. No blood.
+Style prompt
+strict duotone, ﬂat vector-sharp silhouettes, bold negative space,
+no gradients, background color swaps on every cut
