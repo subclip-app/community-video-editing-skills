@@ -396,7 +396,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://github.com/OpenMontageInc/OpenMontage">OpenMontageInc/OpenMontage</a> &nbsp;|&nbsp; AGPL-3.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/character-animation-qa">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="skills/anime-styles-ai-video"><img src="skills/anime-styles-ai-video/cover.svg" alt="Anime styles for AI video preview" width="100%"></a><br>
+<a href="skills/anime-styles-ai-video"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/anime-styles-ai-video.gif?v=2" alt="Anime styles for AI video preview" width="100%"></a><br>
 <h4><a href="skills/anime-styles-ai-video">Anime styles for AI video</a></h4>
 <sub>Andy Han's 8 anime art styles for AI video with full prompts: 90s retro cel, shoujo, sakuga, chibi, anime opening and more. Describe the drawing.</sub><br>
 <sub>Adapted from <a href="https://www.instagram.com/p/DhND1kpkWpT/">www.instagram.com/p/DhND1kpkWpT/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/anime-styles-ai-video">View on subclip.app</a></sub>

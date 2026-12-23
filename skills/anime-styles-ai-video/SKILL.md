@@ -34,6 +34,10 @@ The full prompts and the short style prompts are in [andyhan/AI-Anime-Styles-Pro
 4. For an original story, keep the LOOK section and rewrite the rest. The short style prompt also works on its own.
 5. Results vary from take to take. Generate a few takes and keep the best.
 
+## Reference
+
+Our own test, made in Subclip: [examples/test-chibi-seedance.mp4](examples/test-chibi-seedance.mp4), the Chibi style on a new story (a tiny baker catches a giant loaf that bursts out of her oven). His Chibi LOOK section is kept word for word; the rest is rewritten for 5 s and 2 shots, with the Anime Studio settings (Family, Joy, 12 fps) in the first line. One text to video shot with Seedance 2.6 Flash, 16:9, 720p with audio, no character image. The full prompt is in [examples/test-chibi-prompt.txt](examples/test-chibi-prompt.txt).
+
 ## In Subclip
 
 Read [SUBCLIP.md](SUBCLIP.md).

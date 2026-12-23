@@ -1583,7 +1583,8 @@
       "skills": [
         "anime-styles-ai-video"
       ],
-      "cover": "skills/anime-styles-ai-video/cover.svg",
+      "cover": "skills/anime-styles-ai-video/cover.jpg",
+      "preview": "skills/anime-styles-ai-video/preview.mp4",
       "adaptedBySubclip": false,
       "license": "Not stated",
       "upstream": {
@@ -1595,6 +1596,11 @@
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24",
       "examples": [
+        {
+          "path": "skills/anime-styles-ai-video/examples/test-chibi-seedance.mp4",
+          "kind": "video",
+          "caption": "Test output: our Chibi clip with his LOOK section on a new 5 s story, Seedance 2.6 Flash in Subclip, 720p with audio."
+        },
         {
           "path": "skills/anime-styles-ai-video/examples/andyhan-anime-0-cover.mp4",
           "kind": "video",
@@ -1641,7 +1647,7 @@
           "caption": "From the creator's post: Duotone Opening, a rooftop fight cut like an anime opening."
         }
       ],
-      "examplesCredit": "Clips cut from Andy Han's post https://www.instagram.com/p/DhND1kpkWpT/ (prompts: https://drive.google.com/file/d/1GaBZwk35rHr1fR_U1phVyxPu2F_2iXv_/view). Made by him in Higgsfield Anime Studio.",
+      "examplesCredit": "Our test made in Subclip, then clips cut from Andy Han's post https://www.instagram.com/p/DhND1kpkWpT/ (prompts: https://drive.google.com/file/d/1GaBZwk35rHr1fR_U1phVyxPu2F_2iXv_/view). Made by him in Higgsfield Anime Studio.",
       "examplesKind": "original"
     },
     {
