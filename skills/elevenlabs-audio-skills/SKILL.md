@@ -29,4 +29,10 @@ Open the skill that fits the job and follow it exactly. Ask the creator for anyt
 
 Read [SUBCLIP.md](SUBCLIP.md). These skills call the ElevenLabs API with the creator's own key. Inside Subclip, prefer the built-in route, which needs no key: `get_voice_samples` and `generate_speech` for ElevenLabs voices, `generate_music` for music, `search_public_audio` for sound effects, and Subclip dubbing for translated voice tracks. Ask before asking the creator for an ElevenLabs key, and never put a key in a file or the chat.
 
+## Reference
+
+- [examples/audio-skills-reference.mp4](examples/audio-skills-reference.mp4): our own test of three of these skills in Subclip, 20 s with sound. A voiceover on ElevenLabs v3 (voice Rachel), a cork pop on ElevenLabs Sound Effects and a 10 s beat on ElevenLabs Music, shown as a scrolling waveform with word-timed captions. 7.5 credits for the audio.
+- [examples/audio-skills-reference-sheet.jpg](examples/audio-skills-reference-sheet.jpg): the same video, one frame per second.
+- [preview.mp4](preview.mp4): the silent 16:9 preview, edited in Subclip from that video.
+
 Original skills: [elevenlabs/skills](https://github.com/elevenlabs/skills) by ElevenLabs, MIT, copied unchanged with credit.

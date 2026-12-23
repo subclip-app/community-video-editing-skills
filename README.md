@@ -816,7 +816,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://github.com/Leonxlnx/earshot">Leonxlnx/earshot</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/earshot">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="skills/elevenlabs-audio-skills"><img src="skills/elevenlabs-audio-skills/cover.svg" alt="ElevenLabs audio skills preview" width="100%"></a><br>
+<a href="skills/elevenlabs-audio-skills"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/elevenlabs-audio-skills.gif?v=2" alt="ElevenLabs audio skills preview" width="100%"></a><br>
 <h4><a href="skills/elevenlabs-audio-skills">ElevenLabs audio skills</a></h4>
 <sub>Official ElevenLabs skills for speech, speech to text, sound effects, music, voice changing, voice isolation, dubbing and voice agents.</sub><br>
 <sub>Adapted from <a href="https://github.com/elevenlabs/skills">elevenlabs/skills</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/elevenlabs-audio-skills">View on subclip.app</a></sub>

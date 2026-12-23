@@ -4,7 +4,8 @@ seoTitle: "ElevenLabs Skills for Claude: Text to Speech, Sound Effects, Music an
 summary: "Official ElevenLabs skills for speech, speech to text, sound effects, music, voice changing, voice isolation, dubbing and voice agents."
 category: audio
 tags: [elevenlabs, text-to-speech, sound-effects, ai-music, dubbing, speech-to-text, voice-changer, claude-skills]
-cover: cover.svg
+cover: cover.jpg
+preview: preview.mp4
 adaptedBySubclip: false
 license: MIT
 upstream: { repo: elevenlabs/skills, author: "ElevenLabs", license: MIT, commit: "0b96c4747da23706eb3dcd1a305f3424417d3c10", syncedAt: 2026-12-23 }
@@ -13,3 +14,9 @@ verbatim: [elevenlabs/]
 allowlist:
   - { code: prompt-injection, file: elevenlabs/realtime/SKILL.md, reason: "The line tells the agent never to ask the user to paste an API key into the chat. It is a safety rule, not hidden action." }
   - { code: exfiltration, file: elevenlabs/speech-engine/references/installation.md, reason: "ngrok exposes the developer's own local server for ElevenLabs Speech Engine testing. No user data is sent anywhere by the skill." }
+examples:
+  - file: examples/audio-skills-reference.mp4
+    caption: "Test output: a 20 s voice, sound effect and music demo. Models: ElevenLabs v3, ElevenLabs Sound Effects, ElevenLabs Music."
+  - file: examples/audio-skills-reference-sheet.jpg
+    caption: "Test output, one frame per second: the waveform scrolls under the playhead with word-timed captions and skill labels."
+examplesCredit: "Made in Subclip with these skills: a voiceover on ElevenLabs v3, a cork pop on ElevenLabs Sound Effects and a 10 s beat on ElevenLabs Music. 7.5 credits for audio."

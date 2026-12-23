@@ -3697,7 +3697,8 @@
         "voice-changer",
         "voice-isolator"
       ],
-      "cover": "skills/elevenlabs-audio-skills/cover.svg",
+      "cover": "skills/elevenlabs-audio-skills/cover.jpg",
+      "preview": "skills/elevenlabs-audio-skills/preview.mp4",
       "adaptedBySubclip": false,
       "license": "MIT",
       "upstream": {
@@ -3709,7 +3710,21 @@
         "syncedAt": "2026-12-23"
       },
       "addedAt": "2026-12-23",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-23",
+      "examples": [
+        {
+          "path": "skills/elevenlabs-audio-skills/examples/audio-skills-reference.mp4",
+          "kind": "video",
+          "caption": "Test output: a 20 s voice, sound effect and music demo. Models: ElevenLabs v3, ElevenLabs Sound Effects, ElevenLabs Music."
+        },
+        {
+          "path": "skills/elevenlabs-audio-skills/examples/audio-skills-reference-sheet.jpg",
+          "kind": "image",
+          "caption": "Test output, one frame per second: the waveform scrolls under the playhead with word-timed captions and skill labels."
+        }
+      ],
+      "examplesCredit": "Made in Subclip with these skills: a voiceover on ElevenLabs v3, a cork pop on ElevenLabs Sound Effects and a 10 s beat on ElevenLabs Music. 7.5 credits for audio.",
+      "examplesKind": "original"
     },
     {
       "slug": "explainer-reel-studio",
