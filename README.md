@@ -975,7 +975,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/joeseesun/opus-video-prompts">joeseesun/opus-video-prompts</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/opus-video-prompts">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="skills/seedance-camera-moves"><img src="skills/seedance-camera-moves/cover.svg" alt="Seedance camera moves preview" width="100%"></a><br>
+<a href="skills/seedance-camera-moves"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/seedance-camera-moves.gif?v=2" alt="Seedance camera moves preview" width="100%"></a><br>
 <h4><a href="skills/seedance-camera-moves">Seedance camera moves</a></h4>
 <sub>Andy Han's six camera moves for AI video with the exact Seedance prompts: tilt, pan, dolly in, tracking, orbit and pull back, blocked in Blender first.</sub><br>
 <sub>Adapted from <a href="https://www.instagram.com/reels/DhPe7qlxyEE/">www.instagram.com/reels/DhPe7qlxyEE/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/seedance-camera-moves">View on subclip.app</a></sub>

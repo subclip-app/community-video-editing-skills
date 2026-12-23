@@ -1,0 +1,26 @@
+SCENE CONTEXT
+Blue dusk, first snow, a lonely bus stop on a mountain village road. A 16 year old boy waits for the last bus. He has found something in the snow and is hiding it from the cold.
+ACTIVE REFERENCES
+No image reference. The boy: 16, slim, short messy black hair dusted with snow, red wool scarf, open dark green parka over a grey hoodie, jeans, worn boots. Face, hair and clothes stay the same in every frame.
+FIRST FRAME / BLOCKING
+Medium shot from directly behind him, centered, at chest height. He stands beside the glowing bus stop shelter, hunched forward, both arms wrapped in front of his chest. His back and parka fully hide what he holds. Snow-covered pines and one warm streetlamp at the edges of frame.
+FORMAT MODE
+One continuous shot, the camera does not cut on its own.
+OPTICS
+47° FOV.
+CAMERA
+One smooth half circle around him at chest height, about 2 meters away, from directly behind him at 0s, past his left side at 2s, to directly in front of him. It arrives at 4s and holds until 5s. Slight handheld breath.
+ACTION
+He bends his head low and breathes warm air into his arms. As the camera comes around his side it reveals a tiny shivering golden puppy tucked inside his open parka, held against his chest in both hands. The puppy licks his chin and he breaks into a soft laugh.
+PERFORMANCE
+Worry first: tight brows, lips pressed. Then relief and a shy, warm smile, eyes shining.
+PHYSICS
+Big slow snowflakes drift down and settle on his hair and shoulders, his breath makes small clouds, the puppy's fur trembles.
+LIGHTING
+Cold blue dusk ambient light, warm orange streetlamp from frame left as key light, his face clearly readable.
+AUDIO
+Soft wind, snow crunching under his boots, a tiny puppy whimper, his quiet laugh. No music.
+STYLE
+Naturalistic contemporary drama film still in motion, true-to-life color, real location, photoreal, 16:9.
+POSITIVE LOCKS
+He stays at the center of the circle and does not walk. The puppy is only visible after the camera passes his side. Face, hair, scarf and parka stay consistent from every angle. No readable text or signs anywhere.

@@ -4,13 +4,16 @@ seoTitle: "6 Camera Moves for AI Video: Tilt, Pan, Dolly Shot, Tracking Shot, Or
 summary: "Andy Han's six camera moves for AI video with the exact Seedance prompts: tilt, pan, dolly in, tracking, orbit and pull back, blocked in Blender first."
 category: workflow
 tags: [camera-movements, camera-moves, seedance-prompts, dolly-shot, tracking-shot, pan-shot, tilt-shot, orbit-shot, pull-back, blender-blocking, ai-filmmaking]
-cover: cover.svg
+cover: cover.jpg
+preview: preview.mp4
 adaptedBySubclip: false
 license: Not stated
 upstream: { url: "https://www.instagram.com/reels/DhPe7qlxyEE/", author: "Andy Han (@andyhan.ai)", license: Not stated, note: "Free guide 6 Camera Moves (PDF) shared with the reel. Copied unchanged into andyhan/, the PDF and its extracted text." }
 addedAt: 2026-12-24
 verbatim: [andyhan/]
 examples:
+  - file: examples/test-orbit-seedance.mp4
+    caption: "Test output: our orbit shot with his prompt structure on a new story, Seedance 2.6 Flash in Subclip, 5 s 720p with audio."
   - file: examples/andyhan-1-tilt-blender-blocking.mp4
     caption: "From the creator's reel: tilt, blocked in Blender. The camera stays put and tilts from the boots up to the face."
   - file: examples/andyhan-1-tilt-seedance.mp4
@@ -35,7 +38,7 @@ examples:
     caption: "From the creator's reel: pull back, blocked in Blender. The camera backs straight down the aisle."
   - file: examples/andyhan-6-pull-back-seedance.mp4
     caption: "From the creator's reel: pull back from Prompt 6 by Andy Han, Seedance 2.6 on Higgsfield. The groom smiles, then the dropped bouquet."
-examplesCredit: "Cut from Andy Han's reel https://www.instagram.com/reels/DhPe7qlxyEE/ (guide: https://drive.google.com/file/d/1z_PjeAduHK21Q503Z-6EsJ0wnfk6d8z0/view). Made by him with Seedance 2.6 on Higgsfield; the platform badge is covered by our Community Skills card."
+examplesCredit: "Our test made in Subclip, then clips cut from Andy Han's reel https://www.instagram.com/reels/DhPe7qlxyEE/ (guide: https://drive.google.com/file/d/1z_PjeAduHK21Q503Z-6EsJ0wnfk6d8z0/view). Made by him with Seedance 2.6 on Higgsfield; the platform badge is covered by our Community Skills card."
 examplesKind: original
 allowlist:
   - code: external-provider

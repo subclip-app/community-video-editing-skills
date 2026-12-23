@@ -6971,7 +6971,8 @@
       "skills": [
         "seedance-camera-moves"
       ],
-      "cover": "skills/seedance-camera-moves/cover.svg",
+      "cover": "skills/seedance-camera-moves/cover.jpg",
+      "preview": "skills/seedance-camera-moves/preview.mp4",
       "adaptedBySubclip": false,
       "license": "Not stated",
       "upstream": {
@@ -6983,6 +6984,11 @@
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24",
       "examples": [
+        {
+          "path": "skills/seedance-camera-moves/examples/test-orbit-seedance.mp4",
+          "kind": "video",
+          "caption": "Test output: our orbit shot with his prompt structure on a new story, Seedance 2.6 Flash in Subclip, 5 s 720p with audio."
+        },
         {
           "path": "skills/seedance-camera-moves/examples/andyhan-1-tilt-blender-blocking.mp4",
           "kind": "video",
@@ -7044,7 +7050,7 @@
           "caption": "From the creator's reel: pull back from Prompt 6 by Andy Han, Seedance 2.6 on Higgsfield. The groom smiles, then the dropped bouquet."
         }
       ],
-      "examplesCredit": "Cut from Andy Han's reel https://www.instagram.com/reels/DhPe7qlxyEE/ (guide: https://drive.google.com/file/d/1z_PjeAduHK21Q503Z-6EsJ0wnfk6d8z0/view). Made by him with Seedance 2.6 on Higgsfield; the platform badge is covered by our Community Skills card.",
+      "examplesCredit": "Our test made in Subclip, then clips cut from Andy Han's reel https://www.instagram.com/reels/DhPe7qlxyEE/ (guide: https://drive.google.com/file/d/1z_PjeAduHK21Q503Z-6EsJ0wnfk6d8z0/view). Made by him with Seedance 2.6 on Higgsfield; the platform badge is covered by our Community Skills card.",
       "examplesKind": "original"
     },
     {

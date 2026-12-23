@@ -8,7 +8,7 @@ Original guide by <a href="https://www.instagram.com/andyhan.ai/" rel="nofollow"
 
 Six cinematic camera movements for AI video, each with a short story and the exact Seedance prompt behind the shot. The trick is in one line from the guide: a camera term is only a name tag. "Dolly in" does not say where the camera starts, how fast it moves or where it stops, so every prompt spells that out in seconds. Andy Han blocks each move in Blender first with gray stand-ins and a camera path, then Seedance shoots it.
 
-This is Andy Han's free guide "6 Camera Moves", copied unchanged into [andyhan/](andyhan/) (the PDF and its text). The examples below are cut from his reel: each move as the Blender blocking and as the finished Seedance shot.
+This is Andy Han's free guide "6 Camera Moves", copied unchanged into [andyhan/](andyhan/) (the PDF and its text). The examples below start with our own orbit test made in Subclip ([prompt](examples/test-orbit-prompt.txt)), then the clips cut from his reel: each move as the Blender blocking and as the finished Seedance shot.
 
 ## The six camera moves
 
@@ -34,11 +34,13 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 - `SKILL.md`: the rule, the six moves and how to run them.
 - `SUBCLIP.md`: written by Subclip. Portrait, shot, optional Blender blocking and the reel layout, all in Subclip.
 - `andyhan/`: his guide, unchanged: the PDF and its text with all six video prompts and the seven portrait prompts.
-- `examples/`: each move from his reel, as the Blender blocking and as the Seedance shot.
+- `examples/`: our orbit test and its prompt, then each move from his reel, as the Blender blocking and as the Seedance shot.
 
 <!-- examples:start -->
 
 ## Examples
+
+<p align="center"><a href="examples/test-orbit-seedance.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/seedance-camera-moves/test-orbit-seedance.gif?v=2" alt="Test output: our orbit shot with his prompt structure on a new story, Seedance 2.6 Flash in Subclip, 5 s 720p with audio." width="480"></a><br><sub>Test output: our orbit shot with his prompt structure on a new story, Seedance 2.6 Flash in Subclip, 5 s 720p with audio. <a href="examples/test-orbit-seedance.mp4">Play with sound</a></sub></p>
 
 <p align="center"><a href="examples/andyhan-1-tilt-blender-blocking.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/seedance-camera-moves/andyhan-1-tilt-blender-blocking.gif?v=2" alt="From the creator's reel: tilt, blocked in Blender. The camera stays put and tilts from the boots up to the face." width="480"></a><br><sub>From the creator's reel: tilt, blocked in Blender. The camera stays put and tilts from the boots up to the face. <a href="examples/andyhan-1-tilt-blender-blocking.mp4">Play with sound</a></sub></p>
 
@@ -62,8 +64,12 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 <p align="center"><a href="examples/andyhan-6-pull-back-blender-blocking.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/seedance-camera-moves/andyhan-6-pull-back-blender-blocking.gif?v=2" alt="From the creator's reel: pull back, blocked in Blender. The camera backs straight down the aisle." width="480"></a><br><sub>From the creator's reel: pull back, blocked in Blender. The camera backs straight down the aisle. <a href="examples/andyhan-6-pull-back-blender-blocking.mp4">Play with sound</a></sub></p>
 
-<p align="center"><a href="examples/andyhan-6-pull-back-seedance.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/seedance-camera-moves/andyhan-6-pull-back-seedance.gif?v=2" alt="From the creator's reel: pull back from Prompt 6 by Andy Han, Seedance 2.6 on Higgsfield. The groom smiles, then the dropped bouquet." width="480"></a><br><sub>From the creator's reel: pull back from Prompt 6 by Andy Han, Seedance 2.6 on Higgsfield. The groom smiles, then the dropped bouquet. <a href="examples/andyhan-6-pull-back-seedance.mp4">Play with sound</a></sub></p>
+<details><summary>More example videos</summary>
 
-<p align="center"><sub>Cut from Andy Han's reel https://www.instagram.com/reels/DhPe7qlxyEE/ (guide: https://drive.google.com/file/d/1z_PjeAduHK21Q503Z-6EsJ0wnfk6d8z0/view). Made by him with Seedance 2.6 on Higgsfield; the platform badge is covered by our Community Skills card.</sub></p>
+<ul><li><a href="examples/andyhan-6-pull-back-seedance.mp4">From the creator's reel: pull back from Prompt 6 by Andy Han, Seedance 2.6 on Higgsfield. The groom smiles, then the dropped bouquet.</a></li></ul>
+
+</details>
+
+<p align="center"><sub>Our test made in Subclip, then clips cut from Andy Han's reel https://www.instagram.com/reels/DhPe7qlxyEE/ (guide: https://drive.google.com/file/d/1z_PjeAduHK21Q503Z-6EsJ0wnfk6d8z0/view). Made by him with Seedance 2.6 on Higgsfield; the platform badge is covered by our Community Skills card.</sub></p>
 
 <!-- examples:end -->

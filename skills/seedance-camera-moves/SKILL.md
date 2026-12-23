@@ -29,6 +29,10 @@ The full prompts and the portrait prompts are in [andyhan/6-camera-moves-guide.t
 3. Generate the shot with his settings: 5 seconds, 16:9, 720p, the portrait as an image reference.
 4. Check the last two seconds: the face or reveal the POSITIVE LOCKS promise must be there.
 
+## Reference
+
+Our own test, made in Subclip: [examples/test-orbit-seedance.mp4](examples/test-orbit-seedance.mp4), an orbit shot on a new story (a boy at a snowy bus stop, the circle reveals the puppy inside his parka). One text to video shot with Seedance 2.6 Flash, 5 s, 16:9, 720p with audio, no portrait reference. The full prompt, with every heading of his structure, is in [examples/test-orbit-prompt.txt](examples/test-orbit-prompt.txt). The camera starts behind him at 0 s, passes his side at 2 s and arrives in front at 4 s, as the CAMERA section asks.
+
 ## In Subclip
 
 Read [SUBCLIP.md](SUBCLIP.md). Subclip runs Seedance and image models directly, so the portrait, the shot and the edit happen in one project.
