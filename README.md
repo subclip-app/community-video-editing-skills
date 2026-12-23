@@ -628,7 +628,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/remotion-agent-skills"><img src="skills/remotion-agent-skills/cover.svg" alt="Remotion agent skills preview" width="100%"></a><br>
+<a href="skills/remotion-agent-skills"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/remotion-agent-skills.gif?v=2" alt="Remotion agent skills preview" width="100%"></a><br>
 <h4><a href="skills/remotion-agent-skills">Remotion agent skills</a></h4>
 <sub>Official Remotion skills for agents: make animation, captions, maps and motion graphics in React, render and upgrade Remotion projects.</sub><br>
 <sub>Adapted from <a href="https://github.com/remotion-dev/skills">github.com/remotion-dev/skills</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/remotion-agent-skills">View on subclip.app</a></sub>

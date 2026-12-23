@@ -30,4 +30,8 @@ Open the skill that fits the job and follow it exactly. Ask the creator for anyt
 
 Read [SUBCLIP.md](SUBCLIP.md). Inside the Subclip AI Editor, put Remotion code in a Remotion layer with `add_runtime_layer` and revise it with `read_layer_source` and `edit_layer_source`, following Subclip's `subclip-remotion-layer` skill. Use the Remotion CLI render steps only outside Subclip, with the creator's yes.
 
+## Reference
+
+Our test of these skills in Subclip: [one spoonful of honey takes 12 bees](examples/honey-bees-reference.mp4), 18 s with sound. Four Remotion layers written with the Best Practices rules (frame-driven springs, `interpolate` with bezier easing, no CSS animation): a spring title over a honeycomb, a 1/12 teaspoon count-up, 12 bees flying in beside a 2,000 km counter and route line, and a highlight sweep. Voice by Subclip local TTS, music by sonically_sound (CC BY 4.0). No AI model; 1 credit for the cloud render on the saver tier. [Contact sheet](examples/honey-bees-contact-sheet.jpg), [silent hero](preview.mp4).
+
 Original skills: [remotion-dev/skills](https://github.com/remotion-dev/skills) by Remotion, license not stated, copied unchanged with credit.

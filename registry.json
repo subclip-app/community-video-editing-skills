@@ -6726,7 +6726,8 @@
         "remotion-studio",
         "remotion-upgrade"
       ],
-      "cover": "skills/remotion-agent-skills/cover.svg",
+      "cover": "skills/remotion-agent-skills/cover.jpg",
+      "preview": "skills/remotion-agent-skills/preview.mp4",
       "adaptedBySubclip": false,
       "license": "Not stated",
       "upstream": {
@@ -6736,7 +6737,21 @@
         "note": "Copied unchanged from commit 2d814248b820 of remotion-dev/skills. Fork: https://github.com/subclip-app/remotion-skills"
       },
       "addedAt": "2026-12-23",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-23",
+      "examples": [
+        {
+          "path": "skills/remotion-agent-skills/examples/honey-bees-reference.mp4",
+          "kind": "video",
+          "caption": "Test output: one spoonful of honey takes 12 bees, four Remotion layers, local voice and a CC BY loop. No AI model."
+        },
+        {
+          "path": "skills/remotion-agent-skills/examples/honey-bees-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "The whole 18 s reference at one frame a second: spring title, teaspoon count-up, bees and flight path, highlight sweep."
+        }
+      ],
+      "examplesCredit": "Our own test of the Remotion skills inside Subclip: four Remotion layers written by following remotion-best-practices, voice by Subclip local TTS, music Loop (4 bars, C#, 120 BPM) by sonically_sound on Freesound, CC BY 4.0.",
+      "examplesKind": "original"
     },
     {
       "slug": "remotion-motion-layers",

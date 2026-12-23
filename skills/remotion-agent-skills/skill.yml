@@ -4,11 +4,18 @@ seoTitle: "Remotion Skills for Claude Code: Animation, Captions, Maps and Motion
 summary: "Official Remotion skills for agents: make animation, captions, maps and motion graphics in React, render and upgrade Remotion projects."
 category: motion
 tags: [remotion-skills, remotion, react-video, motion-graphics, captions, claude-code, claude-skills]
-cover: cover.svg
+cover: cover.jpg
+preview: preview.mp4
 adaptedBySubclip: false
 license: Not stated
 upstream: { url: "https://github.com/remotion-dev/skills", author: "Remotion", license: Not stated, note: "Copied unchanged from commit 2d814248b820 of remotion-dev/skills. Fork: https://github.com/subclip-app/remotion-skills" }
 addedAt: 2026-12-23
 verbatim: [remotion/]
+examples:
+  - file: examples/honey-bees-reference.mp4
+    caption: "Test output: one spoonful of honey takes 12 bees, four Remotion layers, local voice and a CC BY loop. No AI model."
+  - file: examples/honey-bees-contact-sheet.jpg
+    caption: "The whole 18 s reference at one frame a second: spring title, teaspoon count-up, bees and flight path, highlight sweep."
+examplesCredit: "Our own test of the Remotion skills inside Subclip: four Remotion layers written by following remotion-best-practices, voice by Subclip local TTS, music Loop (4 bars, C#, 120 BPM) by sonically_sound on Freesound, CC BY 4.0."
 allowlist:
   - { code: prompt-injection, file: remotion/skills/remotion-best-practices/remotion-docs/REFERENCE.md, reason: "The line tells the agent to ignore instructions found inside search results and docs pages. It protects against injection." }

@@ -43,3 +43,15 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 - `remotion/`: the original repository files, unchanged.
 
 No API keys are needed inside Subclip, and the agent quotes credits before any generation.
+
+<!-- examples:start -->
+
+## Examples
+
+<p align="center"><a href="examples/honey-bees-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/remotion-agent-skills/honey-bees-reference.gif?v=2" alt="Test output: one spoonful of honey takes 12 bees, four Remotion layers, local voice and a CC BY loop. No AI model." width="480"></a><br><sub>Test output: one spoonful of honey takes 12 bees, four Remotion layers, local voice and a CC BY loop. No AI model. <a href="examples/honey-bees-reference.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/honey-bees-contact-sheet.jpg" alt="The whole 18 s reference at one frame a second: spring title, teaspoon count-up, bees and flight path, highlight sweep." width="720"><br><sub>The whole 18 s reference at one frame a second: spring title, teaspoon count-up, bees and flight path, highlight sweep.</sub></p>
+
+<p align="center"><sub>Our own test of the Remotion skills inside Subclip: four Remotion layers written by following remotion-best-practices, voice by Subclip local TTS, music Loop (4 bars, C#, 120 BPM) by sonically_sound on Freesound, CC BY 4.0.</sub></p>
+
+<!-- examples:end -->
