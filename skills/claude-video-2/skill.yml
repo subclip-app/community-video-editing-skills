@@ -4,9 +4,16 @@ seoTitle: "Claude Video 2.0: Make Motion Graphics Videos with Claude Code in 21 
 summary: "Pick one of 21 looks, answer a few questions, approve the stills and get a motion graphics video made in code with Claude Code."
 category: motion
 tags: [claude-video, motion-graphics, animated-explainer, product-video, claude-code, video-styles]
-cover: cover.svg
+cover: cover.jpg
+preview: preview.mp4
 adaptedBySubclip: false
 license: MIT
 upstream: { repo: ItsssssJack/claude-video-2, author: "Jack Roberts", license: MIT, commit: "18891e4996abb7ccc0085f2d43cef2fd7eff1dc8", syncedAt: 2026-12-23 }
 addedAt: 2026-12-23
 verbatim: [claude-video/]
+examples:
+  - file: examples/city-bike-week-swiss-grid.mp4
+    caption: "Test output: City Bike Week in the swiss-grid look, built from its reference piece as a HyperFrames layer. No AI model."
+  - file: examples/city-bike-week-contact-sheet.jpg
+    caption: "The whole 16 s piece at one frame a second: masked type, word swaps, the hopping red dot and the sliding tiles."
+examplesCredit: "Our own test of Claude Video 2.0 inside Subclip: the swiss-grid style and its studio.js clock on a new topic, rendered in the Subclip cloud. Music Loop (4 bars, C#, 120 BPM) by sonically_sound on Freesound, CC BY 4.0."

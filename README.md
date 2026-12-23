@@ -572,7 +572,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/claude-video-2"><img src="skills/claude-video-2/cover.svg" alt="Claude Video 2.0 motion graphics preview" width="100%"></a><br>
+<a href="skills/claude-video-2"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/claude-video-2.gif?v=2" alt="Claude Video 2.0 motion graphics preview" width="100%"></a><br>
 <h4><a href="skills/claude-video-2">Claude Video 2.0 motion graphics</a></h4>
 <sub>Pick one of 21 looks, answer a few questions, approve the stills and get a motion graphics video made in code with Claude Code.</sub><br>
 <sub>Adapted from <a href="https://github.com/ItsssssJack/claude-video-2">ItsssssJack/claude-video-2</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/claude-video-2">View on subclip.app</a></sub>

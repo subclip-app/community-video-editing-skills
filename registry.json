@@ -2948,7 +2948,8 @@
         "claude-video-2",
         "claude-video-studio"
       ],
-      "cover": "skills/claude-video-2/cover.svg",
+      "cover": "skills/claude-video-2/cover.jpg",
+      "preview": "skills/claude-video-2/preview.mp4",
       "adaptedBySubclip": false,
       "license": "MIT",
       "upstream": {
@@ -2960,7 +2961,21 @@
         "syncedAt": "2026-12-23"
       },
       "addedAt": "2026-12-23",
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-23",
+      "examples": [
+        {
+          "path": "skills/claude-video-2/examples/city-bike-week-swiss-grid.mp4",
+          "kind": "video",
+          "caption": "Test output: City Bike Week in the swiss-grid look, built from its reference piece as a HyperFrames layer. No AI model."
+        },
+        {
+          "path": "skills/claude-video-2/examples/city-bike-week-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "The whole 16 s piece at one frame a second: masked type, word swaps, the hopping red dot and the sliding tiles."
+        }
+      ],
+      "examplesCredit": "Our own test of Claude Video 2.0 inside Subclip: the swiss-grid style and its studio.js clock on a new topic, rendered in the Subclip cloud. Music Loop (4 bars, C#, 120 BPM) by sonically_sound on Freesound, CC BY 4.0.",
+      "examplesKind": "original"
     },
     {
       "slug": "code-animation-styles-remotion",

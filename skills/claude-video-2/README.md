@@ -30,3 +30,15 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 - `claude-video/`: the original repository files, unchanged.
 
 No API keys are needed inside Subclip, and the agent quotes credits before any generation.
+
+<!-- examples:start -->
+
+## Examples
+
+<p align="center"><a href="examples/city-bike-week-swiss-grid.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/claude-video-2/city-bike-week-swiss-grid.gif?v=2" alt="Test output: City Bike Week in the swiss-grid look, built from its reference piece as a HyperFrames layer. No AI model." width="480"></a><br><sub>Test output: City Bike Week in the swiss-grid look, built from its reference piece as a HyperFrames layer. No AI model. <a href="examples/city-bike-week-swiss-grid.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/city-bike-week-contact-sheet.jpg" alt="The whole 16 s piece at one frame a second: masked type, word swaps, the hopping red dot and the sliding tiles." width="720"><br><sub>The whole 16 s piece at one frame a second: masked type, word swaps, the hopping red dot and the sliding tiles.</sub></p>
+
+<p align="center"><sub>Our own test of Claude Video 2.0 inside Subclip: the swiss-grid style and its studio.js clock on a new topic, rendered in the Subclip cloud. Music Loop (4 bars, C#, 120 BPM) by sonically_sound on Freesound, CC BY 4.0.</sub></p>
+
+<!-- examples:end -->
