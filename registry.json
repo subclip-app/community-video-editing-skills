@@ -3383,6 +3383,81 @@
       "examplesKind": "test"
     },
     {
+      "slug": "collage-animation",
+      "name": "Paper collage animation",
+      "seoTitle": "Paper Collage Animation: 3D Newspaper Collage Explainer Films With Cut Out Animation and Ransom Note Letters",
+      "summary": "Ayomide Adeji's paper collage animation kit: a true story told in 3D newsprint cut-outs, torn paper, ransom note letters and one camera move.",
+      "category": "explainers",
+      "tags": [
+        "collage-animation",
+        "paper-collage",
+        "animated-collage",
+        "cut-out-animation",
+        "newspaper-collage",
+        "ransom-note-letters",
+        "paper-animation",
+        "mixed-media-animation",
+        "history-explainer",
+        "threejs"
+      ],
+      "path": "skills/collage-animation",
+      "skills": [
+        "collage-animation",
+        "paper-collage-film"
+      ],
+      "cover": "skills/collage-animation/cover.jpg",
+      "preview": "skills/collage-animation/preview.mp4",
+      "adaptedBySubclip": false,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://x.com/Aygramm_/status/2135491929932702153",
+        "author": "Ayomide Adeji (@Aygramm_)",
+        "license": "Not stated",
+        "note": "Free kit from his post: the paper-collage-film Claude skill (zip) and the Mona Lisa workflow PDF, both on Google Drive via his kit page https://claude.ai/artifact/6xh6WERKQCm5hH6tWtPGe8. Copied unchanged into aygramm/."
+      },
+      "addedAt": "2026-12-24",
+      "updatedAt": "2026-12-24",
+      "examples": [
+        {
+          "path": "skills/collage-animation/examples/test-molasses-flood.mp4",
+          "kind": "video",
+          "caption": "Test output: the 1919 Molasses Flood in his engine, Nano Banana 3 pieces, ElevenLabs v4 voice Brian, mixed in Subclip."
+        },
+        {
+          "path": "skills/collage-animation/examples/test-molasses-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our 47 s test at one frame every two seconds: the round hole, the brown tank, the wave, the dive, the plaque."
+        },
+        {
+          "path": "skills/collage-animation/examples/aygramm-mona-lisa-empty-wall.mp4",
+          "kind": "video",
+          "caption": "From the creator's post: The Mona Lisa, the empty wall. 50 s, one camera move, real 1911 photos, built in code."
+        },
+        {
+          "path": "skills/collage-animation/examples/aygramm-rip.mp4",
+          "kind": "video",
+          "caption": "From the creator's post: the hand rip. She slaps onto the wall, gets torn out and flies past the lens."
+        },
+        {
+          "path": "skills/collage-animation/examples/aygramm-ending.mp4",
+          "kind": "video",
+          "caption": "From the creator's post: the ending matches the first shot. She drops back into the hole and the hats go up."
+        },
+        {
+          "path": "skills/collage-animation/examples/aygramm-look.jpg",
+          "kind": "image",
+          "caption": "From the creator's kit: the quality bar his skill opens first, newsprint plus one red and one colour hero."
+        },
+        {
+          "path": "skills/collage-animation/examples/aygramm-storyboard.jpg",
+          "kind": "image",
+          "caption": "From the creator's kit: the storyboard of all 10 shots of the Mona Lisa film."
+        }
+      ],
+      "examplesCredit": "Our test made in Subclip with his kit (sources and sound credits in examples/test-molasses-prompt.txt), then clips and stills from Ayomide Adeji's (@Aygramm_) post https://x.com/Aygramm_/status/2135491929932702153 and his free kit, made by him with Claude Code, three.js, GPT Image and ElevenLabs.",
+      "examplesKind": "original"
+    },
+    {
       "slug": "commercial-pipeline",
       "name": "Commercial pipeline",
       "seoTitle": "AI Commercial Pipeline: Product Ad Video Workflow",

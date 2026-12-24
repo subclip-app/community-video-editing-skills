@@ -1,0 +1,49 @@
+OUR TEST RUN OF AYGRAMM'S PAPER COLLAGE KIT, MADE IN SUBCLIP (2026-12-24)
+
+Request
+Make a paper collage explainer about the Great Molasses Flood, Boston, 15 January 1919. 16:9, about 45 s. Fact-check every line first and quote the cost before spending credits.
+
+One visual idea
+The tank's round footprint is a torn round hole in a newsprint wall. The crowd stares into it, the tank rises inside it, the molasses wave comes out of it and the camera dives through it. The last shot is the same wall and crowd, with one change: the hole now holds the Boston Molasses Flood plaque.
+
+One colour hero
+The amber molasses wave. Everything else is newsprint plus one red.
+
+Script (one take, ElevenLabs v4, voice Brian, 42.8 s, plus a 1.4 s silence before "Twenty-one")
+In Boston's North End, there is a round patch of ground.
+In nineteen nineteen, it held a steel tank, fifty feet tall. Two point three million gallons of molasses.
+It leaked so badly, the company painted it brown, so nobody would see.
+On January fifteenth, at lunchtime, the rivets popped like gunfire.
+A wave of molasses, up to twenty-five feet high, swept through the streets at thirty-five miles an hour.
+(silence)
+Twenty-one people died.
+The company blamed a bomb. After three years of hearings, the court blamed the company.
+From then on, engineers had to sign and seal the plans.
+Today, the round patch is a park, with one small plaque.
+
+Fact check (each line has two or more sources)
+- Tank 50 ft tall, 2.3 million gallons: Wikipedia "Great Molasses Flood"; boston.gov "100 years ago today molasses crashes through Boston's North End".
+- Painted brown to hide the leaks: boston.gov; NPR (citing Stephen Puleo, Dark Tide); Massachusetts Secretary of State; Wikipedia.
+- About 12:30 pm, rivets like machine-gun fire: Wikipedia (Puleo, Dark Tide); Associated Press 2019 anniversary story.
+- Wave up to 25 ft, about 35 mph: Wikipedia (Scientific American, History); AP 2019. Some accounts give a lower height, so the line says "up to".
+- 21 dead: Wikipedia; boston.gov; the plaque.
+- Company blamed anarchists and a bomb; a court-appointed auditor found the owners negligent after about three years of hearings: Wikipedia; boston.gov.
+- Engineers had to sign and seal plans afterwards: boston.gov; Puleo via several summaries; Massachusetts Secretary of State.
+- Langone Park and the plaque: Wikipedia; Commons photo of the marker.
+
+Pictures
+Archive, public domain, Wikimedia Commons: Boston Molasses Disaster aftermath (Boston Public Library), North End molasses tank (The Bostonian Society), elevated railway wreck, The Boston Daily Globe and The Boston Post front pages of 16 January 1919. The plaque: "Molasses Flood Historical Marker" by MLHalsey, CC BY-SA 3.0.
+Generated with Nano Banana 3 in Subclip, transparent background (the archives had no such pieces):
+1. wave (2K): A huge curling wave made of thick dark amber molasses, glossy and sticky, rich golden-brown to near-black amber with warm highlights, breaking from left to right, thick drips and strings falling off its crest, a few splash droplets. Full colour, photographic. Isolated on a fully transparent background with clean edges and no ground shadow. Nothing cropped off by the frame. No text, no people, no buildings.
+2. rivets (1K): Seven large round-headed steel rivets at different angles, each one clearly separate with wide empty gaps between them, laid out in a loose row. + his shared ending with Boston and 1919.
+3. pen (1K): A man's hand in a white shirt cuff and dark suit sleeve holding a fountain pen, signing at the bottom corner of a large engineering blueprint sheet; only the hand, sleeve, pen and a torn corner of the sheet. + his shared ending with Boston and 1919.
+His shared ending: Black-and-white press photograph taken in [PLACE] in [YEAR] on a glass-plate camera: slightly soft focus, visible grain, strong contrast, flat daylight. Isolated on a fully transparent background with clean edges and no ground shadow. Nothing cropped off by the frame. No text, no border, no colour.
+
+Build
+His engine and tools unchanged: new.sh, prep.py (base, panel, torn, wall, cutout, split, word, plus a round torn hole and a colour cut-out for the wave), web/film.js with sets A (the wall, 1919), B (aftermath, court, signature) and D (the same wall today), cap.cjs seq at 30 fps with 24 samples, check.py (no blinks, no dark frames). Ransom words: 1919, 2.3 MILLION, BROWN, 35 MPH, 21, BOMB, SIGN.
+
+Sound, mixed in Subclip
+Music: "Suspense synth 03" by tyops (CC BY 4.0), stops dead before the silence and returns on the court line. Effects: Metal Clank 1, 2, 3 and 5 by JustInvoke (CC BY 4.0) for the rivets, Deep Sub Bass Rumble by bassimat (CC0), Crashing Waves into Rocks 1 by amholma (CC0), Deep Rumble by shimsewn (CC BY 4.0), paper slaps by nahmandub (CC0), Fast Paper Ripping 2 and 4 by Entagon (CC BY 4.0), whooshes from the Subclip sound library. Ducked under the voice, mastered to -14 LUFS, exported in the Subclip cloud.
+
+Credits
+Pictures 8.25 (Nano Banana 3), voice 3.58 (ElevenLabs v4), cloud exports 2 (film) and 2 (hero, rendered twice). About 16 credits in all.
