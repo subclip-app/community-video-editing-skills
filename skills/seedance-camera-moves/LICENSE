@@ -1,13 +1,19 @@
 License: not stated
 
-The guide in the andyhan/ folder ("6 Camera Moves", PDF and its extracted text) was written
-by Andy Han (https://www.instagram.com/andyhan.ai/) and shared for free with his reel
-https://www.instagram.com/reels/DhPe7qlxyEE/
+The guides in the andyhan/ folder ("12 Camera Moves" and "6 Camera Moves", PDFs and their
+extracted text) were written by Andy Han (https://www.instagram.com/andyhan.ai/) and shared for
+free with his reels https://www.instagram.com/reels/DhPe7qlxyEE/ and
+https://www.instagram.com/reels/DhWCNiXRO2Y/
 
-The creator did not attach a license. The guide is copied here unchanged, with credit and
-a link to the original, so creators can find it in one place. The example clips in
-examples/ whose names start with andyhan- are cut from his reel. All rights stay with the
-creator. If you are the creator and want them changed or removed, open an issue at
-https://github.com/subclip-app/community-video-editing-skills/issues and we will act on it.
+The guide in the sferro21/ folder ("10 Epic Camera Moves", PDF and its extracted text) was
+written by Simone Ferretti (https://www.instagram.com/sferro21/) and shared for free with his
+reel https://www.instagram.com/reels/DhQq6zvs2JE/
 
-The files Subclip wrote around them (SKILL.md, SUBCLIP.md, README.md, cover.svg) are MIT.
+The creators did not attach a license. The guides are copied here unchanged, with credit and
+links to the originals, so creators can find them in one place. The example clips in
+examples/ whose names start with andyhan- or sferro21- are cut from their reels. All rights
+stay with the creators. If you are one of them and want anything changed or removed, open an
+issue at https://github.com/subclip-app/community-video-editing-skills/issues and we will act
+on it.
+
+The files Subclip wrote around them (SKILL.md, SUBCLIP.md, README.md, cover.jpg) are MIT.

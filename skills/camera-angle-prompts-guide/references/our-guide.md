@@ -20,6 +20,23 @@ Ask one question per shot: what should the viewer feel or learn? Then pick the a
 | Connection, conversation | Over the shoulder (6), Profile (22), Dolly in (16) | Dialogue, interview |
 | Hero beauty | Orbit (18), Rack focus (27), Split diopter (39), Reflection (25) | Product shot, character moment |
 
+### Framing and timing choices that carry a feeling too
+
+Not every feeling comes from the camera height. These are about where the subject sits in the frame and how long the shot runs. Say them in the prompt as plainly as an angle.
+
+| Feeling | What to ask for |
+| --- | --- |
+| Trapped | Frame within a frame: a doorway, window or car frame closing in around the subject |
+| Waiting, something is coming | Lots of empty space on the side the subject faces |
+| Curiosity | Something soft and out of focus in the foreground that the camera moves past |
+| Mystery | The subject as a silhouette against a bright window or sky |
+| Two sides of one person | The subject and their reflection in the same frame |
+| Control, order | Subject dead centre, symmetrical background, camera locked off |
+| Loneliness | A slow pull back that leaves the subject smaller and smaller |
+| Rising tension | One long take with no cut while something builds |
+
+The idea for this extra table came from a reposted meme carousel of film stills; the stills are not used and the wording is ours.
+
 ## 2. Set order that reads as directed
 
 - Open wide to place the viewer (11, 12 or 20).

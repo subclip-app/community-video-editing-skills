@@ -1,6 +1,6 @@
 ---
 name: ai-camera-shots
-description: Turn one frame of a person in a place into twenty different AI-generated camera angles (top-down, silhouette, inside the object, frame in frame, reflection, macro, wide, side profile, security cam, low angle, foreground occlusion, lens flare, peek through, through glass, high angle, shallow focus, Dutch angle, ground level, eye level, over the shoulder), then cut the best second of each to the beat. Uses Subclip video models (Seedance 2.5 with reference images first) and native keyframe moves on footage you already have. Use for B-roll angle packs, "same scene from every angle", camera coverage for a reel, or when the creator asks for camera shot prompts.
+description: Turn one frame of a person in a place into twenty different AI-generated camera angles (top-down, silhouette, inside the object, frame in frame, reflection, macro, wide, side profile, security cam, low angle, foreground occlusion, lens flare, peek through, through glass, high angle, shallow focus, Dutch angle, ground level, eye level, over the shoulder), then cut the best second of each to the beat. Uses Subclip video models (Seedance 2.5 with reference images first) and native keyframe moves on footage you already have. Also re-angles a clip the creator already filmed: same moment, same performance, a new camera position or move through a video model that takes a source video. Use for B-roll angle packs, re-shooting a clip from a new angle, "same scene from every angle", camera coverage for a reel, or when the creator asks for camera shot prompts.
 ---
 
 # AI Camera Shots (Subclip edition)
@@ -24,7 +24,11 @@ Two ways to get an angle:
 2. A clear, neutral photo of the same person's face, so identity holds across all shots.
 3. Import both into the project (`import_attachment_to_project_media` or `import_external_media` with `addToTimeline: false`). Look at them with `preview_asset` or `view_current_frame` before using them. Save a short description with `describe_media`.
 
-If the creator wants angles from an existing video, take a frame from it: see the `portrait-style-prompts` skill, or use `export_current_frame` at the chosen time and import the PNG.
+If the creator wants angles from an existing video, there are two ways. To keep the filmed performance, use the re-angle mode below. To invent new moments around it, take a frame from it: see the `portrait-style-prompts` skill, or use `export_current_frame` at the chosen time and import the PNG.
+
+## Re-angle mode: a new camera on a clip you already have
+
+When the creator has one continuous clip and wants the same moment from other camera positions and moves (a dolly in, a boom up, a low angle, a Dutch angle), give the clip to a video model that takes a source video and change only the camera. The prompt has four parts: the reshoot rule (same moment, second camera, everything keeps its timing), one camera line (rig, opening and closing framing, when the move ends), one continuous take, and a short keep-out list. Only the camera line changes between versions. Full method, 14 camera lines and the Subclip steps: [references/re-angle-existing-clip.md](references/re-angle-existing-clip.md). The idea comes from the Higgsfield blog post "25 Camera Moves With Seedance 2.5" ([blog](https://higgsfield.ai/@adilinthewildtempo/blogs/25-camera-moves-with-seedance-2-5), [reel](https://www.instagram.com/reels/DgG5-6qiBBP/)), written here in our own words.
 
 ## Step 2: Generate the shots
 

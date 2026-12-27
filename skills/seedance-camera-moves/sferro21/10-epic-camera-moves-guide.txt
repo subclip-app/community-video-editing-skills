@@ -1,0 +1,220 @@
+MADE WITH
+Open Higgsfield ↗
+HIGGSFIELD
+✓ Seedance 2.6 · Unlimited 21 days ↗
+10 EPIC CAMERA MOVES
+Open Higgsfield ↗, pick a move from this guide and paste its prompt into Seedance 2.6. Every move
+shows where the camera goes: copy the yellow part to repeat it, and write your own scene around it.
+THE 10 MOVES
+DRONE DIVE  WHEEL CAM  TOP-DOWN  ORBIT  PUSH-IN
+WHIP PAN  CAR TO CAR  DOLLY ZOOM  CHASE CAM  FREE FALL
+1. Pick a move  2. Write your scene  3. Keep the move
+Each page shows the frame, where  Change the context part: your  Paste the  yellow block  as is and run
+the camera goes and when the move  characters, your place, your action.  it in Seedance 2.6 on Higgsfield.
+works best.
+@sferro21  01
+01/10
+DRONE DIVE
+When to use it. Open the scene. One move takes the viewer from the whole landscape straight to your hero.
+PROMPT · SEEDANCE 2.6  Open Higgsfield ↗
+CONTEXT · ADAPT TO YOUR STORY
+Photoreal live-action film footage at sunrise: a hard red-orange sun low
+on the horizon, cold violet-blue shadows, fine film grain. A narrow two-
+lane road cut into a limestone cliff, a steel guardrail on the other side, a
+sea of clouds below. An old boxy red sedan races down the road at 160
+km/h with a tall trail of glowing dust behind it. A black SUV bursts
+through that dust.
+FRAME
+THE CAMERA MOVE · COPY THIS TO REPEAT IT
+Drone dive, 24 mm lens. One continuous, aggressive FPV dive:
+the camera falls off the slope past spruce tops and rocks that rip
+by close to the lens, rolls with the turn, levels out one meter
+above the asphalt and ends tight behind the car's rear bumper.
+The horizon banks with the turn and settles. Hard air buffeting, a
+slight overshoot and correction as it catches the car.
+3D CAMERA MAP
+02/10
+WHEEL CAM
+When to use it. Make speed physical. With the lens just above the road, even a straight line feels dangerous.
+PROMPT · SEEDANCE 2.6  Open Higgsfield ↗
+CONTEXT · ADAPT TO YOUR STORY
+Photoreal live-action film footage at sunrise: a hard red-orange sun low
+on the horizon, cold violet-blue shadows, fine film grain. A narrow two-
+lane road cut into a limestone cliff, a steel guardrail on the other side, a
+sea of clouds below. An old boxy red sedan is flat out at 160 km/h, the
+front tire hammering over patches and tar seams. A black SUV with its
+headlights on closes in behind.
+FRAME
+THE CAMERA MOVE · COPY THIS TO REPEAT IT
+Low wheel shot, 25 mm lens. The camera is bolted low on the
+front of the car, 25 cm above the asphalt, looking back along its
+side. It is rigid with the car: sharp 1-2 cm jolts, fine engine
+vibration, the asphalt a solid streak under the lens, guardrail posts
+strobing past. The front wheel fills the left of the frame and stays
+sharp, the background stays readable.
+3D CAMERA MAP
+@sferro21  02
+03/10
+TOP-DOWN
+When to use it. Show the geography. From above, the viewer sees who is ahead and how close the other one is.
+PROMPT · SEEDANCE 2.6  Open Higgsfield ↗
+CONTEXT · ADAPT TO YOUR STORY
+Photoreal live-action film footage at sunrise: a hard red-orange sun low
+on the horizon, cold violet-blue shadows, fine film grain. A tight hairpin
+bend on a cliff road. An old boxy red sedan drifts through the full bend
+with its nose pointing into the corner, tire smoke glowing orange. A black
+SUV follows two car lengths behind.
+THE CAMERA MOVE · COPY THIS TO REPEAT IT
+FRAME
+Top-down spiral, 21 mm lens. The camera points straight down
+the whole time. It chases the cars through the bend, slowly
+rotating and dropping lower, so the road sweeps and turns under
+the lens and the cars grow in the frame. The ground is always
+sliding past, never still. Deep focus, no perspective tilt.
+3D CAMERA MAP
+04/10
+ORBIT
+When to use it. The hero moment. Circling the subject shows it from every side and brings the threat into the background.
+PROMPT · SEEDANCE 2.6  Open Higgsfield ↗
+CONTEXT · ADAPT TO YOUR STORY
+Photoreal live-action film footage at sunrise: a hard red-orange sun low
+on the horizon, cold violet-blue shadows, fine film grain. A narrow two-
+lane road cut into a limestone cliff, a steel guardrail on the other side, a
+sea of clouds below. An old boxy red sedan slides sideways across the
+road, front wheels on opposite lock, rear tires boiling with backlit smoke.
+A black SUV comes out of the bend behind it.
+FRAME
+THE CAMERA MOVE · COPY THIS TO REPEAT IT
+180-degree orbit, 25 mm lens. A camera car sweeps around the
+sliding car at hood height, always at the same distance: rear
+three-quarter first, then the full side profile against the open sky,
+then front three-quarter. Guardrail posts and stones flash through
+the foreground. Slight speed wobble, real operator corrections.
+The car stays sharp, the background streaks sideways.
+3D CAMERA MAP
+@sferro21  03
+05/10
+PUSH-IN
+When to use it. Go from the action to the person. It works best when the face tells a different story than the chaos outside.
+PROMPT · SEEDANCE 2.6  Open Higgsfield ↗
+CONTEXT · ADAPT TO YOUR STORY
+Photoreal live-action film footage at sunrise: a hard red-orange sun low
+on the horizon, cold violet-blue shadows, fine film grain. An old boxy red
+sedan drives straight at the camera, a black SUV close behind it. Inside,
+a man in a navy jacket steers with one hand and calmly drinks an
+espresso from a tiny white cup with the other.
+THE CAMERA MOVE · COPY THIS TO REPEAT IT
+FRAME
+Push-in through the windshield, 32 mm lens. The camera moves
+toward the oncoming car, skims over the hood, passes clean
+through the windshield with a brief sheen of reflections and
+slows to a close frontal shot of the driver. The steering wheel is
+soft in the foreground. Focus is carried from the car to his eyes.
+3D CAMERA MAP
+06/10
+WHIP PAN
+When to use it. Reveal the threat without a cut. He notices something, the camera snaps to it, and we see it too.
+PROMPT · SEEDANCE 2.6  Open Higgsfield ↗
+CONTEXT · ADAPT TO YOUR STORY
+Photoreal live-action film footage at sunrise: a hard red-orange sun low
+on the horizon, cold violet-blue shadows, fine film grain. Inside an old car
+at full speed, worn 1980s interior. The driver sits in profile and glances at
+the mirror. Through the dusty rear window, a black SUV is two meters
+away, its headlights filling the glass.
+THE CAMERA MOVE · COPY THIS TO REPEAT IT
+FRAME
+Whip pan, 28 mm lens. Handheld from the passenger seat,
+breathing and jolting with the car, held on the driver for just over
+a second. He looks to the mirror and the camera whips left and
+back in one full motion-blurred sweep across the cabin. It lands
+hard on the rear window with a small overshoot, then slowly
+zooms toward the car behind.
+3D CAMERA MAP
+@sferro21  04
+07/10
+CAR TO CAR
+When to use it. Connect the hunter and the hunted in one move. No cut, so the distance between them feels real.
+PROMPT · SEEDANCE 2.6  Open Higgsfield ↗
+CONTEXT · ADAPT TO YOUR STORY
+Photoreal live-action film footage at sunrise: a hard red-orange sun low
+on the horizon, cold violet-blue shadows, fine film grain. A narrow two-
+lane road cut into a limestone cliff, a steel guardrail on the other side, a
+sea of clouds below. A black SUV has just rammed an old boxy red
+sedan. The side windows of the sedan are rolled all the way down. The
+driver is in profile, both hands clamped on the wheel, eyes locked on the
+road, jaw tight.
+FRAME
+THE CAMERA MOVE · COPY THIS TO REPEAT IT
+Flying transfer, 28 mm lens, one unbroken shot. The camera
+starts bolted to the hood of the car behind, jolting with it. It
+launches forward, rises over the trunk of the car in front and
+sweeps along its side so close that the rear pillar rips past the
+lens. Then it brakes hard and locks square to the open side
+window, flying alongside at the same speed. Focus racks from
+the car to the driver's eyes.
+3D CAMERA MAP
+08/10
+DOLLY ZOOM
+When to use it. The moment of dread. The danger stays the same size while the world around it bends.
+PROMPT · SEEDANCE 2.6  Open Higgsfield ↗
+CONTEXT · ADAPT TO YOUR STORY
+Photoreal live-action film footage at sunrise: a hard red-orange sun low
+on the horizon, cold violet-blue shadows, fine film grain. A narrow two-
+lane road cut into a limestone cliff, a steel guardrail on the other side, a
+sea of clouds below. An old white box truck comes head-on, headlights
+flashing, tires locked and smoking.
+THE CAMERA MOVE · COPY THIS TO REPEAT IT
+FRAME
+Dolly zoom. The camera is low on the front of a speeding car and
+rushes toward the truck while the lens widens at the same rate,
+from 46 mm to 24 mm. The truck keeps exactly the same size in
+the frame while the rock wall, the road and the guardrail stretch
+and peel away around it. A smooth, unmistakable warp of
+perspective, with road vibration.
+3D CAMERA MAP
+@sferro21  05
+09/10
+CHASE CAM
+When to use it. Put the viewer in the next car. The camera reacts late, so every swerve feels unplanned.
+PROMPT · SEEDANCE 2.6  Open Higgsfield ↗
+CONTEXT · ADAPT TO YOUR STORY
+Photoreal live-action film footage at sunrise: a hard red-orange sun low
+on the horizon, cold violet-blue shadows, fine film grain. A narrow two-
+lane road cut into a limestone cliff, a steel guardrail on the other side, a
+sea of clouds below. An old boxy red sedan slides into the gap between
+the rock wall and an oncoming white truck. Its side scrapes the rock in a
+spray of orange sparks, then it bursts out onto the open road.
+FRAME
+THE CAMERA MOVE · COPY THIS TO REPEAT IT
+Chase cam, 21 mm lens. A camera car follows a few meters
+behind at bumper height, driven by someone who reacts half a
+second late. It keeps rushing forward at the same speed, leans
+into the swerve after the car does and dives into the gap, the
+truck's side wiping past a hand's width from the lens. Then it
+bursts into open road and sky. Violent road vibration, long motion
+blur on everything close.
+3D CAMERA MAP
+10/10
+FREE FALL
+When to use it. The ending. The car flies over the camera, then the camera falls with it.
+PROMPT · SEEDANCE 2.6  Open Higgsfield ↗
+CONTEXT · ADAPT TO YOUR STORY
+Photoreal live-action film footage at sunrise: a hard red-orange sun low
+on the horizon, cold violet-blue shadows, fine film grain. A narrow two-
+lane road cut into a limestone cliff, a steel guardrail on the other side, a
+sea of clouds below. A black SUV skids out of control, smashes through
+the guardrail at full speed and falls onto a pale stony slope, where it
+explodes in a huge orange fireball.
+FRAME
+THE CAMERA MOVE · COPY THIS TO REPEAT IT
+Free fall, 24 mm lens, one continuous shot at real-time speed.
+The camera races backward in front of the skidding car and slips
+out just beyond the edge of the road. The car breaks through the
+rail and flies right over the lens, its dark underside filling the
+whole frame for an instant. The camera whips round and tilts
+down after it as it drops down the mountainside. It shakes from
+the blast.
+3D CAMERA MAP
+✓ Seedance 2.6 · Unlimited 21 days
+Open Higgsfield →
+@sferro21  06

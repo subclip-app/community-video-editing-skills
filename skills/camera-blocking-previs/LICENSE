@@ -1,0 +1,28 @@
+License: not stated
+
+The guides in this skill were shared for free by their creators, with no license attached:
+
+- diana/3d-blockout-to-ai-ad.md: "3D blockout to AI ad" by Diana
+  (https://www.instagram.com/dia.ai.studio/), shared with her reel
+  https://www.instagram.com/reels/Dg9ml-RBpV0/ (text of her public Claude artifact guide).
+- melika/camera-in-motion-blender-seedance.md: "Camera in Motion | Blender × Seedance 2.6" by
+  Melika Zaghari (https://www.instagram.com/melikazaghari/), shared with her reel
+  https://www.instagram.com/reels/DhN77QNPz-8/ (text of her public Notion page; its three
+  interactive players are not included).
+- yuichiro/chase-prompt.md: "chase" by Yuichiro Tsuchiya
+  (https://www.instagram.com/yuichiro_tsuchiya/), shared with his reel
+  https://www.instagram.com/reels/Dd1YAlJBocb/ (text of his public Notion page).
+
+They are copied here unchanged, with credit and links to the originals, so creators can find
+them in one place. The example clips in examples/ whose names start with diana-, melika- or
+yuichiro- are cut from their reels. All rights stay with the creators. If you are one of them
+and want anything changed or removed, open an issue at
+https://github.com/subclip-app/community-video-editing-skills/issues and we will act on it.
+
+HVM Lab's guide (https://www.instagram.com/reels/DhWSwpezUyg/) is marked personal use only.
+Nothing from it is copied here; SKILL.md links to it and describes a few ideas in our own words.
+
+The files Subclip wrote around them (SKILL.md, SUBCLIP.md, README.md, references/, the cover,
+the preview and our own renders in the examples whose names start with test-) are MIT. The
+side by side tests also show short parts of Diana's and Melika Zaghari's reels; those parts stay
+theirs.
