@@ -10,6 +10,8 @@ Take one base frame of a person in a place and generate the same moment from twe
 
 Prompt formula, shot catalog and native fakes.
 
+New: a re-angle mode. Give a video model one continuous clip you already filmed and change only the camera: the same moment as a dolly in, a boom up, a low angle or a Dutch angle, with the performance and timing kept. The idea comes from the Higgsfield blog post [25 Camera Moves With Seedance 2.5](https://higgsfield.ai/@adilinthewildtempo/blogs/25-camera-moves-with-seedance-2-5) ([reel](https://www.instagram.com/reels/DgG5-6qiBBP/)); that page is all rights reserved, so our method and camera lines are written in our own words.
+
 ## Install
 
 Add this skill from **Skills > Community** in Subclip, or point your agent at this folder. It works with Claude Code, Codex, Cursor and the in-app agent through Subclip's MCP tools.
@@ -19,6 +21,7 @@ Add this skill from **Skills > Community** in Subclip, or point your agent at th
 - `SKILL.md`: the workflow the agent follows.
 - `references/shot-prompt-formula.md`: the six-block prompt that keeps one moment steady across angles.
 - `references/shot-catalog.md`: all 20 camera sentences with a native fake for each.
+- `references/re-angle-existing-clip.md`: the re-angle mode, 14 camera lines and the Subclip steps.
 
 ## How it differs from the original guide
 

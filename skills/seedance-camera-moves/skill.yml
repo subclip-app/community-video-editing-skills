@@ -1,16 +1,17 @@
 slug: seedance-camera-moves
 name: Seedance camera moves
-seoTitle: "6 Camera Moves for AI Video: Tilt, Pan, Dolly Shot, Tracking Shot, Orbit and Pull Back Seedance Prompts"
-summary: "Andy Han's six camera moves for AI video with the exact Seedance prompts: tilt, pan, dolly in, tracking, orbit and pull back, blocked in Blender first."
+seoTitle: "Camera Moves for AI Video: 12 Seedance Camera Movements and 10 Car Chase Shots (Dolly Zoom, Whip Pan, Crane Shot)"
+summary: "Andy Han's 12 camera moves and Simone Ferretti's 10 car chase moves for AI video, with exact Seedance prompts: whip pan, crane up, dolly zoom, drone dive."
 category: workflow
-tags: [camera-movements, camera-moves, seedance-prompts, dolly-shot, tracking-shot, pan-shot, tilt-shot, orbit-shot, pull-back, blender-blocking, ai-filmmaking]
+tags: [camera-movements, camera-moves, seedance-prompts, dolly-shot, tracking-shot, whip-pan, crane-shot, dolly-zoom, fpv-drone-shot, car-chase, orbit-shot, pull-back, blender-blocking, ai-filmmaking]
 cover: cover.jpg
 preview: preview.mp4
 adaptedBySubclip: false
 license: Not stated
-upstream: { url: "https://www.instagram.com/reels/DhPe7qlxyEE/", author: "Andy Han (@andyhan.ai)", license: Not stated, note: "Free guide 6 Camera Moves (PDF) shared with the reel. Copied unchanged into andyhan/, the PDF and its extracted text." }
+upstream: { url: "https://www.instagram.com/reels/DhPe7qlxyEE/", author: "Andy Han (@andyhan.ai) and Simone Ferretti (@sferro21)", license: Not stated, note: "Free guides shared with their reels: Andy Han's 6 Camera Moves and 12 Camera Moves (reels DhPe7qlxyEE and DhWCNiXRO2Y), copied unchanged into andyhan/; Simone Ferretti's 10 Epic Camera Moves (reel DhQq6zvs2JE), copied unchanged into sferro21/." }
 addedAt: 2026-12-24
-verbatim: [andyhan/]
+updatedAt: 2026-12-28
+verbatim: [andyhan/, sferro21/]
 examples:
   - file: examples/test-orbit-seedance.mp4
     caption: "Test output: our orbit shot with his prompt structure on a new story, Seedance 2.6 Flash in Subclip, 5 s 720p with audio."
@@ -38,8 +39,56 @@ examples:
     caption: "From the creator's reel: pull back, blocked in Blender. The camera backs straight down the aisle."
   - file: examples/andyhan-6-pull-back-seedance.mp4
     caption: "From the creator's reel: pull back from Prompt 6 by Andy Han, Seedance 2.6 on Higgsfield. The groom smiles, then the dropped bouquet."
-examplesCredit: "Our test made in Subclip, then clips cut from Andy Han's reel https://www.instagram.com/reels/DhPe7qlxyEE/ (guide: https://drive.google.com/file/d/1z_PjeAduHK21Q503Z-6EsJ0wnfk6d8z0/view). Made by him with Seedance 2.6 on Higgsfield; the platform badge is covered by our Community Skills card."
+  - file: examples/andyhan-7-whip-pan-blender-blocking.mp4
+    caption: "From the creator's reel: whip pan, blocked in Blender. The camera holds on her, then snaps right to him."
+  - file: examples/andyhan-7-whip-pan-seedance.mp4
+    caption: "From the creator's reel: whip pan from Prompt 7 by Andy Han, Seedance 2.6 on Higgsfield. Her look, then him across the street."
+  - file: examples/andyhan-8-tilt-down-blender-blocking.mp4
+    caption: "From the creator's reel: tilt down, blocked in Blender. The angle drops from the hug to their hands."
+  - file: examples/andyhan-8-tilt-down-seedance.mp4
+    caption: "From the creator's reel: tilt down from Prompt 8 by Andy Han, Seedance 2.6 on Higgsfield. The cold hug, then the handcuffs."
+  - file: examples/andyhan-9-follow-blender-blocking.mp4
+    caption: "From the creator's reel: follow, blocked in Blender. The camera walks behind her up the alley."
+  - file: examples/andyhan-9-follow-seedance.mp4
+    caption: "From the creator's reel: follow shot from Prompt 9 by Andy Han, Seedance 2.6 on Higgsfield. She drags her suitcase, then turns."
+  - file: examples/andyhan-10-slide-blender-blocking.mp4
+    caption: "From the creator's reel: slide, blocked in Blender. The camera moves sideways through the shared wall."
+  - file: examples/andyhan-10-slide-seedance.mp4
+    caption: "From the creator's reel: slide from Prompt 10 by Andy Han, Seedance 2.6 on Higgsfield. Two flats, one wall, both on the floor."
+  - file: examples/andyhan-11-crane-up-blender-blocking.mp4
+    caption: "From the creator's reel: crane up, blocked in Blender. The camera hangs above the bed and turns."
+  - file: examples/andyhan-11-crane-up-seedance.mp4
+    caption: "From the creator's reel: crane shot from Prompt 11 by Andy Han, Seedance 2.6 on Higgsfield. The couple turns out to lie in a hospital bed."
+  - file: examples/andyhan-12-push-through-blender-blocking.mp4
+    caption: "From the creator's reel: push through, blocked in Blender. The camera travels in through the shop window."
+  - file: examples/andyhan-12-push-through-seedance.mp4
+    caption: "From the creator's reel: push through from Prompt 12 by Andy Han, Seedance 2.6 on Higgsfield. The groom is really the tailor."
+  - file: examples/andyhan-full-reel-part-2-moves-7-to-12.mp4
+    caption: "From the creator's reel: Andy Han's second reel in full, moves 7 to 12, Blender on top and Seedance 2.6 below. End card cut."
+  - file: examples/sferro21-01-drone-dive.mp4
+    caption: "From the creator's reel: drone dive, 24 mm. An FPV dive off the slope that levels out behind the red sedan. Simone Ferretti, Seedance 2.6."
+  - file: examples/sferro21-02-wheel-cam.mp4
+    caption: "From the creator's reel: wheel cam, 25 mm. Bolted 25 cm above the road beside the front wheel. Simone Ferretti, Seedance 2.6."
+  - file: examples/sferro21-03-top-down.mp4
+    caption: "From the creator's reel: top-down, 21 mm. Straight down on the hairpins: who is ahead and how close. Simone Ferretti, Seedance 2.6."
+  - file: examples/sferro21-04-orbit.mp4
+    caption: "From the creator's reel: orbit, 25 mm. A camera car sweeps around the sedan with the SUV behind it. Simone Ferretti, Seedance 2.6."
+  - file: examples/sferro21-05-push-in.mp4
+    caption: "From the creator's reel: push-in, 32 mm. Through the windshield to the calm driver's face. Simone Ferretti, Seedance 2.6."
+  - file: examples/sferro21-06-whip-pan.mp4
+    caption: "From the creator's reel: whip pan, 28 mm. From the passenger seat, the camera snaps to the threat. Simone Ferretti, Seedance 2.6."
+  - file: examples/sferro21-07-car-to-car.mp4
+    caption: "From the creator's reel: car to car, 28 mm. One unbroken flight from the hunter to the hunted. Simone Ferretti, Seedance 2.6."
+  - file: examples/sferro21-08-dolly-zoom.mp4
+    caption: "From the creator's reel: dolly zoom, 46 to 24 mm. The truck keeps its size while the road bends. Simone Ferretti, Seedance 2.6."
+  - file: examples/sferro21-09-chase-cam.mp4
+    caption: "From the creator's reel: chase cam, 21 mm. A camera car a few meters behind, reacting late to every swerve. Simone Ferretti, Seedance 2.6."
+  - file: examples/sferro21-10-free-fall.mp4
+    caption: "From the creator's reel: free fall, 24 mm. The car flies over the lens and the camera falls after it. Simone Ferretti, Seedance 2.6."
+  - file: examples/sferro21-full-reel-10-car-camera-moves.mp4
+    caption: "From the creator's reel: Simone Ferretti's 10 car camera moves in full, each shot over its 3D camera map and lens, Seedance 2.6."
+examplesCredit: "Our test made in Subclip, then clips from Andy Han's reels instagram.com/reels/DhPe7qlxyEE and instagram.com/reels/DhWCNiXRO2Y and Simone Ferretti's reel instagram.com/reels/DhQq6zvs2JE, Seedance 2.6 on Higgsfield. Andy's badge is covered by our card, Simone's header cropped."
 examplesKind: original
 allowlist:
   - code: external-provider
-    reason: Higgsfield, Seedance and Seedream name the creator's original tools in his unchanged guide. SUBCLIP.md runs the shots with Subclip's own list_ai_models catalog and calls no outside provider.
+    reason: Higgsfield, Seedance and Seedream name the creators' original tools in their unchanged guides. SUBCLIP.md runs the shots with Subclip's own list_ai_models catalog and calls no outside provider.

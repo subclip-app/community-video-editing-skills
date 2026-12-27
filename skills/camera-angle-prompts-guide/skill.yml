@@ -10,7 +10,7 @@ adaptedBySubclip: true
 license: Not stated
 upstream: { url: "https://www.digital-windows.co.uk/guides/camera-angles", author: "Digital Windows AI", license: Not stated, note: "Free email-gated guide with no stated license. Permission to adapt has not been confirmed. Angle names are used as facts; all wording, prompts and images are ours." }
 addedAt: 2026-11-24
-updatedAt: 2026-11-24
+updatedAt: 2026-12-28
 allowlist:
   - code: external-provider
     reason: "Model names describe Subclip's live catalog, not direct provider API calls."

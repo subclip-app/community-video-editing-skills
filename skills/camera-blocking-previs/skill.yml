@@ -1,0 +1,65 @@
+slug: camera-blocking-previs
+name: Camera blocking and previs for AI video
+seoTitle: "Camera Blocking and Previs for AI Video: a Grey 3D Blockout as the Seedance Motion Reference"
+summary: "Plan the shot by the second, block the camera in a grey 3D scene, then give the render to Seedance as the camera path. Guides by Diana, Melika and Yuichiro."
+category: workflow
+tags: [camera-blocking, previs, previz, previsualization, 3d-blockout, motion-reference, camera-path, seedance-prompts, dolly-zoom, orbit-shot, one-take, threejs, ai-filmmaking]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: false
+license: Not stated
+upstream: { url: "https://www.instagram.com/reels/Dg9ml-RBpV0/", author: "Diana (@dia.ai.studio), Melika Zaghari (@melikazaghari) and Yuichiro Tsuchiya (@yuichiro_tsuchiya)", license: Not stated, note: "Free guides shared with their reels Dg9ml-RBpV0, DhN77QNPz-8 and Dd1YAlJBocb, copied unchanged into diana/, melika/ and yuichiro/. HVM Lab's personal use only guide (reel DhWSwpezUyg) is linked, not copied." }
+addedAt: 2026-12-28
+verbatim: [diana/, melika/, yuichiro/]
+examples:
+  - file: examples/test-threejs-dolly-zoom-blockout.mp4
+    caption: "Test output: Melika's dolly zoom numbers as a grey three.js blockout in Subclip, 3.12 to 1.26 m, 74 to 29 mm, 9:16. No AI model."
+  - file: examples/test-threejs-vs-blender-dolly-zoom.mp4
+    caption: "Test output: her Blender previz above our three.js rig, then her Seedance 2.6 shot above our camera view. No AI model in ours."
+  - file: examples/test-threejs-train-window-orbit-blockout.mp4
+    caption: "Test output: Diana's first 7 s as a three.js blockout: firs, carriages, through the window, 180 degree orbit. No AI model."
+  - file: examples/test-threejs-vs-blender-train-orbit.mp4
+    caption: "Test output: Diana's Blender and Claude blockout next to our three.js blockout of the same timing. No AI model in ours."
+  - file: examples/test-reference-full.mp4
+    caption: "Test output: our full reference, both three.js tests and both side by sides, with a CC0 music bed. No AI model."
+  - file: examples/test-reference-contact-sheet.jpg
+    caption: "Test output: one frame per second of our reference video."
+  - file: examples/diana-1-train-to-window.mp4
+    caption: "From the creator's reel: Diana's blockout and Seedance 2.5 side by side. Out of the firs, along the train, to her window."
+  - file: examples/diana-2-orbit-and-glance.mp4
+    caption: "From the creator's reel: the orbit inside the carriage, the lipstick and the glance into the lens. Diana, Seedance 2.5."
+  - file: examples/diana-3-back-out-to-the-track.mp4
+    caption: "From the creator's reel: the camera stops by the track as the red carriages rush past. Diana, Seedance 2.5."
+  - file: examples/diana-full-reel-blockout-to-ad.mp4
+    caption: "From the creator's reel: Diana's concept ad in full, Blender and Claude blockout left, Seedance 2.5 right."
+  - file: examples/melika-1-u-swing-blender-previz.mp4
+    caption: "From the creator's reel: Melika Zaghari's profile U-swing in Blender, from shoe level to the opposite profile."
+  - file: examples/melika-2-rising-spiral-orbit-blender-previz.mp4
+    caption: "From the creator's reel: the rising spiral orbit in Blender, one camera guide for four performances."
+  - file: examples/melika-3-dolly-zoom-blender-previz.mp4
+    caption: "From the creator's reel: the dolly zoom in Blender, camera 3.12 to 1.26 m, lens 74 to 29 mm."
+  - file: examples/melika-3-dolly-zoom-seedance.mp4
+    caption: "From the creator's reel: Melika Zaghari's dolly zoom shot, Seedance 2.6 on Higgsfield, with her own title type."
+  - file: examples/melika-4-crane-drop-blender-previz.mp4
+    caption: "From the creator's reel: a top-down crane drop through a crowd in Blender (not in her guide)."
+  - file: examples/melika-5-pull-back-blender-previz.mp4
+    caption: "From the creator's reel: a pull back through a clothes rack in Blender (not in her guide)."
+  - file: examples/melika-full-reel-camera-in-motion.mp4
+    caption: "From the creator's reel: Melika Zaghari's reel in full, Blender previz above, Seedance 2.6 below. Platform header cropped."
+  - file: examples/yuichiro-1-new-york-taxi.mp4
+    caption: "From the creator's reel: Yuichiro Tsuchiya's chase, New York into the taxi. Seedance 2.5 above, Blender blockout below."
+  - file: examples/yuichiro-2-london-bus.mp4
+    caption: "From the creator's reel: out of the taxi onto Westminster Bridge and the bus. Seedance 2.5 above, Blender below."
+  - file: examples/yuichiro-3-tokyo-alley.mp4
+    caption: "From the creator's reel: through the bus into a Tokyo alley and an izakaya. Seedance 2.5 above, Blender below."
+  - file: examples/yuichiro-4-jungle.mp4
+    caption: "From the creator's reel: the jungle, nearly empty in the blockout on purpose. Seedance 2.5 above, Blender below."
+  - file: examples/yuichiro-5-salt-flat.mp4
+    caption: "From the creator's reel: the salt flat ending, the chaser falls. Seedance 2.5 above, Blender below."
+  - file: examples/yuichiro-full-reel-one-take-chase.mp4
+    caption: "From the creator's reel: Yuichiro Tsuchiya's one-take chase in full. Tool logo row cropped out."
+examplesCredit: "Our three.js tests made in Subclip, then clips from the reels of Diana instagram.com/reels/Dg9ml-RBpV0, Melika Zaghari instagram.com/reels/DhN77QNPz-8 and Yuichiro Tsuchiya instagram.com/reels/Dd1YAlJBocb. Platform headers and logo rows are cropped out."
+examplesKind: original
+allowlist:
+  - code: external-provider
+    reason: Seedance, Seedream, ElevenLabs, Higgsfield, HappyWan and Claude name the creators' original tools in their unchanged guides and in credit lines. SUBCLIP.md runs the blockout, images and shots with Subclip's own tools and list_ai_models catalog and calls no outside provider.

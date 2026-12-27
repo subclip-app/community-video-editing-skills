@@ -251,15 +251,18 @@
     {
       "slug": "ai-camera-shots",
       "name": "AI camera shots",
-      "seoTitle": "20 AI Camera Shots Prompt Formula for Video (sferro21 Guide)",
-      "summary": "One frame, twenty camera angles. Prompt formula, a catalog of 20 shots, Subclip video models and native keyframe fakes, cut to the beat.",
+      "seoTitle": "AI Camera Angles: 20 Shots From One Frame, or Re-Angle a Clip You Already Have (Seedance Prompts)",
+      "summary": "One frame, twenty camera angles, or a new camera on a clip you already have. Prompt formula, 20 shots, re-angle prompts and native keyframe fakes.",
       "category": "broll",
       "tags": [
         "camera-angles",
         "b-roll",
         "video-generation",
         "seedance",
-        "reel"
+        "reel",
+        "re-angle",
+        "video-to-video",
+        "camera-movements"
       ],
       "path": "skills/ai-camera-shots",
       "skills": [
@@ -276,7 +279,7 @@
         "note": "Guides by sferro21 with no stated license. Rewritten in our own words; permission to adapt must be confirmed with the creator."
       },
       "addedAt": "2026-11-23",
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-28",
       "examples": [
         {
           "path": "skills/ai-camera-shots/examples/all-20-camera-shots.mp4",
@@ -2388,7 +2391,7 @@
         "note": "Free email-gated guide with no stated license. Permission to adapt has not been confirmed. Angle names are used as facts; all wording, prompts and images are ours."
       },
       "addedAt": "2026-11-24",
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-12-28",
       "examples": [
         {
           "path": "skills/camera-angle-prompts-guide/examples/capability-camera-angles.mp4",
@@ -2618,6 +2621,163 @@
       ],
       "examplesCredit": "Our own illustrated frames. Image: gpt-image-2 (Codex CLI). Video montage built in HyperFrames. Angle list from the guide by Digital Windows AI.",
       "examplesKind": "test"
+    },
+    {
+      "slug": "camera-blocking-previs",
+      "name": "Camera blocking and previs for AI video",
+      "seoTitle": "Camera Blocking and Previs for AI Video: a Grey 3D Blockout as the Seedance Motion Reference",
+      "summary": "Plan the shot by the second, block the camera in a grey 3D scene, then give the render to Seedance as the camera path. Guides by Diana, Melika and Yuichiro.",
+      "category": "workflow",
+      "tags": [
+        "camera-blocking",
+        "previs",
+        "previz",
+        "previsualization",
+        "3d-blockout",
+        "motion-reference",
+        "camera-path",
+        "seedance-prompts",
+        "dolly-zoom",
+        "orbit-shot",
+        "one-take",
+        "threejs",
+        "ai-filmmaking"
+      ],
+      "path": "skills/camera-blocking-previs",
+      "skills": [
+        "camera-blocking-previs"
+      ],
+      "cover": "skills/camera-blocking-previs/cover.jpg",
+      "preview": "skills/camera-blocking-previs/preview.mp4",
+      "adaptedBySubclip": false,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://www.instagram.com/reels/Dg9ml-RBpV0/",
+        "author": "Diana (@dia.ai.studio), Melika Zaghari (@melikazaghari) and Yuichiro Tsuchiya (@yuichiro_tsuchiya)",
+        "license": "Not stated",
+        "note": "Free guides shared with their reels Dg9ml-RBpV0, DhN77QNPz-8 and Dd1YAlJBocb, copied unchanged into diana/, melika/ and yuichiro/. HVM Lab's personal use only guide (reel DhWSwpezUyg) is linked, not copied."
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "examples": [
+        {
+          "path": "skills/camera-blocking-previs/examples/test-threejs-dolly-zoom-blockout.mp4",
+          "kind": "video",
+          "caption": "Test output: Melika's dolly zoom numbers as a grey three.js blockout in Subclip, 3.12 to 1.26 m, 74 to 29 mm, 9:16. No AI model."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/test-threejs-vs-blender-dolly-zoom.mp4",
+          "kind": "video",
+          "caption": "Test output: her Blender previz above our three.js rig, then her Seedance 2.6 shot above our camera view. No AI model in ours."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/test-threejs-train-window-orbit-blockout.mp4",
+          "kind": "video",
+          "caption": "Test output: Diana's first 7 s as a three.js blockout: firs, carriages, through the window, 180 degree orbit. No AI model."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/test-threejs-vs-blender-train-orbit.mp4",
+          "kind": "video",
+          "caption": "Test output: Diana's Blender and Claude blockout next to our three.js blockout of the same timing. No AI model in ours."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/test-reference-full.mp4",
+          "kind": "video",
+          "caption": "Test output: our full reference, both three.js tests and both side by sides, with a CC0 music bed. No AI model."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/test-reference-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Test output: one frame per second of our reference video."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/diana-1-train-to-window.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: Diana's blockout and Seedance 2.5 side by side. Out of the firs, along the train, to her window."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/diana-2-orbit-and-glance.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: the orbit inside the carriage, the lipstick and the glance into the lens. Diana, Seedance 2.5."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/diana-3-back-out-to-the-track.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: the camera stops by the track as the red carriages rush past. Diana, Seedance 2.5."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/diana-full-reel-blockout-to-ad.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: Diana's concept ad in full, Blender and Claude blockout left, Seedance 2.5 right."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/melika-1-u-swing-blender-previz.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: Melika Zaghari's profile U-swing in Blender, from shoe level to the opposite profile."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/melika-2-rising-spiral-orbit-blender-previz.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: the rising spiral orbit in Blender, one camera guide for four performances."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/melika-3-dolly-zoom-blender-previz.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: the dolly zoom in Blender, camera 3.12 to 1.26 m, lens 74 to 29 mm."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/melika-3-dolly-zoom-seedance.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: Melika Zaghari's dolly zoom shot, Seedance 2.6 on Higgsfield, with her own title type."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/melika-4-crane-drop-blender-previz.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: a top-down crane drop through a crowd in Blender (not in her guide)."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/melika-5-pull-back-blender-previz.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: a pull back through a clothes rack in Blender (not in her guide)."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/melika-full-reel-camera-in-motion.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: Melika Zaghari's reel in full, Blender previz above, Seedance 2.6 below. Platform header cropped."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/yuichiro-1-new-york-taxi.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: Yuichiro Tsuchiya's chase, New York into the taxi. Seedance 2.5 above, Blender blockout below."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/yuichiro-2-london-bus.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: out of the taxi onto Westminster Bridge and the bus. Seedance 2.5 above, Blender below."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/yuichiro-3-tokyo-alley.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: through the bus into a Tokyo alley and an izakaya. Seedance 2.5 above, Blender below."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/yuichiro-4-jungle.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: the jungle, nearly empty in the blockout on purpose. Seedance 2.5 above, Blender below."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/yuichiro-5-salt-flat.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: the salt flat ending, the chaser falls. Seedance 2.5 above, Blender below."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/yuichiro-full-reel-one-take-chase.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: Yuichiro Tsuchiya's one-take chase in full. Tool logo row cropped out."
+        }
+      ],
+      "examplesCredit": "Our three.js tests made in Subclip, then clips from the reels of Diana instagram.com/reels/Dg9ml-RBpV0, Melika Zaghari instagram.com/reels/DhN77QNPz-8 and Yuichiro Tsuchiya instagram.com/reels/Dd1YAlJBocb. Platform headers and logo rows are cropped out.",
+      "examplesKind": "original"
     },
     {
       "slug": "cartoon-animation",
@@ -7122,8 +7282,8 @@
     {
       "slug": "seedance-camera-moves",
       "name": "Seedance camera moves",
-      "seoTitle": "6 Camera Moves for AI Video: Tilt, Pan, Dolly Shot, Tracking Shot, Orbit and Pull Back Seedance Prompts",
-      "summary": "Andy Han's six camera moves for AI video with the exact Seedance prompts: tilt, pan, dolly in, tracking, orbit and pull back, blocked in Blender first.",
+      "seoTitle": "Camera Moves for AI Video: 12 Seedance Camera Movements and 10 Car Chase Shots (Dolly Zoom, Whip Pan, Crane Shot)",
+      "summary": "Andy Han's 12 camera moves and Simone Ferretti's 10 car chase moves for AI video, with exact Seedance prompts: whip pan, crane up, dolly zoom, drone dive.",
       "category": "workflow",
       "tags": [
         "camera-movements",
@@ -7131,8 +7291,11 @@
         "seedance-prompts",
         "dolly-shot",
         "tracking-shot",
-        "pan-shot",
-        "tilt-shot",
+        "whip-pan",
+        "crane-shot",
+        "dolly-zoom",
+        "fpv-drone-shot",
+        "car-chase",
         "orbit-shot",
         "pull-back",
         "blender-blocking",
@@ -7148,12 +7311,12 @@
       "license": "Not stated",
       "upstream": {
         "url": "https://www.instagram.com/reels/DhPe7qlxyEE/",
-        "author": "Andy Han (@andyhan.ai)",
+        "author": "Andy Han (@andyhan.ai) and Simone Ferretti (@sferro21)",
         "license": "Not stated",
-        "note": "Free guide 6 Camera Moves (PDF) shared with the reel. Copied unchanged into andyhan/, the PDF and its extracted text."
+        "note": "Free guides shared with their reels: Andy Han's 6 Camera Moves and 12 Camera Moves (reels DhPe7qlxyEE and DhWCNiXRO2Y), copied unchanged into andyhan/; Simone Ferretti's 10 Epic Camera Moves (reel DhQq6zvs2JE), copied unchanged into sferro21/."
       },
       "addedAt": "2026-12-24",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "examples": [
         {
           "path": "skills/seedance-camera-moves/examples/test-orbit-seedance.mp4",
@@ -7219,9 +7382,129 @@
           "path": "skills/seedance-camera-moves/examples/andyhan-6-pull-back-seedance.mp4",
           "kind": "video",
           "caption": "From the creator's reel: pull back from Prompt 6 by Andy Han, Seedance 2.6 on Higgsfield. The groom smiles, then the dropped bouquet."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-7-whip-pan-blender-blocking.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: whip pan, blocked in Blender. The camera holds on her, then snaps right to him."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-7-whip-pan-seedance.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: whip pan from Prompt 7 by Andy Han, Seedance 2.6 on Higgsfield. Her look, then him across the street."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-8-tilt-down-blender-blocking.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: tilt down, blocked in Blender. The angle drops from the hug to their hands."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-8-tilt-down-seedance.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: tilt down from Prompt 8 by Andy Han, Seedance 2.6 on Higgsfield. The cold hug, then the handcuffs."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-9-follow-blender-blocking.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: follow, blocked in Blender. The camera walks behind her up the alley."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-9-follow-seedance.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: follow shot from Prompt 9 by Andy Han, Seedance 2.6 on Higgsfield. She drags her suitcase, then turns."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-10-slide-blender-blocking.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: slide, blocked in Blender. The camera moves sideways through the shared wall."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-10-slide-seedance.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: slide from Prompt 10 by Andy Han, Seedance 2.6 on Higgsfield. Two flats, one wall, both on the floor."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-11-crane-up-blender-blocking.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: crane up, blocked in Blender. The camera hangs above the bed and turns."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-11-crane-up-seedance.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: crane shot from Prompt 11 by Andy Han, Seedance 2.6 on Higgsfield. The couple turns out to lie in a hospital bed."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-12-push-through-blender-blocking.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: push through, blocked in Blender. The camera travels in through the shop window."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-12-push-through-seedance.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: push through from Prompt 12 by Andy Han, Seedance 2.6 on Higgsfield. The groom is really the tailor."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/andyhan-full-reel-part-2-moves-7-to-12.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: Andy Han's second reel in full, moves 7 to 12, Blender on top and Seedance 2.6 below. End card cut."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/sferro21-01-drone-dive.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: drone dive, 24 mm. An FPV dive off the slope that levels out behind the red sedan. Simone Ferretti, Seedance 2.6."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/sferro21-02-wheel-cam.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: wheel cam, 25 mm. Bolted 25 cm above the road beside the front wheel. Simone Ferretti, Seedance 2.6."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/sferro21-03-top-down.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: top-down, 21 mm. Straight down on the hairpins: who is ahead and how close. Simone Ferretti, Seedance 2.6."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/sferro21-04-orbit.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: orbit, 25 mm. A camera car sweeps around the sedan with the SUV behind it. Simone Ferretti, Seedance 2.6."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/sferro21-05-push-in.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: push-in, 32 mm. Through the windshield to the calm driver's face. Simone Ferretti, Seedance 2.6."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/sferro21-06-whip-pan.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: whip pan, 28 mm. From the passenger seat, the camera snaps to the threat. Simone Ferretti, Seedance 2.6."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/sferro21-07-car-to-car.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: car to car, 28 mm. One unbroken flight from the hunter to the hunted. Simone Ferretti, Seedance 2.6."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/sferro21-08-dolly-zoom.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: dolly zoom, 46 to 24 mm. The truck keeps its size while the road bends. Simone Ferretti, Seedance 2.6."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/sferro21-09-chase-cam.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: chase cam, 21 mm. A camera car a few meters behind, reacting late to every swerve. Simone Ferretti, Seedance 2.6."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/sferro21-10-free-fall.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: free fall, 24 mm. The car flies over the lens and the camera falls after it. Simone Ferretti, Seedance 2.6."
+        },
+        {
+          "path": "skills/seedance-camera-moves/examples/sferro21-full-reel-10-car-camera-moves.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: Simone Ferretti's 10 car camera moves in full, each shot over its 3D camera map and lens, Seedance 2.6."
         }
       ],
-      "examplesCredit": "Our test made in Subclip, then clips cut from Andy Han's reel https://www.instagram.com/reels/DhPe7qlxyEE/ (guide: https://drive.google.com/file/d/1z_PjeAduHK21Q503Z-6EsJ0wnfk6d8z0/view). Made by him with Seedance 2.6 on Higgsfield; the platform badge is covered by our Community Skills card.",
+      "examplesCredit": "Our test made in Subclip, then clips from Andy Han's reels instagram.com/reels/DhPe7qlxyEE and instagram.com/reels/DhWCNiXRO2Y and Simone Ferretti's reel instagram.com/reels/DhQq6zvs2JE, Seedance 2.6 on Higgsfield. Andy's badge is covered by our card, Simone's header cropped.",
       "examplesKind": "original"
     },
     {

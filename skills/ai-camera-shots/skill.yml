@@ -1,19 +1,19 @@
 slug: ai-camera-shots
 name: AI camera shots
-seoTitle: "20 AI Camera Shots Prompt Formula for Video (sferro21 Guide)"
-summary: One frame, twenty camera angles. Prompt formula, a catalog of 20 shots, Subclip video models and native keyframe fakes, cut to the beat.
+seoTitle: "AI Camera Angles: 20 Shots From One Frame, or Re-Angle a Clip You Already Have (Seedance Prompts)"
+summary: "One frame, twenty camera angles, or a new camera on a clip you already have. Prompt formula, 20 shots, re-angle prompts and native keyframe fakes."
 category: broll
-tags: [camera-angles, b-roll, video-generation, seedance, reel]
+tags: [camera-angles, b-roll, video-generation, seedance, reel, re-angle, video-to-video, camera-movements]
 cover: cover.svg
 preview: preview.mp4
 adaptedBySubclip: true
 license: Not stated
 upstream: { url: "https://www.instagram.com/sferro21", author: sferro21, license: Not stated, note: "Guides by sferro21 with no stated license. Rewritten in our own words; permission to adapt must be confirmed with the creator." }
 addedAt: 2026-11-23
-updatedAt: 2026-11-23
+updatedAt: 2026-12-28
 allowlist:
   - code: external-provider
-    reason: "Model names describe Subclip's live catalog and the creator CLI option, not direct provider API calls."
+    reason: "Model names describe Subclip's live catalog and the creator CLI option, and Higgsfield is the credit link for the re-angle idea; no direct provider API calls."
 examples:
   - file: examples/all-20-camera-shots.mp4
     caption: "All 20 camera shots in one reel, numbered 1 to 20. Stills from the original guide, edited in a silent montage with no AI model."
