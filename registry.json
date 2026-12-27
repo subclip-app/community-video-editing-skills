@@ -6585,6 +6585,94 @@
       "examplesKind": "test"
     },
     {
+      "slug": "paper-explainer",
+      "name": "Paper explainer",
+      "seoTitle": "Paper Explainer: Paper Cut Out Animation With Torn Paper Effect and Stop Motion Stickers, Built in Code",
+      "summary": "Ryan Simpson's paper explainer kit: a narrated 9:16 film where every piece is a cut-out sticker, with torn paper wipes and stop motion sway in HyperFrames.",
+      "category": "explainers",
+      "tags": [
+        "paper-explainer",
+        "paper-animation",
+        "cut-out-animation",
+        "paper-cutout-animation",
+        "torn-paper-effect",
+        "stop-motion-paper-animation",
+        "faceless-explainer",
+        "hyperframes",
+        "claude-motion-graphics"
+      ],
+      "path": "skills/paper-explainer",
+      "skills": [
+        "paper-collage-explainer",
+        "paper-explainer"
+      ],
+      "cover": "skills/paper-explainer/cover.jpg",
+      "adaptedBySubclip": false,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://www.instagram.com/p/DhELXmcBvvD/",
+        "author": "Ryan Simpson (@ryanprompts)",
+        "license": "Not stated",
+        "note": "Skill zip offered with his reel (comment PAPER), a shareable copy of his paper explainer film with its tools. Copied unchanged into ryanprompts/. Inter Tight inside it is SIL OFL."
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "examples": [
+        {
+          "path": "skills/paper-explainer/examples/test-paper-explainer-penny.mp4",
+          "kind": "video",
+          "caption": "Test output: our 6.5 s scene in his style in Subclip, local voice, two photos cut out as stickers, his torn sheet wipe, no AI model."
+        },
+        {
+          "path": "skills/paper-explainer/examples/test-paper-explainer-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our test scene at one frame a second: the torn sheet leaves, 1840 types on, the penny and the letter land as stickers."
+        },
+        {
+          "path": "skills/paper-explainer/examples/ryanprompts-paper-explainer-full-reel.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: the full storyboard to final reel, the hand drawn plan on the left and the finished film on the right."
+        },
+        {
+          "path": "skills/paper-explainer/examples/ryanprompts-1-intro-hook.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: beat 1, the intro hook. CUT OUT types on over a clock tower in a torn black frame."
+        },
+        {
+          "path": "skills/paper-explainer/examples/ryanprompts-2-torn-paper-transition.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: beat 2, torn paper. A cream sheet wipes the frame: this looks like paper, but it moves in code."
+        },
+        {
+          "path": "skills/paper-explainer/examples/ryanprompts-3-green-screen-cutout.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: beat 3, a picture on a green screen is cut out like a sticker while the scissors trace it."
+        },
+        {
+          "path": "skills/paper-explainer/examples/ryanprompts-4-code-logic.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: beat 4, every piece moves on its own, with a live readout of each value."
+        },
+        {
+          "path": "skills/paper-explainer/examples/ryanprompts-5-parallax-skyscraper-pan.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: beat 5, one long camera move from the street to the sky with paper clouds. No cuts."
+        },
+        {
+          "path": "skills/paper-explainer/examples/ryanprompts-6-typewriter-problem.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: beat 6, the typewriter types AI CAN'T EDIT on a newspaper and a red line strikes it out."
+        },
+        {
+          "path": "skills/paper-explainer/examples/ryanprompts-7-laptop-reveal-cta.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: beat 7, the laptop renders the file, then an old TV plays the film back before his PAPER card."
+        }
+      ],
+      "examplesCredit": "Our test made in Subclip (photo and sound credits in examples/test-paper-explainer-notes.txt), then clips from Ryan Simpson's reel https://www.instagram.com/p/DhELXmcBvvD/, made by him with Claude Code and HyperFrames.",
+      "examplesKind": "original"
+    },
+    {
       "slug": "perfect-loop",
       "name": "Perfect loop",
       "seoTitle": "Perfect Loop: 7-Second Seamless Looping Shorts Drawn in Code, Last Frame Into First",
@@ -8017,6 +8105,58 @@
       "examplesKind": "test"
     },
     {
+      "slug": "speech-motion-edit",
+      "name": "Speech motion edit",
+      "seoTitle": "Speech Motion Edit: Turn a Speech Into a Kinetic Typography Reel With Black and White Cut Out Photos",
+      "summary": "Siddhant Agrawal's guide to turning a speech into a reel: black and white cut-out photos act out each word, one red thing per shot, type on the voice.",
+      "category": "motion",
+      "tags": [
+        "speech-motion-edit",
+        "speech-video",
+        "kinetic-typography",
+        "kinetic-typography-video",
+        "motivational-speech-video",
+        "cutout-animation",
+        "photo-animation",
+        "ai-motion-graphics",
+        "claude-motion-graphics"
+      ],
+      "path": "skills/speech-motion-edit",
+      "skills": [
+        "speech-motion-edit"
+      ],
+      "cover": "skills/speech-motion-edit/cover.jpg",
+      "adaptedBySubclip": false,
+      "license": "Not stated",
+      "upstream": {
+        "url": "https://www.instagram.com/p/DhZ4kyPTQWU/",
+        "author": "Siddhant Agrawal (@siddhantt.ai)",
+        "license": "Not stated",
+        "note": "Free PDF guide shared with his reel (comment CLAUDE), Speech-Edit-Guide-by-siddhantt.ai.pdf on Google Drive. Copied unchanged into siddhantt/, the PDF and its text. His paid toolkit is linked only."
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "examples": [
+        {
+          "path": "skills/speech-motion-edit/examples/test-speech-motion-make-one-cant.mp4",
+          "kind": "video",
+          "caption": "Test output: our two shots in one HyperFrames layer, Make one. and You can't., local voice, free background removal, no AI model."
+        },
+        {
+          "path": "skills/speech-motion-edit/examples/test-speech-motion-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our test at a frame every half second: the console snaps together and turns red, the red circle wipe, the 'T falls off CAN'T."
+        },
+        {
+          "path": "skills/speech-motion-edit/examples/siddhantt-speech-edit-full-reel.mp4",
+          "kind": "video",
+          "caption": "From the creator's reel: his edit of a 2013 White House speech playing in the editor, with Claude Code beside it. Full reel."
+        }
+      ],
+      "examplesCredit": "Our test made in Subclip (credits in examples/test-speech-motion-notes.txt), then Siddhant Agrawal's reel https://www.instagram.com/p/DhZ4kyPTQWU/ in full (guide: https://drive.google.com/file/d/1eiTWpzyZI6jZDjku2r1DUfPLU8-YOruS/view), made by him with Claude Code.",
+      "examplesKind": "original"
+    },
+    {
       "slug": "stickfit-reel",
       "name": "StickFit reel",
       "seoTitle": "Exercise Animation Reels: Stick Figure Workout A vs B Study Videos in Blender, Finished in Subclip",
@@ -9230,7 +9370,7 @@
         "syncedAt": "2026-11-23"
       },
       "addedAt": "2026-11-23",
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-28",
       "examples": [
         {
           "path": "skills/vox-director/examples/early-football.mp4",
@@ -9256,9 +9396,34 @@
           "path": "skills/vox-director/examples/street-food-collage.jpg",
           "kind": "image",
           "caption": "A Mexican street food collage with hand-cut illustrations"
+        },
+        {
+          "path": "skills/vox-director/examples/zami-paper-collage-full-reel.mp4",
+          "kind": "video",
+          "caption": "From Zami's reel: the paper collage clips and the workflow, shown in full with the captions and call to action."
+        },
+        {
+          "path": "skills/vox-director/examples/zami-witch-collage.mp4",
+          "kind": "video",
+          "caption": "From Zami's reel: a photo cut-out in a torn paper Halloween world with paper bats and graves, the look of the prompts."
+        },
+        {
+          "path": "skills/vox-director/examples/zami-sofa-collage.mp4",
+          "kind": "video",
+          "caption": "From Zami's reel: the same girl cut out on a sofa in a paper collage room with a torn window and sticky notes."
+        },
+        {
+          "path": "skills/vox-director/examples/zami-bunny-collage.mp4",
+          "kind": "video",
+          "caption": "From Zami's reel: bunny ears, pink paper trees and red balloons, the third scene of the hard cut prompt."
+        },
+        {
+          "path": "skills/vox-director/examples/zami-park-walk-collage.mp4",
+          "kind": "video",
+          "caption": "From Zami's reel: a walk through a paper craft park, the cut-out stays a fixed size against the set."
         }
       ],
-      "examplesCredit": "Examples by Alisa0808, MIT, from github.com/Alisa0808/vox-director. The hero preview is our own cut of those examples with text from Subclip's own text templates, no image, video or audio model.",
+      "examplesCredit": "Examples by Alisa0808, MIT, from github.com/Alisa0808/vox-director, then clips from Zami's (@thezamizafar) reel https://www.instagram.com/p/DefJ92VxeGs/, made with AI image and video tools. Our hero is our own cut of Alisa0808's examples.",
       "examplesKind": "original"
     },
     {

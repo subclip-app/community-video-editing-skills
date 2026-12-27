@@ -36,4 +36,13 @@ For editing, read [production recipes](references/production.md). Keep one edit 
 
 Use `set_project_duration` for the intended ending, with no blank tail. Check representative shots, both sides of cuts, entrances and settled poses with `view_current_frame`. Compare faces and labels to their originals, and review presenter lip sync and narration/music balance where playback is available. State what still needs listening or playback review. Export only on request. Read `get_export_configuration` and `list_render_queue` before `export_video`. Omit range fields for a full film and reuse any matching in-flight export. Record the approved direction and verified results or failures with `update_project_director_brief` and `write_session_summary` during editing runs. Keep planning runs read-only.
 
+## Stop-motion paper collage prompts by Zami
+
+[zami/vox-paper-collage-prompts.md](zami/vox-paper-collage-prompts.md) holds two prompts by Zami ([@thezamizafar](https://www.instagram.com/thezamizafar/)), copied unchanged from [the workflow page](https://app.notion.com/p/Invideo-x-Claude-Workflow-3f9d12a45d4780b68936c8de02da1817) for [the reel](https://www.instagram.com/p/DefJ92VxeGs/): an 8 s single-shot collage and a 9 s three-scene hard-cut collage with a photo cut-out of a person in each torn paper world. The page's steps for an outside editor connector are left out; read the page itself for them. Use the prompts with Subclip's video models, quoted first:
+
+- **Stop-motion feel.** About 8 to 10 frames a second, a piece pops in every 0.5 s with a small overshoot and a 2-frame jitter, layers slide in by hand, the whole table shakes every 2 frames. The "no" list goes in every prompt: no smooth fluid motion, no realistic 3D, no glossy light, no face morphing, no text unless written, no watermark.
+- **A person in themed paper worlds.** Pass each cut-out photo as an image reference (`@Image1` and so on) and keep the person the same size in every scene (about 60% of the frame height). Hard cuts every 3 s.
+- **Your own face.** Upload a character sheet as a reference so the face stays the same in every scene.
+- **In code instead.** The same stop-motion rules work in a HyperFrames layer at no credit cost: hold each pose for 3 frames, add a 2-frame jitter and pop pieces in every 0.5 s.
+
 Adapted for Subclip from [Vox Director](https://github.com/Alisa0808/vox-director) by Alisa0808, MIT.

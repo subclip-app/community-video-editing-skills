@@ -1,0 +1,203 @@
+How to turn a speech into this edit, with Claude
+
+↓ THE OBAMA EDIT · HERE'S HOW IT'S MADE TURN ANY SPEECH INTO THIS EDIT.
+
+Real voice. Black and white photos. One red thing in every shot. Each picture acts out the word being spoken. Claude Code finds the photos, builds the motion and mixes the sound. You choose the speech and give notes.
+
+YOU NEED
+
+Claude Code, on a paid Claude plan
+
+A speech you are allowed to use (page 3)
+
+A Mac or Windows computer
+
+No editing app and no paid video tool
+
+THE 4 STEPS
+
+1 Pick the speech and cut it
+
+2 Turn every line into a picture
+
+3 Build the edit
+
+4 Sound, check, render
+
+Want to learn AI Motion Graphics? Get this Claude Motion Graphic Toolkit with complete guide.
+
+Join here: Motion Graphics Toolkit
+
+@ SIDDHANTT . AI THE SPEECH EDIT GUIDE · 01 / 06
+
+→ BEFORE YOU START · THE STYLE Donʼt decorate the word. Act it out.
+
+The 6 rules
+
+One red thing Everything is black, white or cream. Exactly one thing per shot is red. That is where the eye goes.
+
+Real photos Real pictures, graded to strong black and white. No cartoon icons and no 3D toys. We tried toys first and it looked cheap.
+
+One idea per line Each line gets one picture and one action. A new picture comes about every 1 to 2 seconds.
+
+Things move alone The object is cut out, so it can fall, open, press or break by itself. This is what makes people stop.
+
+Big and small type Set-up words thin and small. The key word bold and about twice as big. Each word appears when it is spoken.
+
+The speaker stays Keep the person on screen for at least half of the video, not only at the start and the end.
+
+How our lines became pictures
+
+"Make one." A game console flies in as separate parts, snaps together and switches on.
+
+"Help design it." A hand draws an app in pencil. The drawing turns into a real phone.
+
+"Program it." The code jump = 1 becomes jump = 9, and the game hero jumps out of the phone.
+
+"Hard work" Paper balls bounce around a chair while a counter runs from try 1 to try 99.
+
+"You canʼt." The ʼt is cut off and falls. The word left behind is "can".
+
+@ SIDDHANTT . AI THE SPEECH EDIT GUIDE · 02 / 06
+
+1 STEP 1 · THE SPEECH 30 good seconds. Not a word changed.
+
+1 Pick a speech with pictures in it
+
+Look for lines with things and actions: buy, build, play, fall. Abstract lines are hard to show.
+
+2 Check that you may use it
+
+Your own recording is the safest. Official US government videos are usually free to use. News channels, films and podcasts are not.
+
+3 Put the file in an empty folder
+
+Name it speech.mp4, open Claude Code in that folder and paste prompt 1.
+
+OUR RAW VIDEO: WHITE HOUSE, 2013
+
+Prompt 1 · find the best part COPY · PASTE TO CLAUDE CODE
+
+```
+In this folder is speech.mp4. I want a vertical reel (9:16) of 25 to 35 seconds from it, using only the real voice.
+
+1. Transcribe it with word-by-word timestamps. 2. Suggest 3 versions of the script. Use whole sentences only, in the original order. Never join parts of two sentences and never change the meaning. Choose lines with objects and actions that can be shown as pictures. The first line must work as a hook in 2 seconds. 3. For each version tell me the length, why people would share it, and what was left out.
+
+Wait until I pick one. Then cut the voice: shorten long pauses, keep natural breathing, and make sure the last word is complete. Save it as voice.wav, and save a list of every word with its new start time. Keep the matching video time for every sentence, so the lips stay in sync later.
+```
+
+Editing a real person? Four rules. Do not clone the voice. Do not change the face or make them do something they didnʼt do. Do not cut a sentence so it means something else. At the end, write who said it, when, and that it is shortened.
+
+@ SIDDHANTT . AI THE SPEECH EDIT GUIDE · 03 / 06
+
+2 STEP 2 · THE SHOT LIST Plan the pictures before you build.
+
+Most people skip this step, and it decides how good the video is. Get the ideas right as text first. Changing a line of text takes seconds, changing a finished shot does not.
+
+Prompt 2 · the shot list COPY · PASTE TO CLAUDE CODE
+
+```
+Make a shot list for the script. One row per shot, with a new shot about every 1 to 2 seconds.
+
+For each shot write: - the words and their start time - the ONE picture that explains the key word, so clearly that it works with the sound off - which part is a separate object, and how it moves (falls, opens, is pressed, breaks, lights up) - the ONE red thing in the shot - background: cream paper, black, or full red (never the same more than twice in a row) - where the speaker is. He or she must be on screen for at least half of the video, spread from start to end - the sound that belongs to the action
+
+Mark the biggest surprise and put it on the strongest word. Do not use icons, stock clichés or things floating around for no reason.
+
+Then find the photos. Free licence only (Unsplash, Wikimedia Commons, NASA, Openverse). Show me a sheet of 3 options per shot and keep a credits file with every link. Wait for my OK.
+```
+
+Is the idea good enough? Ask this
+
+Would I understand it with the sound off?
+
+Does something happen, or is it only a photo?
+
+Is there only one red thing?
+
+Would someone rewatch this shot?
+
+Is the photo sharp and simple enough to cut out?
+
+Is it different from the shot before it?
+
+Weak idea? Tell Claude what is wrong, not only "make it better". Example: "Program it shows a circuit board. That is a picture of a computer. Show me what programming does." A note like this gave us the jumping hero.
+
+@ SIDDHANTT . AI THE SPEECH EDIT GUIDE · 04 / 06
+
+3 STEP 3 · BUILD THE EDIT Every shot, on the exact word.
+
+Prompt 3 · build it COPY · PASTE TO CLAUDE CODE
+
+```
+Build the edit from the approved shot list, voice.wav and the word times.
+
+LOOK: photos in strong black and white. Cream paper #E9E7DD, near-black #12110F, white #FBF9F3 and one red #C4082E. Font: Helvetica Neue, or Inter if it is missing. Set-up words light, the KEY word bold and about twice as big. A very large, soft, blurred copy of the key word may sit behind the speaker. TIMING: each word appears exactly when it is spoken, with a short blur and fade. SPEAKER: cut the person out of the video frame by frame, in black and white, always in sync with the voice. When a sentence is over, use quiet frames where the mouth is closed. The lips must never move without sound. Never put anything over the face. OBJECTS: cut them out into separate layers. If an object has parts, make each part its own layer, so it can be built or taken apart. Give each one weight: it speeds up, lands, bounces a little and has a soft shadow. TRANSITIONS: fast pushes with motion blur, a red circle that wipes the screen, and hard cuts on strong words. END CARD: who said it, when, where, and the word "shortened".
+
+Make it one HTML canvas page, 1080x1920, where the picture is a pure function of time, seek(t), so it can be rendered frame by frame at 60 fps. Give me a local preview page with the voice. Do NOT render yet. Before you show me: make contact sheets of every shot and every transition, look at them, and fix text that touches the edge, covers a face or is hard to read, and any rough cut-out edges.
+```
+
+How to give notes
+
+Good "0:11, the phone covers his face. Move him left." Time, problem, fix.
+
+Good "Change only this. Keep everything else the same."
+
+Not useful "Make it better." Claude has to guess what you donʼt like.
+
+Expect a few rounds. Ours took five versions. We threw the first two away.
+
+@ SIDDHANTT . AI THE SPEECH EDIT GUIDE · 05 / 06
+
+4 STEP 4 · SOUND, CHECK, RENDER Now make them hear it too.
+
+Prompt 4 · sound and final render COPY · PASTE TO CLAUDE CODE
+
+```
+Add the sound, check everything, and then wait for my OK to render.
+
+MUSIC: original or with a free licence, tell me which. It starts quietly, grows with the speech and hits on the strongest word. Put the big cuts on the beat, but never move a word away from the voice. EFFECTS: one clear sound for each action you can see: click, snap, pencil, paper, drop, key press, deep hit. It starts on the exact frame of the action. Free licence or made by you. MIX: the voice is always the clearest. Lower the music and effects while the person speaks. About -14 LUFS, peak below -1 dB.
+
+CHECK: transcribe the finished mix. Every sentence must come out right, including the last word. If a word is missing, something is covering it, so fix that. Check that the preview runs at 60 fps and that the lips match at the start, in the middle and at the end.
+
+When I say "render", export 1080x1920, 60 fps, H.264, and check the length and the last second.
+```
+
+BEFORE YOU SAY "RENDER"
+
+Watch it once with the sound off
+
+Listen once with your eyes closed
+
+Watch the last 3 seconds twice
+
+Watch it on your phone
+
+BEFORE YOU POST
+
+Name the speaker and the year
+
+Credit the photos where needed
+
+Donʼt write that he or she supports you
+
+Serious topic? Keep the caption serious
+
+If something looks wrong
+
+It looks cheap Too many colours or things. Ask for one red thing and more empty black.
+
+It looks like a slideshow The photos donʼt do anything. Ask for separate moving parts.
+
+The mouth moves in silence The voice was cut too early, or the wrong video frames are used in a pause.
+
+Rough edges on the person Ask Claude to clean the cut-out and show it large on a red background.
+
+Want to learn AI Motion Graphics? Get this Claude Motion Graphic Toolkit with complete guide.
+
+Join here: Motion Graphics Toolkit
+
+Rules for using footage differ by country, so check them before you post. This is not legal advice. Not affiliated with Anthropic, Barack Obama or the White House.
+
+@ SIDDHANTT . AI THE SPEECH EDIT GUIDE · 06 / 06
+
+<https://superprofile.bio/vp/6ac4d486cbb8950013e401ef>
