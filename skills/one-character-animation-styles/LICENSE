@@ -1,0 +1,23 @@
+License: not stated
+
+The guides in the tonistelk/, gobird/ and tudor/ folders were written by their creators and
+shared for free with their posts:
+
+- tonistelk/: the "Claude Raincoat Girl 10 Animation Styles" playbook by Tonistelk
+  (https://www.instagram.com/tonistelk/), sent by DM to commenters on
+  https://www.instagram.com/reels/DhKxel4ylwi/
+- gobird/: "One Samurai, Ten Styles: Animation Guide" (PDF and its extracted text) by
+  GoBird Masterclass (https://www.instagram.com/gobirdmasterclass/), free at
+  https://gobirdmasterclass.net/products/one-samurai-ten-styles-animation-guide and shared with
+  https://www.instagram.com/p/Dg-15tNozZD/
+- tudor/: "2D AI Animations that don't look like slop" (PDF and its extracted text) by Morari Tudor
+  (https://www.instagram.com/tudormorari.ai/), shared with https://www.instagram.com/p/Dg0U8RfnWE7/
+
+The creators did not attach a license. The guides are copied here unchanged, with credit and a
+link to the original, so creators can find them in one place. The example clips in examples/
+whose names start with tonistelk-, gobird- or tudor- are cut from their posts. All rights stay
+with the creators. If you are a creator and want them changed or removed, open an issue at
+https://github.com/subclip-app/community-video-editing-skills/issues and we will act on it.
+
+The files Subclip wrote around them (SKILL.md, SUBCLIP.md, README.md, references/, the test-
+examples, cover.jpg and preview.mp4) are MIT.

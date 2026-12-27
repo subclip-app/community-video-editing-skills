@@ -1,0 +1,597 @@
+# One Samurai, Ten Styles: Animation Guide for ChatGPT + Seedance 2.5
+
+- Post: https://www.instagram.com/p/Dg-15tNozZD/ (reel, posted 2026-12-15)
+- Author: GoBird Masterclass (@gobirdmasterclass)
+- Guide: https://gobirdmasterclass.net/products/one-samurai-ten-styles-animation-guide (free PDF, no payment or email)
+- License: not stated. Page 20 asks readers to credit the tools they used. The companion kit the guide mentions (Origami Studio.html, Origami loop.mp4, Origami-frames.zip) is not linked on the page and is not included here.
+- Below: the text of the PDF in this folder, extracted unchanged (pictures show as a box character).
+
+---
+
+
+--- page 1 ---
+Guide Style index Workshop
+Explore the styles View all 10
+￼
+Origami
+￼
+Claymation
+￼
+Ink Wash
+￼
+GOBIRD ANIMATION GUIDE
+One samurai.
+Ten styles.
+Learn how to generate a consistent
+character and animate it with video
+tools or HTML and JavaScript.
+Start the guide
+
+--- page 2 ---
+Guide Style index Workshop
+Contents
+Choose a style.
+Tap a picture to jump to its prompts. For a first attempt, start with Origami. Its
+straight creases make it easy to see how the motion works.
+￼
+Origami
+06
+￼
+Claymation
+07
+￼
+Ink Wash
+08
+￼
+Rubber Hose
+09
+￼
+Clockwork
+10
+￼
+Light Painting
+11
+￼
+Stained Glass
+12
+￼
+Yarn
+13
+￼
+Petal Swirl
+14
+￼
+Kinetic Type
+15
+03 Generate the still 16 Study the origami loop
+04 Animate with video 17 Export the frames
+05 Animate with code 18 Edit the ten shots
+19 Fix common problems 20 Build your own series
+Back 02 / 20 Next
+
+--- page 3 ---
+Guide Style index Workshop
+Step 01 Image generation
+Set the pose.
+Use an image generator that accepts a reference picture. Frame one pose,
+then use it to guide the next nine stills.
+Aim for the hands about two-
+thirds down the picture.
+01 Make one picture
+Choose portrait framing. Try the prompt below for a
+neutral pose or start with the Origami prompt on page 6.
+02 Pick the clearest pose
+Check the eyes, thumbs and crossed legs. Save the best
+still as a PNG at the largest useful size. Keep it as your
+reference.
+03 Change the material
+Attach the first PNG to a new request. Paste the next
+image prompt. Make one style per file, using the same
+reference each time.
+Copy this prompt for the base pose
+Vertical 9:16, one complete scene. Show an adult samurai meditating cross-legged
+on a mossy rock beside a mountain pond. Front view, closed eyes, black topknot,
+red sash, hands cupped together in his lap. Leave space above his hair and below
+his knees for the reflection. Keep the whole figure in frame. No captions, borders or
+watermark.
+If the old style carries over Ask for the same pose and framing. Rebuild the face,
+costume and landscape from the new material, down to the texture.
+￼
+Back 03 / 20 Next
+
+--- page 4 ---
+Guide Style index Workshop
+Step 02 Route A
+Animate with video.
+Use this route when you want a motion test from a single image. The ten-shot
+reel used Seedance 2.5 through Higgsfield.
+01 Set the first frame
+Choose image-to-video. Upload the PNG as the first frame, match its aspect ratio
+and disable any automatic camera moves.
+02 Give it one action
+Paste the motion prompt from the matching style page. Add the line below if the
+pose drifts. Choose a short duration around 4–6 seconds if offered. Leave audio off
+for a visual test.
+Optional line to stabilize the shot
+Preserve the starting frame, character identity and composition. Keep the camera
+locked, the eyes closed and the hips planted. Use a single continuous shot with no
+cuts, zoom or new objects.
+03 Run one test
+Check the model and credit cost before submitting. Generate just one take. Watch it
+muted at normal speed, then pause on the face and fingers at the start, middle and
+end.
+04 Keep the cleanest movement
+Keep the original take. Trim a copy to the clearest 1–2 seconds of motion. For a reel,
+a straight cut can take you into the next style.
+If the camera moves Remove words like “sweeping” or “cinematic.
+” Name the
+moving part, such as “only the loose end of the belt lifts.
+”
+Back 04 / 20 Next
+
+--- page 5 ---
+Guide Style index Workshop
+Step 02 Route B
+Animate with code.
+Use this route for precise timing or a repeatable loop. The origami example
+uses the original artwork and browser code.
+01 Prepare a coding request
+Give a coding assistant the PNG. Paste the brief below, then append the “Animate
+with code” directions for your chosen style. Ask for a downloadable .html file.
+Copy this coding brief
+Animate the attached still in one offline HTML file with Canvas and JavaScript.
+Embed the image. Keep its dimensions and framing. Trace separate pieces along
+natural edges. Fill the background behind moving pieces. Fix the hips and hands.
+Set joint pivots and animate from elapsed time. Follow the motion notes below. Use
+a six-second cycle. Add click to pause, plus a paint(seconds) function for export.
+Use no video model or external libraries. Return the complete file.
+02 Inspect the moving parts
+Open the saved HTML in a browser. Pause where the motion is widest. Look for a
+second outline or a gap under a moving piece. Ask for that exact edge to be
+repaired.
+03 Test the loop
+Compare the pose at 0 s with the pose at 6 s. Then watch from 5.8 s through the
+restart. If a leaf jumps, move its reset offscreen or behind a branch.
+Try it immediately With the companion kit, open Origami Studio.html. If you only
+have the PDF, use the brief above with your own still. Pages 16–17 explain the timing
+and export.
+Back 05 / 20 Next
+
+--- page 6 ---
+Guide Style index Workshop
+Style 01 Folded paper
+Origami
+￼
+CREAM · INDIGO · MAPLE
+Generate the image
+Vertical 9:16. Center a full-body origami samurai
+meditating cross-legged by a pond. Closed
+eyes, topknot, cupped hands. Fold navy armor
+and cream sleeves into sharp facets. Add a red
+paper sash, maple leaves and pleated
+mountains in warm side light.
+Image-to-video prompt
+Lock the camera. Let the paper shoulders open
+slightly along their creases on one slow inhale.
+As they settle, a red leaf tumbles beside his
+face and lands on the pond. Keep the knees
+planted and the folds sharp.
+Animate with code A paper hinge
+Cut each plate along its crease. Rotate it about the collar by 2.5° over three seconds,
+then reverse. Let the head settle a little later. At 4.14 s, land the leaf and draw three
+fading ellipses.
+Check the result If the shoulders look rubbery, rotate each plate as one piece. Paint
+the robe behind it before opening the fold.
+Back 06 / 20 Next
+
+--- page 7 ---
+Guide Style index Workshop
+Style 02 Modeling clay
+Claymation
+￼
+MOSS · TERRACOTTA · SLATE
+Generate the image
+Vertical 9:16. Make a handmade clay samurai
+with a round head, closed eyes, thick brows
+and a coiled topknot. Show his whole cross-
+legged pose, hands cupped over a red sash.
+Add thumbprints, tiny cracks, moss cushions
+and a miniature mountain pond.
+Image-to-video prompt
+Keep the camera still. The clay puppet settles
+into the moss in small stop-motion steps. His
+cheeks lift, the belt knot bobs once and his
+weight comes to rest. Preserve the fingerprints,
+face and joined hands.
+Animate with code A soft landing
+Draw five poses for the settle. Lower the torso by 2% of its height, widen it by 1%,
+then rebound halfway. Hold each pose for two or three frames. Delay the knot by
+one pose.
+Check the result If it moves like liquid, switch off interpolation between poses. Check
+that the same thumbprint stays on the same cheek.
+Back 07 / 20 Next
+
+--- page 8 ---
+Guide Style index Workshop
+Style 03 Ink on paper
+Ink Wash
+￼
+SOOT · WASH · CINNABAR
+Generate the image
+Vertical 9:16 ink wash on absorbent ivory paper.
+Center a lean, bearded samurai seated cross-
+legged, eyes closed, topknot loose, hands
+cupped. Use broken black brushstrokes for the
+sleeves. Leave white mist between the
+mountains. Add one red sun and a red sash.
+Image-to-video prompt
+Hold the frame and the face still. A wet
+brushstroke travels down one sleeve. Ink
+spreads a little into the paper at the hem, then
+stops. A thin line of mist drifts behind him. Keep
+the red sun fixed.
+Animate with code A brushstroke that spreads
+Trace a path from shoulder to cuff. Reveal the dark stroke over 0.7 s with a moving
+mask. Duplicate the stroke underneath, blur it by 3 px and fade it to 20% opacity.
+Keep the paper grain fixed.
+Check the result If the whole image swims, confine the spreading ink to the sleeve
+outline and move mist on a separate layer.
+Back 08 / 20 Next
+
+--- page 9 ---
+Guide Style index Workshop
+Style 04 Vintage cartoon
+Rubber Hose
+￼
+OCHRE · CARBON · SASH
+Generate the image
+Vertical 9:16 vintage cartoon on warm ochre
+paper. Draw an original samurai with a round
+topknot, curved black arms, cream mitts and
+oversized feet. Show him smiling with closed
+eyes, seated cross-legged by a pond. Use bold
+outlines, a red sash and flat mountain shapes.
+Image-to-video prompt
+Keep the camera fixed. On the inhale, the
+curved arms bow outward while both mitts stay
+together. On the exhale, the elbows spring
+inward, overshoot once and settle. Preserve the
+outline thickness and planted feet.
+Animate with code A springy elbow
+Draw each arm as a thick curved line with rounded ends. Fix the shoulder and wrist.
+Move the elbow control point outward by 8%, return 2% past rest, then settle. Draw
+the mitts last.
+Check the result If the hands separate, pin both wrists to the same group. Add
+energy by moving the elbows farther.
+Back 09 / 20 Next
+
+--- page 10 ---
+Guide Style index Workshop
+Style 05 Brass automaton
+Clockwork
+￼
+BRASS · PATINA · CORD
+Generate the image
+Vertical 9:16. Center a brass samurai
+automaton, eyes closed and hands cupped,
+sitting cross-legged beside a forest pond. Build
+a bronze topknot, overlapping metal shoulders
+and a red cord belt. Show two interlocking
+chest gears. Warm sunlight catches the worn
+edges.
+Image-to-video prompt
+Hold the camera steady. A small brass gear
+turns in three ticks. The neighboring gear turns
+the other way. The chest plates lift a fraction
+and settle with a glint of sunlight. Keep the
+metal rigid and the face still.
+Animate with code A measured tick
+Put the pivot at each hub. For a 12-tooth gear driving a 24-tooth gear, turn the small
+one 30° and the large one −15° per tick. Animate three ticks 0.3 s apart. Add a
+narrow highlight on the last one.
+Check the result If the teeth slide, check the centers and the ratio. The gear with
+twice as many teeth should turn half as far.
+Back 10 / 20 Next
+
+--- page 11 ---
+Guide Style index Workshop
+Style 06 Light trails
+Light Painting
+￼
+CYAN · MIDNIGHT · AMBER
+Generate the image
+Vertical 9:16 long-exposure light painting. Draw
+a centered, cross-legged samurai entirely in
+fine gold and cyan trails against black. Closed
+eyes, high topknot, glowing cupped hands, red
+belt. Outline distant mountains in blue and
+reflect the figure in still water.
+Image-to-video prompt
+Keep the luminous outline steady. One gold
+pulse runs from the hands up both sleeves,
+meets at the collar and reaches the topknot.
+The tail fades into blue. Let the pond echo it a
+moment later. Camera locked.
+Animate with code A traveling pulse
+Trace each sleeve with a curved path. Draw a short bright segment along both
+paths over 1.2 s. Put a wider, dimmer copy behind it for glow. Mirror the strokes
+below the waterline with a 0.15 s delay.
+Check the result If the figure disappears in glare, reduce the width of the glow. Keep
+a fine bright center and black gaps between lines.
+Back 11 / 20 Next
+
+--- page 12 ---
+Guide Style index Workshop
+Style 07 Leaded glass
+Stained Glass
+￼
+COBALT · HONEY · TEAL
+Generate the image
+Vertical 9:16 stained-glass window. Build a
+seated samurai from sapphire and violet panes
+edged in dark lead. Center his closed eyes,
+topknot, red sash and cupped hands. Frame the
+crossed legs with irises, a turquoise pond and
+an amber halo over mountains.
+Image-to-video prompt
+Lock the camera and every lead seam. A broad
+band of sunlight crosses the halo, then the blue
+shoulders. The colored reflection slides across
+the pond. Keep each glass pane fixed in shape
+and position.
+Animate with code Sunlight through glass
+Keep a copy of the dark outlines on top. Under it, clip a soft diagonal band of light to
+the glass. Sweep it left to right over 2 s. Let the blue panes brighten slightly after the
+amber panes.
+Check the result If the window seems to melt, freeze the illustration. Change
+brightness only inside the panes and keep the dark borders opaque.
+Back 12 / 20 Next
+
+--- page 13 ---
+Guide Style index Workshop
+Style 08 Crochet
+Yarn
+￼
+PLUM · WOOL · CRIMSON
+Generate the image
+Vertical 9:16 crochet miniature. Make a samurai
+doll with a black wool topknot, stitched eyelids,
+round cheeks, navy crocheted armor and a red
+yarn sash. Center the cupped hands and
+crossed legs. Add moss, small flowers, a pond
+and a soft mountain backdrop.
+Image-to-video prompt
+Camera fixed. One loose strand slips through
+two stitches on the sleeve. It pulls snug, lifting
+the cuff a little, then springs back. The doll
+breathes quietly. Keep the embroidered face,
+fingers and stitch pattern stable.
+Animate with code A stitch pulls tight
+Draw the strand as a curved line. Place a small patch of the original cuff above it to
+hide each crossing. Shorten the loose loop over 0.8 s, lift the cuff 2 px, then release
+it over 0.3 s.
+Check the result If this resembles clay, bring the camera close enough to see
+individual loops in the still. Keep the stitch rows aligned during motion.
+Back 13 / 20 Next
+
+--- page 14 ---
+Guide Style index Workshop
+Style 09 Cherry blossoms
+Petal Swirl
+￼
+BLOSSOM · ROSE · SLATE
+Generate the image
+Vertical 9:16 natural-light portrait. Center an
+adult samurai seated cross-legged beneath
+cherry blossoms, eyes closed, hair in a topknot,
+hands cupped. Build layered shoulder armor
+from overlapping pink petals. Leave clear space
+around his face. Show a mountain pond below.
+Image-to-video prompt
+Keep the camera still. A breeze lifts a handful of
+petals from one shoulder. They spiral behind his
+head, drift forward beside his sleeve and settle
+on his knee. Hold the face, hands and seated
+pose steady.
+Animate with code A spiral in depth
+Draw one curved path with two depth layers. Send six petals behind the head, then
+bring three forward at the shoulder. Stagger their starts by 0.12 s. Rotate each
+around its long axis as it falls.
+Check the result If petals hide the eyes, use the head silhouette as a mask. Keep the
+largest, fastest petals near the frame edges.
+Back 14 / 20 Next
+
+--- page 15 ---
+Guide Style index Workshop
+Style 10 Moving type
+Kinetic Type
+￼
+VERMILION · IVORY · SHADOW
+Generate the image
+Vertical 9:16 two-color poster. Shape an ivory
+samurai from the word BREATHE on a vermilion
+field. Show the entire seated figure with a
+topknot, closed eyes, cupped hands and
+crossed legs. Curve the lettering along the
+sleeves. Reserve one large readable word
+across the knees.
+Image-to-video prompt
+Lock the camera. Let the ivory letters across
+the chest spread apart on the inhale and return
+on the exhale. Keep the main word BREATHE
+fully readable across the knees. Hold the red
+background and mountains still.
+Animate with code A word that breathes
+Cover any garbled lettering with the background color. Set BREATHE as editable
+text. Over 1 s, increase the spacing of the chest letters by 4% of the font size. Hold
+for 18 frames, then reverse. Keep the knee word steady.
+Check the result Check every letter at phone size. Use plain ivory shapes for small
+folds if the repeated words are too cramped to read.
+Back 15 / 20 Next
+
+--- page 16 ---
+Guide Style index Workshop
+Worked example Origami
+One breath in six seconds.
+The camera never moves. Watch the knot above the forehead, the two
+shoulder tips and the leaf that lands in the water.
+￼
+0.00 s · Rest
+￼
+3.00 s · Lift
+￼
+4.17 s · Contact
+￼
+5.33 s · Drift
+01 · Build the layers
+Stack the torso, sleeves, armor, hands and
+head over the mountains. Give the loose
+ties their own pivots.
+02 · Anchor the pose
+Keep the knees on the rock. In the 301 ×
+508 drawing, the chest lifts about 6 px,
+shoulders 5 px and hands less than 2 px.
+03 · Offset the movement
+Let the shoulder plates open on the inhale.
+As the chest falls, tip the head forward
+slightly. The face moves as one piece.
+04 · Land the leaf
+At 4.14 s the leaf lands. Draw three ripples
+0.14 s apart. Fade each ellipse as it
+expands.
+A simple starting curve for JavaScript
+const phase = 2 * Math.PI * seconds / 6
+const breath = (1 - Math.cos(phase)) / 2
+const chestY = restY - 6 * breath
+Back 16 / 20 Next
+
+--- page 17 ---
+Guide Style index Workshop
+Worked example Frame export
+Save the loop.
+For a ready-to-use clip, choose Origami loop.mp4 from the kit. To try a softer
+breath, export a new sequence from the HTML example.
+￼
+The sample uses a 65% breath. Hair and
+leaves still respond to the breeze.
+01 Adjust the breath
+Unzip the kit. Open Origami Studio.html in
+desktop Chrome. Click the picture to pause.
+Drag Breath from 100% to 65% and play it
+again.
+02 Save all 180 frames
+Click Export frames and keep the tab open.
+Unzip Origami-frames.zip into an empty folder.
+Check for Origami_000.jpg through
+Origami_179.jpg.
+03 Import as a single clip
+In After Effects, import the first JPEG with the image sequence option selected.
+Interpret the sequence at 30 fps. Drag it into a new composition and verify that it lasts
+exactly 6 seconds.
+04 Render and replay
+Export as H.264 MP4 at the composition’s frame rate. Play it twice. Leave out frame
+180 because it repeats frame 0 and would add a pause at the join.
+Working from your own HTML? Ask your coding assistant to render paint(i / 30) for i
+= 0 through 179, then save numbered JPEGs in a ZIP. The studio’s cutouts fit only the
+supplied origami drawing.
+Back 17 / 20 Next
+
+--- page 18 ---
+Guide Style index Workshop
+Step 03 Editing
+Cut the reel.
+Create a 1080 × 1920 composition at 30 fps. The GoBird edit runs for 506
+frames, about 16.87 seconds. Use this timing as a starting point.
+The warm segments are the ten shots. The final dark segment is the end card.
+Shot Frames Length
+Origami 0–40 1.37 s
+Claymation 41–84 1.47 s
+Ink Wash 85–130 1.53 s
+Rubber Hose 131–168 1.27 s
+Clockwork 169–206 1.27 s
+Light Painting 207–243 1.23 s
+Stained Glass 244–279 1.20 s
+Yarn 280–322 1.43 s
+Petal Swirl 323–364 1.40 s
+Kinetic Type 365–427 2.10 s
+End card 428–505 2.60 s
+01 Match the hands
+Place one clip per cut. Line up the
+cupped hands before adjusting
+scale. Keep the topknot and knees
+inside the frame.
+02 Cut to the action
+Use a straight cut. Pick a section
+with visible movement, such as a
+gear tick or a leaf passing the
+sleeve.
+03 Add the names
+Reveal each style name as the new
+shot arrives. Record the names in
+order and line up each spoken word
+with its picture.
+A simple close
+Hold a readable final line for 2.6 seconds. Try “Comment ‘Animation’ for the
+prompts.
+” Check sound and text on a phone before posting.
+Back 18 / 20 Next
+
+--- page 19 ---
+Guide Style index Workshop
+Troubleshooting
+Find the problem.
+Play the clip muted, then step through it one frame at a time. Change one thing
+and compare it with the previous version.
+The styles look
+alike
+Hide the backgrounds. Can you tell clay from yarn by the face
+alone? Add thumbprints and a molded nose to clay. Give yarn
+stitched eyelids and visible rows of loops.
+The face changes Reuse the original pose reference. In the motion prompt, allow
+only one object to move. In code, group the eyes, nose and
+jaw under one head pivot.
+The breathing feels
+stiff
+Keep the hips still. Raise the chest first, follow with the
+shoulders, then let the head settle. Reduce the hand travel until
+the thumbs stay together.
+Edges double up Pause on the widest pose. Remove the old silhouette behind
+the cutout and extend the surrounding paper, sleeve or
+landscape into the gap.
+Letters break apart Replace misspelled words with editable text. Type BREATHE
+once, duplicate it, and vary spacing or position. Inspect the
+smallest copy before export.
+The loop jumps Verify that frame 180 matches frame 0, then export only 0–179.
+Check leaves and reflections separately. Reset them while
+hidden or use periodic motion.
+The three-shot test Place Origami, Claymation and Ink Wash back to back. Hide the
+names. If a viewer can identify all three, the materials are doing their job.
+Back 19 / 20 Next
+
+--- page 20 ---
+Guide Style index Workshop
+Practice Your own series
+Change the subject.
+Try a potter at a wheel. Keep the bowl in the same place across three styles,
+just like the samurai’s hands.
+￼
+￼
+￼
+A new image prompt to try
+Vertical 9:16. Center a potter seated at a wheel in a sunlit studio. Both hands rest on
+the rim of a bowl. Build the scene from folded paper with sharp creases. Light it
+from the side.
+01 Paper
+Hinge one folded sleeve as the wheel turns. Keep the rim perfectly round and both
+hands in contact with it.
+02 Clay
+Replace the paper description with “handmade clay puppet with thumbprints.
+”
+Advance the wheel in small steps and hold each pose for two frames.
+03 Ink
+Ask for “black brushwork on ivory paper.
+” Let a thin ink line trace the spinning rim,
+then feather into the bowl’s shadow.
+Before you share Check the labels on a phone. Credit the tools you used. Include the
+companion files so readers can try the controls.
+Back 20 / 20 Style index
