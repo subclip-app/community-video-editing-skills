@@ -1,0 +1,80 @@
+<!doctype html>
+<!--
+Style reel layer for Subclip (HyperFrames), written by Subclip for this skill.
+1080x1920, 12 s: black starry background, title, numbered list on the left, a 9:16 card on the right
+that wipes in from the right to the next clip every 1.2 s (WIPE 0.13 s).
+Before add_runtime_layer: import each style clip into the project, read its URL with list_editor_assets
+and replace CLIP_URL_1 to CLIP_URL_10. Change the title lines and the style names in the rows.
+Keep each clip at least 1.4 s long so the old card is still playing under the wipe.
+-->
+<html lang="en"><head><meta charset="utf-8" /><style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}
+#scene{position:relative;width:1080px;height:1920px;overflow:hidden;background:#050507;font-family:-apple-system,'Helvetica Neue',Arial,sans-serif}
+#stars{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.title{position:absolute;left:0px;top:170px;width:1080px;text-align:center;color:#ffffff}
+.t0{font-size:100px;font-weight:800;line-height:1.05;letter-spacing:-1px}
+.t1{font-size:76px;font-weight:300;font-style:italic;line-height:1.1}
+.t2{font-size:36px;color:#8a8a92;margin-top:12px}
+.row{position:absolute;left:55px;height:83px;display:flex;align-items:center;white-space:nowrap;font-size:44px}
+.num{color:#ffffff;width:83px;font-weight:500}
+.name{color:#ffffff;font-weight:700;opacity:0}
+.frame{position:absolute;left:488px;top:524px;width:528px;height:931px;border-radius:24px;box-shadow:0 0 60px rgba(224,112,79,0.25);background:#111}
+.clip,#card{position:absolute;object-fit:cover;border-radius:20px}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script></head><body>
+<div id="scene" data-composition-id="scene" data-start="0" data-duration="12" data-width="1080" data-height="1920">
+<canvas id="stars" width="1080" height="1920"></canvas><div class="title"><div class="t0">10 animation styles</div><div class="t1">one character</div><div class="t2">(swap in your own clips)</div></div><div class="row" id="r0" style="top:590px"><span class="num" id="n0">1)</span><span class="name" id="m0">Soft Clay</span></div><div class="row" id="r1" style="top:673px"><span class="num" id="n1">2)</span><span class="name" id="m1">Cel Anime</span></div><div class="row" id="r2" style="top:756px"><span class="num" id="n2">3)</span><span class="name" id="m2">Pixel Quest</span></div><div class="row" id="r3" style="top:839px"><span class="num" id="n3">4)</span><span class="name" id="m3">Clean Vector</span></div><div class="row" id="r4" style="top:922px"><span class="num" id="n4">5)</span><span class="name" id="m4">Ink Comic</span></div><div class="row" id="r5" style="top:1005px"><span class="num" id="n5">6)</span><span class="name" id="m5">Feature 3D</span></div><div class="row" id="r6" style="top:1088px"><span class="num" id="n6">7)</span><span class="name" id="m6">Sunday Toon</span></div><div class="row" id="r7" style="top:1171px"><span class="num" id="n7">8)</span><span class="name" id="m7">Polygon Pop</span></div><div class="row" id="r8" style="top:1254px"><span class="num" id="n8">9)</span><span class="name" id="m8">Watercolor Tale</span></div><div class="row" id="r9" style="top:1337px"><span class="num" id="n9">10)</span><span class="name" id="m9">Brick Town</span></div><div class="frame"></div><video id="v0" class="clip" src="CLIP_URL_1" muted playsinline data-start="0.000" data-duration="1.530" data-track-index="1" style="left:491px;top:527px;width:522px;height:925px;z-index:10"></video><video id="v1" class="clip" src="CLIP_URL_2" muted playsinline data-start="1.200" data-duration="1.530" data-track-index="2" style="left:491px;top:527px;width:522px;height:925px;z-index:11"></video><video id="v2" class="clip" src="CLIP_URL_3" muted playsinline data-start="2.400" data-duration="1.530" data-track-index="3" style="left:491px;top:527px;width:522px;height:925px;z-index:12"></video><video id="v3" class="clip" src="CLIP_URL_4" muted playsinline data-start="3.600" data-duration="1.530" data-track-index="4" style="left:491px;top:527px;width:522px;height:925px;z-index:13"></video><video id="v4" class="clip" src="CLIP_URL_5" muted playsinline data-start="4.800" data-duration="1.530" data-track-index="5" style="left:491px;top:527px;width:522px;height:925px;z-index:14"></video><video id="v5" class="clip" src="CLIP_URL_6" muted playsinline data-start="6.000" data-duration="1.530" data-track-index="6" style="left:491px;top:527px;width:522px;height:925px;z-index:15"></video><video id="v6" class="clip" src="CLIP_URL_7" muted playsinline data-start="7.200" data-duration="1.530" data-track-index="7" style="left:491px;top:527px;width:522px;height:925px;z-index:16"></video><video id="v7" class="clip" src="CLIP_URL_8" muted playsinline data-start="8.400" data-duration="1.530" data-track-index="8" style="left:491px;top:527px;width:522px;height:925px;z-index:17"></video><video id="v8" class="clip" src="CLIP_URL_9" muted playsinline data-start="9.600" data-duration="1.530" data-track-index="9" style="left:491px;top:527px;width:522px;height:925px;z-index:18"></video><video id="v9" class="clip" src="CLIP_URL_10" muted playsinline data-start="10.800" data-duration="1.200" data-track-index="10" style="left:491px;top:527px;width:522px;height:925px;z-index:19"></video>
+</div>
+<script>
+
+const ITEMS = ["", "", "", "", "", "", "", "", "", ""];
+const SEG = 1.2, WIPE = 0.13, N = ITEMS.length;
+const ACCENT = '#e0704f', INK = '#ffffff', DIM = '#8a8a92';
+const starCanvas = document.getElementById('stars');
+const STARS = [];
+let seed = 7;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+for (let i = 0; i < 90; i++) STARS.push([rnd() * 1080, rnd() * 1920, 0.6 + rnd() * 1.8, rnd() * 6.28, 0.6 + rnd() * 1.6]);
+const cardCanvas = document.getElementById('card');
+const cctx = cardCanvas ? cardCanvas.getContext('2d') : null;
+const clock = { t: 0 };
+function frame() {
+  const t = clock.t;
+  if (starCanvas) {
+    const s = starCanvas.getContext('2d');
+    s.clearRect(0, 0, 1080, 1920);
+    STARS.forEach(([x, y, r, ph, sp]) => { s.globalAlpha = 0.25 + 0.6 * (0.5 + 0.5 * Math.sin(ph + t * sp)); s.fillStyle = '#fff'; s.beginPath(); s.arc(x, y, r, 0, 6.283); s.fill(); });
+    s.globalAlpha = 1;
+  }
+  const idx = Math.min(N - 1, Math.floor(t / SEG));
+  for (let i = 0; i < N; i++) {
+    const n = document.getElementById('n' + i), m = document.getElementById('m' + i);
+    n.style.color = i === idx ? ACCENT : (i < idx ? DIM : INK);
+    m.style.opacity = i <= idx ? 1 : 0;
+    m.style.color = i === idx ? INK : DIM;
+    m.style.fontWeight = i === idx ? '700' : '400';
+  }
+  // wipe: the new card slides in from the right over WIPE seconds
+  const local = t - idx * SEG;
+  const p = idx === 0 ? 1 : Math.min(1, local / WIPE);
+  const ep = 1 - Math.pow(1 - p, 3);
+  for (let i = 0; i < N; i++) {
+    const v = document.getElementById('v' + i);
+    if (!v) continue;
+    const show = i === idx || (i === idx - 1 && p < 1);
+    v.style.opacity = show ? 1 : 0;
+    v.style.transform = i === idx ? 'translateX(' + ((1 - ep) * 522) + 'px)' : 'translateX(0px)';
+    v.style.clipPath = i === idx ? 'inset(0 ' + ((1 - ep) * 522) + 'px 0 0 round 20px)' : 'inset(0 0 0 0 round 20px)';
+  }
+  if (cctx) {
+    const st = (k, off) => { cctx.save(); cctx.beginPath(); cctx.rect(off, 0, 522, 925); cctx.clip(); cctx.translate(off, 0); paint(cctx, t, ITEMS[k], 522, 925); cctx.restore(); };
+    cctx.clearRect(0, 0, 522, 925);
+    if (idx > 0 && p < 1) st(idx - 1, 0);
+    st(idx, (1 - ep) * 522);
+  }
+}
+frame();
+const timeline = gsap.timeline({ paused: true });
+timeline.to(clock, { t: 12, duration: 12, ease: 'none', onUpdate: frame }, 0);
+window.__timelines['scene'] = timeline;
+</script></body></html>

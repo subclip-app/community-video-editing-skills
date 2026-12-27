@@ -1,0 +1,385 @@
+# 2D AI Animations that don't look like slop (8 styles, 16 prompts)
+
+- Post: https://www.instagram.com/p/Dg0U8RfnWE7/ (carousel, posted 2026-12-11)
+- Author: Morari Tudor (@tudormorari.ai)
+- Guide: https://drive.google.com/file/d/11mR0t6kzMI_ry0aYLnq22xPDfOz1GPVH/view (free PDF shared with the post)
+- License: not stated.
+- Below: the text of the PDF in this folder, extracted unchanged. Line breaks are the extractor's.
+
+---
+
+@tudormorari.ai AI animation
+
+The full tutorial 2D AI ANIMATIONS that don’t look like slop.
+
+8 styles, 16 prompts, one workflow you can repeat.
+
+@tudormorari.ai AI animation Three steps, every time.
+
+Every style in this deck is made the same way. Only the words that describe the style change.
+
+1 Make the character in Midjourney.
+
+Full body, strict side profile, on a plain white background.
+
+2 Put it on a clean 3:4 white frame.
+
+Centred, with equal space above and below, facing the way it will walk.
+
+3 Animate it in Seedance.
+
+Use the same image as the first frame and the last frame, so the clip loops.
+
+→ →
+
+from Midjourney
+
+3:4, white, facing right
+
+a 4 second loop
+
+@tudormorari.ai AI animation
+
+The look: one prompt, six parts.
+
+Midjourney the look
+
+1 Full body strict side profile view at eye level, 2 a motorcycle courier woman in a cropped leather jacket and high boots walking to the right mid- stride, short messy hair, a helmet held under one arm, the other hand with long fingers adjusting her collar, 3 1990s hand-painted anime cel, thin clean black line, two-tone cel shading with hard-edged shadows, sharp facial planes, 4 palette of cream white, slate blue and amber, slight cel paint texture, 5 whole figure in frame from hair to boots, isolated on a pure white background, no ground, no shadow 6 --ar 9:16 --stylize 100 --no background, scenery, text, shadow, 3D, gradients
+
+1 The camera. The first words decide the shot.
+
+2 The character. Say what it does, and give the hands a job.
+
+3 The style. Describe how it is made. Never name a show or a studio.
+
+4 The palette. Three colours, named.
+
+5 A clean frame. Whole body, pure white, no shadow, so it cuts out
+
+later.
+
+6 The settings. A tall frame, low stylize, and what to keep out.
+
+Got a reference image? Add it as a Style Reference. If its background leaks in, lower --sw to 50.
+
+@tudormorari.ai AI animation The motion: five parts.
+
+Seedance the motion
+
+1 Locked-off static camera, strict side view, pure white \#FFFFFF seamless background, no floor line, no shadow, no scenery. 2 The woman walks to the right in place, as if on an invisible treadmill, staying in the exact centre of the frame at the same size, her whole body always inside the frame with equal empty space above and below. 3 Relaxed confident stride, two full walk cycles, her free arm swings, the helmet sways on her hip. 4 1990s hand-painted anime cel animation on threes, 8 drawings per second, each pose held then snapped to the next, hair bounces one drawing late, jacket hem flaps, flat cel colours and hard-edged shadows stay stable. 5 Seamless walk cycle loop, the last frame matches the first frame exactly. No camera movement, no zoom, no cuts, no new objects, no text.
+
+1 The camera and the ground. Locked, side on, pure white.
+
+2 Walking in place. The treadmill line keeps it in the centre.
+
+3 The walk. How it steps and what swings.
+
+4 The style’s motion. How many drawings a second, and what must
+
+stay the same.
+
+5 The loop. Ends where it starts, and nothing else moves.
+
+image to video 3:4 4 seconds first frame = last frame
+
+@tudormorari.ai AI animation 1. Anime cel (the 1990s hand-painted look)
+
+Thin clean lines, flat colour and hard-edged shadows. Few colours, sharp shapes, nothing soft.
+
+the result
+
+A thin, clean black line with an even weight.
+
+Two tones per colour, with hard- edged shadows.
+
+A small palette: cream, slate blue, amber.
+
+Midjourney the look
+
+Full body strict side profile view at eye level, a motorcycle courier woman in a cropped leather jacket and high boots walking to the right mid-stride, short messy hair, a helmet held under one arm, the other hand with long fingers adjusting her collar, 1990s hand-painted anime cel, thin clean black line, two-tone cel shading with hard-edged shadows, sharp facial planes, palette of cream white, slate blue and amber, slight cel paint texture, whole figure in frame from hair to boots, isolated on a pure white background, no ground, no shadow --ar 9:16 --stylize 100 --no background, scenery, text, shadow, 3D, gradients
+
+@tudormorari.ai AI animation
+
+1\. Anime cel Make it walk.
+
+On threes: about 8 drawings a second.
+
+Hair and jacket arrive one drawing late.
+
+Seedance the motion
+
+Locked-off static camera, strict side view, pure white \#FFFFFF seamless background, no floor line, no shadow, no scenery. The woman walks to the right in place, as if on an invisible treadmill, staying in the exact centre of the frame at the same size, her whole body always inside the frame with equal empty space above and below. Relaxed confident stride, two full walk cycles, her free arm swings, the helmet sways on her hip. 1990s hand-painted anime cel animation on threes, 8 drawings per second, each pose held then snapped to the next, hair bounces one drawing late, jacket hem flaps, flat cel colours and hard-edged shadows stay stable. Seamless walk cycle loop, the last frame matches the first frame exactly. No camera movement, no zoom, no cuts, no new objects, no text.
+
+image to video 3:4 4 seconds first frame = last frame
+
+Each pose holds, then snaps to the next.
+
+@tudormorari.ai AI animation 2. Angular shapes (no outlines at all)
+
+The whole character is built from flat, sharp shapes. A strong silhouette does all the work.
+
+the result
+
+No outlines anywhere.
+
+Flat, sharp shapes with hard shadow shapes.
+
+One strong triangular silhouette.
+
+Midjourney the look
+
+Full body strict side profile view at eye level, a towering knight in a long cloak walking to the right mid-stride, tiny square head, massive tapering body, a tall shield held in one blocky fist, graphic action animation, no outlines, flat angular colour shapes, hard-edged shadow shapes, strong triangular silhouette, subtle grain texture inside the shapes, palette of charcoal black, bone white and dull crimson, whole figure in frame from helmet to feet, isolated on a pure white background, no ground, no shadow --ar 9:16 -- stylize 100 --no background, scenery, text, shadow, outlines, gradients, 3D
+
+@tudormorari.ai AI animation
+
+2\. Angular shapes Make it walk.
+
+On threes, slow and heavy.
+
+The cloak moves as one solid shape.
+
+Seedance the motion
+
+Locked-off static camera, strict side view, pure white \#FFFFFF seamless background, no floor line, no shadow, no scenery. The tall knight marches to the right in place, as if on an invisible treadmill, staying in the exact centre of the frame at the same size, his whole body and shield always inside the frame with equal empty space above and below. Slow heavy march, two full walk cycles. Graphic action animation on threes, he snaps from one strong pose to the next with long holds, the cloak moves as one solid angular shape, the shield stays rigid, flat hard-edged shapes with no outlines, the grain texture stays inside the shapes. Seamless walk cycle loop, the last frame matches the first frame exactly. No camera movement, no zoom, no cuts, no new objects, no text.
+
+image to video 3:4 4 seconds first frame = last frame
+
+Long holds, then a snap to the next pose.
+
+@tudormorari.ai AI animation 3. Flat cartoon (thick outline, loud colour)
+
+One heavy black outline, flat saturated fills and simple geometry. It reads from across the room.
+
+the result
+
+One thick dark outline, the same weight everywhere.
+
+Flat saturated fills, no gradients.
+
+Simple angular geometry.
+
+Midjourney the look
+
+Full body strict side profile view at eye level, a stocky masked wrestler with a huge chest and tiny legs strutting to the right mid-stride, short cape swinging behind him, one fist raised with thick square fingers, flat vector TV cartoon, thick uniform dark outline, sharp angular geometric shapes, flat saturated colour fills with one hard shadow shape, palette of lime green, hot red and deep teal, no gradients, no texture, whole figure in frame from mask to boots, isolated on a pure white background, no ground, no shadow --ar 9:16 --stylize 100 --no background, scenery, text, shadow, gradients, 3D
+
+@tudormorari.ai AI animation
+
+3\. Flat cartoon Make it walk.
+
+The outline and colours never change.
+
+Seedance the motion
+
+Locked-off static camera, side view, pure white \#FFFFFF seamless background, no floor line, no shadow, no scenery. The masked wrestler struts to the right in place, as if on an invisible treadmill, staying in the exact centre of the frame at the same size, his whole body always inside the frame with equal empty space above and below. Proud heavy strut, two full walk cycles, raised fist pumping once per step, chest bouncing, short cape flicking. Limited TV cartoon animation on twos, snappy pose to pose with big held poses, thick black outline and flat saturated colours stay exactly the same, no gradients. Seamless walk cycle loop, the last frame matches the first frame exactly. No camera movement, no zoom, no cuts, no new objects, no text.
+
+image to video 3:4 4 seconds first frame = last frame
+
+On twos, pose to pose.
+
+Big held poses with a snap between them.
+
+@tudormorari.ai AI animation 4. Comic line (a graphic novel that moves)
+
+Thin precise ink, flat fills and one accent colour. Real proportions keep it grounded.
+
+the result
+
+Thin precise ink with an even weight.
+
+Flat fills with one soft shadow tone.
+
+A muted palette and one red accent.
+
+Midjourney the look
+
+Full body strict side profile view at eye level, a street detective woman in a long trench coat with the collar up walking to the right mid-stride, short afro, round tinted glasses, one hand in her pocket, the other holding a paper coffee cup with slim fingers, modern adult animation in a graphic novel style, thin precise ink line of even weight, flat colour fills with one soft shadow tone, realistic proportions, palette of charcoal, muted teal and one red accent, whole figure in frame from hair to shoes, isolated on a pure white background, no ground, no shadow --ar 9:16 --stylize 100 --no background, scenery, text, shadow, 3D, photo
+
+@tudormorari.ai AI animation
+
+4\. Comic line Make it walk.
+
+On twos, smooth and confident.
+
+The ink line stays stable.
+
+Seedance the motion
+
+Locked-off static camera, strict side view, pure white \#FFFFFF seamless background, no floor line, no shadow, no scenery. The woman in the trench coat walks to the right in place, as if on an invisible treadmill, staying in the exact centre of the frame at the same size, her whole body always inside the frame with equal empty space above and below. Cool confident stride in heeled boots, two full walk cycles, one hand in her pocket, the coffee cup held level. Modern adult 2D animation on twos, the long coat sways with a slight delay, thin precise ink line and flat colours stay stable, the red glasses and red boots stay the only bright colour. Seamless walk cycle loop, the last frame matches the first frame exactly. No camera movement, no zoom, no cuts, no new objects, no text.
+
+image to video 3:4 4 seconds first frame = last frame
+
+The long coat sways a beat behind the body.
+
+@tudormorari.ai AI animation 5. Classic feature (the hand-drawn film look)
+
+Warm pencil-ink lines and soft two-tone shading. The movement is fluid, with squash and stretch.
+
+the result
+
+A warm brown line that changes weight.
+
+Fur drawn as loose line tufts.
+
+Midjourney the look
+
+Full body strict side profile view at eye level, a red fox trotting to the right mid-stride, tail level behind it, ears up, one front paw lifted with small dark claws, expressive brown eye, classic hand-drawn feature animation cel, thin warm brown pencil-ink line of varying weight, soft two-tone shading with one warm rim of light along the back, loose fur tufts drawn as line, palette of burnt orange, cream and warm brown, whole animal in frame from ears to paws, isolated on a pure white background, no ground, no shadow --ar 3:2 - -stylize 100 --no background, scenery, text, shadow, 3D, photo
+
+Soft two-tone shading.
+
+@tudormorari.ai AI animation
+
+5\. Classic feature Make it walk.
+
+On ones and twos, fluid.
+
+The tail follows with overlapping action.
+
+Seedance the motion
+
+Locked-off static camera, strict side view, pure white \#FFFFFF seamless background, no floor line, no shadow, no scenery. The red fox trots to the right in place, as if on an invisible treadmill, staying in the exact centre of the frame at the same size, its whole body and tail always inside the frame. Light diagonal trot, four full cycles, head bobbing gently, ears bouncing. Classic hand-drawn feature animation on ones and twos, fluid and soft, slight squash and stretch, the tail flows behind with overlapping action, warm brown line and soft two-tone shading stay stable. Seamless trot cycle loop, the last frame matches the first frame exactly. No camera movement, no zoom, no cuts, no new objects, no text.
+
+image to video 3:4 4 seconds first frame = last frame
+
+A little squash and stretch.
+
+@tudormorari.ai AI animation 6. Paper cutout (stop motion, without the scissors)
+
+Shapes cut from textured paper, stacked in layers with tiny shadows. The jerky motion sells it.
+
+the result
+
+Simple shapes cut from thick textured paper.
+
+Slightly uneven scissor edges.
+
+Layers with tiny soft shadows between them.
+
+Midjourney the look
+
+Full body strict side profile view at eye level, a small child in star-patterned pajamas walking to the right mid-stride, holding a glowing paper lantern on a stick in one mitten-shaped hand, paper cutout stop-motion animation, simple shapes cut from thick textured paper, slightly uneven scissor edges, layered pieces with tiny soft drop shadows between the layers, visible paper fibre, palette of night blue, pale grey and warm orange, whole figure in frame from hair to slippers, isolated on a pure white background, no ground --ar 9:16 --stylize 100 --no background, scenery, text, 3D render, outlines
+
+@tudormorari.ai AI animation
+
+6\. Paper cutout Make it walk.
+
+12 frames per second, stepped.
+
+Tiny paper shifts between frames.
+
+Seedance the motion
+
+Locked-off static camera, strict side view, pure white \#FFFFFF seamless background, no floor line, no scenery. The paper child walks to the right in place, as if on an invisible treadmill, staying in the exact centre of the frame at the same size, the whole figure and the lantern always inside the frame with equal empty space above and below. Small sleepy steps, two full walk cycles. Paper cutout stop-motion at 12 frames per second, the arms, legs and head are separate flat paper pieces that pivot at the joints, stepped jerky moves, tiny random paper shifts between frames, the lantern swings in steps and glows, small soft shadows only between the paper layers. Seamless walk cycle loop, the last frame matches the first frame exactly. No camera movement, no zoom, no cuts, no new objects, no text.
+
+image to video 3:4 4 seconds first frame = last frame
+
+Flat pieces that pivot at the joints.
+
+@tudormorari.ai AI animation 7. Painterly (brush strokes instead of lines)
+
+No outlines. Flat square brush strokes build the form in planes of muted colour.
+
+the result
+
+No outlines.
+
+Flat square brush strokes build the form.
+
+Planes of muted colour.
+
+Midjourney the look
+
+Full body strict side profile view at eye level, a tired lanky young woman in an oversized hoodie and wide trousers walking to the right mid-stride, headphones around her neck, backpack on one shoulder, both hands pushed into the hoodie pocket, painterly 2D animation concept art, no outlines, flat angular brush strokes building the form in planes of colour, visible square brush marks, elongated proportions, palette of dusty rose, olive green and cool grey, soft overhead light, whole figure in frame from hair to sneakers, isolated on a pure white background, no ground, no shadow -- ar 9:16 --stylize 100 --no background, scenery, text, shadow, line art, 3D
+
+@tudormorari.ai AI animation
+
+7\. Painterly Make it walk.
+
+On twos. The strokes shift a
+
+little on every drawing.
+
+It should look repainted on each frame.
+
+Seedance the motion
+
+Locked-off static camera, strict side view, pure white \#FFFFFF seamless background, no floor line, no shadow, no scenery. The girl in the hoodie walks to the right in place, as if on an invisible treadmill, staying in the exact centre of the frame at the same size, her whole body always inside the frame with equal empty space above and below. Slouchy tired walk, two full walk cycles, hands in the hoodie pocket, head nodding slightly to her music, hair strands and earphone cable swinging. Painterly 2D animation on twos, no outlines, the flat square brush strokes shift a little on every drawing as if each frame was repainted, muted colours stay the same. Seamless walk cycle loop, the last frame matches the first frame exactly. No camera movement, no zoom, no cuts, no new objects, no text.
+
+image to video 3:4 4 seconds first frame = last frame
+
+@tudormorari.ai AI animation 8. Hand-drawn wobble (the indie short film)
+
+A wobbly ink line, little hatching marks and muted colour on paper grain. Imperfect on purpose.
+
+the result
+
+A wobbly dark brown ink outline.
+
+Small hatching marks on the clothes.
+
+Muted colour on dry paper grain.
+
+Midjourney the look
+
+Full body strict side profile view at eye level, an enormous lumberjack with a tiny head and a barrel body walking to the right mid-stride, plaid shirt, big belt, a small bird sitting on his wool cap, one long arm holding an axe over his shoulder with chunky knuckles, hand-drawn indie short film cartoon, wobbly dark brown ink outline, small hatching marks on the clothes, muted flat colours with dry paper grain, palette of brick red, slate grey and ochre, whole figure in frame from cap to boots, isolated on a pure white background, no ground, no shadow --ar 9:16 --stylize 100 --no background, scenery, text, shadow, gradients, 3D
+
+@tudormorari.ai AI animation
+
+8\. Hand-drawn wobble Make it walk.
+
+On twos, bouncy. The line wobbles
+
+and boils on every drawing.
+
+The small things bob: the belly, the bird.
+
+Seedance the motion
+
+Locked-off static camera, strict side view, pure white \#FFFFFF seamless background, no floor line, no shadow, no scenery. The round lumberjack walks to the right in place, as if on an invisible treadmill, staying in the exact centre of the frame at the same size, his whole body, the axe and the bird always inside the frame with equal empty space above and below. Bouncy waddle on thin legs with quick small steps, two full walk cycles, the belly jiggles, the axe rests on his shoulder, the little bird bobs on his cap. Hand- drawn indie cartoon animation on twos, the dark ink outline wobbles and boils slightly on every drawing, muted flat colours with paper grain stay the same. Seamless walk cycle loop, the last frame matches the first frame exactly. No camera movement, no zoom, no cuts, no new objects, no text.
+
+image to video 3:4 4 seconds first frame = last frame
+
+@tudormorari.ai AI animation
+
+Six things go wrong. Each one has a line that fixes it. When it breaks.
+
+1 It walks out of the frame.
+
+“walks in place, as if on an invisible treadmill, staying in the exact centre of the frame”
+
+2 The background turns grey or grows a floor.
+
+“pure white \#FFFFFF seamless background, no floor line, no shadow”
+
+3 The motion is too smooth for the style.
+
+“animated on threes, each pose held then snapped to the next”
+
+4 The style melts while it moves.
+
+“the outline and colours stay exactly the same”
+
+5 It faces the wrong way.
+
+Mirror the image before you animate it. Asking the model to turn the character changes it.
+
+6 The loop jumps.
+
+Use the same image as first and last frame, then cut the clip where a step repeats.
+
+@tudormorari.ai AI animation
+
+Swap the parts in brackets and keep the rest. Your own style.
+
+Midjourney the look
+
+Full body strict side profile view at eye level, \[your character\] walking to the right mid-stride, \[what the hands do\] , \[the style: how the line, the fill and the shadows are made\] , palette of \[three colours\] , whole figure in frame from head to feet, isolated on a pure white background, no ground, no shadow --ar 9:16 --stylize 100 --no background, scenery, text, shadow, 3D
+
+Seedance the motion
+
+Locked-off static camera, strict side view, pure white \#FFFFFF seamless background, no floor line, no shadow, no scenery. \[The character\] walks to the right in place, as if on an invisible treadmill, staying in the exact centre of the frame at the same size. \[How it walks\] , two full walk cycles. \[The style\] animated \[on ones, twos or threes\] , \[what moves late\] , \[what must stay the same\] . Seamless walk cycle loop, the last frame matches the first frame exactly. No camera movement, no zoom, no cuts, no new objects, no text.
+
+@tudormorari.ai AI animation
+
+Pick one. Make it walk.
+
+Start with the style you like most, get one clean loop, then try the next. More on @tudormorari.ai.

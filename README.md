@@ -68,7 +68,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>121 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
+<p align="center"><b>122 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -455,54 +455,59 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="skills/one-character-animation-styles"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/one-character-animation-styles.gif?v=2" alt="One character animation styles preview" width="100%"></a><br>
+<h4><a href="skills/one-character-animation-styles">One character animation styles</a></h4>
+<sub>Different animation styles for one character: three free creator guides (raincoat girl, samurai, 2D walk cycles) and a numbered style reel built in Subclip.</sub><br>
+<sub>Adapted from <a href="https://www.instagram.com/reels/DhKxel4ylwi/">www.instagram.com/reels/DhKxel4ylwi/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/one-character-animation-styles">View on subclip.app</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="skills/perfect-loop"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/perfect-loop.gif?v=2" alt="Perfect loop preview" width="100%"></a><br>
 <h4><a href="skills/perfect-loop">Perfect loop</a></h4>
 <sub>A 7-second looping Short whose last frame flows into the first. One cute character, one action that undoes itself, drawn in code, with a seam check.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/perfect-loop/">theoardley.orderly-oak.workers.dev/r/perfect-loop/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/perfect-loop">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/popup-book-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/popup-book-studio.gif?v=2" alt="Pop-up Book Studio preview" width="100%"></a><br>
 <h4><a href="skills/popup-book-studio">Pop-up Book Studio</a></h4>
 <sub>A paper pop-up book Short on any subject: 5 to 8 places open out of the spine as cut-paper layers, each with one checked fact on a tag, drawn in code.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/popup-book-studio/">theoardley.orderly-oak.workers.dev/r/popup-book-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/popup-book-studio">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/ps2-sitcom-shorts"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ps2-sitcom-shorts.gif?v=2" alt="PS2 sitcom shorts preview" width="100%"></a><br>
 <h4><a href="skills/ps2-sitcom-shorts">PS2 sitcom shorts</a></h4>
 <sub>AI sitcom shorts in PS2 graphics, the early 2000s aesthetic: recurring cast sheets, Seedance prompts with reference images, 1.5x speed, yellow captions.</sub><br>
 <sub>Adapted from <a href="https://sauce.maubaron.com/r/ps2">sauce.maubaron.com/r/ps2</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ps2-sitcom-shorts">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/riddle-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/riddle-studio.gif?v=2" alt="Riddle Studio preview" width="100%"></a><br>
 <h4><a href="skills/riddle-studio">Riddle Studio</a></h4>
 <sub>A new logic riddle, proved to have one answer, animated as a 40 to 60 s painted Short with a public-domain cast, a countdown and a step-by-step reveal.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/riddle-studio/">theoardley.orderly-oak.workers.dev/r/riddle-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/riddle-studio">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/stickfit-reel"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/stickfit-reel.gif?v=2" alt="StickFit reel preview" width="100%"></a><br>
 <h4><a href="skills/stickfit-reel">StickFit reel</a></h4>
 <sub>Exercise animation in the viral gym A vs B format. Stick figure workout reels built in Blender via MCP, with real study results, bars and verdict.</sub><br>
 <sub>Adapted from <a href="https://dsrx.vercel.app/r/stickfit-reel-skill">dsrx.vercel.app/r/stickfit-reel-skill</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/stickfit-reel">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/stickman-whatif-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/stickman-whatif-studio.gif?v=2" alt="Stickman what-if studio preview" width="100%"></a><br>
 <h4><a href="skills/stickman-whatif-studio">Stickman what-if studio</a></h4>
 <sub>A true history or what-if Short with flat cartoon people in saturated Blender 3D sets, a moving camera, local narration and 1 to 3 word captions.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/">theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/stickman-whatif-studio">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/story-video-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/story-video-studio.gif?v=2" alt="Story video studio preview" width="100%"></a><br>
 <h4><a href="skills/story-video-studio">Story video studio</a></h4>
 <sub>A 60 to 90 s second-person survival thriller - flat stickmen in real 3D low-poly sets, rule stickers, a twist and a two-choice ending to vote on.</sub><br>
 <sub>Adapted from <a href="https://theoardley.orderly-oak.workers.dev/r/story-video-studio/">theoardley.orderly-oak.workers.dev/r/story-video-studio/</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/story-video-studio">View on subclip.app</a></sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
