@@ -1,0 +1,30 @@
+License: not stated
+
+The three guides in the samir/ folder were written by Samir (Instagram @ahmadiesamir,
+https://www.instagram.com/ahmadiesamir/) and shared for free with his reels:
+
+- mid-century-2d-animation-12-camera-moves.pdf / .txt
+  (his file Mid_Century_2D_Animation_12_Camera_Moves_Tutorial_FINAL.pdf)
+  from https://www.instagram.com/reels/DhINjOLRFr2/
+- mid-century-2d-animation-30-shots.pdf / .txt
+  (his file Mid_Century_2D_Animation_Complete_30_Shots.pdf)
+  from https://www.instagram.com/reels/DhNR9_CO-G8/
+- kindness-comes-full-circle-12-shots.pdf / .txt
+  (his file Vivix_Animation_Tutorial.pdf, a sponsored guide)
+  from https://www.instagram.com/reels/Dge7afVN-vD/
+
+The creator did not attach a license. The guides are copied here unchanged, with credit
+and a link to the original, so creators can find them in one place. The example clips in
+examples/ whose names start with samir- are cut from his reels. All rights stay with the
+creator.
+
+The clip examples/ink-render-style-workflow-full.mp4 is from INK's reel
+https://www.instagram.com/reels/DgVYvlkT9sx/ (@ink.industries_, made by INK and
+GAUTIER Pascal "4_"). No guide was shared with it; the render style step in SKILL.md is
+our own summary of what the reel shows. All rights stay with INK.
+
+If you are one of these creators and want anything changed or removed, open an issue at
+https://github.com/subclip-app/community-video-editing-skills/issues and we will act on it.
+
+The files Subclip wrote around them (SKILL.md, SUBCLIP.md, README.md, the test clips in
+examples/ whose names start with test-, preview.mp4 and cover.jpg) are MIT.

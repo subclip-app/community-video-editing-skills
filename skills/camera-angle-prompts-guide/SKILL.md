@@ -16,6 +16,7 @@ A vocabulary of 44 camera angles and moves, plus our own method for choosing the
 - 13 of the 44 angles are already written up in the `ai-camera-shots` skill (eye level, low angle, high angle, bird's eye, over the shoulder, wide shot, Dutch angle, profile, reflection, dirty frame, ground level, frame in frame, macro). For those, use that skill by slug. `references/angle-index.md` shows which.
 - This skill fully writes the other 31, and adds the choosing guide and the cut pairing.
 - Not in this list but in `ai-camera-shots`: silhouette, inside the object, security cam, lens flare, peek through, through glass, shallow focus.
+- For moving shots that keep one character the same across many moves (pendulum swing, vertical arc, orbit, crane, FPV, drone) with character and location sheets, use the `consistent-character-camera-moves` skill.
 
 ## Workflow
 

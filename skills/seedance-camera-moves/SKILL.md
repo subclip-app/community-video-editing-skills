@@ -33,6 +33,8 @@ The full prompts and the portrait prompts are in [andyhan/6-camera-moves-guide.t
 
 Our own test, made in Subclip: [examples/test-orbit-seedance.mp4](examples/test-orbit-seedance.mp4), an orbit shot on a new story (a boy at a snowy bus stop, the circle reveals the puppy inside his parka). One text to video shot with Seedance 2.6 Flash, 5 s, 16:9, 720p with audio, no portrait reference. The full prompt, with every heading of his structure, is in [examples/test-orbit-prompt.txt](examples/test-orbit-prompt.txt). The camera starts behind him at 0 s, passes his side at 2 s and arrives in front at 4 s, as the CAMERA section asks.
 
+For more moves (pendulum swing, vertical arc, FPV, drone and others) with one character kept the same through character and location sheets, see the `consistent-character-camera-moves` skill.
+
 ## In Subclip
 
 Read [SUBCLIP.md](SUBCLIP.md). Subclip runs Seedance and image models directly, so the portrait, the shot and the edit happen in one project.

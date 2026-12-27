@@ -1,0 +1,601 @@
+                            AI CAMERA MOVES & SHOTS
+                               MID-CENTURY 2D ANIMATION
+            Complete Character + Location Workflow
+                   with 30 Cinematic Shot Prompts
+                       A ready-to-send guide for AI filmmakers and animation creators
+       Includes: male and female character-sheet prompts, location-sheet prompt, continuity workflow, timing structure, and 30 
+       complete 10-second camera-move prompts. Designed for reference-based AI video generation and Seedance-style 
+       workflows.
+       This guide is model-agnostic. Use the same logic with any image-to-video model that supports character and environment 
+       references.
+       1. Visual Style: Mid-Century 2D Animation
+       Mid-Century 2D Animation works through elegant simplification: clean silhouettes, readable poses, restrained linework, flat 
+       painted color fields, subtle paper grain, dry-brush texture, and controlled shading.
+       The goal is not photorealism. The goal is to create a sophisticated animated-film look where character identity remains 
+       recognizable while the rendering becomes graphic and stylized.
+       For reliable video generation, lock the character design first, then lock the environment, then design the camera path and 
+       character action.
+       Core Visual Rules
+         Preserve facial identity; simplify rendering.
+         Use clean graphic silhouettes and readable poses.
+         Keep a controlled project palette.
+         Make wardrobe, architecture, and materials feel like one world.
+         Treat references as source-of-truth assets, not opening frames.
+         Avoid glossy CGI, game-art lighting, and photorealistic textures.
+       2. Male Character Sheet Prompt
+         Use the supplied person image as the absolute identity reference.
+         GOAL:
+         Convert the person into a production-ready male character sheet in authentic Mid-Century 2D Animation.
+         IDENTITY LOCK:
+         Preserve exact face shape, facial proportions, skin tone, facial hair, glasses, hairstyle or headwear 
+         identity, and overall recognizability. Do not redesign the face.
+         STYLE:
+         Authentic 1950s-1960s Mid-Century 2D Animation. Clean graphic silhouettes, elegant hand-drawn linework, 
+         flat painted color fields, subtle paper grain, dry-brush texture, restrained shading, stylized 
+         proportions, sophisticated editorial illustration quality.
+         OUTPUT SHEET:
+         - one large portrait close-up
+         - five full-body turnaround views: front, 3/4 front, side, 3/4 back, back
+         - six facial expressions
+         - five key poses interacting with the world
+         - small material/detail crops and a compact color palette
+         LAYOUT:
+         Professional animation character design sheet on a warm off-white background.
+         IMPORTANT:
+         Preserve identity exactly. Stylize the design, not the recognizability. No photorealism. No CGI look.
+       3. Female Character Sheet Prompt
+         Use the supplied person image as the absolute identity reference.
+         GOAL:
+         Convert the person into a production-ready female character sheet in authentic Mid-Century 2D 
+         Animation.
+         IDENTITY LOCK:
+         Preserve exact face shape, facial proportions, hairstyle, eye shape, lips, skin tone, earrings or 
+         signature accessories, and overall recognizability. Do not redesign the face.
+         STYLE:
+         Authentic 1950s-1960s Mid-Century 2D Animation. Clean graphic silhouettes, elegant hand-drawn linework, 
+         flat painted color fields, subtle paper grain, dry-brush texture, restrained shading, stylized 
+         proportions, sophisticated editorial illustration quality.
+         OUTPUT SHEET:
+         - one large portrait close-up
+        - five full-body turnaround views: front, 3/4 front, side, 3/4 back, back
+        - six facial expressions
+        - five key poses interacting with the world
+        - small material/detail crops and a compact color palette
+        LAYOUT:
+        Professional animation character design sheet on a warm off-white background.
+        IMPORTANT:
+        Preserve identity exactly. Stylize the design, not the recognizability. No photorealism. No CGI look.
+       4. Location Sheet Prompt
+         Create a production-ready LOCATION SHEET in authentic Mid-Century 2D Animation.
+         STYLE:
+         Match the supplied character sheets. Use hand-painted background styling, simplified graphic 
+         architecture, cinematic perspective, subtle paper grain, dry-brush texture, restrained shading, and a 
+         cohesive vintage palette.
+         LOCATION:
+         [Describe your world here]
+         CREATE 8 DISTINCT CINEMATIC PANELS:
+         1. very wide establishing view
+         2. frontal hero view
+         3. long corridor or avenue for tracking
+         4. open courtyard or plaza for orbit / dance shots
+         5. narrow passage for POV / FPV
+         6. staircase or vertical architectural composition
+         7. high-angle view for crane movement
+         8. aerial panoramic view for drone shots
+         CONTINUITY:
+         All panels must belong to the same location. Preserve architecture, materials, palette, lighting 
+         direction, geography, and design language.
+         COMPOSITION:
+         Create strong foreground, midground, and background separation. Include clear paths for character 
+         movement and camera movement.
+         No text labels. No logos. No photorealism. No CGI look.
+       5. Reference Workflow
+         Reference A - Male Character Sheet
+         Reference B - Female Character Sheet
+         Reference C - Location Sheet
+         For POV shots, use the relevant character sheet only for hands, sleeves, and body continuity.
+         For couple shots, explicitly lock both identities in every prompt.
+         Do not ask the model to invent wardrobe, face, or location again if the references already define them.
+       6. Timing Structure for 10-Second Shots
+         0-2s: establish composition and begin the camera move.
+         2-7s: execute the main camera path and character action.
+         7-10s: finish with a clear visual payoff, emotional beat, or transition-ready pose.
+       All prompts below are written for 10-second, 4:3 horizontal, continuous shots in authentic Mid-Century 2D Animation. Sound 
+       is diegetic only; no music.
+                            01 / PENDULUM SWING
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied male character sheet, female character sheet, and location sheet as absolute visual 
+        references.
+        SCENE:
+        A long colonnade or processional corridor with repeating foreground columns and warm afternoon light.
+        CAMERA:
+        Use a 35mm lens. Perform a smooth pendulum-style lateral swing while moving slightly forward. Start 
+        hidden behind one foreground column, swing across to reveal the couple, continue toward the opposite 
+        side, then settle near center.
+        ACTION:
+        The couple walks beneath the columns. On the first reveal they walk side by side. On the second reveal 
+        the woman reaches for the man's hand. On the final reveal they continue walking together while 
+        exchanging a quiet look.
+        ENVIRONMENT:
+        A small number of distant background figures may move slowly for scale.
+        SOUND:
+        Diegetic sound only: footsteps, wind, soft fabric movement, light architectural echo. No music.
+        No cuts.
+                                  02 / 360 ORBIT
+                               10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied male character sheet, female character sheet, and location sheet as absolute visual 
+        references.
+        SCENE:
+        An open courtyard with enough space for a complete circular move.
+        CAMERA:
+        Use a 35mm lens. Perform one full smooth 360-degree orbit around the couple over the full 10 seconds.
+        ACTION:
+        The couple begins a slow dance. The man offers a hand, the woman accepts, and he guides her into one 
+        graceful spin beneath his arm. By the final seconds they return to each other and hold a poised close 
+        position.
+        ENVIRONMENT:
+        Keep a few distant figures soft and secondary.
+        SOUND:
+        Diegetic sound only: footsteps, fabric movement, light wind, distant ambience. No music.
+        No cuts.
+                              03 / VERTICAL ARC
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied two character sheets and location sheet as absolute references.
+        SCENE:
+        A narrow passage opening into a grand courtyard.
+        CAMERA:
+        Begin in a high near-top-down angle using a 28mm lens. Track above the couple as they walk, then 
+        perform a smooth vertical arc downward until reaching eye level as they emerge into the open space.
+        ACTION:
+        The couple walks side by side through the passage. As the environment opens up, they slow down and look 
+        around. The woman turns slightly toward the man at the end.
+        SOUND:
+        Diegetic sound only: footsteps, wind, faint echoes. No music.
+        No cuts.
+                                04 / TWO-SHOT
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied male and female character sheets as absolute references.
+        SCENE:
+        A close architectural background with decorative reliefs or patterned walls.
+        CAMERA:
+        Use an 85mm lens. Start in a tight medium close-up two-shot. Perform a very slow push-in with a subtle 
+        10-15 degree arc.
+        ACTION:
+        The couple stands close together. The man looks toward the woman; she initially looks forward, then 
+        notices him and slowly turns her eyes toward him. They share a restrained smile by the end.
+        BACKGROUND:
+        Keep the location softly readable and slightly out of focus.
+        SOUND:
+        Diegetic sound only: soft ambience, wind, distant footsteps. No music.
+        No cuts.
+                            05 / OVERHEAD SPIRAL
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied male and female character sheets and location sheet as absolute references.
+        SCENE:
+        A circular or open courtyard with a fountain, pool, or central feature.
+        CAMERA:
+        Begin from a high overhead angle with a 28mm lens and perform a smooth descending spiral around the 
+        couple, gradually moving down to a medium two-shot.
+        ACTION:
+        The couple begins standing a short distance apart. As the camera spirals downward, they walk toward 
+        each other. They meet near the center and the man gently takes the woman's hand.
+        SOUND:
+        Diegetic sound only: light footsteps, water ambience if present, wind, distant birds. No music.
+        No cuts.
+                                  06 / DOLLY IN
+                               10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied two character sheets and location sheet as absolute references.
+        SCENE:
+        A canal-side terrace, palace edge, or scenic overlook.
+        CAMERA:
+        Use a 50mm lens. Begin in a medium-wide composition and perform a slow deliberate dolly-in toward the 
+        couple over the full shot.
+        ACTION:
+        The couple stands side by side looking outward. Midway through, the woman turns slightly toward the 
+        man. He notices and turns toward her. The emotional distance narrows as the camera gets closer.
+        SOUND:
+        Diegetic sound only: soft wind, water ambience, subtle fabric movement. No music.
+        No cuts.
+                            07 / BACKWARD ORBIT
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied two character sheets and location sheet as absolute references.
+        SCENE:
+        A broad staircase or ceremonial rise.
+        CAMERA:
+        Start front-left with a 35mm lens and perform a smooth backward orbit while the couple climbs upward.
+        ACTION:
+        They ascend side by side. Midway, the man offers his hand to help the woman onto the next step. She 
+        accepts and they continue together toward the upper landing.
+        ENVIRONMENT:
+        A few distant citizens may move in the far background.
+        SOUND:
+        Diegetic sound only: footsteps on stone, wind, soft ambience. No music.
+        No cuts.
+                          08 / BACKWARD TRACKING
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied male and female character sheets and location sheet as absolute references.
+        SCENE:
+        A ceremonial avenue or long processional path.
+        CAMERA:
+        Smooth backward tracking with a 35mm lens, moving directly in front of the couple at walking speed.
+        ACTION:
+        The couple walks toward camera. For the first half they look ahead. Then the woman glances toward the 
+        man; he looks back and moves slightly closer. They continue forward together in the final seconds.
+        ENVIRONMENT:
+        Use distant architecture and a few background figures to create parallax.
+        SOUND:
+        Diegetic sound only: footsteps, wind, light city ambience. No music.
+        No cuts.
+                                     09 / POV
+                               10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal first-person POV sequence in authentic Mid-Century 2D 
+        Animation.
+        Use the supplied male character sheet only for sleeve and hand continuity. Use the supplied female 
+        character sheet and location sheet as absolute references.
+        SCENE:
+        A quiet courtyard or terrace.
+        CAMERA:
+        True first-person POV from the man's perspective at natural eye height using a 24mm lens.
+        ACTION:
+        The man is holding the woman's hand. Their joined hands remain visible in the lower foreground for much 
+        of the shot. She turns gracefully while still holding his hand, and the camera rotates with the man's 
+        body in a smooth circular motion. During the final seconds the turning slows and she steps slightly 
+        closer.
+        ENVIRONMENT:
+        Keep a few very distant figures secondary and unobtrusive.
+        SOUND:
+        Diegetic sound only: footsteps, fabric movement, wind, faint ambience. No music.
+        No cuts. No third-person view. No face reveal for the man.
+                               10 / LOW-ANGLE
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied couple character sheets and location sheet as absolute references.
+        SCENE:
+        A monumental avenue, gateway, or colonnade.
+        CAMERA:
+        Very low-angle tracking shot using a 24mm lens near ground level. Track parallel to the couple and 
+        gradually tilt upward.
+        ACTION:
+        The couple walks with long elegant strides. Their garments dominate the foreground. As the camera tilts 
+        upward, their full figures and the monumental architecture behind them are revealed. The woman lightly 
+        takes the man's arm near the end.
+        SOUND:
+        Diegetic sound only: footsteps, wind, fabric movement. No music.
+        No cuts.
+                               11 / CRANE DOWN
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A large courtyard or architectural complex.
+        CAMERA:
+        Begin from a high crane position using a 28mm lens. Descend smoothly while pushing toward the couple. 
+        Reach eye level by the final third of the shot.
+        ACTION:
+        At first the couple appears small within the environment. They walk toward the center of the courtyard 
+        and stop beside a pool, sculpture, or architectural feature. They share a quiet moment before 
+        continuing forward slightly.
+        SOUND:
+        Diegetic sound only: footsteps, wind, distant ambience, water if present. No music.
+        No cuts.
+                                       12 / FPV
+                                10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A narrow passage that opens into a bright courtyard or avenue.
+        CAMERA:
+        Dynamic FPV-style camera movement with an 18mm lens. Start moving quickly through the passage, bank 
+        around a corner, pass close to foreground walls or fabrics, then emerge into the open space and reveal 
+        the couple.
+        ACTION:
+        The couple is ahead in the open area. They notice the camera's approach and continue moving together, 
+        maintaining natural chemistry. The shot should end in a readable front three-quarter view.
+        SOUND:
+        Diegetic sound only: wind rush, footsteps, soft ambient voices, fabric movement. No music.
+        No cuts.
+                        13 / STATIC WIDE MASTER SHOT
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied male character sheet, female character sheet, and location sheet as absolute 
+        references.
+        SCENE:
+        A large courtyard or processional avenue with strong architecture and warm afternoon light.
+        CAMERA:
+        Locked-off wide master shot with a 40mm lens. No camera movement.
+        ACTION:
+        The couple enters frame from one side and walks slowly across the space. Around the middle of the shot, 
+        they pause briefly, look at each other, then continue walking together toward the opposite side. A few 
+        distant people move softly in the background for scale.
+        SOUND:
+        Diegetic sound only: footsteps, distant ambience, wind, soft fabric movement. No music.
+        No cuts.
+                    14 / PUSH-THROUGH DOORWAY REVEAL
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A shadowed interior passage opening into a bright courtyard.
+        CAMERA:
+        Use a 35mm lens. Begin behind a doorway or foreground wall and perform a smooth push-through into the 
+        open space.
+        ACTION:
+        At first the couple is partially hidden by the doorway framing. As the camera pushes through, they are 
+        revealed walking side by side into the sunlit courtyard. Near the end, the woman glances toward the man 
+        and lightly smiles.
+        SOUND:
+        Diegetic sound only: footsteps, soft wind, distant ambient voices. No music.
+        No cuts.
+              15 / OVER-THE-SHOULDER WALKING CONVERSATION
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A long architectural corridor or avenue.
+        CAMERA:
+        Use a 50mm lens. Begin over the woman's shoulder framing the man as they walk, then slowly arc to a 
+        side two-shot while keeping pace with them.
+        ACTION:
+        The man speaks quietly while walking. The woman listens, then gently turns her head toward him. Near 
+        the end, she touches his forearm briefly and they continue walking together.
+        SOUND:
+        Diegetic sound only: footsteps, wind, distant ambience, light fabric movement. No music.
+        No cuts.
+                  16 / FRONT THREE-QUARTER FOLLOW SHOT
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A scenic terrace or canal-side walkway.
+        CAMERA:
+        Use a 35mm lens. Track backward in a front three-quarter angle, slightly off-center from the couple.
+        ACTION:
+        The couple walks toward camera with relaxed chemistry. The man looks ahead while the woman looks around 
+        the environment. Halfway through, she steps slightly closer to him and their shoulders nearly touch. A 
+        few distant figures remain small in the background.
+        SOUND:
+        Diegetic sound only: footsteps, soft wind, water ambience if present. No music.
+        No cuts.
+                    17 / GENTLE PULL-BACK FROM INTIMACY
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A quiet canal edge, courtyard corner, or palace overlook.
+        CAMERA:
+        Use a 50mm lens. Begin in a medium close two-shot and slowly dolly backward into a wider composition.
+        ACTION:
+        The couple begins close together, almost shoulder to shoulder, sharing a soft moment. As the camera 
+        pulls back, more of the environment is revealed around them. They remain still for a beat, then start 
+        walking slowly together in the final seconds.
+        SOUND:
+        Diegetic sound only: wind, soft footsteps, water ambience, fabric movement. No music.
+        No cuts.
+               18 / PAN REVEAL FROM ARCHITECTURE TO COUPLE
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        An architectural wall with reliefs, a gateway, or decorative surface.
+        CAMERA:
+        Use a 40mm lens. Begin framed on the architecture and perform a slow horizontal pan until the couple is 
+        revealed.
+        ACTION:
+        The couple stands near the wall studying the environment. As the camera pans and reveals them, the 
+        woman turns slightly toward the man. He notices her and offers a subtle smile. They begin walking 
+        together near the end.
+        SOUND:
+        Diegetic sound only: soft wind, distant footsteps, ambient city or courtyard tone. No music.
+        No cuts.
+                           19 / TILT UP HERO REVEAL
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A monumental gateway, staircase, or colonnade.
+        CAMERA:
+        Use a 24mm lens. Begin low on the ground at the couple's feet and slowly tilt upward to reveal their 
+        full figures and the architecture behind them.
+        ACTION:
+        The couple is standing still at the beginning. As the camera tilts upward, the woman takes the man's 
+        arm. By the final seconds, both look outward toward the monumental environment.
+        SOUND:
+        Diegetic sound only: footsteps shifting on stone, wind, fabric movement. No music.
+        No cuts.
+                 20 / TILT DOWN FROM MONUMENT TO COUPLE
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A grand palace courtyard or temple forecourt.
+        CAMERA:
+        Use a 28mm lens. Begin high on architecture, towers, or columns, then slowly tilt downward until the 
+        couple is revealed below.
+        ACTION:
+        The couple enters frame late in the tilt, walking into the open space below. When the camera settles, 
+        they stop and face each other for a quiet beat before moving again.
+        SOUND:
+        Diegetic sound only: wind, distant ambience, soft footsteps. No music.
+        No cuts.
+                       21 / FOREGROUND SLIDE REVEAL
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A corridor, market passage, or palace terrace with columns, banners, or hanging fabrics in the 
+        foreground.
+        CAMERA:
+        Use a 35mm lens. Perform a smooth lateral slider move with foreground objects masking and revealing the 
+        couple.
+        ACTION:
+        The couple stands together at first. As the camera slides, they begin moving slowly through the space. 
+        The woman briefly looks back at the man while walking, then faces forward again.
+        SOUND:
+        Diegetic sound only: footsteps, soft cloth movement, wind, faint market or courtyard ambience. No 
+        music.
+        No cuts.
+               22 / LOCKED FRAME WITH CHARACTER MOVEMENT
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A framed archway, doorway, or corridor opening.
+        CAMERA:
+        Completely locked camera using a 40mm lens.
+        ACTION:
+        The couple enters the frame from separate sides, meets near the center, and then continues walking 
+        together out of the frame in the same direction. Their convergence is the emotional focus. A few 
+        background figures may cross far behind them.
+        SOUND:
+        Diegetic sound only: footsteps, wind, distant ambient voices. No music.
+        No cuts.
+                            23 / SEATED TWO-SHOT
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A canal-side ledge, stone bench, or shaded courtyard seating area.
+        CAMERA:
+        Use a 50mm lens. Hold a medium-wide seated two-shot with a very subtle slow push-in.
+        ACTION:
+        The couple sits side by side. At first they look outward toward the environment. Midway through, the 
+        woman turns toward the man. He notices and gives a soft smile. They end in a quiet intimate seated 
+        pose.
+        SOUND:
+        Diegetic sound only: water ambience if present, wind, soft fabric movement, distant city tone. No 
+        music.
+        No cuts.
+                        24 / DIAGONAL TRACKING WALK
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A wide avenue, terrace, or processional route.
+        CAMERA:
+        Use a 35mm lens. Track diagonally backward from front-left, keeping the couple in a medium-full 
+        composition while preserving background depth.
+        ACTION:
+        The couple walks toward camera on a diagonal path. The woman speaks softly while walking; the man 
+        listens, then turns to her near the middle of the shot. They continue forward together with strong 
+        visual chemistry.
+        SOUND:
+        Diegetic sound only: footsteps, wind, soft ambient voices, fabric movement. No music.
+        No cuts.
+                     25 / ARCHWAY FRAME-IN / FRAME-OUT
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A sequence of arches or layered doorways.
+        CAMERA:
+        Use a 40mm lens. Track slowly backward while keeping the couple framed inside a central archway, then 
+        let them pass into a second arch near the end.
+        ACTION:
+        The couple walks together through the architectural layers. Halfway through, the man looks toward the 
+        woman and gently adjusts his pace to stay perfectly beside her. They cross into a new frame-within-
+        frame by the end.
+        SOUND:
+        Diegetic sound only: footsteps, architectural echo, wind. No music.
+        No cuts.
+                           26 / REFLECTION REVEAL
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A reflecting pool, canal edge, or shallow water surface.
+        CAMERA:
+        Use a 50mm lens. Begin framing only the reflection of the couple in water. Then slowly tilt or rise 
+        upward to reveal the real couple at the edge of the water.
+        ACTION:
+        At first only their reflected forms are visible. As the camera reveals the real scene, the woman steps 
+        slightly closer and the man gently takes her hand. They remain together looking over the water.
+        SOUND:
+        Diegetic sound only: water movement, wind, soft footsteps, faint ambience. No music.
+        No cuts.
+                        27 / SILHOUETTE SUNSET SHOT
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A terrace, rooftop, or open architectural edge during warm golden light.
+        CAMERA:
+        Use a 40mm lens. Hold a medium-wide side composition with very slight slow drift.
+        ACTION:
+        The couple stands in partial silhouette against the bright background. The woman turns toward the man, 
+        and he responds by stepping slightly closer. Their outlines remain elegant and readable against the 
+        light.
+        SOUND:
+        Diegetic sound only: wind, distant ambience, fabric movement. No music.
+        No cuts.
+                       28 / JOINED HANDS DETAIL SHOT
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A calm walkway or courtyard with the architecture softly visible in the background.
+        CAMERA:
+        Use an 85mm lens. Begin in a close shot of the couple's joined hands. Slowly push in and then subtly 
+        tilt or raise to include part of their torsos.
+        ACTION:
+        The man gently reaches for the woman's hand at the beginning. She accepts. Their hands remain connected 
+        while they begin walking slowly. The emotional focus is the hand connection rather than dialogue or 
+        facial performance.
+        SOUND:
+        Diegetic sound only: footsteps, light fabric movement, wind. No music.
+        No cuts.
+               29 / FOLLOWING FROM BEHIND DOWN THE STAIRS
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A broad staircase or descending processional route.
+        CAMERA:
+        Use a 35mm lens. Follow the couple from behind at a slightly elevated angle while moving down with 
+        them.
+        ACTION:
+        The couple descends the stairs together. The woman lightly gathers part of her dress while stepping 
+        down. The man stays close beside her. Near the end, they reach the lower level and continue walking 
+        side by side.
+        SOUND:
+        Diegetic sound only: footsteps on stone, wind, distant ambience. No music.
+        No cuts.
+                 30 / SYMMETRICAL WALK-AWAY ENDING SHOT
+                             10-Second Cinematic Prompt
+        Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+        Use the supplied character sheets and location sheet as absolute references.
+        SCENE:
+        A grand symmetrical avenue, courtyard, or temple approach.
+        CAMERA:
+        Use a 40mm lens. Hold a centered symmetrical composition from behind the couple with a very gentle slow 
+        push forward.
+        ACTION:
+        The couple walks away from camera toward the monumental architecture. Their pace is calm and 
+        synchronized. Near the final seconds, they move slightly closer together, visually reading as one unit 
+        as they continue deeper into the world.
+        ENVIRONMENT:
+        Keep a few distant figures far away and secondary.
+        SOUND:
+        Diegetic sound only: footsteps, wind, soft distant city or courtyard ambience. No music.
+        No cuts.
+       7. Final Generation Checklist
+         Character identity stays locked across all shots.
+         Wardrobe, palette, and accessories remain consistent.
+         Location architecture and lighting remain coherent.
+         Every shot has one clearly defined camera path.
+         Character action is simple enough to complete cleanly within 10 seconds.
+         Background people remain sparse and secondary.
+         Diegetic sound only unless music is intentionally added in editing.
+         If the model drifts, simplify action before changing the visual style.
+       Recommended Production Order
+       Male Character Sheet -> Female Character Sheet -> Location Sheet -> Still Reference Test -> 30 Shot Generations -> 
+       Best-Take Selection -> Edit -> Sound Design -> Export.
+       The strongest AI camera prompts do more than name a movement. They define the camera path, lens, character action, 
+       environment behavior, and the final visual payoff.

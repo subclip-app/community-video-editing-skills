@@ -1,0 +1,355 @@
+                         AI CAMERA MOVES & SHOTS
+                       MID-CENTURY 2D ANIMATION - COMPLETE TUTORIAL
+        Build Your Character Sheet, Lock the Visual Style,
+            and Generate 12 Cinematic 10-Second Shots
+            A reusable workflow for AI filmmakers using reference-based image and video generation.
+      Designed as a model-agnostic workflow. The sample video prompts are written in a Seedance 2-friendly structure and can be 
+      adapted to other reference-based video models.
+           1. The Workflow
+           The goal is simple: first lock the character design, then lock the location, then animate camera movement and character 
+           action without asking the video model to invent the world from scratch.
+            Step                                   Task                                   Purpose
+            01                                     Create the Character Sheet             Use one clear portrait or full-body 
+                                                                                          reference and convert it into a 
+                                                                                          consistent Mid-Century 2D Animation 
+                                                                                          character sheet.
+            02                                     Create the Location Sheet              Build multiple views of one coherent 
+                                                                                          environment so the video model has 
+                                                                                          spatial and stylistic references.
+            03                                     Choose the Shot                        Decide the camera movement, lens, 
+                                                                                          subject action, and duration before 
+                                                                                          generating.
+            04                                     Use References as Source of Truth      Character sheet controls identity. 
+                                                                                          Location sheet controls architecture, 
+                                                                                          palette, materials, lighting, and 
+                                                                                          geography.
+            05                                     Generate 10 Seconds                    Each prompt below is designed as 
+                                                                                          one continuous 10-second shot with 
+                                                                                          no cuts.
+           Continuity Rule
+           Do not treat the character sheet or location sheet as an opening frame. Treat them as visual references. The video prompt 
+           should describe the new shot, while the references preserve identity and world consistency.
+           Recommended Reference Stack
+              Reference 1 - Main character sheet
+              Reference 2 - Second character sheet, only for two-character shots
+              Reference 3 - Location sheet
+       2. Create Your Mid-Century 2D Character Sheet
+       Upload a clean portrait or full-body image of your character. The face is the identity anchor; clothing and styling can be 
+       redesigned.
+        Use the supplied person image as the absolute identity reference.
+        GOAL:
+        Convert the person into a production-ready character for authentic Mid-Century 2D Animation while 
+        preserving exact recognizability.
+        IDENTITY LOCK:
+        Preserve the exact face shape, facial proportions, skin tone, hairstyle, eyebrows, eyes, nose, mouth, 
+        facial hair, glasses, and any signature identity features. Do not redesign the face.
+        STYLE:
+        Authentic 1950s-1960s Mid-Century 2D Animation. Elegant simplified geometry, clean graphic silhouettes, 
+        refined hand-drawn linework, flat painted color fields, subtle paper grain, dry-brush texture, 
+        restrained shading, limited vintage palette, sophisticated editorial illustration quality. Avoid 
+        photorealism, CGI, glossy digital rendering, anime, and modern vector-flat aesthetics.
+        CHARACTER DESIGN:
+        Create a clean animation-friendly silhouette with simplified clothing shapes, readable hands, 
+        expressive but controlled facial design, and consistent proportions across every view.
+        OUTPUT SHEET:
+        - one large portrait close-up
+        - five full-body turnaround views: front, 3/4 front, side, 3/4 back, back
+        - six facial expressions: neutral, smile, laugh, surprised, thoughtful, concerned
+        - five key poses: walking, standing, turning, sitting, interacting with the environment
+        - small material/detail crops and a compact color palette
+        LAYOUT:
+        Professional animation character design sheet on a warm off-white background. Clean spacing, consistent 
+        scale, no decorative clutter.
+        IMPORTANT:
+        This is the same person transformed into a Mid-Century 2D animated character, not a new character.
+       What Makes the Style Work
+        Simplified anatomy, but preserved facial identity.
+        Graphic silhouettes and readable poses.
+        Warm off-white paper background and subtle grain.
+        Flat color masses with restrained painted shading.
+        Limited palette rather than hyper-saturated digital color.
+        Consistent proportions in every turnaround view.
+       3. Create a Matching Location Sheet
+       A strong location sheet is what makes camera movement reliable. Build one environment with multiple useful angles 
+       instead of generating twelve unrelated backgrounds.
+         Create a production-ready LOCATION SHEET for a cinematic Mid-Century 2D animated film.
+         STYLE:
+         Match the supplied character sheet: authentic 1950s-1960s Mid-Century 2D Animation, hand-painted 
+         background design, simplified architecture, clean graphic silhouettes, subtle paper grain, dry-brush 
+         texture, restrained shading, cinematic perspective, and a controlled vintage palette.
+         LOCATION:
+         [DESCRIBE YOUR LOCATION HERE]
+         CREATE 8 DISTINCT CINEMATIC PANELS:
+         1. very wide establishing view
+         2. frontal hero view
+         3. low-angle architectural view
+         4. long corridor or street for tracking
+         5. narrow passage for FPV or POV
+         6. open courtyard or plaza for orbit shots
+         7. elevated high-angle view for crane movement
+         8. aerial or panoramic view for drone shots
+         CONTINUITY:
+         Every panel must belong to the same location. Preserve architecture, materials, lighting direction, 
+         palette, geography, and design language across all views.
+         COMPOSITION:
+         Strong foreground, midground, and background separation. Include clear paths for character movement and 
+         camera movement.
+         No text labels. No logos. No photorealism. No CGI look.
+        For the cleanest results, create the character sheet and location sheet before generating any video. Do not change wardrobe, 
+        palette, or environment halfway through the sequence.
+       4. Video Prompt Structure
+       Every 10-second prompt below follows the same production logic:
+        Prompt Block                       What It Controls
+        References                         Identity and environment continuity
+        Duration / Aspect                  10 seconds, horizontal 4:3
+        Scene                              Where the shot takes place
+        Camera                             Movement, path, lens, framing
+        Action                             What the character does during the move
+        Environment                        Secondary motion, crowds, fabric, dust, water
+        Style                              Mid-Century 2D Animation lock
+        Sound                              Diegetic sound only
+        Negative Rules                     No cuts, no identity drift, no CGI look
+       Timing Template
+       0-2s: establish the composition and motion. 2-7s: main camera move and character action. 7-10s: finish with a readable 
+       visual payoff or transition-ready pose.
+                                        01  /  VERTICAL ARC
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+          Use the supplied character sheet as the absolute identity reference and the supplied location sheet as 
+          the absolute environment reference.
+          SCENE:
+          The character walks alone through a narrow architectural passage that opens into a monumental 
+          courtyard.
+          CAMERA:
+          Begin in a perfect 90-degree top-down view with a 28mm lens. From 0-3s, track above the character as 
+          they walk forward. From 3-8s, move through one continuous curved vertical arc around the character, 
+          gradually rotating from top-down to eye level. From 8-10s, settle into a medium-wide eye-level 
+          composition as the character reaches the open courtyard.
+          ACTION:
+          The character walks steadily, briefly looks upward as the architecture is revealed, then slows at the 
+          opening and takes in the scale of the environment.
+          CAMERA FEEL:
+          One elegant spatial transformation, not a simple tilt. Strong architectural parallax and clear subject 
+          readability.
+          SOUND:
+          Diegetic sound only: footsteps, wind, subtle environmental echoes. No music.
+          No cuts. No identity drift. No photorealism. No CGI look.
+                                            02  /  180 ARC
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+          Use the supplied two character sheets as absolute identity references and the supplied location sheet 
+          as the environment reference.
+          SCENE:
+          The two characters stand together in an open courtyard surrounded by monumental architecture.
+          CAMERA:
+          Use a 35mm lens. Begin behind the couple in a medium-full composition. From 0-8s, perform a smooth 180-
+          degree arc around them, ending directly in front. Keep the radius consistent and use the architecture 
+          for strong parallax. From 8-10s, ease gently closer into a balanced two-shot.
+          ACTION:
+          They begin walking slowly together. Halfway through the arc, one character turns toward the other and 
+          they exchange a subtle smile. They stop near the end and face each other briefly.
+          ENVIRONMENT:
+          A few distant background figures may move slowly for scale, but the couple remains the clear focus.
+          SOUND:
+          Diegetic sound only: footsteps, wind, distant ambience. No music.
+          No cuts. Preserve both identities exactly.
+                                              03  /  FPV
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+          Use the supplied character sheet and location sheet as absolute visual references.
+          SCENE:
+          A sequence of narrow passages, doorways, columns, and open architectural spaces.
+          CAMERA:
+          Dynamic FPV-style camera movement with an 18mm lens. From 0-3s, fly quickly through a narrow corridor. 
+          From 3-6s, bank around a corner and pass close to foreground architecture. From 6-8s, accelerate 
+          through a doorway into an open area. From 8-10s, reveal the main character ahead and curve around them 
+          into a front three-quarter view.
+          ACTION:
+          The character walks with purpose, notices the approaching camera, turns slightly, and continues 
+          forward.
+          CAMERA FEEL:
+          Fast and fluid, but controlled. Use strong foreground wipes, near-miss architecture, and depth changes 
+          without chaotic shaking.
+          SOUND:
+          Diegetic sound only: wind rush, footsteps, environmental echoes, light fabric movement. No music.
+          No cuts.
+                                              04  /  POV
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal first-person POV sequence in authentic Mid-Century 2D 
+          Animation.
+          Use the supplied character sheet only for hand, sleeve, and body continuity. Use the supplied location 
+          sheet as the absolute environment reference.
+          CAMERA:
+          True first-person perspective at natural eye height using a 24mm lens. Use subtle walking bounce, small 
+          head turns, and natural acceleration.
+          ACTION:
+          From 0-3s, walk through a busy passage with a small number of background people moving naturally. From 
+          3-6s, shift sideways to avoid two people crossing close to camera; one hand briefly enters frame and 
+          touches a wall or architectural detail. From 6-8s, pass through a doorway into a larger space. From 8-
+          10s, slow down and lift the POV upward to reveal the monumental environment.
+          CROWD:
+          Keep the crowd sparse and secondary. Use only a few figures for scale and depth.
+          SOUND:
+          Diegetic sound only: footsteps, faint conversation, fabric movement, wind, architectural ambience. No 
+          music.
+          No cuts. No third-person view. No face reveal.
+                                   05  /  BACKWARD TRACKING
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+          Use the supplied character sheet(s) and location sheet as absolute references.
+          SCENE:
+          A long ceremonial avenue or architectural walkway.
+          CAMERA:
+          Smooth backward tracking with a 35mm lens, moving directly in front of the subject at walking speed. 
+          Maintain a medium-full composition and stable distance.
+          ACTION:
+          The main character walks toward camera with calm confidence. If using two characters, they walk side by 
+          side. From 3-6s, they briefly look toward each other. From 6-9s, one reaches toward the other or their 
+          shoulders nearly touch. From 9-10s, they return their gaze forward.
+          ENVIRONMENT:
+          Use columns, walls, banners, or distant figures to create layered parallax.
+          SOUND:
+          Diegetic sound only: footsteps, wind, soft fabric movement, distant ambience. No music.
+          No cuts.
+                                      06  /  PENDULUM SWING
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+          Use the supplied character sheet and location sheet as absolute references.
+          SCENE:
+          A long colonnade or corridor with repeating foreground pillars.
+          CAMERA:
+          Use a 35mm lens. Perform a smooth pendulum-style lateral swing while moving slightly forward. Start 
+          hidden behind one foreground column, swing across to reveal the character, continue toward the opposite 
+          side, then gently settle near center.
+          ACTION:
+          The character walks beneath the columns. On the first reveal, they are looking ahead. On the second 
+          reveal, they glance toward an architectural detail. On the final reveal, they slow slightly and turn 
+          their head toward camera direction.
+          VISUAL DESIGN:
+          Foreground columns should repeatedly mask and reveal the subject, creating natural cinematic wipes.
+          SOUND:
+          Diegetic sound only: footsteps, corridor echo, light wind. No music.
+          No cuts.
+                                        07  /  CRANE DOWN
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+          Use the supplied character sheet(s) and location sheet as absolute references.
+          SCENE:
+          A vast courtyard, plaza, or ceremonial square with strong architecture.
+          CAMERA:
+          Begin from a very high crane position with a 28mm lens. From 0-7s, descend smoothly while pushing 
+          toward the subject. From 7-10s, reach eye level and continue into a gentle tracking move.
+          ACTION:
+          At first, the character appears small within the environment. They walk across the square, then stop 
+          near a staircase, sculpture, pool, or architectural feature. If using two characters, they meet near 
+          the center and continue together.
+          CAMERA FEEL:
+          Majestic and cinematic. Emphasize the contrast between human scale and monumental architecture.
+          SOUND:
+          Diegetic sound only: wind, footsteps, distant birds, subtle environment. No music.
+          No cuts.
+                                            08  /  360 ARC
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+          Use the supplied two character sheets as absolute identity references and the supplied location sheet 
+          as the environment reference.
+          SCENE:
+          An open courtyard with enough space for a full circular camera move.
+          CAMERA:
+          Use a 35mm lens. Perform one complete smooth 360-degree orbit around the couple over the full 10 
+          seconds. Keep both characters in a medium-full composition and maintain a stable orbit radius.
+          ACTION:
+          The couple begins a slow elegant dance. One character offers a hand, the other accepts, and they move 
+          into one graceful turn. Around the midpoint, one completes a single spin under the other’s arm. During 
+          the final seconds, they come back together and finish facing each other.
+          CAMERA FEEL:
+          Romantic, fluid, controlled, with continuous architectural parallax from all sides.
+          SOUND:
+          Diegetic sound only: footsteps, fabric movement, wind, distant ambience. No music.
+          No cuts. Preserve both identities exactly.
+                                             09  /  SELFIE
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+          Use the supplied character sheet as the absolute identity reference and the supplied location sheet as 
+          the environment reference.
+          CAMERA:
+          Selfie-style perspective with a 20-24mm lens equivalent. The camera is held at arm’s length, close to 
+          the character’s face and upper torso. Use subtle natural handheld movement and walking bounce.
+          ACTION:
+          From 0-4s, the character walks while looking directly into camera with relaxed confidence. From 4-7s, 
+          they rotate the camera slightly to reveal the location behind them. From 7-9s, bring the camera back 
+          toward the face. From 9-10s, finish with a subtle expression change: a small smile, raised eyebrow, or 
+          curious glance off-screen.
+          SOUND:
+          Diegetic sound only: footsteps, wind, soft environmental ambience. No music.
+          No cuts. Preserve exact face identity.
+                                           10  /  CLOSE-UP
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal close-up in authentic Mid-Century 2D Animation.
+          Use the supplied character sheet as the absolute identity reference.
+          CAMERA:
+          Use an 85mm lens. Begin in a tight close-up of the eyes and face. Perform an extremely slow push-in 
+          while adding a subtle 15-20 degree arc around the face over the full shot.
+          ACTION:
+          The character begins calm and observant. From 2-5s, their eyes track something moving off-screen. From 
+          5-7s, a soft environmental shadow or reflection passes across the face or glasses. From 7-9s, the 
+          expression becomes more focused. At 9-10s, the character shifts their gaze sharply toward a new 
+          direction while keeping head movement minimal.
+          BACKGROUND:
+          Keep the location softly abstracted and out of focus.
+          SOUND:
+          Diegetic sound only: light wind, distant ambience, subtle fabric movement. No music.
+          No cuts. No facial drift.
+                                       11  /  SIDE TRACKING
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal video in authentic Mid-Century 2D Animation.
+          Use the supplied character sheet(s) and location sheet as absolute references.
+          SCENE:
+          A long terrace, street, colonnade, or walkway with clear horizontal depth.
+          CAMERA:
+          Smooth side tracking with a 35mm lens, moving perfectly parallel to the subject. Keep a stable full-
+          body or medium-full profile composition.
+          ACTION:
+          The character walks at a steady pace for the first four seconds. From 4-7s, increase the pace into a 
+          brisk walk or light run. If using two characters, one moves slightly ahead and looks back while the 
+          other catches up. From 7-10s, they slow together and continue walking side by side.
+          CAMERA FEEL:
+          Clean, kinetic, elegant. Use foreground architecture to create horizontal wipes and strong parallax.
+          SOUND:
+          Diegetic sound only: footsteps, wind, clothing movement, distant ambience. No music.
+          No cuts.
+                                            12  /  DRONE
+                                        10-Second Sample Prompt
+          Create a 10-second cinematic 4:3 horizontal aerial shot in authentic Mid-Century 2D Animation.
+          Use the supplied character sheet(s) and location sheet as absolute references.
+          SCENE:
+          A large architectural complex or city with clear geography and a readable central path.
+          CAMERA:
+          Begin high above the environment using a 24mm wide lens equivalent. From 0-6s, glide forward while 
+          slowly rising or descending. From 6-10s, pull farther away to reveal the complete geography of the 
+          location.
+          ACTION:
+          The character or couple appears as a small but readable figure moving through the environment below. 
+          They continue walking toward a recognizable architectural landmark.
+          CAMERA FEEL:
+          Epic, expansive, and geographic. The shot should reveal how the character exists inside the larger 
+          world.
+          SOUND:
+          Diegetic sound only: high wind, distant city or environmental ambience. No music.
+          No cuts.
+       5. Final Generation Checklist
+         Character identity matches the character sheet.
+         Clothing, hairstyle, facial features, and proportions remain consistent.
+         Location architecture and palette match the location sheet.
+         Camera movement is physically clear and described as one continuous path.
+         Character action is simple enough to complete cleanly within 10 seconds.
+         Foreground, midground, and background all contribute to parallax.
+         No unnecessary cuts or scene changes.
+         Diegetic sound only unless you intentionally want music.
+         For couple shots, both identities are explicitly locked.
+         If the result drifts, simplify the action before changing the visual style.
+       Recommended Production Order
+       Character Sheet -> Location Sheet -> Still Reference Test -> 12 Camera-Move Generations -> Select Best Takes -> Edit -> 
+       Sound Design -> Export.
+       The strongest AI camera prompts do not simply name a movement. They define the camera path, lens, subject action, 
+       environmental motion, and the final visual payoff.
