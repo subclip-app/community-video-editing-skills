@@ -24,6 +24,8 @@ Add this skill from **Skills > Community** in Subclip, or point your agent at th
 
 13 of the 44 angles overlap with the `ai-camera-shots` skill, so this skill points there by slug instead of repeating them. It writes the other 31 in full.
 
+For camera moves with one consistent character across every shot, see [consistent-character-camera-moves](../consistent-character-camera-moves/).
+
 <!-- examples:start -->
 
 ## Examples

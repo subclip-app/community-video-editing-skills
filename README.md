@@ -68,7 +68,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>121 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
+<p align="center"><b>122 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -970,39 +970,48 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7">claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/ai-filmmaking-skills">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="skills/consistent-character-camera-moves"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/consistent-character-camera-moves.gif?v=2" alt="Consistent character camera moves preview" width="100%"></a><br>
+<h4><a href="skills/consistent-character-camera-moves">Consistent character camera moves</a></h4>
+<sub>Samir's consistent character workflow: a character sheet, a location sheet with a panel per move, and timed prompts for 30+ AI camera moves in mid-century 2D.</sub><br>
+<sub>Adapted from <a href="https://www.instagram.com/reels/DhINjOLRFr2/">www.instagram.com/reels/DhINjOLRFr2/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/consistent-character-camera-moves">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://www.subclip.app/agent-skills/community/cookbook"><img src="https://opengraph.githubassets.com/1/naomimetzger/cookbook" alt="Naomi's Editing Cookbook preview" width="100%"></a><br>
 <h4><a href="https://www.subclip.app/agent-skills/community/cookbook">Naomi's Editing Cookbook</a></h4>
 <sub>11 free editing recipes by Naomi Metzger for Claude Code and Codex. Tasteful talking-head edits, one effect at a time: big words, middle captions, titles, photos behind your head, cut-outs and rows of pictures. Each recipe shows a still first and only renders on your yes.</sub><br>
 <sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/naomimetzger/cookbook">naomimetzger/cookbook</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/cookbook">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://www.subclip.app/agent-skills/community/opus-video-prompts"><img src="https://opengraph.githubassets.com/1/joeseesun/opus-video-prompts" alt="Opus video prompts preview" width="100%"></a><br>
 <h4><a href="https://www.subclip.app/agent-skills/community/opus-video-prompts">Opus video prompts</a></h4>
 <sub>Copy-ready prompts and 54 cases of code-rendered videos.</sub><br>
 <sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/joeseesun/opus-video-prompts">joeseesun/opus-video-prompts</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/opus-video-prompts">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/seedance-camera-moves"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/seedance-camera-moves.gif?v=2" alt="Seedance camera moves preview" width="100%"></a><br>
 <h4><a href="skills/seedance-camera-moves">Seedance camera moves</a></h4>
 <sub>Andy Han's six camera moves for AI video with the exact Seedance prompts: tilt, pan, dolly in, tracking, orbit and pull back, blocked in Blender first.</sub><br>
 <sub>Adapted from <a href="https://www.instagram.com/reels/DhPe7qlxyEE/">www.instagram.com/reels/DhPe7qlxyEE/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/seedance-camera-moves">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/video-breakdown-remake"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/video-breakdown-remake.gif?v=2" alt="Video breakdown and remake preview" width="100%"></a><br>
 <h4><a href="skills/video-breakdown-remake">Video breakdown and remake</a></h4>
 <sub>Video breakdown in Subclip: a shot list from any video, how each shot was made, is it AI, sound and real footage, then a plan to recreate it.</sub><br>
 <sub>Adapted from <a href="https://github.com/JuneYaooo/rea-video">JuneYaooo/rea-video</a> &nbsp;|&nbsp; Apache-2.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/video-breakdown-remake">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/visual-skills-ai-film-director"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/visual-skills-ai-film-director.gif?v=2" alt="AI film director skills (visual-skills) preview" width="100%"></a><br>
 <h4><a href="skills/visual-skills-ai-film-director">AI film director skills (visual-skills)</a></h4>
 <sub>Plan the drama like a film director, then write prompts in the exact format Seedance 2.5, Kling, Veo 3.1 or Nano Banana expects.</sub><br>
 <sub>Adapted from <a href="https://github.com/smixs/visual-skills">smixs/visual-skills</a> &nbsp;|&nbsp; CC-BY-4.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/visual-skills-ai-film-director">View on subclip.app</a></sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 

@@ -36,6 +36,8 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 - `andyhan/`: his guide, unchanged: the PDF and its text with all six video prompts and the seven portrait prompts.
 - `examples/`: our orbit test and its prompt, then each move from his reel, as the Blender blocking and as the Seedance shot.
 
+Related: [consistent-character-camera-moves](../consistent-character-camera-moves/) has 30+ more moves in a mid-century 2D style, with a character sheet and a location sheet to keep one character the same in every shot.
+
 <!-- examples:start -->
 
 ## Examples

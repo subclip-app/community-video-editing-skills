@@ -1,0 +1,400 @@
+     SAMIR  /  AI FILMMAKING                        PRODUCTION GUIDE
+     Kindness Comes Full Circle
+     12 AI Camera Moves & Storytelling | Mid-Century Modern 2D Animation
+     A practical, copy-ready workflow for creating a retro animated short and a 12-panel educational reel using AI.
+     Set in 1950s Paris, the story follows a kind-hearted man whose small acts of generosity return to him when
+     his shoe breaks.
+     01 / Production settings
+     Video model: Vivix W1.2 | Target resolution: 2K | Each shot: 10 seconds | Shot aspect ratio: 4:3 landscape |
+     Final reel: 9:16 portrait | 12 clips / 120 seconds of raw footage | No dialogue.
+     02 / Workflow
+     1. Generate a main character sheet from a face reference.
+     2. Generate seven supporting character sheets and the location references.
+     3. Generate one master shot reference for each of the 12 scenes using the relevant sheets.
+     4. Upload the shot reference and relevant character sheets to Vivix. Use the corresponding video prompt.
+     5. Review each clip for identity, object physics and camera motion; regenerate if necessary.
+     6. Edit the 12 clips into a three-column, four-row grid, label each camera technique, and add music, sound
+     effects and the Vivix branding.
+     03 / Important distinction
+     A master shot reference depicts the representative action and establishes the visual world. It is not
+     necessarily the first or last frame. Use a generation mode that accepts visual references rather than forcing
+     the image to be the opening frame, where available.
+     04 / Story structure
+     Setup: shots 01-02. Acts of kindness: shots 03-09. Reversal and payoff: shots 10-12. The message:
+     kindness always finds its way back.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               01
+     SAMIR  /  AI FILMMAKING                        ASSET PREPARATION
+     Build the visual world
+     Use the same style, palette and reference assets throughout.
+     Main character / Text-to-image
+     Create a professional horizontal 4:3 character sheet using the supplied face reference as the identity source.
+     Preserve facial structure, mustache and skin tone. Reinterpret the hat as a black 1950s flat cap and
+     sunglasses as angular graphic mid-century frames. Design a slim, well-dressed, kind-hearted, slightly clumsy
+     man in a dark overcoat, knit top, tailored trousers and leather shoes. Include one large full-body pose, five
+     turnaround views, three expressions and three acting poses. Authentic Mid-Century Modern 2D animation,
+     flat colors, geometric silhouettes, gouache texture, subtle paper grain. Clean off-white background; no labels
+     or scenery.
+     Supporting characters / Reusable prompt
+     Create a horizontal 4:3 professional 2D character sheet of [CHARACTER DESCRIPTION]. Include a large
+     full-body pose, five turnaround views, three expressions and two acting poses. Maintain 1950s Paris fashion,
+     elegant geometric proportions, flat color blocking, gouache texture and paper grain. Clean off-white
+     background, no text, no scenery, no 3D or photorealism. Generate each character separately using the
+     descriptions below.
+     Elderly woman: rounded silhouette, silver bun, circular glasses, burgundy coat, olive skirt, paper grocery bag.
+     Young boy: freckles, red flat cap, mustard sweater, navy shorts, cream socks.
+     Cyclist: slender, pointed nose, teal sweater, beige trousers, cream cycling cap, vintage black bicycle.
+     Florist: rounded silhouette, auburn hair, cream headscarf, dusty pink blouse, teal apron, olive skirt.
+     Elderly gentleman: white mustache, brown tweed suit, burgundy bow tie, green felt hat, leather suitcase.
+     Young girl: short brown hair, red ribbons, teal dress, mustard cardigan, burgundy shoes.
+     Waiter: tall angular silhouette, curled mustache, cream shirt, black waistcoat and bow tie, white apron.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               02
+     SAMIR  /  AI FILMMAKING                        ASSET PREPARATION
+     Location references
+     Generate these six environments independently, without characters.
+     Reusable location prompt
+     Create a cinematic horizontal 4:3 environment reference of [LOCATION DESCRIPTION] in 1950s Paris.
+     Authentic Mid-Century Modern 2D animation, stylized geometric architecture, flat color blocking,
+     hand-painted gouache texture, subtle paper grain, warm cream, mustard, faded teal, terracotta, olive and
+     brown palette. Wide composition with clear depth and open space for animation. No characters, modern
+     objects, text, collage, 3D or photorealism.
+     Market Street | 01-04
+     Fruit crates, grocery shops, striped awnings, wrought-iron balconies, vintage streetlamps, wide sidewalk. Eye-level
+     view with lateral space.
+     Boulevard | 05, 10
+     Haussmann-style buildings, trees, vintage storefronts, bicycles, broad sidewalks, strong vanishing point and
+     continuous architectural rhythm.
+     Flower Shop | 06
+     Teal window frames, striped cream-red awning, bouquets and a heavy terracotta flowerpot. Three-quarter view
+     with room to orbit.
+     Historic Staircase | 07
+     Stone steps, iron railings, limestone walls, wooden doors, wall lanterns. Low-angle view with strong diagonals.
+     Neighborhood Square | 08, 11
+     Intimate pedestrian plaza, benches, flowerpots, cobblestones and a small fountain. Unobstructed central area for
+     interactions.
+     Cafe Terrace | 09, 12
+     Burgundy-cream awning, circular bistro tables, woven chairs, cups and flowerpots. Elevated three-quarter view
+     with clear furniture layout.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               03
+     SAMIR  /  AI FILMMAKING                            SHOT 01 / 12
+     01 Pan
+     References: Main character / Market Street
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. The man walks cheerfully along the market street, smiling and swinging his arms. Show
+     the full body facing right from an eye-level three-quarter side angle, with generous horizontal space ahead and
+     layered storefronts. Strict Mid-Century Modern 2D animation, 1950s Paris, geometric silhouettes, flat colors,
+     gouache textures and paper grain. Capture the representative moment, NOT a start or end frame. No collage, text,
+     arrows, motion blur, 3D or photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-2s: Begin a cheerful walk. 2-5s: Swing arms playfully and tip the hat toward a pedestrian. 5-8s: Step
+     around a small obstacle. 8-10s: Continue forward smiling.
+     CAMERA: Smooth left-to-right horizontal pan from a fixed position, rotating to follow the character. Constant
+     eye-level height and focal length; no lateral dolly.
+     ANIMATION: Natural foot contact, rhythmic walk cycle, clothing follow-through. Use expressive physical acting,
+     controlled squash and stretch, anticipation and follow-through. One continuous shot. No cuts, morphing, identity
+     drift, wardrobe changes, flicker, dialogue, text, 3D rendering or photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               04
+     SAMIR  /  AI FILMMAKING                            SHOT 02 / 12
+     02 Push In
+     References: Main character + Elderly woman / Market Street
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. The man notices a worried elderly woman beside a torn paper bag and scattered apples,
+     oranges and pears. Eye-level medium-wide two-shot, woman and fruit foreground, man farther back, clear eyeline
+     and depth. Strict Mid-Century Modern 2D animation, 1950s Paris, geometric silhouettes, flat colors, gouache
+     textures and paper grain. Capture the representative moment, NOT a start or end frame. No collage, text, arrows,
+     motion blur, 3D or photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-2s: Woman carries grocery bag as man approaches. 2-4s: Bag tears; fruit falls and rolls. 4-6s: Woman
+     reacts. 6-8s: Man stops and turns with concern. 8-10s: He leans forward to help.
+     CAMERA: Gradual physical push-in from a medium-wide two-shot toward the man’s reaction. Keep woman and
+     fruit visible as long as possible; no digital zoom.
+     ANIMATION: Paper tearing, gravity-driven fruit motion, readable reaction. Use expressive physical acting,
+     controlled squash and stretch, anticipation and follow-through. One continuous shot. No cuts, morphing, identity
+     drift, wardrobe changes, flicker, dialogue, text, 3D rendering or photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               05
+     SAMIR  /  AI FILMMAKING                            SHOT 03 / 12
+     03 Over the Shoulder
+     References: Main character + Elderly woman / Market Street
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. The man kneels to gather scattered fruit, smiling warmly as the woman watches. Frame
+     from behind her shoulder and hat, slightly downward, with the man and fruit clearly visible in the middle ground.
+     Strict Mid-Century Modern 2D animation, 1950s Paris, geometric silhouettes, flat colors, gouache textures and
+     paper grain. Capture the representative moment, NOT a start or end frame. No collage, text, arrows, motion blur,
+     3D or photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-2s: Man bends down. 2-5s: Gathers apples and oranges. 5-7s: Reaches for a rolling pear and catches
+     it. 7-9s: Stands and offers the fruit. 9-10s: Woman smiles; he nods.
+     CAMERA: Maintain the over-the-shoulder perspective behind the woman, with minimal motivated adjustments. No
+     reverse angle.
+     ANIMATION: Clear hand-object contact, believable fruit weight, expressive gestures. Use expressive physical
+     acting, controlled squash and stretch, anticipation and follow-through. One continuous shot. No cuts, morphing,
+     identity drift, wardrobe changes, flicker, dialogue, text, 3D rendering or photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               06
+     SAMIR  /  AI FILMMAKING                            SHOT 04 / 12
+     04 Whip Pan
+     References: Main character + Young boy / Market Street
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. A gust blows the boy’s red flat cap across the sidewalk. The boy reaches in surprise on
+     the left; the man lunges to catch it on the right. Wide eye-level composition with a strong horizontal action axis.
+     Strict Mid-Century Modern 2D animation, 1950s Paris, geometric silhouettes, flat colors, gouache textures and
+     paper grain. Capture the representative moment, NOT a start or end frame. No collage, text, arrows, motion blur,
+     3D or photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-2s: Boy wears hat. 2-3s: Wind lifts it. 3-4s: Hat spins through the air. 4-6s: Man lunges and catches it.
+     6-8s: He nearly loses balance, then recovers. 8-10s: Returns hat to delighted boy.
+     CAMERA: One rapid horizontal whip pan following the airborne hat from boy to man, settling into a stable catch
+     and return.
+     ANIMATION: Wind physics, hat rotation, controlled smear frames only during the whip pan; no duplicated hat. Use
+     expressive physical acting, controlled squash and stretch, anticipation and follow-through. One continuous shot.
+     No cuts, morphing, identity drift, wardrobe changes, flicker, dialogue, text, 3D rendering or photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               07
+     SAMIR  /  AI FILMMAKING                            SHOT 05 / 12
+     05 Side Tracking
+     References: Main character + Cyclist / Boulevard
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. The man runs beside a cyclist on a vintage bicycle, extending a brown paper package.
+     Both travel right. Perfect lateral medium-wide view with full silhouettes and complete bicycle; layered storefronts.
+     Strict Mid-Century Modern 2D animation, 1950s Paris, geometric silhouettes, flat colors, gouache textures and
+     paper grain. Capture the representative moment, NOT a start or end frame. No collage, text, arrows, motion blur,
+     3D or photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-2s: Cyclist drops package. 2-4s: Man picks it up and runs. 4-7s: Runs alongside bicycle, extending
+     package. 7-9s: Cyclist slows and receives it. 9-10s: Cyclist smiles; man slows down.
+     CAMERA: Travel laterally parallel to the characters, matching their speed and maintaining a side view with smooth
+     background parallax.
+     ANIMATION: Synchronized pedaling and wheels, running foot contact, clean package handoff; no broken bicycle
+     geometry. Use expressive physical acting, controlled squash and stretch, anticipation and follow-through. One
+     continuous shot. No cuts, morphing, identity drift, wardrobe changes, flicker, dialogue, text, 3D rendering or
+     photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               08
+     SAMIR  /  AI FILMMAKING                            SHOT 06 / 12
+     06 Orbit
+     References: Main character + Florist / Flower Shop
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. The man and florist grip opposite sides of a large terracotta flowerpot, knees bent and
+     arms tense. Three-quarter medium-wide composition with pot central and open space around the pair. Strict
+     Mid-Century Modern 2D animation, 1950s Paris, geometric silhouettes, flat colors, gouache textures and paper
+     grain. Capture the representative moment, NOT a start or end frame. No collage, text, arrows, motion blur, 3D or
+     photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-2s: Florist struggles alone. 2-4s: Man grips opposite side. 4-6s: Both lift together. 6-8s: Carry pot a
+     short distance. 8-10s: Lower it gently and smile.
+     CAMERA: Smooth 120-degree orbit around the pair and pot, maintaining radius and height. Reveal changing
+     spatial perspective without spinning the subjects.
+     ANIMATION: Heavy-object physics, synchronized lifting, stable grips, gentle flower motion. Use expressive
+     physical acting, controlled squash and stretch, anticipation and follow-through. One continuous shot. No cuts,
+     morphing, identity drift, wardrobe changes, flicker, dialogue, text, 3D rendering or photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               09
+     SAMIR  /  AI FILMMAKING                            SHOT 07 / 12
+     07 Low Angle Tracking
+     References: Main character + Elderly gentleman / Historic Staircase
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. The man carries a heavy vintage leather suitcase up stone stairs, leaning forward with
+     effort; the elderly gentleman follows gratefully. Low-angle medium-wide view with strong diagonal lines. Strict
+     Mid-Century Modern 2D animation, 1950s Paris, geometric silhouettes, flat colors, gouache textures and paper
+     grain. Capture the representative moment, NOT a start or end frame. No collage, text, arrows, motion blur, 3D or
+     photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-2s: Gentleman struggles with suitcase. 2-4s: Man lifts it. 4-7s: Climbs the stairs, gentleman following.
+     7-9s: Reaches landing and lowers suitcase. 9-10s: Both smile.
+     CAMERA: Track upward alongside the characters from near stair level. Preserve the low viewing angle and
+     architectural depth.
+     ANIMATION: Firm foot placement on each step, suitcase weight, no floating or sliding. Use expressive physical
+     acting, controlled squash and stretch, anticipation and follow-through. One continuous shot. No cuts, morphing,
+     identity drift, wardrobe changes, flicker, dialogue, text, 3D rendering or photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               10
+     SAMIR  /  AI FILMMAKING                            SHOT 08 / 12
+     08 POV
+     References: Main character + Young girl / Neighborhood Square
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. First-person view looking downward at the girl sitting on cobblestones. The man’s
+     recognizable sleeve and extended hand enter from the lower foreground as she reaches up. No external view of
+     the man. Strict Mid-Century Modern 2D animation, 1950s Paris, geometric silhouettes, flat colors, gouache
+     textures and paper grain. Capture the representative moment, NOT a start or end frame. No collage, text, arrows,
+     motion blur, 3D or photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-2s: Walk through square from first-person view. 2-4s: Girl stumbles and sits up. 4-6s: Approach, bend
+     and extend hand. 6-8s: She grips it and stands. 8-10s: She brushes dress and smiles toward camera.
+     CAMERA: Maintain first-person eye-level perspective throughout, with natural walking motion, downward tilt,
+     lowering and rising.
+     ANIMATION: Natural hand grip and coordinated body mechanics; no extra fingers or third-person view. Use
+     expressive physical acting, controlled squash and stretch, anticipation and follow-through. One continuous shot.
+     No cuts, morphing, identity drift, wardrobe changes, flicker, dialogue, text, 3D rendering or photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               11
+     SAMIR  /  AI FILMMAKING                            SHOT 09 / 12
+     09 Top-Down
+     References: Main character + Waiter / Cafe Terrace
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. The man and waiter lift overturned chairs around circular tables. Perfect 90-degree
+     overhead view, geometric furniture arrangement, clear character silhouettes; no horizon or sky. Strict Mid-Century
+     Modern 2D animation, 1950s Paris, geometric silhouettes, flat colors, gouache textures and paper grain. Capture
+     the representative moment, NOT a start or end frame. No collage, text, arrows, motion blur, 3D or photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-2s: Waiter looks frustrated among overturned chairs. 2-4s: Man enters and helps. 4-7s: Both arrange
+     chairs. 7-9s: Nearly place chairs in same spot, then correct. 9-10s: Celebrate.
+     CAMERA: Fixed true 90-degree overhead camera. No tilt, rotation or perspective drift.
+     ANIMATION: Believable chair handling, clear walking paths, no furniture duplication. Use expressive physical
+     acting, controlled squash and stretch, anticipation and follow-through. One continuous shot. No cuts, morphing,
+     identity drift, wardrobe changes, flicker, dialogue, text, 3D rendering or photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               12
+     SAMIR  /  AI FILMMAKING                            SHOT 10 / 12
+     10 Reverse Tracking
+     References: Main character / Boulevard
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. The tired but happy man faces camera, lifting one damaged leather shoe with a detached
+     sole. Full-body frontal medium-wide shot with a clear street vanishing point. Strict Mid-Century Modern 2D
+     animation, 1950s Paris, geometric silhouettes, flat colors, gouache textures and paper grain. Capture the
+     representative moment, NOT a start or end frame. No collage, text, arrows, motion blur, 3D or photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-3s: Walk toward camera, tired but happy. 3-5s: Right shoe sole begins separating. 5-7s: Sole flaps; he
+     nearly trips. 7-8s: Regains balance and stops. 8-10s: Lifts right foot and examines damage.
+     CAMERA: Track backward at the man’s walking speed, keeping frontal full-body framing. Decelerate and stop with
+     him.
+     ANIMATION: Progressive right shoe damage, flexible sole, natural recovery; no digital zoom. Use expressive
+     physical acting, controlled squash and stretch, anticipation and follow-through. One continuous shot. No cuts,
+     morphing, identity drift, wardrobe changes, flicker, dialogue, text, 3D rendering or photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               13
+     SAMIR  /  AI FILMMAKING                            SHOT 11 / 12
+     11 Push Out
+     References: All eight characters / Neighborhood Square
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. All seven people surround the man with his broken right shoe and present an open
+     shoebox containing new leather shoes. Frontal ensemble wide shot, group in semicircle, main character and box
+     at emotional center. Strict Mid-Century Modern 2D animation, 1950s Paris, geometric silhouettes, flat colors,
+     gouache textures and paper grain. Capture the representative moment, NOT a start or end frame. No collage, text,
+     arrows, motion blur, 3D or photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-2s: Man examines broken shoe alone. 2-4s: Woman and boy approach. 4-6s: Other five gather. 6-8s:
+     Present open shoebox. 8-10s: Man places hand on chest and smiles gratefully.
+     CAMERA: Physical push-out from medium framing to a wide ensemble reveal. Keep all seven supporting
+     characters recognizable.
+     ANIMATION: Exactly eight principal characters, distinct gestures, clear shoebox handling; no duplicates or identity
+     swaps. Use expressive physical acting, controlled squash and stretch, anticipation and follow-through. One
+     continuous shot. No cuts, morphing, identity drift, wardrobe changes, flicker, dialogue, text, 3D rendering or
+     photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               14
+     SAMIR  /  AI FILMMAKING                            SHOT 12 / 12
+     12 Crane Out
+     References: All eight characters / Cafe Terrace
+     A / Master shot reference prompt (text-to-image)
+     Create a single cinematic master shot reference in horizontal 4:3. Use the supplied character sheets and location
+     reference as the absolute visual sources of truth. Preserve exact identities, wardrobe, accessories, proportions,
+     architecture and palette. The man wears his new leather shoes and sits with all seven friends at the outdoor cafe.
+     Warm laughter, circular tables, striped awnings and Parisian architecture. Elevated three-quarter wide composition
+     with generous surrounding space. Strict Mid-Century Modern 2D animation, 1950s Paris, geometric silhouettes,
+     flat colors, gouache textures and paper grain. Capture the representative moment, NOT a start or end frame. No
+     collage, text, arrows, motion blur, 3D or photorealism.
+     B / Video generation prompt (10 seconds)
+     Create a 10-second cinematic 4:3 animated sequence. Use the supplied shot reference for environment,
+     composition and lighting, and the relevant character sheets to lock identity, wardrobe and proportions. Preserve
+     the authentic Mid-Century Modern 2D animation style, flat colors, hand-drawn linework, gouache texture and
+     paper grain. Treat the shot reference as a guide for the entire sequence, not a mandatory opening or ending
+     frame.
+     ACTION: 0-2s: Group sits happily together. 2-4s: Man shows new shoes. 4-6s: Friends laugh and gesture; adults
+     raise coffee cups. 6-8s: Man relaxes; awning and flowers move gently. 8-10s: Reveal the neighborhood.
+     CAMERA: Rise vertically while traveling backward away from terrace, gradually revealing surrounding buildings
+     and rooftops. Finish in elevated wide composition.
+     ANIMATION: Exactly eight principal characters, natural ensemble acting, stable new shoes, no architectural
+     distortion. Use expressive physical acting, controlled squash and stretch, anticipation and follow-through. One
+     continuous shot. No cuts, morphing, identity drift, wardrobe changes, flicker, dialogue, text, 3D rendering or
+     photorealism.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               15
+     SAMIR  /  AI FILMMAKING                         POST-PRODUCTION
+     Assemble the final reel
+     Turn the 12 clips into a readable camera-technique showcase.
+     Editing workflow
+     Create a 1080 x 1920 portrait project. Place the 12 landscape clips in a 3-column by 4-row grid on a white
+     background with a subtle grid texture. Label each panel with its camera technique, in the same order as the
+     storyboard. Keep the labels outside the animated action and leave space for the title and lower reference
+     sheets. Add the Vivix logo and W1.2 / 2K identification. Align the clips to a shared 10-second showcase
+     section, trimming or retiming only where needed for readability.
+     Sound and export
+     Use light, period-inspired instrumental music and selected Foley accents (footsteps, paper tear, wind,
+     bicycle, shoe flap). Avoid competing sound effects from all 12 panels at once. Export a high-quality 9:16 MP4
+     and inspect the result at phone-screen size.
+     Quality checklist
+     Check that the 12 camera techniques are distinguishable; character identities and accessories remain stable;
+     fruit, hats, packages, furniture and shoes behave consistently; the broken right shoe becomes a new pair in
+     the final scene; and all seven supporting characters return in shots 11 and 12.
+     Production note
+     The prompts describe the creative workflow and target settings used for this project. Reference-input options
+     and available output settings may vary by generation interface. The 120 seconds of source footage are not
+     the duration of the final multi-panel reel. The specific character designs, timing and 120-degree orbit are
+     production choices for this tutorial.
+     KINDNESS COMES FULL CIRCLE  /  VIVIX W1.2               16
