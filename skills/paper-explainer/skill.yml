@@ -1,0 +1,38 @@
+slug: paper-explainer
+name: Paper explainer
+seoTitle: "Paper Explainer: Paper Cut Out Animation With Torn Paper Effect and Stop Motion Stickers, Built in Code"
+summary: "Ryan Simpson's paper explainer kit: a narrated 9:16 film where every piece is a cut-out sticker, with torn paper wipes and stop motion sway in HyperFrames."
+category: explainers
+tags: [paper-explainer, paper-animation, cut-out-animation, paper-cutout-animation, torn-paper-effect, stop-motion-paper-animation, faceless-explainer, hyperframes, claude-motion-graphics]
+cover: cover.jpg
+adaptedBySubclip: false
+license: Not stated
+upstream: { url: "https://www.instagram.com/p/DhELXmcBvvD/", author: "Ryan Simpson (@ryanprompts)", license: Not stated, note: "Skill zip offered with his reel (comment PAPER), a shareable copy of his paper explainer film with its tools. Copied unchanged into ryanprompts/. Inter Tight inside it is SIL OFL." }
+addedAt: 2026-12-28
+verbatim: [ryanprompts/]
+examples:
+  - file: examples/test-paper-explainer-penny.mp4
+    caption: "Test output: our 6.5 s scene in his style in Subclip, local voice, two photos cut out as stickers, his torn sheet wipe, no AI model."
+  - file: examples/test-paper-explainer-contact-sheet.jpg
+    caption: "Our test scene at one frame a second: the torn sheet leaves, 1840 types on, the penny and the letter land as stickers."
+  - file: examples/ryanprompts-paper-explainer-full-reel.mp4
+    caption: "From the creator's reel: the full storyboard to final reel, the hand drawn plan on the left and the finished film on the right."
+  - file: examples/ryanprompts-1-intro-hook.mp4
+    caption: "From the creator's reel: beat 1, the intro hook. CUT OUT types on over a clock tower in a torn black frame."
+  - file: examples/ryanprompts-2-torn-paper-transition.mp4
+    caption: "From the creator's reel: beat 2, torn paper. A cream sheet wipes the frame: this looks like paper, but it moves in code."
+  - file: examples/ryanprompts-3-green-screen-cutout.mp4
+    caption: "From the creator's reel: beat 3, a picture on a green screen is cut out like a sticker while the scissors trace it."
+  - file: examples/ryanprompts-4-code-logic.mp4
+    caption: "From the creator's reel: beat 4, every piece moves on its own, with a live readout of each value."
+  - file: examples/ryanprompts-5-parallax-skyscraper-pan.mp4
+    caption: "From the creator's reel: beat 5, one long camera move from the street to the sky with paper clouds. No cuts."
+  - file: examples/ryanprompts-6-typewriter-problem.mp4
+    caption: "From the creator's reel: beat 6, the typewriter types AI CAN'T EDIT on a newspaper and a red line strikes it out."
+  - file: examples/ryanprompts-7-laptop-reveal-cta.mp4
+    caption: "From the creator's reel: beat 7, the laptop renders the file, then an old TV plays the film back before his PAPER card."
+examplesCredit: "Our test made in Subclip (photo and sound credits in examples/test-paper-explainer-notes.txt), then clips from Ryan Simpson's reel https://www.instagram.com/p/DhELXmcBvvD/, made by him with Claude Code and HyperFrames."
+examplesKind: original
+allowlist:
+  - code: external-provider
+    reason: "heygen is only the HyperFrames schema and registry address (github.com/heygen-com/hyperframes) in the creator's unchanged hyperframes.json. Nothing calls a HeyGen service; the film runs as a Subclip HyperFrames layer."

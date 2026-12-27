@@ -1,0 +1,19 @@
+License: not stated
+
+The files in the ryanprompts/ folder were made by Ryan Simpson (@ryanprompts,
+https://www.instagram.com/ryanprompts/) and offered with his reel
+https://www.instagram.com/p/DhELXmcBvvD/ as a skill zip (comment PAPER). His docs/NOTE.md calls
+it a "shareable copy": he removed the licensed music, sound effects and voice and the two
+commercial fonts himself.
+
+The creator did not attach a license file. The files are copied here unchanged, with credit and a
+link to the original, so creators can find them in one place. All rights stay with the creator.
+The example clips in examples/ whose names start with ryanprompts- are cut from his reel. If you
+are the creator and want anything changed or removed, open an issue at
+https://github.com/subclip-app/community-video-editing-skills/issues and we will act on it.
+
+Inside his folder, assets/fonts/InterTight-Variable.ttf is Inter Tight by The Inter Project
+Authors under the SIL Open Font License 1.1. The full licence is in OFL-InterTight.txt.
+
+The files Subclip wrote around them (SKILL.md, SUBCLIP.md, README.md, cover.jpg and the examples
+whose names start with test-) are MIT.

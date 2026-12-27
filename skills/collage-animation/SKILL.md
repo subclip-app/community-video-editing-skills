@@ -10,6 +10,8 @@ Ayomide Adeji's free paper collage kit, copied unchanged in [aygramm/](aygramm/)
 - [aygramm/paper-collage-film/](aygramm/paper-collage-film/): his Claude skill. Its [SKILL.md](aygramm/paper-collage-film/SKILL.md) is the method, `template/` is the three.js paper engine and the Python piece tools, `assets/` holds 19 newsprint people seen from behind, hats and a hand, and `references/monalisa/` holds the full Mona Lisa film code, script, storyboard and picture prompts.
 - [aygramm/Mona-Lisa-Paper-Collage-Workflow.pdf](aygramm/Mona-Lisa-Paper-Collage-Workflow.pdf): his workflow PDF with the tool list, all 10 shots with their lines, the 12 picture prompts, the two-part build prompt and the "make it yours" prompt.
 
+For flat 2D paper instead (pictures cut out as stickers, torn paper sheets that wipe between scenes, a HyperFrames film that runs as a Subclip layer), use [paper-explainer](../paper-explainer/).
+
 ## The rules that make the look
 
 1. **One visual idea.** The story's object leaves a shape, and every scene lives in that shape. First and last shot match, with one change.

@@ -1,0 +1,24 @@
+Our test for the speech-motion-edit skill, made in Subclip on 2026-12-28. No AI model, 0 credits.
+No real person's voice or likeness: the line is spoken by a local voice and the "speaker" is a statue.
+
+Line (Subclip offline speech, voice "marius"): "Make one. And don't let anyone tell you, you can't."
+Word times from a local reference transcription: one at 1.0 s, don't 2.02 s, let 2.36 s,
+anyone 2.76 s, tell 3.04 s, you 3.24 s, can't about 3.8 s.
+
+One HyperFrames layer, 4.8 s, 1080x1920, palette from his guide (#E9E7DD, #12110F, #FBF9F3, #C4082E):
+- Shot 1 "Make one.": the console cut-out flies in as two halves, snaps together on "one"
+  (plastic click), then switches on red. Small "Make", big bold "one.".
+- 1.5 to 2.1 s: a red circle wipe.
+- Shot 2 "you can't": the statue cut-out rises, the small words land on their word times,
+  CAN'T lands with a deep hit and a soft blurred copy behind it, then the red 'T falls off.
+
+Cut-outs (Subclip remove_media_background, local RMBG-1.4, free), graded black and white in CSS:
+- Handheld game console: WikimediaImages on Pixabay, https://pixabay.com/photos/video-game-console-video-game-play-2202589/ (Pixabay Content License)
+- Bronze statue with a raised arm: JuergenPM on Pixabay, https://pixabay.com/photos/statue-figure-sculpture-250819/ (Pixabay Content License)
+
+Sounds:
+- Click: SmallConfusion, "Mechanical Plastic Click 07", https://freesound.org/people/SmallConfusion/sounds/751085/ (CC BY 4.0)
+- Deep hit: Subclip sound effects catalog, "Deep".
+
+Weak spots: the console photo was on white, so the free cut-out keeps a few light specks
+around the edge; they turn red with it. A clean cut needs a cleaner photo or a mask pass.

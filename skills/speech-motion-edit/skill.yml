@@ -1,0 +1,21 @@
+slug: speech-motion-edit
+name: Speech motion edit
+seoTitle: "Speech Motion Edit: Turn a Speech Into a Kinetic Typography Reel With Black and White Cut Out Photos"
+summary: "Siddhant Agrawal's guide to turning a speech into a reel: black and white cut-out photos act out each word, one red thing per shot, type on the voice."
+category: motion
+tags: [speech-motion-edit, speech-video, kinetic-typography, kinetic-typography-video, motivational-speech-video, cutout-animation, photo-animation, ai-motion-graphics, claude-motion-graphics]
+cover: cover.jpg
+adaptedBySubclip: false
+license: Not stated
+upstream: { url: "https://www.instagram.com/p/DhZ4kyPTQWU/", author: "Siddhant Agrawal (@siddhantt.ai)", license: Not stated, note: "Free PDF guide shared with his reel (comment CLAUDE), Speech-Edit-Guide-by-siddhantt.ai.pdf on Google Drive. Copied unchanged into siddhantt/, the PDF and its text. His paid toolkit is linked only." }
+addedAt: 2026-12-28
+verbatim: [siddhantt/]
+examples:
+  - file: examples/test-speech-motion-make-one-cant.mp4
+    caption: "Test output: our two shots in one HyperFrames layer, Make one. and You can't., local voice, free background removal, no AI model."
+  - file: examples/test-speech-motion-contact-sheet.jpg
+    caption: "Our test at a frame every half second: the console snaps together and turns red, the red circle wipe, the 'T falls off CAN'T."
+  - file: examples/siddhantt-speech-edit-full-reel.mp4
+    caption: "From the creator's reel: his edit of a 2013 White House speech playing in the editor, with Claude Code beside it. Full reel."
+examplesCredit: "Our test made in Subclip (credits in examples/test-speech-motion-notes.txt), then Siddhant Agrawal's reel https://www.instagram.com/p/DhZ4kyPTQWU/ in full (guide: https://drive.google.com/file/d/1eiTWpzyZI6jZDjku2r1DUfPLU8-YOruS/view), made by him with Claude Code."
+examplesKind: original

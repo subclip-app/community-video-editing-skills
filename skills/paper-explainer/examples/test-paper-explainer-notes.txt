@@ -1,0 +1,26 @@
+Our test scene for the paper-explainer skill, made in Subclip on 2026-12-28. No AI model, 0 credits.
+
+Line (local voice "alba", Subclip offline speech): "In 1840, one penny sent a letter anywhere in Britain."
+Word times from a local reference transcription: 1840 at 1.78 s, penny 3.18 s, letter 3.84 s, Britain 4.72 s.
+
+One HyperFrames layer, 6.5 s, 1080x1920, written in his style (not his code):
+- 0 to 0.9 s: his cream torn sheet (ryanprompts/assets/img/sheet_cream.webp) leaves the frame upward.
+- His blue paper plate (bluepaper.jpg) drifts behind a slow camera push.
+- 1840 types on letter by letter on the spoken year.
+- The penny and the letter are thrown on from below with an overshoot on "penny" and "letter",
+  sway on 3-frame holds, white paper edge from stacked drop shadows.
+- Caption lockup like his: script "one penny sent a", mono LETTER, Inter Tight "anywhere in Britain."
+
+Stickers: two stock photos placed on the timeline, background removed with Subclip's local
+remove_media_background (RMBG-1.4, free), then used in the layer.
+- Envelope with wax seal: sik-life on Pixabay, https://pixabay.com/photos/letter-envelope-wax-seal-2742643/ (Pixabay Content License)
+- One penny coin: angelsover on Pixabay, https://pixabay.com/photos/old-coin-money-finance-currency-3302673/ (Pixabay Content License).
+  The coin is dated 1938; it stands in for "one penny", it is not an 1840 coin.
+
+Sounds:
+- Paper tear: Dymewiz, "tearing paper_10.wav", https://freesound.org/people/Dymewiz/sounds/111114/ (CC BY 4.0)
+- Paper slaps: nahmandub, "Rolled paper,slapping 7.wav", https://freesound.org/people/nahmandub/sounds/131335/ (CC0)
+
+Not done in this test: his green screen keying with cut.py (Codex CLI image generation was
+unavailable on this computer, so we used real photos and Subclip's background removal), the
+240 fps motion blur blend, and his full film as a Subclip layer (see the known issue in SUBCLIP.md).

@@ -1,0 +1,16 @@
+License: not stated
+
+The guide in the siddhantt/ folder ("How to turn a speech into this edit, with Claude",
+Speech-Edit-Guide-by-siddhantt.ai.pdf and its extracted text) was written by Siddhant Agrawal
+(https://www.instagram.com/siddhantt.ai/) and shared for free with his reel
+https://www.instagram.com/p/DhZ4kyPTQWU/
+
+The creator did not attach a license. The guide is copied here unchanged, with credit and a link
+to the original, so creators can find it in one place. All rights stay with the creator. His paid
+"Motion Graphics Toolkit" is not included; the guide's own link to it is kept as he wrote it. The
+example video in examples/ whose name starts with siddhantt- is his reel, shown in full with its
+header. If you are the creator and want anything changed or removed, open an issue at
+https://github.com/subclip-app/community-video-editing-skills/issues and we will act on it.
+
+The files Subclip wrote around it (SKILL.md, SUBCLIP.md, README.md, cover.jpg and the examples
+whose names start with test-) are MIT.

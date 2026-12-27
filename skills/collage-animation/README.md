@@ -24,6 +24,8 @@ This is Ayomide Adeji's free kit from [his post](https://x.com/Aygramm_/status/2
 - **Voice first.** One narrator take; every picture lands on the word that names it.
 - **Checked.** Stills at every key word and join, a frame check for blinks and dark frames, an honest score out of 10.
 
+Want flat 2D paper instead, with sticker cut-outs and torn paper wipes in a 9:16 HyperFrames film? See [paper-explainer](../paper-explainer/).
+
 ## Our test
 
 We ran the kit ourselves on the Great Molasses Flood of 15 January 1919: "The tank they painted brown", 47 s. The tank's round footprint is the torn hole the whole film lives in, the amber molasses wave is the one colour hero, and the last shot matches the first with the plaque in the hole. Real 1919 photos and front pages, three pieces from Nano Banana 3, the voice from ElevenLabs v4 (Brian), every line checked against two sources, and the sound mixed in Subclip. The script, sources and prompts are in [examples/test-molasses-prompt.txt](examples/test-molasses-prompt.txt).
