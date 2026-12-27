@@ -3666,6 +3666,60 @@
       "examplesKind": "test"
     },
     {
+      "slug": "composition-design-review",
+      "name": "Composition design review",
+      "seoTitle": "Video Design Review Checklist: Check the First Frame, Text and Layout Before You Share (composition-design-review)",
+      "summary": "A final design review before you share a video: full-size checks of the opening frame and risky frames, tagged blocker, fix or polish, fixed in one pass.",
+      "category": "workflow",
+      "tags": [
+        "design-review",
+        "video-qa",
+        "design-review-checklist",
+        "video-editing-checklist",
+        "video-quality-control",
+        "first-frame",
+        "thumbnail",
+        "motion-graphics"
+      ],
+      "path": "skills/composition-design-review",
+      "skills": [
+        "composition-design-review"
+      ],
+      "cover": "skills/composition-design-review/cover.jpg",
+      "adaptedBySubclip": true,
+      "license": "MIT",
+      "upstream": {
+        "repo": "Orkas-AI/Orkas-VideoStudio",
+        "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+        "author": "Orkas-AI",
+        "license": "MIT",
+        "commit": "58960dfab84e780b794639163270bf76b25c71cf",
+        "syncedAt": "2026-12-28",
+        "note": "packages/skills/composition-design-review. Proposed in issue #6."
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "examples": [
+        {
+          "path": "skills/composition-design-review/examples/test-frame-zero-full-size.jpg",
+          "kind": "image",
+          "caption": "Our test: frame 0 of a 15 s skill hero at full size, a blurred letter fragment. A blocker the segment scores missed. No AI model."
+        },
+        {
+          "path": "skills/composition-design-review/examples/test-first-frames-of-8-heroes.jpg",
+          "kind": "image",
+          "caption": "Our test: the first frame of eight community hero videos. Six open on an unreadable title fragment. No AI model."
+        },
+        {
+          "path": "skills/composition-design-review/examples/test-review-contact-sheet.jpg",
+          "kind": "image",
+          "caption": "Our test: the contact sheet of the reviewed hero, title then three code-drawn styles in one card layout. No AI model."
+        }
+      ],
+      "examplesCredit": "Test outputs made with this skill in Subclip on our own community hero videos: contact sheets and frame views from the Subclip editor, no image, video or audio model.",
+      "examplesKind": "test"
+    },
+    {
       "slug": "consistent-character-camera-moves",
       "name": "Consistent character camera moves",
       "seoTitle": "Consistent Character AI Animation: Character Sheet Prompt, Location Sheet and 30 AI Camera Moves in Mid-Century 2D",
