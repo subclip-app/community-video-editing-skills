@@ -56,6 +56,11 @@ Our own tests, made in Subclip with no AI model:
 - [examples/test-origami-code-loop.mp4](examples/test-origami-code-loop.mp4): the origami breath loop in code following GoBird's numbers, two cycles of 6 s. Frame 181 matches frame 1 (under 0.001% of pixels differ beyond codec noise), so the join does not jump.
 - [examples/test-contact-sheet.jpg](examples/test-contact-sheet.jpg): one frame per second of both tests.
 
+Our Seedance 2.6 Flash tests, image to video, 5 s, 9:16, 720p:
+
+- [examples/test-seedance-pixel-quest.mp4](examples/test-seedance-pixel-quest.mp4): Tonistelk's Pixel Quest motion prompt from our Pixel Quest restyle. The string stays one line from her back hand to the car bumper in every frame, she stays in strict side view, the feet do not slide and the fence and trees scroll in parallax. The pixel grid softens: up close it reads as a painted game sprite more than crisp 16-bit pixels.
+- [examples/test-seedance-origami.mp4](examples/test-seedance-origami.mp4): GoBird's origami prompt and stabilizer line from our code-drawn start frame. Camera, closed eyes and folds hold, the shoulders shift a little and the red leaf drifts past his face and lands on the pond with a ripple. Because the leaf ends on the water, the last frame differs from the first, so this clip cannot loop the way the code version does.
+
 Clips cut from the creators' posts: each full reel without its end card (`tonistelk-raincoat-full-reel.mp4`, `gobird-samurai-full-reel.mp4`, `tudor-walk-loops-overview.mp4`), then every style on its own (`tonistelk-01` to `10`, `gobird-01` to `10`, `tudor-01` to `08`). The samurai clips are cropped to the card, which drops the gobird wordmark and the model badge; in his full reel the badge is covered by our Community Skills card.
 
 ## In Subclip
