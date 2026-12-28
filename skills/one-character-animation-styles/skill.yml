@@ -18,6 +18,10 @@ examples:
     caption: "Our test: GoBird's origami breath loop drawn in code with his numbers, two 6 s cycles, no seam at the join. No AI model."
   - file: examples/test-contact-sheet.jpg
     caption: "Contact sheet of both tests, one frame per second. No AI model."
+  - file: examples/test-seedance-pixel-quest.mp4
+    caption: "Our test: Tonistelk's Pixel Quest motion prompt on Seedance 2.6 Flash. The string and the side view hold, but the pixels soften."
+  - file: examples/test-seedance-origami.mp4
+    caption: "Our test: GoBird's origami prompt on Seedance 2.6 Flash from our code-drawn frame. Folds and closed eyes hold, but it cannot loop."
   - file: examples/tonistelk-raincoat-full-reel.mp4
     caption: "From the creator's reel: all 10 raincoat styles in Tonistelk's list and card layout, end card cut. Models not named in the reel."
   - file: examples/tonistelk-01-soft-clay.mp4
@@ -80,7 +84,7 @@ examples:
     caption: "From the creator's post: 7. Painterly brush strokes instead of lines. Midjourney still, Seedance 4 s loop, first frame = last frame."
   - file: examples/tudor-08-hand-drawn-wobble.mp4
     caption: "From the creator's post: 8. Hand-drawn wobble, the indie short film look. Midjourney still, Seedance 4 s loop, first frame = last frame."
-examplesCredit: "Our tests made in Subclip (code, CC0 music by Andrewkn). Clips from https://www.instagram.com/reels/DhKxel4ylwi/ (Tonistelk), https://www.instagram.com/p/Dg-15tNozZD/ (GoBird Masterclass) and https://www.instagram.com/p/Dg0U8RfnWE7/ (Morari Tudor), end cards cut."
+examplesCredit: "Our tests made in Subclip (code, CC0 music by Andrewkn, and two Seedance 2.6 Flash clips). Clips from https://www.instagram.com/reels/DhKxel4ylwi/ (Tonistelk), https://www.instagram.com/p/Dg-15tNozZD/ (GoBird Masterclass) and https://www.instagram.com/p/Dg0U8RfnWE7/ (Morari Tudor), end cards cut."
 examplesKind: original
 allowlist:
   - code: external-provider
