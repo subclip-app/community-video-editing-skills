@@ -20,6 +20,12 @@ examples:
     caption: "Test output: Diana's first 7 s as a three.js blockout: firs, carriages, through the window, 180 degree orbit. No AI model."
   - file: examples/test-threejs-vs-blender-train-orbit.mp4
     caption: "Test output: Diana's Blender and Claude blockout next to our three.js blockout of the same timing. No AI model in ours."
+  - file: examples/test-seedance-dolly-zoom-blockout-guided.mp4
+    caption: "Our test A: Seedance 2.6 Flash with our three.js dolly zoom as @video1. Her face holds its size, but the white balls became round flowers."
+  - file: examples/test-seedance-dolly-zoom-text-only.mp4
+    caption: "Our test B: the same prompt as text only on Seedance 2.6 Flash. Real wildflowers, but it plays as a plain push in and her face grows."
+  - file: examples/test-seedance-dolly-zoom-a-vs-b.mp4
+    caption: "Both Seedance tests side by side: A with the blockout as the camera path (left), B text only (right). Only A keeps the dolly zoom."
   - file: examples/test-reference-full.mp4
     caption: "Test output: our full reference, both three.js tests and both side by sides, with a CC0 music bed. No AI model."
   - file: examples/test-reference-contact-sheet.jpg
@@ -58,7 +64,7 @@ examples:
     caption: "From the creator's reel: the salt flat ending, the chaser falls. Seedance 2.5 above, Blender below."
   - file: examples/yuichiro-full-reel-one-take-chase.mp4
     caption: "From the creator's reel: Yuichiro Tsuchiya's one-take chase in full. Tool logo row cropped out."
-examplesCredit: "Our three.js tests made in Subclip, then clips from the reels of Diana instagram.com/reels/Dg9ml-RBpV0, Melika Zaghari instagram.com/reels/DhN77QNPz-8 and Yuichiro Tsuchiya instagram.com/reels/Dd1YAlJBocb. Platform headers and logo rows are cropped out."
+examplesCredit: "Our three.js tests and two Seedance 2.6 Flash tests made in Subclip, then clips from the reels of Diana instagram.com/reels/Dg9ml-RBpV0, Melika Zaghari instagram.com/reels/DhN77QNPz-8 and Yuichiro Tsuchiya instagram.com/reels/Dd1YAlJBocb. Platform headers and logo rows are cropped out."
 examplesKind: original
 allowlist:
   - code: external-provider
