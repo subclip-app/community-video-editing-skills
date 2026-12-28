@@ -22,6 +22,12 @@ examples:
     caption: "Our test: Pendulum Swing blocked in three.js, no AI model. Pillars hide her at 0 s, reveal her, hide her again, then she settles in view."
   - file: examples/test-crane-down-threejs.mp4
     caption: "Our test: Crane Down blocked in three.js, no AI model. From high above the colonnade down to eye level, then a gentle track."
+  - file: examples/test-seedance-pendulum-swing.mp4
+    caption: "Our test: Pendulum Swing on Seedance 2.6 Flash with our character and location sheets. Pillars hide and reveal her, then she turns to us."
+  - file: examples/test-seedance-push-in.mp4
+    caption: "Our test: Push In on the plaza with the same two sheets. Wide to a close-up, she looks up at the first star and smiles."
+  - file: examples/test-seedance-reverse-tracking.mp4
+    caption: "Our test: Reverse Tracking with the same sheets. Same face, glasses, coat and scarf, but a flat path instead of the stairs, and no dusk."
   - file: examples/samir-12-moves-01-vertical-arc.mp4
     caption: "From the creator's reel: Vertical Arc, prompt 01 of the 12-move guide. One grid tile at native size, prompt written for Seedance 2."
   - file: examples/samir-12-moves-02-180-arc.mp4
@@ -96,7 +102,7 @@ examples:
     caption: "From the creator's reel: Crane Out, shot 12 of the 12-shot story. One grid tile at native size, Vivix W1.2."
   - file: examples/ink-render-style-workflow-full.mp4
     caption: "From INK's reel: the six-step render style workflow in Runway's node system, Claude and Seedance 2.5. Model chip covered by our card."
-examplesCredit: "Grids and tiles from Samir's reels instagram.com/reels/DhINjOLRFr2, DhNR9_CO-G8 and Dge7afVN-vD (guides in samir/). Render style reel by INK, instagram.com/reels/DgVYvlkT9sx. Our three.js tests by Subclip."
+examplesCredit: "Grids and tiles from Samir's reels instagram.com/reels/DhINjOLRFr2, DhNR9_CO-G8 and Dge7afVN-vD (guides in samir/). Render style reel by INK, instagram.com/reels/DgVYvlkT9sx. Our three.js tests and three Seedance 2.6 Flash tests by Subclip."
 examplesKind: original
 allowlist:
   - code: external-provider
