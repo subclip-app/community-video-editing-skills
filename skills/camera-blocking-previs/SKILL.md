@@ -48,7 +48,11 @@ Our own free tests, made in Subclip with three.js, no AI model:
 - [examples/test-threejs-vs-blender-train-orbit.mp4](examples/test-threejs-vs-blender-train-orbit.mp4): her Blender and Claude blockout next to ours.
 - [examples/test-reference-full.mp4](examples/test-reference-full.mp4) and its [contact sheet](examples/test-reference-contact-sheet.jpg).
 
-What was easier and harder than Blender: [references/threejs-vs-blender.md](references/threejs-vs-blender.md). The dolly zoom layer, ready to paste: [references/threejs-dolly-zoom-layer.md](references/threejs-dolly-zoom-layer.md). The same move as a motion reference into Seedance is prepared and quoted but not generated yet.
+What was easier and harder than Blender: [references/threejs-vs-blender.md](references/threejs-vs-blender.md). The dolly zoom layer, ready to paste: [references/threejs-dolly-zoom-layer.md](references/threejs-dolly-zoom-layer.md). The same move as a motion reference into Seedance, against the same prompt as text only (Seedance 2.6 Flash, 5 s, 9:16, 720p):
+
+- [examples/test-seedance-dolly-zoom-blockout-guided.mp4](examples/test-seedance-dolly-zoom-blockout-guided.mp4): A, with our blockout as `@video1`. Her face stays the same size from 0 to 5 s and the poppy swells into the right edge on time, so the camera path came through. The background barely stretches, and the blockout's white balls came through literally as round white pom-pom flowers.
+- [examples/test-seedance-dolly-zoom-text-only.mp4](examples/test-seedance-dolly-zoom-text-only.mp4): B, text only. Real wildflowers and a better look, but the move is a plain push in: her face grows by about a quarter and the poppy stays a soft blob in front.
+- [examples/test-seedance-dolly-zoom-a-vs-b.mp4](examples/test-seedance-dolly-zoom-a-vs-b.mp4): both side by side. The blockout carries the move; the text carries the look. Tell the model what each grey shape becomes in plain words, and do not call the props "balls".
 
 From the creators' reels: Diana's ad in three beats and in full, Melika's five Blender previz moves, her dolly zoom result and her reel in full, and Yuichiro's chase in five worlds and in full.
 
