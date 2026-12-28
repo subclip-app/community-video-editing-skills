@@ -2681,6 +2681,21 @@
           "caption": "Test output: Diana's Blender and Claude blockout next to our three.js blockout of the same timing. No AI model in ours."
         },
         {
+          "path": "skills/camera-blocking-previs/examples/test-seedance-dolly-zoom-blockout-guided.mp4",
+          "kind": "video",
+          "caption": "Our test A: Seedance 2.6 Flash with our three.js dolly zoom as @video1. Her face holds its size, but the white balls became round flowers."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/test-seedance-dolly-zoom-text-only.mp4",
+          "kind": "video",
+          "caption": "Our test B: the same prompt as text only on Seedance 2.6 Flash. Real wildflowers, but it plays as a plain push in and her face grows."
+        },
+        {
+          "path": "skills/camera-blocking-previs/examples/test-seedance-dolly-zoom-a-vs-b.mp4",
+          "kind": "video",
+          "caption": "Both Seedance tests side by side: A with the blockout as the camera path (left), B text only (right). Only A keeps the dolly zoom."
+        },
+        {
           "path": "skills/camera-blocking-previs/examples/test-reference-full.mp4",
           "kind": "video",
           "caption": "Test output: our full reference, both three.js tests and both side by sides, with a CC0 music bed. No AI model."
@@ -2776,7 +2791,7 @@
           "caption": "From the creator's reel: Yuichiro Tsuchiya's one-take chase in full. Tool logo row cropped out."
         }
       ],
-      "examplesCredit": "Our three.js tests made in Subclip, then clips from the reels of Diana instagram.com/reels/Dg9ml-RBpV0, Melika Zaghari instagram.com/reels/DhN77QNPz-8 and Yuichiro Tsuchiya instagram.com/reels/Dd1YAlJBocb. Platform headers and logo rows are cropped out.",
+      "examplesCredit": "Our three.js tests and two Seedance 2.6 Flash tests made in Subclip, then clips from the reels of Diana instagram.com/reels/Dg9ml-RBpV0, Melika Zaghari instagram.com/reels/DhN77QNPz-8 and Yuichiro Tsuchiya instagram.com/reels/Dd1YAlJBocb. Platform headers and logo rows are cropped out.",
       "examplesKind": "original"
     },
     {
@@ -3781,6 +3796,21 @@
           "caption": "Our test: Crane Down blocked in three.js, no AI model. From high above the colonnade down to eye level, then a gentle track."
         },
         {
+          "path": "skills/consistent-character-camera-moves/examples/test-seedance-pendulum-swing.mp4",
+          "kind": "video",
+          "caption": "Our test: Pendulum Swing on Seedance 2.6 Flash with our character and location sheets. Pillars hide and reveal her, then she turns to us."
+        },
+        {
+          "path": "skills/consistent-character-camera-moves/examples/test-seedance-push-in.mp4",
+          "kind": "video",
+          "caption": "Our test: Push In on the plaza with the same two sheets. Wide to a close-up, she looks up at the first star and smiles."
+        },
+        {
+          "path": "skills/consistent-character-camera-moves/examples/test-seedance-reverse-tracking.mp4",
+          "kind": "video",
+          "caption": "Our test: Reverse Tracking with the same sheets. Same face, glasses, coat and scarf, but a flat path instead of the stairs, and no dusk."
+        },
+        {
           "path": "skills/consistent-character-camera-moves/examples/samir-12-moves-01-vertical-arc.mp4",
           "kind": "video",
           "caption": "From the creator's reel: Vertical Arc, prompt 01 of the 12-move guide. One grid tile at native size, prompt written for Seedance 2."
@@ -3966,7 +3996,7 @@
           "caption": "From INK's reel: the six-step render style workflow in Runway's node system, Claude and Seedance 2.5. Model chip covered by our card."
         }
       ],
-      "examplesCredit": "Grids and tiles from Samir's reels instagram.com/reels/DhINjOLRFr2, DhNR9_CO-G8 and Dge7afVN-vD (guides in samir/). Render style reel by INK, instagram.com/reels/DgVYvlkT9sx. Our three.js tests by Subclip.",
+      "examplesCredit": "Grids and tiles from Samir's reels instagram.com/reels/DhINjOLRFr2, DhNR9_CO-G8 and Dge7afVN-vD (guides in samir/). Render style reel by INK, instagram.com/reels/DgVYvlkT9sx. Our three.js tests and three Seedance 2.6 Flash tests by Subclip.",
       "examplesKind": "original"
     },
     {
@@ -6313,6 +6343,16 @@
           "caption": "Contact sheet of both tests, one frame per second. No AI model."
         },
         {
+          "path": "skills/one-character-animation-styles/examples/test-seedance-pixel-quest.mp4",
+          "kind": "video",
+          "caption": "Our test: Tonistelk's Pixel Quest motion prompt on Seedance 2.6 Flash. The string and the side view hold, but the pixels soften."
+        },
+        {
+          "path": "skills/one-character-animation-styles/examples/test-seedance-origami.mp4",
+          "kind": "video",
+          "caption": "Our test: GoBird's origami prompt on Seedance 2.6 Flash from our code-drawn frame. Folds and closed eyes hold, but it cannot loop."
+        },
+        {
           "path": "skills/one-character-animation-styles/examples/tonistelk-raincoat-full-reel.mp4",
           "kind": "video",
           "caption": "From the creator's reel: all 10 raincoat styles in Tonistelk's list and card layout, end card cut. Models not named in the reel."
@@ -6468,7 +6508,7 @@
           "caption": "From the creator's post: 8. Hand-drawn wobble, the indie short film look. Midjourney still, Seedance 4 s loop, first frame = last frame."
         }
       ],
-      "examplesCredit": "Our tests made in Subclip (code, CC0 music by Andrewkn). Clips from https://www.instagram.com/reels/DhKxel4ylwi/ (Tonistelk), https://www.instagram.com/p/Dg-15tNozZD/ (GoBird Masterclass) and https://www.instagram.com/p/Dg0U8RfnWE7/ (Morari Tudor), end cards cut.",
+      "examplesCredit": "Our tests made in Subclip (code, CC0 music by Andrewkn, and two Seedance 2.6 Flash clips). Clips from https://www.instagram.com/reels/DhKxel4ylwi/ (Tonistelk), https://www.instagram.com/p/Dg-15tNozZD/ (GoBird Masterclass) and https://www.instagram.com/p/Dg0U8RfnWE7/ (Morari Tudor), end cards cut.",
       "examplesKind": "original"
     },
     {
