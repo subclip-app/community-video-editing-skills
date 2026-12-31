@@ -1,6 +1,6 @@
 // Paper-collage engine. Every frame is a pure function of time: window.renderAt(seconds).
 // Real 3D paper: lens blur, soft shadows and motion blur come from averaging N jittered renders.
-import * as T from './three.module.js';
+import * as T from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 export {T};
 const qp=new URLSearchParams(location.search),W=+(qp.get('w')||1920),H=+(qp.get('h')||1080),N=+(qp.get('n')||16),FPS=+(qp.get('fps')||30);
 export const ASPECT=W/H;
