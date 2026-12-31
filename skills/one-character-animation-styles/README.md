@@ -29,8 +29,8 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 - `SKILL.md`: the shared rules, the three packs and how to run them, the code route and the reel layouts.
 - `SUBCLIP.md`: written by Subclip. Base image, restyles, clips and the style reel in one Subclip project.
 - `tonistelk/`: the raincoat playbook, unchanged.
-- `gobird/`: "One Samurai, Ten Styles", the PDF and its text, unchanged.
-- `tudor/`: "2D AI Animations that don't look like slop", the PDF and its text, unchanged.
+- `gobird/`: "One Samurai, Ten Styles", its text, unchanged. The PDF is in `examples/gobird/` (installed with `--with-examples`), recompressed with Ghostscript (300 dpi pictures, 2.8 MB instead of 9.1 MB) so it fits the installer. The original PDF is free at https://gobirdmasterclass.net/products/one-samurai-ten-styles-animation-guide.
+- `tudor/`: "2D AI Animations that don't look like slop", its text, unchanged. The PDF is in `examples/tudor/` (installed with `--with-examples`).
 - `references/`: the reel layouts and cut times, our HyperFrames style reel layer, and our code for three samurai styles.
 - `examples/`: our two tests made in Subclip, then each creator's full reel and every style on its own.
 
