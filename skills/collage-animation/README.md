@@ -44,8 +44,8 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 - `SKILL.md`: the rules of the look and how to run the kit.
 - `SUBCLIP.md`: written by Subclip. His pictures and voice through Subclip (GPT Image as he used it, or the cheaper Nano Banana 3 with his mask tool; ElevenLabs v4 voice Brian), then mix, check and export in Subclip.
-- `aygramm/paper-collage-film/`: his skill, unchanged.
-- `aygramm/Mona-Lisa-Paper-Collage-Workflow.pdf`: his workflow PDF, unchanged.
+- `aygramm/paper-collage-film/`: his skill, unchanged apart from two lines: the engine loads three.js 0.160.0 from the jsDelivr CDN instead of a 1.3 MB bundled copy, and `new.sh` finds his pictures in `examples/`.
+- `examples/aygramm/`: his workflow PDF (`Mona-Lisa-Paper-Collage-Workflow.pdf`), his `paper-collage-film/assets/` (the people, hats and hand pictures `new.sh` copies into each film) and his storyboard, unchanged (installed with `--with-examples`).
 - `examples/`: our own test film first ([how we made it](examples/test-molasses-prompt.txt)), then his film, the rip, the ending, his look reference and his storyboard.
 
 <!-- examples:start -->
