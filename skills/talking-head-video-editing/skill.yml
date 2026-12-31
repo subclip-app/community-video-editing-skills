@@ -5,6 +5,7 @@ summary: "Edit a talking head video into vertical shorts: pick the moments, cut 
 category: clipping
 tags: [talking-head, talking-head-video, shorts, reels, jump-cut, captions, silence-removal, claude-video-editing]
 cover: cover.svg
+preview: preview.mp4
 adaptedBySubclip: true
 license: MIT
 upstream: { repo: blotato/contentskills, author: Blotato, license: MIT, commit: "5ef364b07825e7f75f6c67888190677d9149180a", syncedAt: "2026-12-31" }
@@ -17,6 +18,8 @@ examples:
     caption: "2. Web apps ship fixes fast, 29 s: hard punch-ins on jump cuts, highlight, status and hour count templates. No AI model."
   - file: examples/people-trust-local-apps-contact-sheet.jpg
     caption: "3. One frame per second of short 1: the hook card, full face shots and graphic beats with captions under the chin."
-examplesCredit: "Two shorts cut from one 15 minute tutorial on our own channel (youtube.com/@prosamik, iOS vs Web Apps). Edited by Claude Opus 5.5 over MCP in Subclip for 0 credits. Captions: local Whisper. Graphics: Subclip motion templates. No sound effects. No image, video or audio model."
+  - file: examples/blotato-one-raw-take-edited-by-claude.mp4
+    caption: "4. By Blotato: one raw take, edited by Claude with their original ContentSkills pipeline (from the upstream README)."
+examplesCredit: "Shorts 1 and 2: cut from our own tutorial (youtube.com/@prosamik) by Claude Opus 5.5 in Subclip, 0 credits, local Whisper captions, Subclip motion templates, no AI model. Example 4 is by Blotato (MIT), from blotato/contentskills."
 examplesKind: test
 sourceVideo: { youtube: dnBHizki9Kw, title: "iOS vs Web Apps: Which Should You Build in 2026?", channel: "prosamik", license: "Our own video" }
