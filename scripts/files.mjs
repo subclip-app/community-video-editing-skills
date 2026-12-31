@@ -1,8 +1,12 @@
 import { readdir, lstat, realpath } from 'node:fs/promises';
 import { resolve, relative, sep } from 'node:path';
+// Files the OS writes by itself (Finder, Explorer). They are git-ignored, so listing one in files.json made the
+// installer fail with a 404 for the whole skill.
+const OS_JUNK = /^(\.DS_Store|Thumbs\.db|desktop\.ini|\._.*)$/u;
 export async function walk(root) {
   const files = [];
   for (const entry of (await readdir(root, { withFileTypes: true })).sort((a, b) => a.name.localeCompare(b.name, 'en'))) {
+    if (OS_JUNK.test(entry.name)) continue;
     const path = resolve(root, entry.name);
     if (entry.isSymbolicLink()) throw Error(`Symlinks are not allowed: ${path}`);
     if (entry.isDirectory()) files.push(...await walk(path));
