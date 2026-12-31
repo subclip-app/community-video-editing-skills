@@ -9,7 +9,7 @@ Keep one explicit `projectId` on every project call and make one edit call at a 
 - Python 3.10 or newer with numpy, Pillow, imageio-ffmpeg and Playwright (the Python package; its own browser download is not needed when Chrome or Edge is installed).
 - ffmpeg (imageio-ffmpeg brings one, or one on the PATH).
 - Google Chrome or Microsoft Edge that draws WebGL2. The engine's `common.py` was changed to find it without the original's `tools.json`; set `POPUP_BROWSER` to its path if it sits somewhere unusual.
-- No setup script, no accounts, no API keys. three.js 0.187.0 ships in `kit/engine/vendor/` under its own MIT licence.
+- No setup script, no accounts, no API keys. three.js 0.187.0 loads from the jsDelivr CDN (MIT licence in `kit/engine/vendor/`), so the renderer needs a network connection.
 - Disk: a render holds every frame as a PNG, about 5 to 7 GB. `make.py clean` deletes them once the creator is happy.
 
 Below, `PY` is that Python and every command runs from the book folder made by `new_book.py`.
