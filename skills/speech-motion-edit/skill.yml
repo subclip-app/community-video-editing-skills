@@ -7,7 +7,7 @@ tags: [speech-motion-edit, speech-video, kinetic-typography, kinetic-typography-
 cover: cover.jpg
 adaptedBySubclip: false
 license: Not stated
-upstream: { url: "https://www.instagram.com/p/DhZ4kyPTQWU/", author: "Siddhant Agrawal (@siddhantt.ai)", license: Not stated, note: "Free PDF guide shared with his reel (comment CLAUDE), Speech-Edit-Guide-by-siddhantt.ai.pdf on Google Drive. Copied unchanged into siddhantt/, the PDF and its text. His paid toolkit is linked only." }
+upstream: { url: "https://www.instagram.com/p/DhZ4kyPTQWU/", author: "Siddhant Agrawal (@siddhantt.ai)", license: Not stated, note: "Free PDF guide shared with his reel (comment CLAUDE), Speech-Edit-Guide-by-siddhantt.ai.pdf on Google Drive. Copied unchanged: the text in siddhantt/, the PDF in examples/siddhantt/. His paid toolkit is linked only." }
 addedAt: 2026-12-28
 verbatim: [siddhantt/]
 examples:
