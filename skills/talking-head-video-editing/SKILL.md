@@ -90,14 +90,18 @@ A talking head short that is only a face and captions looks unfinished. Somethin
    - Keep the voice: place a muted copy of the range (`place_source_range` with `muted: true`), run `remove_media_background` on the copy, and leave the original clip under it for its sound (opacity 0 for that beat). Put the cutout above the backdrop layer (`layerPlacement: "above-motion"`).
    - Check the key on a frame: the cutout must show no green. If it does, set the colour key with `update_media_effect` to the green the result really has, at a low similarity (about 0.12) so a light shirt stays solid.
    - Cutouts are cheap (well under 1 credit per clip); a still frame of the speaker cut out with the image remover works for an end card when no take fits.
-2. Big kinetic words. On the lines that matter, 1 or 2 words at a time, very large (120 to 200 px), bold, white or the accent colour with a dark outline. Put them above the head when there is room. On a tight camera box there is none: use about 90 px, one line, in the caption band below the chin, with those caption words hidden for that beat. One every 4 to 6 seconds.
+2. Big kinetic words. Hide the captions under them for the whole caption page (a hidden word keeps its page on screen, so hide its neighbours too), and re-check words at the edges of a hidden range.
+   Size and place: On the lines that matter, 1 or 2 words at a time, very large (120 to 200 px), bold, white or the accent colour with a dark outline. Put them above the head when there is room. On a tight camera box there is none: use about 90 px, one line, in the caption band below the chin, with those caption words hidden for that beat. One every 4 to 6 seconds.
 3. B-roll every 3 to 6 seconds, full frame or as a card over the speaker, each on the word it shows:
    - the creator's own screen recording from the source (an app, a site, the notes they show), cropped so it reads on a phone;
    - motion templates that act like B-roll: app icons, notifications, comment cards, social icons, charts, a desktop window (`list_motion_graphics_templates`, `view_motion_graphics_templates` first);
    - stock footage or pictures from `search_public_media` (free licences only; note the credit);
    - a screenshot of a site the creator names (`inspect_public_website`).
    Never invent a figure or a logo the creator did not mention.
-   - Take file ids from `list_editor_assets` (in a cloned project they differ from the ones `read_project_section` shows), and set a zIndex on every B-roll item so it lands above the speaker clip; check it on a frame.
+   - File ids can change while you work (after imports, in a cloned project): read the id from the clip itself (`read_project_section` with fields `["fileId"]`) right before each `place_source_range` or `place_editor_asset`. Set a zIndex on every B-roll item so it lands above the speaker clip; check it on a frame.
+   - The creator's own notes or screen as full-frame B-roll: `fitMode: "contain"`, crop away the browser bar and desktop, size and position in canvas widths, a slow pan across a few whole lines at 48 px or more. Hide the speaker clip under it and check one frame: only one copy of the text may show.
+   - `split_timeline_item` copies every keyframe to both halves, and position or size keyframes override `update_media_item` framing: after a split, overwrite them at the same times with `add_media_keyframe`.
+   - A camera box that moves or resizes inside a range needs its own crop per piece; check the frames around the change.
    - 16:9 device and app templates take 2 s or more to reach their content and crop badly in 9:16: use them only for their first strong moment (an icon pop) or pick a 9:16 friendly template.
 4. Motion graphics carry the idea being explained: a number, a comparison, a list, a status. Same rules as before: the creator's own words, about one every 6 to 10 seconds, never two of the same template in a row.
 5. Size: graphic text at least 64 to 80 px tall, filling about 85% of the width; keep a template layer's own size at 1280x720 and scale the layer box (a 9:16 layer size can garble letters). Keep the face visible and big: a face card is at least 86% of the width, never a small card on an empty background.
@@ -110,7 +114,7 @@ A talking head short that is only a face and captions looks unfinished. Somethin
 8. Sound effects are part of the edit, and they must sound good:
    - Use short one-shots only (under 1 s): a soft whoosh on a layout change or B-roll entry, a pop or click when a word or card appears, a few typewriter ticks under typed text, one riser into the end card. `search_public_audio` with source `sfx` first (Whoosh, Riser short, Typing), then `freesound`; CC0 or CC BY only, and name the source of each effect in the report.
    - Trim every effect so its peak lands exactly on the frame it belongs to. Long swells sound cheap: cut them to the hit.
-   - Level: set it by measurement, not by a volume number: each effect's peak 10 to 14 dB under the voice's peak (library files peak near 0 dBFS, so this is often a volume around 0.3 to 0.4). The voice always wins.
+   - Level: set it by measurement (the `peakDb` that `get_audio_analysis` reports for each effect), not by a volume number: each effect's peak 10 to 14 dB under the voice's peak (library files peak near 0 dBFS, so this is often a volume around 0.3 to 0.4). The voice always wins.
    - Spacing: at most one effect every 1.5 seconds, and not on every cut. Vary the sounds; never the same whoosh ten times.
    - Check with `get_audio_analysis` (sfx, cutSync and issues) and list each effect with its time in the report so the creator can listen to those spots.
 9. Loudness: one uniform gain on the voice; `export_video`'s loudness mastering brings the mix to about -14 LUFS, true peak under -1 dBTP. Measure the exported file.
