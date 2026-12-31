@@ -1211,7 +1211,7 @@
         "url": "https://heatfreesauce1.pages.dev",
         "author": "HEAT (@Heatscales)",
         "license": "Permission with credit",
-        "note": "Three free kits copied unchanged into kit/ (each page ends with: 2026 HEAT, FREE TO SHARE): heatugckit2-0.pages.dev, heatfreekit.pages.dev with its PDF and images, heatfreesauce1.pages.dev. Post: https://x.com/Heatscales/status/2129078536250024196"
+        "note": "Three free kits copied unchanged into kit/ (each page ends with: 2026 HEAT, FREE TO SHARE): heatugckit2-0.pages.dev, heatfreekit.pages.dev with its images (its PDF is in examples/kit/), heatfreesauce1.pages.dev. Post: https://x.com/Heatscales/status/2129078536250024196"
       },
       "addedAt": "2026-12-20",
       "updatedAt": "2026-12-20",
@@ -1594,7 +1594,7 @@
         "url": "https://www.instagram.com/p/DhND1kpkWpT/",
         "author": "Andy Han (@andyhan.ai)",
         "license": "Not stated",
-        "note": "Free guide AI Anime Styles (PDF) shared with the post. Copied unchanged into andyhan/, the PDF and its extracted text."
+        "note": "Free guide AI Anime Styles (PDF) shared with the post. Copied unchanged: the extracted text in andyhan/, the PDF in examples/andyhan/."
       },
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-24",
@@ -6322,7 +6322,7 @@
         "url": "https://www.instagram.com/reels/DhKxel4ylwi/",
         "author": "Tonistelk (@tonistelk), GoBird Masterclass (@gobirdmasterclass), Morari Tudor (@tudormorari.ai)",
         "license": "Not stated",
-        "note": "Three free guides copied unchanged: Tonistelk's raincoat playbook (sent by DM, in tonistelk/), GoBird Masterclass's One Samurai, Ten Styles PDF (in gobird/, from https://www.instagram.com/p/Dg-15tNozZD/) and Morari Tudor's 2D AI animation styles PDF (in tudor/, from https://www.instagram.com/p/Dg0U8RfnWE7/)."
+        "note": "Three free guides copied unchanged: Tonistelk's raincoat playbook (DM, in tonistelk/), GoBird Masterclass's One Samurai, Ten Styles (text in gobird/, PDF in examples/gobird/ recompressed from 9.1 to 2.8 MB, original at gobirdmasterclass.net) and Morari Tudor's 2D AI animation styles (text in tudor/, PDF in examples/tudor/)."
       },
       "addedAt": "2026-12-28",
       "updatedAt": "2026-12-28",
@@ -7954,7 +7954,7 @@
         "url": "https://www.instagram.com/reels/DhPe7qlxyEE/",
         "author": "Andy Han (@andyhan.ai) and Simone Ferretti (@sferro21)",
         "license": "Not stated",
-        "note": "Free guides shared with their reels: Andy Han's 6 Camera Moves and 12 Camera Moves (reels DhPe7qlxyEE and DhWCNiXRO2Y), copied unchanged into andyhan/; Simone Ferretti's 10 Epic Camera Moves (reel DhQq6zvs2JE), copied unchanged into sferro21/."
+        "note": "Free guides shared with their reels: Andy Han's 6 Camera Moves and 12 Camera Moves (reels DhPe7qlxyEE and DhWCNiXRO2Y), copied unchanged into andyhan/ (PDFs in examples/andyhan/); Simone Ferretti's 10 Epic Camera Moves (reel DhQq6zvs2JE), copied unchanged into sferro21/ (PDF in examples/sferro21/)."
       },
       "addedAt": "2026-12-24",
       "updatedAt": "2026-12-28",
@@ -8226,7 +8226,7 @@
         "url": "https://www.instagram.com/p/DhZ4kyPTQWU/",
         "author": "Siddhant Agrawal (@siddhantt.ai)",
         "license": "Not stated",
-        "note": "Free PDF guide shared with his reel (comment CLAUDE), Speech-Edit-Guide-by-siddhantt.ai.pdf on Google Drive. Copied unchanged into siddhantt/, the PDF and its text. His paid toolkit is linked only."
+        "note": "Free PDF guide shared with his reel (comment CLAUDE), Speech-Edit-Guide-by-siddhantt.ai.pdf on Google Drive. Copied unchanged: the text in siddhantt/, the PDF in examples/siddhantt/. His paid toolkit is linked only."
       },
       "addedAt": "2026-12-28",
       "updatedAt": "2026-12-28",
