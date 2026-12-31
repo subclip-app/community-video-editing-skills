@@ -39,8 +39,9 @@ Links only. Their videos are not hosted here, except seven short credited creato
 
 ## Files
 
-- `kit/`: HEAT's three kits as markdown, unchanged, his PDF guide and the 6 images from his pages (GOODS and CAIA product sheets, a character consistency sheet, three framing examples).
+- `kit/`: HEAT's three kits as markdown, unchanged, and the 6 images from his pages (GOODS and CAIA product sheets, a character consistency sheet, three framing examples).
 - `SKILL.md`, `SUBCLIP.md`, `README.md`, `skill.yml`: ours. SKILL.md only points to his files.
+- `examples/kit/`: his PDF guide, unchanged (installed with `--with-examples`).
 - `examples/`: our test video, its contact sheet and its two sheets, our Muse Video 2 run with its character sheet, plus seven credited creator clips and Sam's two character sheets.
 
 <!-- examples:start -->
