@@ -8,7 +8,7 @@ Original guide by <a href="https://www.instagram.com/andyhan.ai/" rel="nofollow"
 
 AI anime does not have to look like AI anime. The trick in this guide is to describe how a frame is drawn (line, shadow, color and movement) instead of writing "anime style". It covers eight different anime art styles, from a worn 90s retro anime cel look to sakuga fights, a shoujo romance, chibi comedy and an anime opening cut on the beat. Each style comes with a full shot-by-shot prompt and a short style prompt you can reuse.
 
-This is Andy Han's free guide "AI Anime Styles, the 8 full prompts", copied unchanged into [andyhan/](andyhan/) (the PDF and its text). The examples below start with our own Chibi test made in Subclip ([prompt](examples/test-chibi-prompt.txt)), then the clips from his post, one per style.
+This is Andy Han's free guide "AI Anime Styles, the 8 full prompts", copied unchanged into [andyhan/](andyhan/) (its text) and [examples/andyhan/](examples/andyhan/) (the PDF). The examples below start with our own Chibi test made in Subclip ([prompt](examples/test-chibi-prompt.txt)), then the clips from his post, one per style.
 
 ## The 8 anime styles
 
@@ -35,7 +35,7 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 - `SKILL.md`: the rule, the eight styles with their settings, and how to run them.
 - `SUBCLIP.md`: written by Subclip. How to carry the Anime Studio settings into the prompt and make each style in Subclip.
-- `andyhan/`: his guide, unchanged: the PDF and its text with all eight full prompts and style prompts.
+- `andyhan/`: his guide, unchanged: its text with all eight full prompts and style prompts. The PDF is in `examples/andyhan/` (installed with `--with-examples`).
 - `examples/`: our Chibi test and its prompt, then the clip of each style from his post, and his cover.
 
 <!-- examples:start -->
