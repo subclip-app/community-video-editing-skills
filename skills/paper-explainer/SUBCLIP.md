@@ -18,9 +18,9 @@ Written by Subclip, not by Ryan Simpson. His kit in [ryanprompts/](ryanprompts/)
 
 ## Run his whole film as a layer
 
-1. `create_project` with a vertical canvas, then import every file his `index.html` uses with `import_external_media` (`addToTimeline: false`): the pictures in `assets/img/` and `assets/v/tv.mp4`. Subclip takes PNG, JPEG and WebP, not SVG: turn `claude.svg` into a PNG first.
+1. `create_project` with a vertical canvas, then import every file his `index.html` uses with `import_external_media` (`addToTimeline: false`): the pictures in `assets/img/` and `assets/v/tv.mp4` (his finished TV clip ships in `examples/ryanprompts/assets/v/tv.mp4`, installed with `--with-examples`; import it from there, or run `tools/tvclip.sh` to make it again). Subclip takes PNG, JPEG and WebP, not SVG: turn `claude.svg` into a PNG first.
 2. `list_editor_assets` and replace each path that starts with `assets/` in a copy of `index.html` with the URL Subclip returns, including the TV mask in the CSS.
-3. Fonts: a layer cannot read `assets/fonts/`. Load Inter Tight from a public font URL (it is SIL OFL) or use a system font. The two commercial fonts are not in his kit; Courier New and a script font stand in, as his CSS already says.
+3. Fonts: a layer cannot read `assets/fonts/` (the Inter Tight file ships in `examples/ryanprompts/assets/fonts/`; his CSS already falls back to Inter Tight on the jsDelivr CDN). Load Inter Tight from a public font URL (it is SIL OFL) or use a system font. The two commercial fonts are not in his kit; Courier New and a script font stand in, as his CSS already says.
 4. `add_runtime_layer` with `kind: "hyperframes"`, the full 1080x1920 frame and his duration (23.6236 s). Then `get_timeline_contact_sheet` across the film.
 
 Known issue (2026-12-28): Subclip's script check refused his film as it is. It reads the prompt bar text in `film.js`, "Fly up to the top.", as access to the host page. We reported it. Until it is fixed, word that one line differently in your own copy, or render his film with his own HyperFrames setup.
