@@ -5,7 +5,7 @@ description: Eight anime styles for AI video by Andy Han, each with a full shot-
 
 # Anime styles for AI video
 
-Andy Han's free guide "AI Anime Styles, the 8 full prompts", copied unchanged in [andyhan/](andyhan/): the original PDF and its text.
+Andy Han's free guide "AI Anime Styles, the 8 full prompts", copied unchanged: its text in [andyhan/](andyhan/) and the original PDF in [examples/andyhan/](examples/andyhan/AI-Anime-Styles-Prompts.pdf).
 
 ## The one rule
 
