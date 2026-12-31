@@ -8,7 +8,7 @@ cover: cover.jpg
 preview: preview.mp4
 adaptedBySubclip: false
 license: Not stated
-upstream: { url: "https://www.instagram.com/reels/DhKxel4ylwi/", author: "Tonistelk (@tonistelk), GoBird Masterclass (@gobirdmasterclass), Morari Tudor (@tudormorari.ai)", license: Not stated, note: "Three free guides copied unchanged: Tonistelk's raincoat playbook (sent by DM, in tonistelk/), GoBird Masterclass's One Samurai, Ten Styles PDF (in gobird/, from https://www.instagram.com/p/Dg-15tNozZD/) and Morari Tudor's 2D AI animation styles PDF (in tudor/, from https://www.instagram.com/p/Dg0U8RfnWE7/)." }
+upstream: { url: "https://www.instagram.com/reels/DhKxel4ylwi/", author: "Tonistelk (@tonistelk), GoBird Masterclass (@gobirdmasterclass), Morari Tudor (@tudormorari.ai)", license: Not stated, note: "Three free guides copied unchanged: Tonistelk's raincoat playbook (DM, in tonistelk/), GoBird Masterclass's One Samurai, Ten Styles (text in gobird/, PDF in examples/gobird/ recompressed from 9.1 to 2.8 MB, original at gobirdmasterclass.net) and Morari Tudor's 2D AI animation styles (text in tudor/, PDF in examples/tudor/)." }
 addedAt: 2026-12-28
 verbatim: [tonistelk/, gobird/, tudor/]
 examples:
