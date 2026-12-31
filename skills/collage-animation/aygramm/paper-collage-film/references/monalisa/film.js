@@ -1,4 +1,4 @@
-import * as T from './three.module.js';
+import * as T from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 const W=1920,H=1080,PW=2.148,PH=3.2,N=+(new URLSearchParams(location.search).get('n')||16);
 const R=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true,powerPreference:'high-performance'});
 R.setSize(W,H);R.setPixelRatio(1);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.outputColorSpace=T.SRGBColorSpace;document.body.appendChild(R.domElement);
