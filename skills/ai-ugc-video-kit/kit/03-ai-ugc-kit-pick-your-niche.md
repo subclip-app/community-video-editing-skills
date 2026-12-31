@@ -1,6 +1,6 @@
 # AI UGC kit: pick your niche
 
-> Copied unchanged from https://heatfreesauce1.pages.dev by HEAT (@Heatscales) on 2026-12-20. Page notice: "© 2026 HEAT / FREE TO SHARE". Creator post: https://x.com/Heatscales/status/2134233644680036516. The page images are in [images/](images/), its PDF guide is [Free_AI_UGC_Guide_Complete.pdf](Free_AI_UGC_Guide_Complete.pdf) (the same file as the Flow + Veo kit) and its tutorial link is AutoDS's YouTube video https://youtu.be/TNk-M_77vSE (link only). Only the page's buttons (unlock, copy, copy all, share) are left out; every text and prompt is as on the page.
+> Copied unchanged from https://heatfreesauce1.pages.dev by HEAT (@Heatscales) on 2026-12-20. Page notice: "© 2026 HEAT / FREE TO SHARE". Creator post: https://x.com/Heatscales/status/2134233644680036516. The page images are in [images/](images/), its PDF guide is [Free_AI_UGC_Guide_Complete.pdf](../examples/kit/Free_AI_UGC_Guide_Complete.pdf) (the same file as the Flow + Veo kit) and its tutorial link is AutoDS's YouTube video https://youtu.be/TNk-M_77vSE (link only). Only the page's buttons (unlock, copy, copy all, share) are left out; every text and prompt is as on the page.
 
 HEAT
 @Heatscales
@@ -27,7 +27,7 @@ Watch the original YouTube tutorial. Free access, model availability and credit 
 
 The full guide, ready to save and print.
 
-[Free_AI_UGC_Guide_Complete.pdf](Free_AI_UGC_Guide_Complete.pdf)
+[Free_AI_UGC_Guide_Complete.pdf](../examples/kit/Free_AI_UGC_Guide_Complete.pdf)
 
 Sections: Start, Niches, Hands-only, Hooks, Realism, Fixes, Posting, Rules
 ## Start here: one method for every niche
