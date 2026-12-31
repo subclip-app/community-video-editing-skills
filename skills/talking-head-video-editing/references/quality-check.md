@@ -17,6 +17,10 @@ Run it on every short before calling it done. Look at `get_timeline_contact_shee
 | Format | FAIL | Not 9:16, under 3 s, over 3 min | `set_canvas_properties`, trim |
 | Audio | FAIL / WARN | Silence before the first word, a pause over 1.5 s, loudness more than 4 LU from -14 LUFS, true peak above -0.5 dBFS | Trim the head, cut the pause, `normalize_audio_loudness` |
 | Picture | WARN | Black frames, or nothing moves for 2 s or more | A punch-in, a layout change or a graphic |
+| Graphics | FAIL / WARN | Graphic text under 48 px or the face shrunk under half the width to make room (FAIL); an explainer short over 20 s with no motion graphic, or a graphic cut off or showing a figure nobody said (WARN) | A template from `list_motion_graphics_templates` on the beat, fill its keys with the spoken words |
+| Sound effects | WARN | Effects the creator did not ask for, or one louder than the voice | Remove them; sound effects are off by default |
+
+Subclip's own checkers can disagree with this table: `check_cuts_and_zooms` flags hard punch-ins on jump cuts (intended here) and cut-mid-word from Whisper spans; `check_text_layout` flags captions near its neck margin. Judge those on frames and name them in the report.
 
 PASS means no FAIL (warnings allowed, and named in the report). After 5 rounds without a pass, stop and explain the trade off to the creator.
 
