@@ -5,7 +5,7 @@ description: Speech motion edit by Siddhant Agrawal (@siddhantt.ai). Turns 25 to
 
 # Speech motion edit
 
-Siddhant Agrawal's free guide, copied unchanged in [siddhantt/](siddhantt/): the PDF and its text. It has six style rules, five examples of how a line became a picture, four copy-paste prompts and a troubleshooting list.
+Siddhant Agrawal's free guide, copied unchanged: its text in [siddhantt/](siddhantt/) and the PDF in [examples/siddhantt/](examples/siddhantt/Speech-Edit-Guide-by-siddhantt.ai.pdf). It has six style rules, five examples of how a line became a picture, four copy-paste prompts and a troubleshooting list.
 
 ## The six rules
 
