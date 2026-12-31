@@ -7,8 +7,8 @@ description: Paper collage animation by Ayomide Adeji (@Aygramm_). Makes a 40 to
 
 Ayomide Adeji's free paper collage kit, copied unchanged in [aygramm/](aygramm/):
 
-- [aygramm/paper-collage-film/](aygramm/paper-collage-film/): his Claude skill. Its [SKILL.md](aygramm/paper-collage-film/SKILL.md) is the method, `template/` is the three.js paper engine and the Python piece tools, `assets/` holds 19 newsprint people seen from behind, hats and a hand, and `references/monalisa/` holds the full Mona Lisa film code, script, storyboard and picture prompts.
-- [aygramm/Mona-Lisa-Paper-Collage-Workflow.pdf](aygramm/Mona-Lisa-Paper-Collage-Workflow.pdf): his workflow PDF with the tool list, all 10 shots with their lines, the 12 picture prompts, the two-part build prompt and the "make it yours" prompt.
+- [aygramm/paper-collage-film/](aygramm/paper-collage-film/): his Claude skill. Its [SKILL.md](aygramm/paper-collage-film/SKILL.md) is the method, `template/` is the three.js paper engine and the Python piece tools, `references/monalisa/` holds the full Mona Lisa film code, script and picture prompts. His `assets/` (19 newsprint people seen from behind, hats and a hand) and his storyboard are in [examples/aygramm/paper-collage-film/](examples/aygramm/paper-collage-film/): install with `--with-examples`, `new.sh` copies those pictures into each film. three.js 0.160.0 loads from the jsDelivr CDN, so rendering needs a network connection.
+- [examples/aygramm/Mona-Lisa-Paper-Collage-Workflow.pdf](examples/aygramm/Mona-Lisa-Paper-Collage-Workflow.pdf): his workflow PDF with the tool list, all 10 shots with their lines, the 12 picture prompts, the two-part build prompt and the "make it yours" prompt.
 
 For flat 2D paper instead (pictures cut out as stickers, torn paper sheets that wipe between scenes, a HyperFrames film that runs as a Subclip layer), use [paper-explainer](../paper-explainer/).
 
