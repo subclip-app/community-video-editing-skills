@@ -8585,7 +8585,7 @@
       "slug": "talking-head-video-editing",
       "name": "Talking head video editing",
       "seoTitle": "Talking Head Video Editing Skill: Turn Raw Clips Into Shorts With Clean Cuts, Punch-Ins and Face-Safe Captions",
-      "summary": "Edit a talking head video into vertical shorts: pick the moments, cut by the sound, punch in on cuts, captions off the face, then a pass or fail check.",
+      "summary": "Edit a talking head video into vertical shorts: cut by the sound, captions off the face, cutouts, B-roll, music and sound effects, then a pass or fail check.",
       "category": "clipping",
       "tags": [
         "talking-head",
@@ -8631,17 +8631,22 @@
           "caption": "2. Web apps ship fixes fast, 32 s: cutouts, stock and screen B-roll, a deploy card, big words, a follow end card, music and sfx."
         },
         {
+          "path": "skills/talking-head-video-editing/examples/app-ranks-decay-seo-compounds.mp4",
+          "kind": "video",
+          "caption": "3. App ranks decay, SEO compounds, 40 s: cutouts, his own notes as B-roll, an app grid, a growth chart, music and sfx."
+        },
+        {
           "path": "skills/talking-head-video-editing/examples/people-trust-local-apps-contact-sheet.jpg",
           "kind": "image",
-          "caption": "3. One frame per second of short 1: something new on screen every one to two seconds."
+          "caption": "4. One frame per second of short 1: something new on screen every one to two seconds."
         },
         {
           "path": "skills/talking-head-video-editing/examples/blotato-one-raw-take-edited-by-claude.mp4",
           "kind": "video",
-          "caption": "4. By Blotato: one raw take edited by Claude. Its storyboard, edit list and word timings are in blotato/examples/talking-head."
+          "caption": "5. By Blotato: one raw take edited by Claude. Its storyboard, edit list and word timings are in blotato/examples/talking-head."
         }
       ],
-      "examplesCredit": "Shorts 1 and 2: cut from our own tutorial (youtube.com/@prosamik) by Claude Opus 5.5 in Subclip for about 2 credits each (cutouts). Music: our own AI library. Stock: Pexels, Pixabay. Example 4 is by Blotato (MIT).",
+      "examplesCredit": "Shorts 1 to 3: cut from our own tutorial (youtube.com/@prosamik) by Claude Opus 5.5 in Subclip for about 2 credits each (cutouts). Music: our own AI library. Stock: Pexels, Pixabay. Example 5 is by Blotato (MIT).",
       "examplesKind": "test",
       "sourceVideo": {
         "youtube": "dnBHizki9Kw",
