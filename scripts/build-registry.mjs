@@ -142,6 +142,8 @@ export async function skillFileIndex(folder, metadata) {
     const bytes = await readFile(path);
     const entry = [rel, bytes.length, createHash('sha256').update(bytes).digest('hex')];
     if (/^(?:examples|media)\//u.test(rel)) { examples.push(entry); continue; }
+    // The installer refuses core files over 1 MB (packages/cli LIMITS.maxFileBytes): big pictures belong in examples/ or media/.
+    assert(bytes.length <= 1_000_000, `${rel} is ${(bytes.length / 1e6).toFixed(1)} MB; core files must be 1 MB or less (move it under examples/ or media/)`);
     core.push(entry);
     if (BINARY.test(rel) || bytes.includes(0)) skipped++; else scanned.push({ path: rel, text: bytes.toString('utf8') });
   }
