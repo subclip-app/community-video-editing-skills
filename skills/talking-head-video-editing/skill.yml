@@ -21,7 +21,7 @@ examples:
   - file: examples/people-trust-local-apps-contact-sheet.jpg
     caption: "4. One frame per second of short 1: something new on screen every one to two seconds."
   - file: examples/blotato-one-raw-take-edited-by-claude.mp4
-    caption: "5. By Blotato: one raw take edited by Claude. Its storyboard, edit list and word timings are in blotato/examples/talking-head."
+    caption: "5. By Blotato: one raw take edited by Claude. Storyboard, edit list and timings: examples/blotato-talking-head."
 examplesCredit: "Shorts 1 to 3: cut from our own tutorial (youtube.com/@prosamik) by Claude Opus 5.5 in Subclip for about 2 credits each (cutouts). Music: our own AI library. Stock: Pexels, Pixabay. Example 5 is by Blotato (MIT)."
 examplesKind: test
 sourceVideo: { youtube: dnBHizki9Kw, title: "iOS vs Web Apps: Which Should You Build in 2026?", channel: "prosamik", license: "Our own video" }
