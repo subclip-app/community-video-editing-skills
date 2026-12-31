@@ -68,7 +68,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>127 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
+<p align="center"><b>128 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -1093,6 +1093,15 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Clip YouTube, Twitch or Kick streams into 9:16 shorts with facecam layouts, GTA Neon style captions and an opening heading on each clip.</sub><br>
 <sub>Adapted from <a href="https://github.com/iamajmeena/neonclipping">iamajmeena/neonclipping</a> &nbsp;|&nbsp; AGPL-3.0 &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/neonclipping">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/talking-head-video-editing"><img src="skills/talking-head-video-editing/cover.svg" alt="Talking head video editing preview" width="100%"></a><br>
+<h4><a href="skills/talking-head-video-editing">Talking head video editing</a></h4>
+<sub>Edit a talking head video into vertical shorts: pick the moments, cut by the sound, punch in on cuts, captions off the face, then a pass or fail check.</sub><br>
+<sub>Adapted from <a href="https://github.com/blotato/contentskills">blotato/contentskills</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/talking-head-video-editing">View on subclip.app</a></sub>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 
