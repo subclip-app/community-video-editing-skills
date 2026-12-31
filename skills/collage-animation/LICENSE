@@ -5,7 +5,7 @@ and shared for free with his post https://x.com/Aygramm_/status/2135491929932702
 page https://claude.ai/artifact/6xh6WERKQCm5hH6tWtPGe8:
 
 - aygramm/paper-collage-film/: his Claude skill, from paper-collage-film.zip, unzipped and unchanged.
-- aygramm/Mona-Lisa-Paper-Collage-Workflow.pdf: his workflow PDF, unchanged.
+- examples/aygramm/Mona-Lisa-Paper-Collage-Workflow.pdf: his workflow PDF, unchanged.
 
 The creator did not attach a license file. His own README says: "Use it for your own films, paid
 work included. Please don't resell the skill itself." They are copied here unchanged, with credit
@@ -14,8 +14,8 @@ creator. The clips and images in examples/ whose names start with aygramm- are h
 the creator and want them changed or removed, open an issue at
 https://github.com/subclip-app/community-video-editing-skills/issues and we will act on it.
 
-Inside his kit, three.js (aygramm/paper-collage-film/template/web/three.module.js) is under its own
-MIT licence, and people A to G are cut from Agence Rol press photos of Paris, August 1911, public
+His kit loads three.js 0.160.0 (https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js,
+the same file he bundled) under its own MIT licence, and people A to G are cut from Agence Rol press photos of Paris, August 1911, public
 domain, as his README says.
 
 The files Subclip wrote around them (SKILL.md, SUBCLIP.md, README.md, cover.svg) are MIT.
