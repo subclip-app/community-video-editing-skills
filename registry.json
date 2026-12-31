@@ -8606,6 +8606,7 @@
         "talking-head-video-editing"
       ],
       "cover": "skills/talking-head-video-editing/cover.svg",
+      "preview": "skills/talking-head-video-editing/preview.mp4",
       "adaptedBySubclip": true,
       "license": "MIT",
       "upstream": {
@@ -8633,9 +8634,14 @@
           "path": "skills/talking-head-video-editing/examples/people-trust-local-apps-contact-sheet.jpg",
           "kind": "image",
           "caption": "3. One frame per second of short 1: the hook card, full face shots and graphic beats with captions under the chin."
+        },
+        {
+          "path": "skills/talking-head-video-editing/examples/blotato-one-raw-take-edited-by-claude.mp4",
+          "kind": "video",
+          "caption": "4. By Blotato: one raw take, edited by Claude with their original ContentSkills pipeline (from the upstream README)."
         }
       ],
-      "examplesCredit": "Two shorts cut from one 15 minute tutorial on our own channel (youtube.com/@prosamik, iOS vs Web Apps). Edited by Claude Opus 5.5 over MCP in Subclip for 0 credits. Captions: local Whisper. Graphics: Subclip motion templates. No sound effects. No image, video or audio model.",
+      "examplesCredit": "Shorts 1 and 2: cut from our own tutorial (youtube.com/@prosamik) by Claude Opus 5.5 in Subclip, 0 credits, local Whisper captions, Subclip motion templates, no AI model. Example 4 is by Blotato (MIT), from blotato/contentskills.",
       "examplesKind": "test",
       "sourceVideo": {
         "youtube": "dnBHizki9Kw",
