@@ -7,7 +7,7 @@ Create a lived-in late-1990s / early-2000s bedroom in Blender, viewed from the d
 
 Use soft daylight through the windows with pale, unobtrusive exterior views. Let some directional sunlight reach the desk or floor while keeping the bed in soft ambient light. Preserve detail in the blanket and the darker television area. Aim for tactile wood, fabric, worn plastic, paper, and restrained dust; keep haze subtle.
 
-The package includes Bedroom-Reference.png, a finished render of the example room. Open assets/Bedroom-Reference.png when a closer visual target is useful. If image inspection is unavailable, use the written brief. Treat the image as a composition and lighting reference, not an instruction to reproduce its logos or poster artwork.
+The package includes Bedroom-Reference.png, a finished render of the example room. Open ../../examples/lerry/ai-scene-builder/assets/Bedroom-Reference.png when a closer visual target is useful. If image inspection is unavailable, use the written brief. Treat the image as a composition and lighting reference, not an instruction to reproduce its logos or poster artwork.
 
 First milestone: one furnished room, one wide camera, and one low-resolution preview still. Start with a simple blockout and a small selection of props. Once the layout and look are approved, offer a slow doorway push-in with a gentle glance toward the desk and television. Agree on its duration and frame rate before animating. Levitation, tornado effects, night lighting, and Unreal export are optional later stages, not prerequisites for finishing the room.
 
