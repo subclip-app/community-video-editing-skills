@@ -43,7 +43,7 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 - `SKILL.md`: the look and how to run the kit.
 - `SUBCLIP.md`: written by Subclip. Each of his tools mapped to a Subclip tool, how to run his film as a layer, and how to make a new scene.
-- `ryanprompts/`: his kit, unchanged.
+- `ryanprompts/`: his kit, unchanged apart from three things that keep the npx install under its size limits: his finished 7 MB TV clip `assets/v/tv.mp4` and the Inter Tight font `assets/fonts/InterTight-Variable.ttf` are in `examples/ryanprompts/assets/` (installed with `--with-examples`), and the CSS falls back to Inter Tight from the jsDelivr CDN when the font file is not there. Copy the TV clip back to `ryanprompts/assets/v/` or run `tools/tvclip.sh` to make it again before rendering his film.
 - `OFL-InterTight.txt`: the font licence for Inter Tight in his kit.
 - `examples/`: our test scene first, then his full reel and each of its seven beats.
 
