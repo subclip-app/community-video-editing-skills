@@ -1098,7 +1098,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <td width="50%" valign="top">
 <a href="skills/talking-head-video-editing"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/talking-head-video-editing.gif?v=2" alt="Talking head video editing preview" width="100%"></a><br>
 <h4><a href="skills/talking-head-video-editing">Talking head video editing</a></h4>
-<sub>Edit a talking head video into vertical shorts: pick the moments, cut by the sound, punch in on cuts, captions off the face, then a pass or fail check.</sub><br>
+<sub>Edit a talking head video into vertical shorts: cut by the sound, captions off the face, cutouts, B-roll, music and sound effects, then a pass or fail check.</sub><br>
 <sub>Adapted from <a href="https://github.com/blotato/contentskills">blotato/contentskills</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/talking-head-video-editing">View on subclip.app</a></sub>
 </td>
 <td width="50%"></td>
