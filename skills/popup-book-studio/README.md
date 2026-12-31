@@ -34,7 +34,7 @@ Any subject with 5 to 8 places or things, or "you pick".
 - **X cut:** Subclip has no 7:8 canvas, so the engine's own 1008x1152 file is the X cut.
 - The original SKILL.md is kept as references/original-skill.md so the folder has one SKILL.md.
 
-**Install note:** `kit/engine/vendor/three.core.js` is about 1.5 MB. Subclip's in-app skill install leaves out files over 1 MB, so take the kit from this folder on GitHub (or the npx installer) when you want to render.
+**Install note:** the kit loads three.js 0.187.0 from the jsDelivr CDN (the same files it used to bundle), so rendering needs a network connection.
 
 ## Our example
 
