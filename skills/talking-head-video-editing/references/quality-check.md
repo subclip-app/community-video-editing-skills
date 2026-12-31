@@ -18,9 +18,11 @@ Run it on every short before calling it done. Look at `get_timeline_contact_shee
 | Audio | FAIL / WARN | Silence before the first word, a pause over 1.5 s, loudness more than 4 LU from -14 LUFS, true peak above -0.5 dBFS | Trim the head, cut the pause, `normalize_audio_loudness` |
 | Picture | WARN | Black frames, or nothing moves for 2 s or more | A punch-in, a layout change or a graphic |
 | Graphics | FAIL / WARN | Graphic text under 48 px or the face shrunk under half the width to make room (FAIL); an explainer short over 20 s with no motion graphic, or a graphic cut off or showing a figure nobody said (WARN) | A template from `list_motion_graphics_templates` on the beat, fill its keys with the spoken words |
-| Sound effects | WARN | Effects the creator did not ask for, or one louder than the voice | Remove them; sound effects are off by default |
+| Sound effects | FAIL / WARN | An effect louder than the voice or a long swell not trimmed to its hit (FAIL); no effects at all, the same sound repeated, or two within 1.5 s (WARN) | Trim to the hit, lower to 8 to 12 dB under the voice, vary and space them |
+| Music | WARN | No bed, or the bed masks the voice (gapDb under 18) | `duck_audio_under_speech`, lower the bed |
+| Static picture | WARN | Nothing changes on screen for more than 2 s, or no B-roll in a short over 20 s | A punch-in, B-roll insert, cutout scene or big word |
 
-Subclip's own checkers can disagree with this table: `check_cuts_and_zooms` flags hard punch-ins on jump cuts (intended here) and cut-mid-word from Whisper spans; `check_text_layout` flags captions near its neck margin. Judge those on frames and name them in the report.
+Subclip's own checkers can disagree with this table: on a screen recording source `check_text_layout` reports `double-captions` because it reads the screen's text as burned-in captions, and it counts full-frame backdrop words behind a cutout as text collisions; confirm both on frames. `check_cuts_and_zooms` flags hard punch-ins on jump cuts (intended here) and cut-mid-word from Whisper spans; `check_text_layout` flags captions near its neck margin. Judge those on frames and name them in the report.
 
 PASS means no FAIL (warnings allowed, and named in the report). After 5 rounds without a pass, stop and explain the trade off to the creator.
 
