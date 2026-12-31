@@ -22,5 +22,5 @@ SOFTWARE.
 
 ---
 
-three.js (popup-book-studio/engine/vendor/three.module.js and three.core.js, version 0.187.0) is included
-unchanged under its own MIT licence: see popup-book-studio/engine/vendor/THREE_LICENSE.txt.
+three.js (version 0.187.0, three.module.js and three.core.js) is loaded unchanged from the jsDelivr CDN
+under its own MIT licence: see references/kit/engine/vendor/THREE_LICENSE.txt.
