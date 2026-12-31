@@ -1,6 +1,6 @@
 # Free AI UGC Kit (Google Flow + Veo 3.1)
 
-> Copied unchanged from https://heatfreekit.pages.dev/ by HEAT (@Heatscales) on 2026-12-20. Page notice: "© 2026 HEAT / FREE TO SHARE". The page images are in [images/](images/) and the PDF guide it offers is [Free_AI_UGC_Guide_Complete.pdf](Free_AI_UGC_Guide_Complete.pdf). The tutorial it is based on is AutoDS's YouTube video https://youtu.be/TNk-M_77vSE (link only). Only the page's buttons (unlock, copy, share) are left out; every text and prompt is as on the page.
+> Copied unchanged from https://heatfreekit.pages.dev/ by HEAT (@Heatscales) on 2026-12-20. Page notice: "© 2026 HEAT / FREE TO SHARE". The page images are in [images/](images/) and the PDF guide it offers is [Free_AI_UGC_Guide_Complete.pdf](../examples/kit/Free_AI_UGC_Guide_Complete.pdf). The tutorial it is based on is AutoDS's YouTube video https://youtu.be/TNk-M_77vSE (link only). Only the page's buttons (unlock, copy, share) are left out; every text and prompt is as on the page.
 
 HEAT
 @Heatscales
@@ -25,7 +25,7 @@ Watch the original YouTube tutorial. Free access, model availability and credit 
 
 The full guide, ready to save and print.
 
-[Free_AI_UGC_Guide_Complete.pdf](Free_AI_UGC_Guide_Complete.pdf)
+[Free_AI_UGC_Guide_Complete.pdf](../examples/kit/Free_AI_UGC_Guide_Complete.pdf)
 
 ## 1. Overview
 
