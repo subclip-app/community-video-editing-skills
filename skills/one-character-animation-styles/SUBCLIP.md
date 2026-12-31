@@ -1,6 +1,6 @@
 # Make one character in many animation styles in Subclip
 
-Written by Subclip, not by the creators. Their guides in [tonistelk/](tonistelk/), [gobird/](gobird/) and [tudor/](tudor/) are unchanged.
+Written by Subclip, not by the creators. Their guides in [tonistelk/](tonistelk/), [gobird/](gobird/) and [tudor/](tudor/) are unchanged; their PDFs are in [examples/](examples/) (GoBird's recompressed to fit the installer).
 
 Work in one project with one explicit `projectId` on every call. One timeline edit at a time.
 
