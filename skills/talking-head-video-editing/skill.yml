@@ -1,0 +1,12 @@
+slug: talking-head-video-editing
+name: Talking head video editing
+seoTitle: "Talking Head Video Editing Skill: Turn Raw Clips Into Shorts With Clean Cuts, Punch-Ins and Face-Safe Captions"
+summary: "Edit a talking head video into vertical shorts: pick the moments, cut by the sound, punch in on cuts, captions off the face, then a pass or fail check."
+category: clipping
+tags: [talking-head, talking-head-video, shorts, reels, jump-cut, captions, silence-removal, claude-video-editing]
+cover: cover.svg
+adaptedBySubclip: true
+license: MIT
+upstream: { repo: blotato/contentskills, author: Blotato, license: MIT, commit: "5ef364b07825e7f75f6c67888190677d9149180a", syncedAt: "2026-12-31" }
+addedAt: 2026-12-31
+verbatim: [blotato/]
