@@ -8643,7 +8643,7 @@
         {
           "path": "skills/talking-head-video-editing/examples/blotato-one-raw-take-edited-by-claude.mp4",
           "kind": "video",
-          "caption": "5. By Blotato: one raw take edited by Claude. Its storyboard, edit list and word timings are in blotato/examples/talking-head."
+          "caption": "5. By Blotato: one raw take edited by Claude. Storyboard, edit list and timings: examples/blotato-talking-head."
         }
       ],
       "examplesCredit": "Shorts 1 to 3: cut from our own tutorial (youtube.com/@prosamik) by Claude Opus 5.5 in Subclip for about 2 credits each (cutouts). Music: our own AI library. Stock: Pexels, Pixabay. Example 5 is by Blotato (MIT).",
