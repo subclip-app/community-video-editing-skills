@@ -7,8 +7,8 @@ description: Camera moves for AI video with the exact Seedance prompts behind ea
 
 Two free guides, copied unchanged:
 
-- [andyhan/](andyhan/): Andy Han's "12 Camera Moves" (PDF and text) and his earlier "6 Camera Moves" (the same text as moves 1 to 6 of the 12 move guide). Each move has a short story, a portrait prompt and a full video prompt.
-- [sferro21/](sferro21/): Simone Ferretti's "10 Epic Camera Moves" (PDF and text), one car chase at sunrise shot ten ways. Each move has a "when to use it" line, a context block you rewrite and a camera block you keep, with the lens in mm.
+- [andyhan/](andyhan/): Andy Han's "12 Camera Moves" (text here, PDF in [examples/andyhan/](examples/andyhan/)) and his earlier "6 Camera Moves" (the same text as moves 1 to 6 of the 12 move guide). Each move has a short story, a portrait prompt and a full video prompt.
+- [sferro21/](sferro21/): Simone Ferretti's "10 Epic Camera Moves" (text here, PDF in [examples/sferro21/](examples/sferro21/)), one car chase at sunrise shot ten ways. Each move has a "when to use it" line, a context block you rewrite and a camera block you keep, with the lens in mm.
 
 ## The one rule
 
