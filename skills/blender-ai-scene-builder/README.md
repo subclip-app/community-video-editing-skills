@@ -33,7 +33,7 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 - `SKILL.md`: the entry point. Points to his skill and explains the Subclip side.
 - `SUBCLIP.md`: written by Subclip. Record the Blender viewport with the Subclip recorder, then cut, title and export in Subclip.
-- `lerry/ai-scene-builder/`: his skill, unchanged: SKILL.md, five guides, the bedroom reference and two Blender helper scripts (blockout and scene audit).
+- `lerry/ai-scene-builder/`: his skill, unchanged: SKILL.md, five guides and two Blender helper scripts (blockout and scene audit). His bedroom reference render is in `examples/lerry/ai-scene-builder/assets/` (installed with `--with-examples`).
 - `lerry/prompts/`: his master prompt and nine stage prompts, unchanged.
 - `examples/`: his reference room and prop images, and our own test outputs.
 
