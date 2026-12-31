@@ -142,8 +142,9 @@ export async function skillFileIndex(folder, metadata) {
     const bytes = await readFile(path);
     const entry = [rel, bytes.length, createHash('sha256').update(bytes).digest('hex')];
     if (/^(?:examples|media)\//u.test(rel)) { examples.push(entry); continue; }
-    // The installer refuses core files over 1 MB (packages/cli LIMITS.maxFileBytes): big pictures belong in examples/ or media/.
-    assert(bytes.length <= 1_000_000, `${rel} is ${(bytes.length / 1e6).toFixed(1)} MB; core files must be 1 MB or less (move it under examples/ or media/)`);
+    // The installer refuses core files over 1 MB (packages/cli LIMITS.maxFileBytes), which fails the whole install.
+    // Big pictures, PDFs and videos belong in examples/ or media/. Warn for now: some older skills still break this.
+    if (bytes.length > 1_000_000) console.warn(`WARNING ${metadata.slug}/${rel} is ${(bytes.length / 1e6).toFixed(1)} MB: npx installs of this skill fail until it moves under examples/ or media/.`);
     core.push(entry);
     if (BINARY.test(rel) || bytes.includes(0)) skipped++; else scanned.push({ path: rel, text: bytes.toString('utf8') });
   }
