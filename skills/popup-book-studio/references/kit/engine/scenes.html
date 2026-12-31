@@ -23,9 +23,9 @@
     if (/[?&]render=1/.test(location.search)) document.documentElement.className = 'render';
   })();
 </script>
-<!-- three.js ships with the kit (engine/vendor, MIT licence), so nothing is downloaded here.
+<!-- three.js 0.187.0 (MIT licence, see vendor/THREE_LICENSE.txt) loads from the jsDelivr CDN: the same files the kit used to bundle.
      Art files import the drawing toolkit by these names: import { E, curve } from 'paper'; import { ART, skyCard } from 'artkit'; -->
-<script type="importmap">{ "imports": { "three": "./vendor/three.module.js", "paper": "./js/paper.js", "artkit": "./js/artkit.js" } }</script>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js", "paper": "./js/paper.js", "artkit": "./js/artkit.js" } }</script>
 </head>
 <body>
 <canvas id="c"></canvas>
