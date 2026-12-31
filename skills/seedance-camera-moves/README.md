@@ -45,8 +45,8 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 - `SKILL.md`: the rule, all 22 moves and how to run them.
 - `SUBCLIP.md`: written by Subclip. Portrait, shot, optional 3D blocking and the reel layout, all in Subclip.
-- `andyhan/`: his guides, unchanged: the 12 move and 6 move PDFs and their text, with every video prompt and the portrait prompts.
-- `sferro21/`: his guide, unchanged: the PDF and its text with all ten prompts and lenses.
+- `andyhan/`: his guides, unchanged: the text of the 12 move and 6 move guides (the PDFs are in `examples/andyhan/` (installed with `--with-examples`)), with every video prompt and the portrait prompts.
+- `sferro21/`: his guide, unchanged: its text with all ten prompts and lenses (the PDF is in `examples/sferro21/` (installed with `--with-examples`)).
 - `examples/`: our orbit test and its prompt, then each move from their reels, and the new reels in full.
 
 Related: [consistent-character-camera-moves](../consistent-character-camera-moves/) has 30+ more moves in a mid-century 2D style, with a character sheet and a location sheet to keep one character the same in every shot.
