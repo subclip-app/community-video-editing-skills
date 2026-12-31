@@ -8,7 +8,7 @@ cover: cover.jpg
 preview: preview.mp4
 adaptedBySubclip: false
 license: Not stated
-upstream: { url: "https://www.instagram.com/p/DhND1kpkWpT/", author: "Andy Han (@andyhan.ai)", license: Not stated, note: "Free guide AI Anime Styles (PDF) shared with the post. Copied unchanged into andyhan/, the PDF and its extracted text." }
+upstream: { url: "https://www.instagram.com/p/DhND1kpkWpT/", author: "Andy Han (@andyhan.ai)", license: Not stated, note: "Free guide AI Anime Styles (PDF) shared with the post. Copied unchanged: the extracted text in andyhan/, the PDF in examples/andyhan/." }
 addedAt: 2026-12-24
 verbatim: [andyhan/]
 examples:
