@@ -8,7 +8,7 @@ Original guide by <a href="https://www.instagram.com/siddhantt.ai/" rel="nofollo
 
 Take 30 good seconds of a real speech and let every line act itself out. Black and white photos are cut out so the object moves by itself: a game console snaps together on "Make one.", the 't falls off "can't". Exactly one thing in each shot is red. Set-up words are small, the key word is twice as big, and every word lands on the frame it is spoken. The speaker stays cut out on screen for at least half of the reel.
 
-This is Siddhant Agrawal's free guide "How to turn a speech into this edit, with Claude", copied unchanged into [siddhantt/](siddhantt/) (the PDF and its text): six style rules, five examples of how a line became a picture, four copy-paste prompts from picking the speech to the final render, rules for editing a real person, and a troubleshooting list.
+This is Siddhant Agrawal's free guide "How to turn a speech into this edit, with Claude", copied unchanged into [siddhantt/](siddhantt/) (its text) and [examples/siddhantt/](examples/siddhantt/) (the PDF): six style rules, five examples of how a line became a picture, four copy-paste prompts from picking the speech to the final render, rules for editing a real person, and a troubleshooting list.
 
 ## The format this copies
 
@@ -42,7 +42,7 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 - `SKILL.md`: the rules, the four steps and the real person rules.
 - `SUBCLIP.md`: written by Subclip. Each step with Subclip tools.
-- `siddhantt/`: his guide, unchanged: the PDF and its text.
+- `siddhantt/`: his guide, unchanged: its text. The PDF is in `examples/siddhantt/` (installed with `--with-examples`).
 - `examples/`: our two-shot test, its contact sheet, then his reel in full.
 
 <!-- examples:start -->
