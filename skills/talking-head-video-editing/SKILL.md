@@ -1,6 +1,6 @@
 ---
 name: talking-head-video-editing
-description: Edit a talking head video into tight vertical shorts inside Subclip. Pick the moments that stand alone, cut mistakes, repeats, filler, breaths and pauses from the sound and not the transcript alone, frame the face 9:16, punch in on stressed words and every jump cut, place captions off the face and inside the app safe zone, add motion graphics from the Subclip template library on the beats an explainer talks about, keep sound effects off unless asked, then run a pass or fail check before export. Use when the creator says "edit my talking head video", "turn my video into shorts", "cut my mistakes and silences", "make reels from my raw clips", "find the best moments for short form", or hands over a raw take, a tutorial or a YouTube video of themselves talking.
+description: Edit a talking head video into tight vertical shorts inside Subclip. Pick the moments that stand alone, cut mistakes, repeats, filler, breaths and pauses from the sound and not the transcript alone, frame the face 9:16, punch in on stressed words and every jump cut, place captions off the face and inside the app safe zone, build a complete edit with cutouts, big words, B-roll, motion graphics, a music bed and clean sound effects, then run a pass or fail check before export. Use when the creator says "edit my talking head video", "turn my video into shorts", "cut my mistakes and silences", "make reels from my raw clips", "find the best moments for short form", or hands over a raw take, a tutorial or a YouTube video of themselves talking.
 ---
 
 # Talking head video editing (Subclip edition)
@@ -8,7 +8,7 @@ description: Edit a talking head video into tight vertical shorts inside Subclip
 A short form edit method for a person talking to camera. It comes from Blotato's ContentSkills playbooks (`make-video`, `edit-first-draft`, `quality-check`, `sound-design`) and keeps their craft: cut by the sound, never by the transcript alone; the face is sacred; captions move to stay off it; every jump cut gets a punch or a move; nothing ships before a pass or fail check. Everything runs on Subclip's own tools: no web app, no API key, no outside service. Pauses down to 0.1 s come from Subclip's own audio measurement (`get_audio_analysis` with `include: ["pauses"]`), which decodes the real sound inside Subclip.
 
 ```
-source -> 0 Pick moments -> 1 Cut (sound first) -> 2 Frame 9:16 -> 3 Punch-ins -> 4 Captions -> 5 Motion graphics and sound -> 6 Check -> export
+source -> 0 Pick moments -> 1 Cut (sound first) -> 2 Frame 9:16 -> 3 Punch-ins -> 4 Captions -> 5 Complete edit (picture and sound) -> 6 Check -> export
 ```
 
 Blotato's original files are kept unchanged in `blotato/` for reference. Where they name ContentSkills or Borumi tools, use the Subclip tools in this file.
@@ -80,20 +80,40 @@ Steps:
 4. Break pages at sentence ends by hand when the transcript has no punctuation, and never show the same words twice on two pages.
 5. Mark the words that matter (emphasis) sparingly: one or two per page at most, as bold or a colour, never a thinner font.
 
-## 5. Motion graphics and sound
+## 5. The complete edit: motion graphics, B-roll, music and sound
 
-In an explainer the face and the captions are often the only things on screen. Motion graphics carry the idea the creator is explaining: a number, a comparison, a list, a step. Use the Subclip template library first, and build your own only when no template fits.
+A talking head short that is only a face and captions looks unfinished. Something on screen changes every 1 to 2 seconds: a punch-in, a graphic, a B-roll insert, a background change, a big word. Build every layer below, in this order, then check it on frames.
 
-1. Find templates: `list_motion_graphics_templates` with a `query` for the beat (`stat`, `count`, `compare`, `list`, `status`, `highlight`, `map`, `notification`, `punch lines`), then `view_motion_graphics_templates` with up to 12 `catalogId`s to see real frames before you pick. Never choose from the name alone.
-2. Import with `add_runtime_layer` using the template's `importArguments` (`kind` and `templateId`), then fill its `editableKeys` with `update_runtime_layer`: the creator's own words and numbers, in the video's language, never an invented figure. Set its colours to match the captions.
-3. Place it on the word it belongs to: it starts as the word is said and holds about 1.5 to 3 s. Keep the face visible and big: put the graphic in the band above the head (y 250 to the forehead) with the face lowered, or above a face card at least 86% of the canvas width, or in the top half of a split. Never shrink the face to a small card on an empty background to make room.
-   Size: the graphic's main words are at least 64 to 80 px tall on 1080x1920 and the graphic fills about 85% of the width. Templates are drawn for 16:9: keep the layer's own size at 1280x720 (a 9:16 layer size scales the template's stage below 1 and can garble letters and spaces), then make the layer box larger on the canvas or raise its `fontSize` key. Small UI rows (toggles, lists) need the most scaling or a different template. A full-frame template (punch lines, a title card) may cover the face for at most 2 s, on a beat where the voice carries on.
-4. Pace: about one graphic every 6 to 10 seconds, so a 30 s short has 3 or 4. Not two in a row of the same template. Hide or move captions for a beat if a graphic needs their spot; never stack a caption on a graphic.
-5. Good matches: a stat or percentage said aloud (counter or stat card), A versus B (a two-column card or split), a list of reasons (list items revealed as named), a status or a step (status pill, toggle rows), a key phrase (text highlight). `add_text_overlay` for a plain label and `add_html_motion_graphic` only for what no template covers.
-6. Check every graphic on frames with `view_frame` at its start, middle and end: text fits, nothing is cut off, the face stays clear.
-7. A hook title for the first 2 to 3 seconds, in the creator's words, above the head.
-8. Sound effects are off by default. Library whooshes and swishes tend to sound cheap on a talking head and pull attention from the voice. Add them only when the creator asks, and then sparingly: one on a big layout change at most every 5 seconds, trimmed so the peak lands on the cut, at about 0.2 volume, and played back to the creator before export. A low music bed only if the creator's style uses one, `duck_audio_under_speech` under the voice. The voice is never altered beyond one even gain.
-9. Loudness: one uniform gain on the voice (`normalize_audio_loudness` may stop near -16 LUFS at the true-peak limit, and per-item peaks give pieces of one take different gains). Let `export_video`'s loudness mastering bring the file to about -14 LUFS, true peak under -1 dBTP, and measure the exported file.
+**Picture**
+
+1. Cutout scenes. For the hook and 2 or 3 big lines, cut the speaker out and put them over a bold background (a grid or a sunburst from the motion templates, or a colour) with one or two huge words behind the head. It reads as a designed shot, not a webcam.
+   - Keep the voice: place a muted copy of the range (`place_source_range` with `muted: true`), run `remove_media_background` on the copy, and leave the original clip under it for its sound (opacity 0 for that beat). Put the cutout above the backdrop layer (`layerPlacement: "above-motion"`).
+   - Check the key on a frame: the cutout must show no green. If it does, set the colour key with `update_media_effect` to the green the result really has, at a low similarity (about 0.12) so a light shirt stays solid.
+   - Cutouts are cheap (well under 1 credit per clip); a still frame of the speaker cut out with the image remover works for an end card when no take fits.
+2. Big kinetic words. On the lines that matter, 1 or 2 words at a time, very large (120 to 200 px), bold, white or the accent colour with a dark outline. Put them above the head when there is room. On a tight camera box there is none: use about 90 px, one line, in the caption band below the chin, with those caption words hidden for that beat. One every 4 to 6 seconds.
+3. B-roll every 3 to 6 seconds, full frame or as a card over the speaker, each on the word it shows:
+   - the creator's own screen recording from the source (an app, a site, the notes they show), cropped so it reads on a phone;
+   - motion templates that act like B-roll: app icons, notifications, comment cards, social icons, charts, a desktop window (`list_motion_graphics_templates`, `view_motion_graphics_templates` first);
+   - stock footage or pictures from `search_public_media` (free licences only; note the credit);
+   - a screenshot of a site the creator names (`inspect_public_website`).
+   Never invent a figure or a logo the creator did not mention.
+   - Take file ids from `list_editor_assets` (in a cloned project they differ from the ones `read_project_section` shows), and set a zIndex on every B-roll item so it lands above the speaker clip; check it on a frame.
+   - 16:9 device and app templates take 2 s or more to reach their content and crop badly in 9:16: use them only for their first strong moment (an icon pop) or pick a 9:16 friendly template.
+4. Motion graphics carry the idea being explained: a number, a comparison, a list, a status. Same rules as before: the creator's own words, about one every 6 to 10 seconds, never two of the same template in a row.
+5. Size: graphic text at least 64 to 80 px tall, filling about 85% of the width; keep a template layer's own size at 1280x720 and scale the layer box (a 9:16 layer size can garble letters). Keep the face visible and big: a face card is at least 86% of the width, never a small card on an empty background.
+6. End card: the last 2 to 3 seconds are a call to action (follow, comment a word, the link), on the bold background with the cutout. If the creator never says it, add it as text over a cut-out still with a slow push, and keep it short and in their voice.
+   Wide 16:9 cards (progress bars, dashboards) do not scale well into 9:16: pick a narrower template or show the card full frame as B-roll instead of over the face.
+
+**Sound**
+
+7. Music: an instrumental bed that fits the mood (an upbeat electronic or product-demo track for tech explainers). `generate_music` or a free track from `search_public_audio`, 48 kHz. Start it at 0, sit it 18 to 22 dB under the voice with `duck_audio_under_speech`, let it come up on the end card and fade out. If caption words are hidden (under big words), pass `speechRanges` so those stretches are ducked too. A long music file can stretch the project: trim it and check the project length (`set_project_duration` to the last layer's end). Check `get_audio_analysis`: no speech segment masked.
+8. Sound effects are part of the edit, and they must sound good:
+   - Use short one-shots only (under 1 s): a soft whoosh on a layout change or B-roll entry, a pop or click when a word or card appears, a few typewriter ticks under typed text, one riser into the end card. `search_public_audio` with source `sfx` first (Whoosh, Riser short, Typing), then `freesound`; CC0 or CC BY only, and name the source of each effect in the report.
+   - Trim every effect so its peak lands exactly on the frame it belongs to. Long swells sound cheap: cut them to the hit.
+   - Level: set it by measurement, not by a volume number: each effect's peak 10 to 14 dB under the voice's peak (library files peak near 0 dBFS, so this is often a volume around 0.3 to 0.4). The voice always wins.
+   - Spacing: at most one effect every 1.5 seconds, and not on every cut. Vary the sounds; never the same whoosh ten times.
+   - Check with `get_audio_analysis` (sfx, cutSync and issues) and list each effect with its time in the report so the creator can listen to those spots.
+9. Loudness: one uniform gain on the voice; `export_video`'s loudness mastering brings the mix to about -14 LUFS, true peak under -1 dBTP. Measure the exported file.
 
 ## 6. Check before calling it done
 
