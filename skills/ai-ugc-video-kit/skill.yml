@@ -8,7 +8,7 @@ cover: cover.jpg
 preview: preview.mp4
 adaptedBySubclip: false
 license: MIT
-upstream: { url: "https://heatfreesauce1.pages.dev", author: "HEAT (@Heatscales)", license: Permission with credit, note: "Three free kits copied unchanged into kit/ (each page ends with: 2026 HEAT, FREE TO SHARE): heatugckit2-0.pages.dev, heatfreekit.pages.dev with its PDF and images, heatfreesauce1.pages.dev. Post: https://x.com/Heatscales/status/2129078536250024196" }
+upstream: { url: "https://heatfreesauce1.pages.dev", author: "HEAT (@Heatscales)", license: Permission with credit, note: "Three free kits copied unchanged into kit/ (each page ends with: 2026 HEAT, FREE TO SHARE): heatugckit2-0.pages.dev, heatfreekit.pages.dev with its images (its PDF is in examples/kit/), heatfreesauce1.pages.dev. Post: https://x.com/Heatscales/status/2129078536250024196" }
 addedAt: 2026-12-20
 verbatim: [kit/]
 examples:
