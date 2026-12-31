@@ -28,6 +28,8 @@ What changed from the original: ContentSkills runs its own web app, Python pipel
 
 <p align="center"><img src="examples/people-trust-local-apps-contact-sheet.jpg" alt="3. One frame per second of short 1: the hook card, full face shots and graphic beats with captions under the chin." height="480"><br><sub>3. One frame per second of short 1: the hook card, full face shots and graphic beats with captions under the chin.</sub></p>
 
-<p align="center"><sub>Two shorts cut from one 15 minute tutorial on our own channel (youtube.com/@prosamik, iOS vs Web Apps). Edited by Claude Opus 5.5 over MCP in Subclip for 0 credits. Captions: local Whisper. Graphics: Subclip motion templates. No sound effects. No image, video or audio model.</sub></p>
+<p align="center"><a href="examples/blotato-one-raw-take-edited-by-claude.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/talking-head-video-editing/blotato-one-raw-take-edited-by-claude.gif?v=2" alt="4. By Blotato: one raw take, edited by Claude with their original ContentSkills pipeline (from the upstream README)." height="480"></a><br><sub>4. By Blotato: one raw take, edited by Claude with their original ContentSkills pipeline (from the upstream README). <a href="examples/blotato-one-raw-take-edited-by-claude.mp4">Play with sound</a></sub></p>
+
+<p align="center"><sub>Shorts 1 and 2: cut from our own tutorial (youtube.com/@prosamik) by Claude Opus 5.5 in Subclip, 0 credits, local Whisper captions, Subclip motion templates, no AI model. Example 4 is by Blotato (MIT), from blotato/contentskills.</sub></p>
 
 <!-- examples:end -->
