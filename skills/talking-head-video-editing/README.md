@@ -6,7 +6,7 @@ Adapted for Subclip from [blotato/contentskills](https://github.com/blotato/cont
 > Install from your terminal: `npx @subclip/community-skills install talking-head-video-editing`
 <!-- cli:end -->
 
-Turn a talking head video into vertical shorts in Subclip. The skill picks the moments that stand on their own, cuts mistakes, repeats, filler, breaths and pauses by measuring the sound (not by trusting the transcript), frames the face 9:16, punches in on every jump cut, keeps captions off the face and inside the app safe zone, and runs a pass or fail check before export.
+Turn a talking head video into vertical shorts in Subclip. The skill picks the moments that stand on their own, cuts mistakes, repeats, filler, breaths and pauses by measuring the sound (not by trusting the transcript), frames the face 9:16, punches in on every jump cut, keeps captions off the face and inside the app safe zone, adds motion graphics from Subclip's template library on the beats you explain, and runs a pass or fail check before export.
 
 Example request: "Here is my 12 minute YouTube video. Find the three best moments for Shorts and edit them: tight cuts, punch-ins, captions under my chin."
 
@@ -15,3 +15,19 @@ What changed from the original: ContentSkills runs its own web app, Python pipel
 ## The format this copies
 
 - [Blotato ContentSkills](https://github.com/blotato/contentskills): "One raw take, edited by Claude", the talking head example in the README.
+
+<!-- examples:start -->
+
+## Examples
+
+<p align="center"><sub>Source video: <a href="https://www.youtube.com/watch?v=dnBHizki9Kw">iOS vs Web Apps: Which Should You Build in 2026?</a>, prosamik, Our own video</sub></p>
+
+<p align="center"><a href="examples/people-trust-local-apps.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/talking-head-video-editing/people-trust-local-apps.gif?v=2" alt="1. People trust local apps, 32 s: sound-first cuts, punch-ins, four Subclip motion templates above a big face card. No AI model." height="480"></a><br><sub>1. People trust local apps, 32 s: sound-first cuts, punch-ins, four Subclip motion templates above a big face card. No AI model. <a href="examples/people-trust-local-apps.mp4">Play with sound</a></sub></p>
+
+<p align="center"><a href="examples/web-apps-ship-fixes-fast.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/talking-head-video-editing/web-apps-ship-fixes-fast.gif?v=2" alt="2. Web apps ship fixes fast, 29 s: hard punch-ins on jump cuts, highlight, status and hour count templates. No AI model." height="480"></a><br><sub>2. Web apps ship fixes fast, 29 s: hard punch-ins on jump cuts, highlight, status and hour count templates. No AI model. <a href="examples/web-apps-ship-fixes-fast.mp4">Play with sound</a></sub></p>
+
+<p align="center"><img src="examples/people-trust-local-apps-contact-sheet.jpg" alt="3. One frame per second of short 1: the hook card, full face shots and graphic beats with captions under the chin." height="480"><br><sub>3. One frame per second of short 1: the hook card, full face shots and graphic beats with captions under the chin.</sub></p>
+
+<p align="center"><sub>Two shorts cut from one 15 minute tutorial on our own channel (youtube.com/@prosamik, iOS vs Web Apps). Edited by Claude Opus 5.5 over MCP in Subclip for 0 credits. Captions: local Whisper. Graphics: Subclip motion templates. No sound effects. No image, video or audio model.</sub></p>
+
+<!-- examples:end -->
