@@ -143,11 +143,14 @@ export async function skillFileIndex(folder, metadata) {
     const entry = [rel, bytes.length, createHash('sha256').update(bytes).digest('hex')];
     if (/^(?:examples|media)\//u.test(rel)) { examples.push(entry); continue; }
     // The installer refuses core files over 1 MB (packages/cli LIMITS.maxFileBytes), which fails the whole install.
-    // Big pictures, PDFs and videos belong in examples/ or media/. Warn for now: some older skills still break this.
-    if (bytes.length > 1_000_000) console.warn(`WARNING ${metadata.slug}/${rel} is ${(bytes.length / 1e6).toFixed(1)} MB: npx installs of this skill fail until it moves under examples/ or media/.`);
+    // Big pictures, PDFs and videos belong in examples/ or media/ (8 MB limit, downloaded with --with-examples).
+    assert(bytes.length <= 1_000_000, `${metadata.slug}/${rel} is ${(bytes.length / 1e6).toFixed(1)} MB: core files must be 1 MB or less (npx installs fail). Move it under examples/ or media/.`);
     core.push(entry);
     if (BINARY.test(rel) || bytes.includes(0)) skipped++; else scanned.push({ path: rel, text: bytes.toString('utf8') });
   }
+  const coreBytes = core.reduce((sum, [, size]) => sum + size, 0);
+  assert(core.length <= 400 && coreBytes <= 8_000_000, `${metadata.slug} core is ${core.length} files and ${(coreBytes / 1e6).toFixed(1)} MB: the installer allows 400 files and 8 MB. Move pictures and videos under examples/ or media/.`);
+  for (const [rel, size] of examples) assert(size <= 8_000_000, `${metadata.slug}/${rel} is ${(size / 1e6).toFixed(1)} MB: examples/ and media/ files must be 8 MB or less.`);
   const allow = metadata.allowlist ?? [];
   const warnings = scanSkillFiles(scanned, skipped)
     .filter(f => f.severity !== 'info' && !allow.some(a => a.code === f.code && (a.file === undefined || a.file === f.file)))
