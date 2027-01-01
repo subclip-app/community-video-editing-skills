@@ -10,6 +10,8 @@ Checked while building this skill (January 2027). Re-check on a newer Subclip: s
 
 ## Position and keyframes
 
+- On a 16:9 canvas, media `size` and `position` are in canvas heights and `position` is the top-left corner of the item's box (a 9:16 clip is 0.5625 x 1 and centred at x 0.6076). Check `read_project_section` before placing cards.
+
 - `positionX` / `positionY` on media are in canvas widths (0.1 = 108 px at 1080 wide), from the centre.
 - A keyframe time must be inside the item; the item's exact start time can be refused, so use start + 0.01 s. The item's first frame then shows the item's own (base) values, not the keyframe's: set the base values to match the first keyframe or the export pops for one frame.
 - Keyframe `x` and `y` use the same units as `positionX` / `positionY`; positive y is down.
@@ -27,8 +29,9 @@ Checked while building this skill (January 2027). Re-check on a newer Subclip: s
 
 - `remove_media_background` on video is cloud matting that returns a green-screen clip with an editable colour key. About 0.35 credits per 1 s clip. Sending many at once made two of ten fail; run them one at a time and retry a failure once.
 - The matte keeps the chair and microphone. That is fine for most shots; plan framing with it in mind.
-- The `outline` media effect on a colour-keyed cutout looked right in preview and exported as a white rectangle. Do not use it for sticker outlines on cutouts.
-- A cutout scaled up over its own base shows a second, larger copy of the person wherever the cutout does not cover. Line the bottoms up (frame break) or blur the base (vertigo).
+- The `outline` media effect on a colour-keyed cutout looked right in preview and exported as a white rectangle, even with the documented parameters after the colour key. For a sticker outline use a second copy of the cutout behind it: same file, colorKey, brightness 5, saturate 0, scaled about 2 % larger. It exports correctly.
+- `sourceZoom` and focus did not reframe a clip in our test; `cropLeft` / `cropBottom` with `fitMode: cover` did.
+- A cutout scaled up over its own base shows a second, larger copy of the person wherever the cutout does not cover. Line the bottoms up (frame break) or crop the base to a person-free corner as a clean plate (vertigo).
 
 ## Checking
 
