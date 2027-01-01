@@ -14,7 +14,7 @@ One shot of 1.0 s inside the effects reel. Everything finishes by about 70 % of 
 
 ## Build it in Subclip
 
-1. Cutout at full size above-motion.
+1. Cutout at full size above-motion, plus a white silhouette copy behind it for the outline: same cutout file on a lower lane, colorKey, brightness 5, saturate 0, scale 1.025, positionY -0.022.
 2. HyperFrames layer with its own backdrop (radial #3d3d40 to #18181a) and an inline SVG. Measure each path with getTotalLength, set dasharray and dashoffset, draw with GSAP over 0.42 s, stagger 0.05 s. Hatching is plain line elements faded in at 0.45 s. Boil: tl.set on the group every 0.08 s cycling five small x, y, rotation offsets.
 
 ## Check before moving on
@@ -26,3 +26,4 @@ One shot of 1.0 s inside the effects reel. Everything finishes by about 70 % of 
 ## What changed while we wrote this
 
 - v1 was an HTML motion graphic using an SVG pattern fill and a darkened base clip: the export lost both and showed white. Fix: HyperFrames layer, explicit hatch lines, own backdrop.
+- v2: white silhouette copy added for the outline.
