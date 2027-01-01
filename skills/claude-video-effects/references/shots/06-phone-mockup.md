@@ -14,9 +14,9 @@ One shot of 1.0 s inside the effects reel. Everything finishes by about 70 % of 
 
 ## Build it in Subclip
 
-1. Base: scale 1.3, positionX -0.15, positionY 0.2 so the face moves left. Check the right edge: no black strip.
-2. Phone: HTML motion graphic. Body 360 x 740 px at (672,120), radius 64, 6 px dark rim, island. Slide in from +420 px with 8 degree rotation over 0.28 s. Bubble at 0.22 s, dots 0.38 to 0.68 s, reply at 0.68 s.
-3. Caption: same layer, 54 px, nowrap, top 1560 px, four words at 0.08, 0.30, 0.42, 0.62 s.
+1. Base: unchanged, full frame.
+2. Phone: HTML motion graphic. Body 330 x 680 px at (720,1000), over the right shoulder, clear of the face and hair; radius 60, 6 px dark rim, island. On a wider shot the original top-right position next to the head works. Slide in from +420 px with 8 degree rotation over 0.28 s. Bubble at 0.22 s, dots 0.38 to 0.68 s, reply at 0.68 s.
+3. Caption: same layer, 54 px, nowrap, top 1760 px (below the phone), four words at 0.08, 0.30, 0.42, 0.62 s.
 
 ## Check before moving on
 
@@ -27,3 +27,4 @@ One shot of 1.0 s inside the effects reel. Everything finishes by about 70 % of 
 ## What changed while we wrote this
 
 - v1: base untouched, phone covered the right eye. v2: scale 1.5 filled the frame with face and left a strip. v3: scale 1.3, positionX -0.15: phone overlaps hair only. With a tight close-up there is no clean space; prefer a wider source for this shot.
+- v4: phone moved over the right shoulder with the base untouched; face and hair clear.
