@@ -2,11 +2,13 @@ Notice for claude-video-effects
 
 No upstream license is stated. The source is a public Instagram reel by
 Charlie Cumming (@charliecumming_), https://www.instagram.com/reel/Dgof1l7QWvy/,
-which shows 17 video effects and names them. No text, frames, audio or images
-from the reel are copied here. This folder describes the effects in new words
-for Subclip, and every picture and video in it is our own rebuild on our own
-footage. The creator's permission for the adaptation has not been confirmed.
+which shows 17 video effects and names them. The instructions describe the
+effects in new words for Subclip, and every reference frame is our own rebuild on
+our own footage. Two example files use his work with credit: his original reel
+(examples/charlie-cumming-17-video-effects-original.mp4) and his reel's audio
+under our test video (examples/claude-video-effects-full-frame-test.mp4).
+The creator's permission for the adaptation has not been confirmed.
 
 The original wording in this folder is offered under the MIT License of the
 community-video-editing-skills repository (see the LICENSE file at the repository root).
-No rights in Charlie Cumming's materials are granted or implied.
+No rights in Charlie Cumming's materials (his video and voice) are granted or implied.
