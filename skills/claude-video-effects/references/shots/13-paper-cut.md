@@ -16,7 +16,7 @@ One shot of 0.75 s inside the effects reel. Everything finishes by about 70 % of
 
 1. Cutout at scale 0.8, positionY 0.178, above-motion.
 2. HTML motion graphic: clip-path for the torn strip, repeating-linear-gradient for lined paper, two linear-gradients for grid paper, three 150 x 170 tiles with rotations, margin-top drop 0.12 s at 0.06, 0.20, 0.34 s; SVG ellipse drawn with dashoffset over 0.25 s from 0.48 s.
-3. The reference puts a white sticker outline around the person. Do not use the outline media effect on a colour-keyed cutout: it exports as a white box. Leave it out, or draw the outline another way and check an export.
+3. Sticker outline: do not use the outline media effect on a colour-keyed cutout (it exports as a white box). Instead place a second copy of the cutout file on a lower lane, add the same colorKey effect, set brightness 5 and saturate 0 so it turns white, scale it 2 % larger than the cutout and keep the bottoms lined up (scale 0.818, positionY 0.162 under a 0.8 / 0.178 cutout). It shows as a white edge and survives export.
 
 ## Check before moving on
 
@@ -27,3 +27,4 @@ One shot of 0.75 s inside the effects reel. Everything finishes by about 70 % of
 ## What changed while we wrote this
 
 - v1 export: outline effect turned the keyed cutout into a white box (preview was fine). Fix: removed the outline.
+- v2: white silhouette copy behind the cutout gives the sticker edge and exports correctly.
