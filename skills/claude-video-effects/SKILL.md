@@ -5,7 +5,7 @@ description: Rebuild 17 short-form video effects on a creator's own talking head
 
 # Claude video effects (Subclip edition)
 
-Seventeen one-second effects for a person talking to camera, each written as a reference frame you can look at plus instructions you can follow, and a showcase frame that plays them all inside a card on the speaker's chest. The format copies a viral reel by Charlie Cumming (credit at the end). Every picture in this folder is our own rebuild on our own footage; the original reel is linked, not copied.
+Seventeen one-second effects for a person talking to camera, each written as a reference frame you can look at plus instructions you can follow, and a showcase frame that plays them all inside a card on the speaker's chest. The format copies a viral reel by Charlie Cumming (credit at the end). Every reference frame in this folder is our own rebuild on our own footage; the original reel is included only as a credited example.
 
 How the skill was written: each shot was rebuilt in Subclip, rendered, compared with the original frame side by side, and the instructions were corrected until a rebuild matched. `references/iteration-log.md` lists what changed. Keep doing that when you use it: build, look, compare, fix.
 
@@ -110,4 +110,4 @@ Follow `references/showcase-frame.md`. In short: the speaker's continuous range 
 
 ---
 
-Format and effect names from a reel by Charlie Cumming (@charliecumming_), https://www.instagram.com/reel/Dgof1l7QWvy/. No license is stated for the original; this skill is written in new words from watching it, and every image and example here is our own rebuild on our own footage.
+Format and effect names from a reel by Charlie Cumming (@charliecumming_), https://www.instagram.com/reel/Dgof1l7QWvy/. No license is stated for the original; this skill is written in new words from watching it, and every reference frame is our own rebuild on our own footage. His reel is included as a credited example, and our test example uses his audio.
