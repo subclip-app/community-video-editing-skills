@@ -1,0 +1,20 @@
+slug: claude-video-effects
+name: Claude video effects
+seoTitle: "Claude Video Effects: 17 Talking Head Video Effects, Each With a Reference Frame"
+summary: "17 video effects for talking head reels in Subclip: a reference frame and build steps per shot, plus the showcase reel that plays them all."
+category: motion
+tags: [video-effects, claude-video-editing, talking-head, reels, dolly-zoom, green-screen, text-behind-subject, paper-cut, hyperframes]
+cover: cover.jpg
+preview: preview.mp4
+adaptedBySubclip: true
+license: Not stated
+upstream: { url: "https://www.instagram.com/reel/Dgof1l7QWvy/", author: "Charlie Cumming (@charliecumming_)", license: Not stated, note: "Format and effect names from his Instagram reel of 17 effects made with Claude. Written in new words; every frame and video here is our own rebuild on our own footage." }
+addedAt: 2027-01-01
+examples:
+  - file: examples/claude-video-effects-17-shots.mp4
+    caption: "1. All 17 effects, one per second, rebuilt on our own talking head in Subclip. Cloud cutouts for 10 shots. Silent."
+  - file: examples/claude-video-effects-contact-sheet.jpg
+    caption: "2. One frame per second of the 17 effects: orbit to glass type."
+examplesCredit: "Built in Subclip by Claude Opus 5.5 over MCP from our own tutorial footage (youtube.com/@prosamik). 10 cloud video cutouts, about 3.5 credits. No AI image, video or voice generation."
+examplesKind: test
+sourceVideo: { youtube: dnBHizki9Kw, title: "iOS vs Web Apps: Which Should You Build in 2026?", channel: "prosamik", license: "Our own video" }
