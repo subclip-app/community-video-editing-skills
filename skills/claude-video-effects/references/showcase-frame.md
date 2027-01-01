@@ -33,3 +33,13 @@ All sizes are for a 1080 x 1920 canvas.
 - Chip and counter agree on every second of a contact sheet.
 - The card never covers the mouth; the outro caption and profile card do not overlap each other.
 - Export with loudness mastering on (about -14 LUFS).
+
+## Full-frame variant (our test example)
+
+![Full-frame variant: one effect fills the 9:16 frame, with a white label at the top left reading 10 Chart grow](../frames/00-full-frame-label.jpg)
+
+Instead of the card, every effect fills the whole 1080 x 1920 frame, and the outro stays the same. This is how our test example is built:
+
+- Keep the original length (20.9 s for a 17-effect reel) and start each effect on the frame where the voice names it: place each shot from the effects reel render as its own clip and set `playbackRate` = shot length / window length (ours ran 0.73x to 1.5x; the reel is silent so speed changes are invisible).
+- A top-left label names the current effect: a HyperFrames layer, white card at (64, 64), radius 22, soft shadow, the number in white on a #153592 pill (40 px, 900) and the name in #111 (42 px, 800), switched by one GSAP clock at the same start times; a small 0.08 s scale-in on each change.
+- Hide the counter pill of the effects reel (the label replaces it).
