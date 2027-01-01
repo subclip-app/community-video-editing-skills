@@ -15,7 +15,7 @@ One shot of 1.0 s inside the effects reel. Everything finishes by about 70 % of 
 ## Build it in Subclip
 
 1. Cutout at full size above-motion, no keyframes.
-2. Base keyframes: scale 1 blur 0 at start + 0.01 s, scale 1.5 y -0.15 blur 10 at the end, ease-in-out-sine. The blur hides the enlarged copy of the person behind the cutout; without a clean background plate there is always a soft ghost.
+2. Background without a ghost: crop the base clip to a corner of the room with no person in it (cropLeft 0.72, cropBottom 0.72, fitMode cover) so it fills the frame as a clean plate, then keyframe scale 1 at start + 0.01 s to 1.45 at the end, blur 0 to 3, ease-in-out-sine. Scaling the uncropped base shows a bigger ghost of the person behind the cutout.
 3. Caption: two text items side by side (x 31 % white, x 63 % yellow), 66 px weight 900, y 84 %.
 
 ## Check before moving on
@@ -26,4 +26,5 @@ One shot of 1.0 s inside the effects reel. Everything finishes by about 70 % of 
 
 ## What changed while we wrote this
 
-- First build read as a dolly zoom with a soft ghost; reference had a clean plate.
+- v1: scaling the whole base left a soft ghost of the person behind the cutout.
+- v2: base cropped to a person-free corner as a clean plate; no ghost.
