@@ -68,7 +68,7 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 
 <!-- skills:start -->
 
-<p align="center"><b>128 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
+<p align="center"><b>129 skills</b> and <b>10</b> to <a href="INSTALL_YOURSELF.md">install yourself</a> in 13 categories</p>
 
 <p align="center"><a href="#explainers">Explainers</a> &nbsp;|&nbsp; <a href="#ui-and-saas">UI and SaaS</a> &nbsp;|&nbsp; <a href="#animation">Animation</a> &nbsp;|&nbsp; <a href="#templates">Templates</a> &nbsp;|&nbsp; <a href="#motion-graphics">Motion graphics</a> &nbsp;|&nbsp; <a href="#3d">3D</a> &nbsp;|&nbsp; <a href="#pixel-art">Pixel art</a> &nbsp;|&nbsp; <a href="#audio-and-music">Audio and music</a> &nbsp;|&nbsp; <a href="#promos">Promos</a> &nbsp;|&nbsp; <a href="#workflows">Workflows</a> &nbsp;|&nbsp; <a href="#b-roll">B-roll</a> &nbsp;|&nbsp; <a href="#clipping">Clipping</a> &nbsp;|&nbsp; <a href="#slides">Slides</a></p>
 
@@ -597,67 +597,76 @@ Add `--agent codex`, `--agent cursor` or `--agent all` for other agents. Files a
 <sub>Adapted from <a href="https://github.com/ItsssssJack/claude-video-2">ItsssssJack/claude-video-2</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/claude-video-2">View on subclip.app</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="skills/claude-video-effects"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/claude-video-effects.gif?v=2" alt="Claude video effects preview" width="100%"></a><br>
+<h4><a href="skills/claude-video-effects">Claude video effects</a></h4>
+<sub>17 video effects for talking head reels in Subclip: a reference frame and build steps per shot, plus the showcase reel that plays them all.</sub><br>
+<sub>Adapted from <a href="https://www.instagram.com/reel/Dgof1l7QWvy/">www.instagram.com/reel/Dgof1l7QWvy/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/claude-video-effects">View on subclip.app</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://www.subclip.app/agent-skills/community/kubai-icons"><img src="https://opengraph.githubassets.com/1/kubai087/kubai-icons" alt="Kubai Icons preview" width="100%"></a><br>
 <h4><a href="https://www.subclip.app/agent-skills/community/kubai-icons">Kubai Icons</a></h4>
 <sub>An agent skill that draws icons in one consistent style, with hover motion. Three looks (layered, two-tone solid and line), 4,800+ ready icons for React, Vue and plain SVG, and a website to browse them.</sub><br>
 <sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/kubai087/kubai-icons">kubai087/kubai-icons</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/kubai-icons">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/mg-styles-15"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/mg-styles-15.gif?v=2" alt="15 Motion Design Styles preview" width="100%"></a><br>
 <h4><a href="skills/mg-styles-15">15 Motion Design Styles</a></h4>
 <sub>Pick one of 15 deeply specified motion design styles and make your own 10 second film in it as editable layers, reviewed with a jury rubric.</sub><br>
 <sub>Adapted from <a href="https://github.com/Vincentwei1021/mg-styles-15">Vincentwei1021/mg-styles-15</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/mg-styles-15">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/motion-design-principles"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-design-principles.gif?v=2" alt="Motion design principles preview" width="100%"></a><br>
 <h4><a href="skills/motion-design-principles">Motion design principles</a></h4>
 <sub>Timing, easing, choreography and the 12 principles of animation applied to every keyframe and motion layer, with a frame review checklist.</sub><br>
 <sub>Adapted from <a href="https://github.com/LottieFiles/motion-design-skill">LottieFiles/motion-design-skill</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/motion-design-principles">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/motion-design-studio"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-design-studio.gif?v=2" alt="Motion Design Studio preview" width="100%"></a><br>
 <h4><a href="skills/motion-design-studio">Motion Design Studio</a></h4>
 <sub>Code-made motion graphics for product launch videos: a 3D hero object, kinetic typography, one click and a stamp, timed sound and a frame audit.</sub><br>
 <sub>Adapted from <a href="https://damkit.pages.dev/">damkit.pages.dev/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/motion-design-studio">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/motion-graphics-skills-pack"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-graphics-skills-pack.gif?v=2" alt="Motion graphics skills pack preview" width="100%"></a><br>
 <h4><a href="skills/motion-graphics-skills-pack">Motion graphics skills pack</a></h4>
 <sub>Fifteen code-built motion recipes as editable layers - Mac-style launch film, milestone reveal, 16 premium effects, loop cover, reel export and more.</sub><br>
 <sub>Adapted from <a href="https://github.com/charlie947/motion-graphics-skills">charlie947/motion-graphics-skills</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/motion-graphics-skills-pack">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://www.subclip.app/agent-skills/community/onetake"><img src="https://opengraph.githubassets.com/1/feitangyuan/onetake" alt="onetake preview" width="100%"></a><br>
 <h4><a href="https://www.subclip.app/agent-skills/community/onetake">onetake</a></h4>
 <sub>Product launch films and teasers where every beat grows out of the one before, as one continuous take.</sub><br>
 <sub><a href="INSTALL_YOURSELF.md">Install it yourself</a> from <a href="https://github.com/feitangyuan/onetake">feitangyuan/onetake</a> &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/onetake">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/reanimate"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/reanimate.gif?v=2" alt="reanimate preview" width="100%"></a><br>
 <h4><a href="skills/reanimate">reanimate</a></h4>
 <sub>Recreate an animation or copy animation from a video as an editable HyperFrames layer, then prove it moves the same on side-by-side contact sheets.</sub><br>
 <sub>Adapted from <a href="https://github.com/NiazMorshed2007/reanimate">NiazMorshed2007/reanimate</a> &nbsp;|&nbsp; MIT &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/reanimate">View on subclip.app</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="skills/remotion-agent-skills"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/remotion-agent-skills.gif?v=2" alt="Remotion agent skills preview" width="100%"></a><br>
 <h4><a href="skills/remotion-agent-skills">Remotion agent skills</a></h4>
 <sub>Official Remotion skills for agents: make animation, captions, maps and motion graphics in React, render and upgrade Remotion projects.</sub><br>
 <sub>Adapted from <a href="https://github.com/remotion-dev/skills">github.com/remotion-dev/skills</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/remotion-agent-skills">View on subclip.app</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="skills/speech-motion-edit"><img src="skills/speech-motion-edit/cover.jpg" alt="Speech motion edit preview" width="100%"></a><br>
 <h4><a href="skills/speech-motion-edit">Speech motion edit</a></h4>
 <sub>Siddhant Agrawal's guide to turning a speech into a reel: black and white cut-out photos act out each word, one red thing per shot, type on the voice.</sub><br>
 <sub>Adapted from <a href="https://www.instagram.com/p/DhZ4kyPTQWU/">www.instagram.com/p/DhZ4kyPTQWU/</a> &nbsp;|&nbsp; Not stated &nbsp;|&nbsp; <a href="https://www.subclip.app/agent-skills/community/speech-motion-edit">View on subclip.app</a></sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
