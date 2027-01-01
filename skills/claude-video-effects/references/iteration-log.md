@@ -33,6 +33,16 @@ Shots 05, 07, 09, 10, 11, 15, 16 and 17 matched their reference frames on the fi
 | The card covered the speaker's mouth on a close-up | Card moved down to 1140 px |
 | The effects reel clip was invisible under the wrapper whatever its lane | Clip set to `above-motion`; counter pill moved inside the effects reel |
 
+## Round 6: fixing the known gaps
+
+| Gap | Fix now in the instructions |
+| --- | --- |
+| No sticker outline (paper cut, doodle boil) | White silhouette copy of the cutout behind it; outline effect still exports white even with correct parameters |
+| Vertigo ghost | Base cropped to a person-free corner and zoomed as a clean plate |
+| Phone mockup over the hair | Phone moved over the right shoulder, base untouched |
+
+The showcase was also rebuilt full frame with a numbered label and the original voice timing (see `showcase-frame.md`).
+
 ## Round 5: a fresh agent follows the files
 
 A separate agent with no access to our projects built shots 04, 07 and 09 from these files alone (0.38 credits, one cutout). All three matched their reference frames. It found a one-frame pop after the zoom-through cut in the export, and 16 places where a value was missing or two files disagreed. Fixes: cutout placement rule made explicit (above-motion, frame break above-text); shot files win over the official skill's HyperFrames-only advice; base values must match the first keyframe; keyframe units stated; checklist sizes, colours, typing method and word choice written out; zoom-through overlay start, text sizes, streak values and caption type written out; the reservation amount stated; reference frame labels corrected.
